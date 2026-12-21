@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /404.html
 
-Sitemap: https://contract-attorney-site.github.io/contract-attorney-net/sitemap.xml
+Sitemap: https://lawyer.arabiccontracts.com/sitemap.xml
