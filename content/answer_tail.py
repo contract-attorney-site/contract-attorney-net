@@ -1,0 +1,45 @@
+# -*- coding: utf-8 -*-
+"""جملة عملية واحدة تُضاف إلى صندوق الإجابة حيث كان أقل من ٤٠ كلمة (قياس الإجابة وحدها)."""
+
+ANSWER_TAIL = {
+ 'mobile-app-development-contract': 'وحدد من يملك حساب المتجر وبيانات الاعتماد بعد التسليم، ومن يدفع رسوم التجديد.',
+ 'ending-a-cooperation-agreement': 'واملأ سجل الأعمال الجارية قبل الإعلان عن النهاية بيوم واحد على الأقل.',
+ 'marketing-kpis-in-contracts': 'وقس خط الأساس قبل بدء الحملة، لا بعد انتهاء الشهر الأول.',
+ 'privacy-policy-what-to-include': 'وراجع السياسة عند كل أداة جديدة تُضاف للموقع أو للتطبيق.',
+ 'clauses-that-protect-your-company': 'واطلب قراءتها مجتمعة في صفحة واحدة قبل التوقيع.',
+ 'nda-common-mistakes': 'واختبر الاتفاقية على سيناريو تسريب واحد قبل الاعتماد عليها.',
+ 'programming-contract-scope-and-delivery': 'وحدد من يوقّع على قبول كل مرحلة وبأي وسيلة.',
+ 'what-must-be-in-an-employment-contract': 'واحفظ نسخة موقّعة عند كل طرف بتاريخها.',
+ 'business-continuity-in-maintenance-contracts': 'واحتفظ بنسخة مطبوعة من الخطة في موقع العمل.',
+ 'handover-and-warranty-in-programming-contracts': 'واطلب استلامًا مكتوبًا لكل بند من بنود التسليم.',
+ 'how-to-write-scope-of-work': 'وسلّم كل مخرج بخطاب قصير يذكر تاريخ التسليم.',
+ 'international-supply-terms': 'واطلب نسخة من كل مستند شحن قبل مغادرة البضاعة.',
+ 'supply-contract-delivery-terms': 'وسجّل وقت كل تسليم واسم من استلمه.',
+ 'ad-account-ownership-in-marketing-contracts': 'واحتفظ بسجل يوضح من دخل الحساب ومتى خرج.',
+ 'terms-of-use-for-websites': 'واحفظ نسخة مؤرخة من كل إصدار منشور.',
+ 'employment-contract-mistakes': 'وراجع العقد عند كل تغيير جوهري في الدور أو الأجر.',
+ 'marketing-commission-when-deal-cancels': 'واطلب كشفًا دوريًا بحالة كل عميل محتمل.',
+ 'payment-terms-in-commercial-contracts': 'واربط كل دفعة برقم فاتورة محدد.',
+ 'profit-sharing-in-cooperation': 'واشترط حق مراجعة الحساب في موعد سنوي ثابت.',
+ 'when-you-need-an-nda': 'واحتفظ بقائمة بما شاركته ومع من وتاريخه.',
+}
+
+ANSWER_TAIL.update({
+ 'about.html': 'والعمل يجري عن بُعد بمستندات رقمية موقّعة.',
+ 'privacy.html': 'ولا تُستخدم بياناتك في أي تسويق.',
+ 'samples.html': 'وكل مقتطف منشور كما هو بعد حجب بيانات الأطراف.',
+ 'services.html': 'ولكل خدمة صفحة تشرح ما تستلمه وحدود الخدمة.',
+ 'brokerage-contracts': 'ويُقاس نجاحها بحماية العمولة وحدود التفويض.',
+ 'contract-review': 'والمراجعة تشمل الملاحق لا المتن فقط.',
+ 'cooperation-agreement': 'وتُكتب قبل بدء العمل المشترك لا بعده.',
+ 'legal-consultation': 'والاستشارة لا تستبدل مراجعة الملف الكامل.',
+ 'maintenance-contracts': 'وتُقاس بتقرير مكتوب لكل زيارة.',
+ 'management-contracts': 'وتُقاس بالتقارير الدورية وحق الوصول إلى السجلات.',
+ 'marketing-contracts': 'وتُقاس بأرقام قابلة للتحقق من الحساب نفسه.',
+ 'mou': 'ولا تُلزم بالتعاون إلا إذا نُص على ذلك صراحة.',
+ 'services-contracts': 'وتُقاس بقائمة مخرجات ومعايير قبول مكتوبة.',
+ 'social-media-management': 'وتشمل ملكية الحساب والمحتوى بعد النهاية.',
+ 'supply-contracts': 'وتشمل الفحص والرفض والضمان بعد القبول.',
+ 'website-programming-contract': 'وتشمل المراحل ومعايير القبول وإجراء التسليم.',
+ 'websites-apps-contracts': 'وتشمل الشروط والخصوصية وملكية البيانات.',
+})
