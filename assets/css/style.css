@@ -128,13 +128,13 @@ section{margin-top:48px}
 @media(min-width:820px){.page-head{grid-template-columns:1fr 220px;gap:28px}}
 .page-art{width:100%;max-width:220px;height:auto;justify-self:center;order:-1}
 @media(min-width:820px){.page-art{order:0;justify-self:end}}
-.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
-.reveal.in{opacity:1;transform:none}
+html.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+html.js .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.card{transition:none}}
 .sticky-wa{position:fixed;z-index:40;display:flex;align-items:center;justify-content:center;gap:10px;background:#128c4a;color:#fff;font-weight:700;font-size:1.05rem;min-height:56px;padding:14px 24px;border-radius:999px;box-shadow:0 10px 26px rgba(0,0,0,.28);border:2px solid rgba(255,255,255,.85)}
 .sticky-wa:hover{background:#0f7a40;color:#fff;text-decoration:none}
 .sticky-wa .wa-ico{width:28px;height:28px;flex:0 0 auto;display:block}
-@media(max-width:760px){.sticky-wa{inset-inline:12px;bottom:12px}body{padding-bottom:88px}}
+@media(max-width:760px){.sticky-wa{inset-inline:12px;bottom:12px}body{padding-bottom:112px}}
 @media(min-width:761px){.sticky-wa{inset-inline-end:22px;bottom:24px;padding:14px 22px}}
 
 /* ---------- steps ---------- */
