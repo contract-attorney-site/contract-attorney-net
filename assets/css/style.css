@@ -167,3 +167,4 @@ html.js .reveal.in{opacity:1;transform:none}
 .top-cta{margin:16px 0 4px}
 .top-cta .btn-quote{background:#128c4a;border-color:#128c4a}
 .top-cta .btn-quote:hover{background:#0f7a40}
+@media(min-width:761px) and (max-width:1200px){.sticky-wa span{display:none}.sticky-wa{width:60px;height:60px;padding:0;justify-content:center}}
