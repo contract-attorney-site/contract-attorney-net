@@ -405,3 +405,6 @@ body.kg-lock{overflow:hidden}
   .crumbs{font-size:11px;margin:6px 0}
   .kg-trust{margin:10px 0 76px}
 }
+.svc-hero{margin:10px 0 16px;border-radius:14px;overflow:hidden;background:#F6F2EA;border:1px solid rgba(18,38,58,.10)}
+.svc-hero img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.cards .card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
