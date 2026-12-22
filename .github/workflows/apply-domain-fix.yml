@@ -27,7 +27,7 @@ jobs:
           done
       - name: Remove patch artifacts
         run: |
-          find . -path ./.git -prune -o \( -name '*.patch' -o -name '*.rej' -o -name '*.orig' \) -print -delete
+          find . -type f -not -path './.git/*' \( -name '*.patch' -o -name '*.rej' -o -name '*.orig' \) -print -delete
           git add -A
           git diff --cached --quiet || git -c user.name="contract-attorney-bot" -c user.email="bot@arabiccontracts.com" commit -m "chore: remove patch artifacts (.patch/.rej)"
           git push origin HEAD:main
