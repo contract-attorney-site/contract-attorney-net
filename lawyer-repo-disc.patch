@@ -1,0 +1,1744 @@
+From 967f655424cba30b35d2ce87f83fc2ab0b6506c9 Mon Sep 17 00:00:00 2001
+From: contract-attorney-bot <bot@arabiccontracts.com>
+Date: Tue, 22 Dec 2026 11:17:56 +0200
+Subject: [PATCH] fix: restore /disclaimer.html after removing the store-era
+ redirect entry
+
+---
+ about.html                                             |  4 ++--
+ cairo.html                                             |  4 ++--
+ contact.html                                           |  4 ++--
+ mas2ouliya.html => disclaimer.html                     | 10 +++++-----
+ giza.html                                              |  4 ++--
+ index.html                                             |  4 ++--
+ khadamat.html                                          |  4 ++--
+ privacy.html                                           |  4 ++--
+ samples.html                                           |  4 ++--
+ services/brokerage-contracts.html                      |  4 ++--
+ .../brokerage-confidentiality-in-business-sale.html    |  4 ++--
+ .../exclusive-vs-nonexclusive-brokerage.html           |  4 ++--
+ .../protecting-broker-commission.html                  |  4 ++--
+ services/commercial-lease.html                         |  4 ++--
+ services/construction-contracts.html                   |  4 ++--
+ services/contract-review.html                          |  4 ++--
+ .../contract-review/arbitration-clause-review.html     |  4 ++--
+ services/contract-review/how-to-review-a-contract.html |  4 ++--
+ services/contract-review/pre-signature-checklist.html  |  4 ++--
+ services/cooperation-agreement.html                    |  4 ++--
+ .../ending-a-cooperation-agreement.html                |  4 ++--
+ .../profit-sharing-in-cooperation.html                 |  4 ++--
+ .../roles-and-contributions-in-cooperation.html        |  4 ++--
+ services/drafting-commercial-contracts.html            |  4 ++--
+ .../clauses-that-protect-your-company.html             |  4 ++--
+ .../liquidated-damages-in-commercial-contracts.html    |  4 ++--
+ .../payment-terms-in-commercial-contracts.html         |  4 ++--
+ services/employment-contracts.html                     |  4 ++--
+ .../employment-contract-mistakes.html                  |  4 ++--
+ .../terminating-an-employment-contract.html            |  4 ++--
+ .../what-must-be-in-an-employment-contract.html        |  4 ++--
+ services/legal-consultation.html                       |  4 ++--
+ .../how-to-prepare-for-a-legal-consultation.html       |  4 ++--
+ .../remote-consultation-confidentiality.html           |  4 ++--
+ .../when-to-ask-a-contract-lawyer.html                 |  4 ++--
+ services/legal-correspondence.html                     |  4 ++--
+ .../contract-notices-and-how-to-serve-them.html        |  4 ++--
+ .../how-to-respond-to-a-legal-notice.html              |  4 ++--
+ .../how-to-write-a-legal-notice.html                   |  4 ++--
+ services/maintenance-contracts.html                    |  4 ++--
+ .../business-continuity-in-maintenance-contracts.html  |  4 ++--
+ .../preventive-maintenance-schedule-in-contracts.html  |  4 ++--
+ .../what-a-maintenance-contract-covers.html            |  4 ++--
+ services/management-contracts.html                     |  4 ++--
+ .../conflicts-of-interest-in-management-contracts.html |  4 ++--
+ .../manager-authority-and-liability.html               |  4 ++--
+ .../performance-reporting-in-management-contracts.html |  4 ++--
+ services/marketing-contracts.html                      |  4 ++--
+ .../ad-account-ownership-in-marketing-contracts.html   |  4 ++--
+ .../marketing-commission-when-deal-cancels.html        |  4 ++--
+ .../marketing-kpis-in-contracts.html                   |  4 ++--
+ services/mou.html                                      |  4 ++--
+ services/mou/mou-common-mistakes.html                  |  4 ++--
+ services/mou/mou-vs-contract.html                      |  4 ++--
+ .../mou/protecting-your-idea-before-partnership.html   |  4 ++--
+ services/nda.html                                      |  4 ++--
+ services/nda/nda-common-mistakes.html                  |  4 ++--
+ services/nda/when-you-need-an-nda.html                 |  4 ++--
+ services/services-contracts.html                       |  4 ++--
+ .../services-contracts/how-to-write-scope-of-work.html |  4 ++--
+ .../preventing-scope-creep-in-services-contracts.html  |  4 ++--
+ .../service-level-in-services-contracts.html           |  4 ++--
+ services/social-media-management.html                  |  4 ++--
+ .../content-ownership-and-creator-rights.html          |  4 ++--
+ .../measuring-social-media-results.html                |  4 ++--
+ .../social-media-management-clauses.html               |  4 ++--
+ services/website-programming-contract.html             |  4 ++--
+ ...handover-and-warranty-in-programming-contracts.html |  4 ++--
+ .../mobile-app-development-contract.html               |  4 ++--
+ .../programming-contract-scope-and-delivery.html       |  4 ++--
+ services/websites-apps-contracts.html                  |  4 ++--
+ .../hosting-and-cloud-services-contract.html           |  4 ++--
+ .../privacy-policy-what-to-include.html                |  4 ++--
+ .../terms-of-use-for-websites.html                     |  4 ++--
+ sitemap.xml                                            |  2 +-
+ 75 files changed, 152 insertions(+), 152 deletions(-)
+ rename mas2ouliya.html => disclaimer.html (97%)
+
+diff --git a/about.html b/about.html
+index ac039f1..c35a735 100644
+--- a/about.html
++++ b/about.html
+@@ -48,7 +48,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -170,7 +170,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/cairo.html b/cairo.html
+index 995956a..4380724 100644
+--- a/cairo.html
++++ b/cairo.html
+@@ -50,7 +50,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -106,7 +106,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/contact.html b/contact.html
+index 1a3558b..9e73d2d 100644
+--- a/contact.html
++++ b/contact.html
+@@ -48,7 +48,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -154,7 +154,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/mas2ouliya.html b/disclaimer.html
+similarity index 97%
+rename from mas2ouliya.html
+rename to disclaimer.html
+index 9d46ab1..df634ec 100644
+--- a/mas2ouliya.html
++++ b/disclaimer.html
+@@ -5,10 +5,10 @@
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>إخلاء المسؤولية | محامي عقود</title>
+   <meta name="description" content="المحتوى على هذا الموقع تعريفي عام وليس استشارة قانونية لحالة بعينها، والنماذج المجانية للاستخدام الشخصي وتحتاج مراجعة قبل التوقيع.">
+-  <link rel="canonical" href="https://arabiccontracts.com/mas2ouliya.html">
+-  <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/mas2ouliya.html">
++  <link rel="canonical" href="https://arabiccontracts.com/disclaimer.html">
++  <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/disclaimer.html">
+   <link rel="alternate" hreflang="en" href="https://arabiccontracts.com/en/services/mou.html">
+-  <link rel="alternate" hreflang="x-default" href="https://arabiccontracts.com/mas2ouliya.html">
++  <link rel="alternate" hreflang="x-default" href="https://arabiccontracts.com/disclaimer.html">
+   <meta name="robots" content="index,follow,max-image-preview:large">
+   <meta name="theme-color" content="#12263A">
+   <meta property="og:type" content="website">
+@@ -16,7 +16,7 @@
+   <meta property="og:locale" content="ar_AR">
+   <meta property="og:title" content="صياغة مذكرة تفاهم بين الشركات: 7 بنود | محامي عقود">
+   <meta property="og:description" content="المحتوى على هذا الموقع تعريفي عام وليس استشارة قانونية لحالة بعينها، والنماذج المجانية للاستخدام الشخصي وتحتاج مراجعة قبل التوقيع.">
+-  <meta property="og:url" content="https://arabiccontracts.com/mas2ouliya.html">
++  <meta property="og:url" content="https://arabiccontracts.com/disclaimer.html">
+   <meta property="og:image" content="https://arabiccontracts.com/assets/img/og-cover-new.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+@@ -27,7 +27,7 @@
+   <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
+   <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+   <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=f67cc1db">
+-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/mas2ouliya.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"إخلاء المسؤولية","item":"https://arabiccontracts.com/"}]}]}</script>
++  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/disclaimer.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"إخلاء المسؤولية","item":"https://arabiccontracts.com/"}]}]}</script>
+   
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
+ 
+diff --git a/giza.html b/giza.html
+index 3bbaa68..a6188b3 100644
+--- a/giza.html
++++ b/giza.html
+@@ -49,7 +49,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -103,7 +103,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/index.html b/index.html
+index 2696a15..14d4e6a 100644
+--- a/index.html
++++ b/index.html
+@@ -48,7 +48,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -235,7 +235,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/khadamat.html b/khadamat.html
+index 44475fe..7576703 100644
+--- a/khadamat.html
++++ b/khadamat.html
+@@ -48,7 +48,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -199,7 +199,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/privacy.html b/privacy.html
+index 7b71e23..e1806d6 100644
+--- a/privacy.html
++++ b/privacy.html
+@@ -47,7 +47,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -149,7 +149,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/samples.html b/samples.html
+index 390ea4d..09aaae1 100644
+--- a/samples.html
++++ b/samples.html
+@@ -48,7 +48,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -156,7 +156,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/brokerage-contracts.html b/services/brokerage-contracts.html
+index 05ceef3..71783ae 100644
+--- a/services/brokerage-contracts.html
++++ b/services/brokerage-contracts.html
+@@ -49,7 +49,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -272,7 +272,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/brokerage-contracts/brokerage-confidentiality-in-business-sale.html b/services/brokerage-contracts/brokerage-confidentiality-in-business-sale.html
+index 196a07a..ea22ed8 100644
+--- a/services/brokerage-contracts/brokerage-confidentiality-in-business-sale.html
++++ b/services/brokerage-contracts/brokerage-confidentiality-in-business-sale.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -205,7 +205,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/brokerage-contracts/exclusive-vs-nonexclusive-brokerage.html b/services/brokerage-contracts/exclusive-vs-nonexclusive-brokerage.html
+index 2d8af21..d775f08 100644
+--- a/services/brokerage-contracts/exclusive-vs-nonexclusive-brokerage.html
++++ b/services/brokerage-contracts/exclusive-vs-nonexclusive-brokerage.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -206,7 +206,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/brokerage-contracts/protecting-broker-commission.html b/services/brokerage-contracts/protecting-broker-commission.html
+index 28684f6..4c56bd1 100644
+--- a/services/brokerage-contracts/protecting-broker-commission.html
++++ b/services/brokerage-contracts/protecting-broker-commission.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -202,7 +202,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/commercial-lease.html b/services/commercial-lease.html
+index e78a486..3f3a425 100644
+--- a/services/commercial-lease.html
++++ b/services/commercial-lease.html
+@@ -50,7 +50,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -117,7 +117,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/construction-contracts.html b/services/construction-contracts.html
+index e68e38b..5115bc9 100644
+--- a/services/construction-contracts.html
++++ b/services/construction-contracts.html
+@@ -50,7 +50,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -108,7 +108,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/contract-review.html b/services/contract-review.html
+index 35ded55..9c5b73a 100644
+--- a/services/contract-review.html
++++ b/services/contract-review.html
+@@ -49,7 +49,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -274,7 +274,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/contract-review/arbitration-clause-review.html b/services/contract-review/arbitration-clause-review.html
+index 8b9caab..1c4faae 100644
+--- a/services/contract-review/arbitration-clause-review.html
++++ b/services/contract-review/arbitration-clause-review.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -206,7 +206,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/contract-review/how-to-review-a-contract.html b/services/contract-review/how-to-review-a-contract.html
+index 1ea89ea..df9fd08 100644
+--- a/services/contract-review/how-to-review-a-contract.html
++++ b/services/contract-review/how-to-review-a-contract.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -201,7 +201,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/contract-review/pre-signature-checklist.html b/services/contract-review/pre-signature-checklist.html
+index b26204f..d451474 100644
+--- a/services/contract-review/pre-signature-checklist.html
++++ b/services/contract-review/pre-signature-checklist.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -211,7 +211,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/cooperation-agreement.html b/services/cooperation-agreement.html
+index b49c00c..3ebcb17 100644
+--- a/services/cooperation-agreement.html
++++ b/services/cooperation-agreement.html
+@@ -49,7 +49,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -277,7 +277,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/cooperation-agreement/ending-a-cooperation-agreement.html b/services/cooperation-agreement/ending-a-cooperation-agreement.html
+index 9b30216..45fc9cc 100644
+--- a/services/cooperation-agreement/ending-a-cooperation-agreement.html
++++ b/services/cooperation-agreement/ending-a-cooperation-agreement.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -206,7 +206,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/cooperation-agreement/profit-sharing-in-cooperation.html b/services/cooperation-agreement/profit-sharing-in-cooperation.html
+index f9fd206..5a6e275 100644
+--- a/services/cooperation-agreement/profit-sharing-in-cooperation.html
++++ b/services/cooperation-agreement/profit-sharing-in-cooperation.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -202,7 +202,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/cooperation-agreement/roles-and-contributions-in-cooperation.html b/services/cooperation-agreement/roles-and-contributions-in-cooperation.html
+index 6c2a9f6..ee88e9e 100644
+--- a/services/cooperation-agreement/roles-and-contributions-in-cooperation.html
++++ b/services/cooperation-agreement/roles-and-contributions-in-cooperation.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -207,7 +207,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/drafting-commercial-contracts.html b/services/drafting-commercial-contracts.html
+index 67b7e81..ba03262 100644
+--- a/services/drafting-commercial-contracts.html
++++ b/services/drafting-commercial-contracts.html
+@@ -48,7 +48,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -251,7 +251,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/drafting-commercial-contracts/clauses-that-protect-your-company.html b/services/drafting-commercial-contracts/clauses-that-protect-your-company.html
+index 000ce9d..e9b5781 100644
+--- a/services/drafting-commercial-contracts/clauses-that-protect-your-company.html
++++ b/services/drafting-commercial-contracts/clauses-that-protect-your-company.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -203,7 +203,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/drafting-commercial-contracts/liquidated-damages-in-commercial-contracts.html b/services/drafting-commercial-contracts/liquidated-damages-in-commercial-contracts.html
+index f32f3bf..2120ac7 100644
+--- a/services/drafting-commercial-contracts/liquidated-damages-in-commercial-contracts.html
++++ b/services/drafting-commercial-contracts/liquidated-damages-in-commercial-contracts.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -207,7 +207,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/drafting-commercial-contracts/payment-terms-in-commercial-contracts.html b/services/drafting-commercial-contracts/payment-terms-in-commercial-contracts.html
+index 73ad38d..c55f8f1 100644
+--- a/services/drafting-commercial-contracts/payment-terms-in-commercial-contracts.html
++++ b/services/drafting-commercial-contracts/payment-terms-in-commercial-contracts.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -206,7 +206,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/employment-contracts.html b/services/employment-contracts.html
+index b4e296b..053c17b 100644
+--- a/services/employment-contracts.html
++++ b/services/employment-contracts.html
+@@ -49,7 +49,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -260,7 +260,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/employment-contracts/employment-contract-mistakes.html b/services/employment-contracts/employment-contract-mistakes.html
+index 6b701a8..3be3c9c 100644
+--- a/services/employment-contracts/employment-contract-mistakes.html
++++ b/services/employment-contracts/employment-contract-mistakes.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -201,7 +201,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/employment-contracts/terminating-an-employment-contract.html b/services/employment-contracts/terminating-an-employment-contract.html
+index 56c1368..64d12c4 100644
+--- a/services/employment-contracts/terminating-an-employment-contract.html
++++ b/services/employment-contracts/terminating-an-employment-contract.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -207,7 +207,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/employment-contracts/what-must-be-in-an-employment-contract.html b/services/employment-contracts/what-must-be-in-an-employment-contract.html
+index ddf3286..d7aaf9e 100644
+--- a/services/employment-contracts/what-must-be-in-an-employment-contract.html
++++ b/services/employment-contracts/what-must-be-in-an-employment-contract.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -203,7 +203,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/legal-consultation.html b/services/legal-consultation.html
+index 075cd2c..713acf4 100644
+--- a/services/legal-consultation.html
++++ b/services/legal-consultation.html
+@@ -49,7 +49,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -273,7 +273,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/legal-consultation/how-to-prepare-for-a-legal-consultation.html b/services/legal-consultation/how-to-prepare-for-a-legal-consultation.html
+index a453087..a8bd40d 100644
+--- a/services/legal-consultation/how-to-prepare-for-a-legal-consultation.html
++++ b/services/legal-consultation/how-to-prepare-for-a-legal-consultation.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -207,7 +207,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/legal-consultation/remote-consultation-confidentiality.html b/services/legal-consultation/remote-consultation-confidentiality.html
+index 99866b2..5789e51 100644
+--- a/services/legal-consultation/remote-consultation-confidentiality.html
++++ b/services/legal-consultation/remote-consultation-confidentiality.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -207,7 +207,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/legal-consultation/when-to-ask-a-contract-lawyer.html b/services/legal-consultation/when-to-ask-a-contract-lawyer.html
+index 06b5d21..c928ffe 100644
+--- a/services/legal-consultation/when-to-ask-a-contract-lawyer.html
++++ b/services/legal-consultation/when-to-ask-a-contract-lawyer.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -199,7 +199,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/legal-correspondence.html b/services/legal-correspondence.html
+index bb4f67c..5af5e92 100644
+--- a/services/legal-correspondence.html
++++ b/services/legal-correspondence.html
+@@ -49,7 +49,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -274,7 +274,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/legal-correspondence/contract-notices-and-how-to-serve-them.html b/services/legal-correspondence/contract-notices-and-how-to-serve-them.html
+index 7cac554..72365f3 100644
+--- a/services/legal-correspondence/contract-notices-and-how-to-serve-them.html
++++ b/services/legal-correspondence/contract-notices-and-how-to-serve-them.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -210,7 +210,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/legal-correspondence/how-to-respond-to-a-legal-notice.html b/services/legal-correspondence/how-to-respond-to-a-legal-notice.html
+index bcadbf0..751b907 100644
+--- a/services/legal-correspondence/how-to-respond-to-a-legal-notice.html
++++ b/services/legal-correspondence/how-to-respond-to-a-legal-notice.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -214,7 +214,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/legal-correspondence/how-to-write-a-legal-notice.html b/services/legal-correspondence/how-to-write-a-legal-notice.html
+index 04b9b20..88537db 100644
+--- a/services/legal-correspondence/how-to-write-a-legal-notice.html
++++ b/services/legal-correspondence/how-to-write-a-legal-notice.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -201,7 +201,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/maintenance-contracts.html b/services/maintenance-contracts.html
+index 63f7ea1..ec3e5d3 100644
+--- a/services/maintenance-contracts.html
++++ b/services/maintenance-contracts.html
+@@ -48,7 +48,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -265,7 +265,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/maintenance-contracts/business-continuity-in-maintenance-contracts.html b/services/maintenance-contracts/business-continuity-in-maintenance-contracts.html
+index ec100a1..d7dfab8 100644
+--- a/services/maintenance-contracts/business-continuity-in-maintenance-contracts.html
++++ b/services/maintenance-contracts/business-continuity-in-maintenance-contracts.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -211,7 +211,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/maintenance-contracts/preventive-maintenance-schedule-in-contracts.html b/services/maintenance-contracts/preventive-maintenance-schedule-in-contracts.html
+index 79d7f0c..a3e7dd8 100644
+--- a/services/maintenance-contracts/preventive-maintenance-schedule-in-contracts.html
++++ b/services/maintenance-contracts/preventive-maintenance-schedule-in-contracts.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -214,7 +214,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/maintenance-contracts/what-a-maintenance-contract-covers.html b/services/maintenance-contracts/what-a-maintenance-contract-covers.html
+index 9237bcf..54281e6 100644
+--- a/services/maintenance-contracts/what-a-maintenance-contract-covers.html
++++ b/services/maintenance-contracts/what-a-maintenance-contract-covers.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -200,7 +200,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/management-contracts.html b/services/management-contracts.html
+index 92e6d5f..f2a0cbb 100644
+--- a/services/management-contracts.html
++++ b/services/management-contracts.html
+@@ -48,7 +48,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -265,7 +265,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/management-contracts/conflicts-of-interest-in-management-contracts.html b/services/management-contracts/conflicts-of-interest-in-management-contracts.html
+index f8f82bf..bfe19fc 100644
+--- a/services/management-contracts/conflicts-of-interest-in-management-contracts.html
++++ b/services/management-contracts/conflicts-of-interest-in-management-contracts.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -213,7 +213,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/management-contracts/manager-authority-and-liability.html b/services/management-contracts/manager-authority-and-liability.html
+index 31e6fd3..55740e6 100644
+--- a/services/management-contracts/manager-authority-and-liability.html
++++ b/services/management-contracts/manager-authority-and-liability.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -200,7 +200,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/management-contracts/performance-reporting-in-management-contracts.html b/services/management-contracts/performance-reporting-in-management-contracts.html
+index 7d589bd..235d235 100644
+--- a/services/management-contracts/performance-reporting-in-management-contracts.html
++++ b/services/management-contracts/performance-reporting-in-management-contracts.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -215,7 +215,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/marketing-contracts.html b/services/marketing-contracts.html
+index 5526be8..e0ecad5 100644
+--- a/services/marketing-contracts.html
++++ b/services/marketing-contracts.html
+@@ -49,7 +49,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -273,7 +273,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/marketing-contracts/ad-account-ownership-in-marketing-contracts.html b/services/marketing-contracts/ad-account-ownership-in-marketing-contracts.html
+index 27037c2..aefa3fc 100644
+--- a/services/marketing-contracts/ad-account-ownership-in-marketing-contracts.html
++++ b/services/marketing-contracts/ad-account-ownership-in-marketing-contracts.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -212,7 +212,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/marketing-contracts/marketing-commission-when-deal-cancels.html b/services/marketing-contracts/marketing-commission-when-deal-cancels.html
+index d0b6148..db04efa 100644
+--- a/services/marketing-contracts/marketing-commission-when-deal-cancels.html
++++ b/services/marketing-contracts/marketing-commission-when-deal-cancels.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -207,7 +207,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/marketing-contracts/marketing-kpis-in-contracts.html b/services/marketing-contracts/marketing-kpis-in-contracts.html
+index 1f7916c..bca4974 100644
+--- a/services/marketing-contracts/marketing-kpis-in-contracts.html
++++ b/services/marketing-contracts/marketing-kpis-in-contracts.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -203,7 +203,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/mou.html b/services/mou.html
+index 9a3e7e4..ee117a9 100644
+--- a/services/mou.html
++++ b/services/mou.html
+@@ -49,7 +49,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -273,7 +273,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/mou/mou-common-mistakes.html b/services/mou/mou-common-mistakes.html
+index 7bd1db5..d3a0fd1 100644
+--- a/services/mou/mou-common-mistakes.html
++++ b/services/mou/mou-common-mistakes.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -203,7 +203,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/mou/mou-vs-contract.html b/services/mou/mou-vs-contract.html
+index 818d3fa..d489bb2 100644
+--- a/services/mou/mou-vs-contract.html
++++ b/services/mou/mou-vs-contract.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -195,7 +195,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/mou/protecting-your-idea-before-partnership.html b/services/mou/protecting-your-idea-before-partnership.html
+index 4f7511c..b2d3233 100644
+--- a/services/mou/protecting-your-idea-before-partnership.html
++++ b/services/mou/protecting-your-idea-before-partnership.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -205,7 +205,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/nda.html b/services/nda.html
+index d659fbc..762a52b 100644
+--- a/services/nda.html
++++ b/services/nda.html
+@@ -49,7 +49,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -292,7 +292,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/nda/nda-common-mistakes.html b/services/nda/nda-common-mistakes.html
+index 5ca302b..cb160f9 100644
+--- a/services/nda/nda-common-mistakes.html
++++ b/services/nda/nda-common-mistakes.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -202,7 +202,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/nda/when-you-need-an-nda.html b/services/nda/when-you-need-an-nda.html
+index dbfde3d..7fe6e3f 100644
+--- a/services/nda/when-you-need-an-nda.html
++++ b/services/nda/when-you-need-an-nda.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -202,7 +202,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/services-contracts.html b/services/services-contracts.html
+index 9f404f4..192371a 100644
+--- a/services/services-contracts.html
++++ b/services/services-contracts.html
+@@ -49,7 +49,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -273,7 +273,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/services-contracts/how-to-write-scope-of-work.html b/services/services-contracts/how-to-write-scope-of-work.html
+index ada5a4c..2c271b1 100644
+--- a/services/services-contracts/how-to-write-scope-of-work.html
++++ b/services/services-contracts/how-to-write-scope-of-work.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -202,7 +202,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/services-contracts/preventing-scope-creep-in-services-contracts.html b/services/services-contracts/preventing-scope-creep-in-services-contracts.html
+index 9deaa61..085b15e 100644
+--- a/services/services-contracts/preventing-scope-creep-in-services-contracts.html
++++ b/services/services-contracts/preventing-scope-creep-in-services-contracts.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -213,7 +213,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/services-contracts/service-level-in-services-contracts.html b/services/services-contracts/service-level-in-services-contracts.html
+index 23bbeab..dd3622e 100644
+--- a/services/services-contracts/service-level-in-services-contracts.html
++++ b/services/services-contracts/service-level-in-services-contracts.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -208,7 +208,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/social-media-management.html b/services/social-media-management.html
+index 111c595..5d8111b 100644
+--- a/services/social-media-management.html
++++ b/services/social-media-management.html
+@@ -48,7 +48,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -265,7 +265,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/social-media-management/content-ownership-and-creator-rights.html b/services/social-media-management/content-ownership-and-creator-rights.html
+index fa422f5..fc4f55a 100644
+--- a/services/social-media-management/content-ownership-and-creator-rights.html
++++ b/services/social-media-management/content-ownership-and-creator-rights.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -213,7 +213,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/social-media-management/measuring-social-media-results.html b/services/social-media-management/measuring-social-media-results.html
+index 8b2e5ce..89e1164 100644
+--- a/services/social-media-management/measuring-social-media-results.html
++++ b/services/social-media-management/measuring-social-media-results.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -213,7 +213,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/social-media-management/social-media-management-clauses.html b/services/social-media-management/social-media-management-clauses.html
+index 6d9c7e8..5651d04 100644
+--- a/services/social-media-management/social-media-management-clauses.html
++++ b/services/social-media-management/social-media-management-clauses.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -202,7 +202,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/website-programming-contract.html b/services/website-programming-contract.html
+index bdf95fe..8d0ecec 100644
+--- a/services/website-programming-contract.html
++++ b/services/website-programming-contract.html
+@@ -49,7 +49,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -259,7 +259,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/website-programming-contract/handover-and-warranty-in-programming-contracts.html b/services/website-programming-contract/handover-and-warranty-in-programming-contracts.html
+index 671f6d7..1f9757a 100644
+--- a/services/website-programming-contract/handover-and-warranty-in-programming-contracts.html
++++ b/services/website-programming-contract/handover-and-warranty-in-programming-contracts.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -213,7 +213,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/website-programming-contract/mobile-app-development-contract.html b/services/website-programming-contract/mobile-app-development-contract.html
+index bca80bb..9bddd6f 100644
+--- a/services/website-programming-contract/mobile-app-development-contract.html
++++ b/services/website-programming-contract/mobile-app-development-contract.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -208,7 +208,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/website-programming-contract/programming-contract-scope-and-delivery.html b/services/website-programming-contract/programming-contract-scope-and-delivery.html
+index 5d2bac9..e572e1d 100644
+--- a/services/website-programming-contract/programming-contract-scope-and-delivery.html
++++ b/services/website-programming-contract/programming-contract-scope-and-delivery.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -203,7 +203,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/websites-apps-contracts.html b/services/websites-apps-contracts.html
+index 619699c..d04f064 100644
+--- a/services/websites-apps-contracts.html
++++ b/services/websites-apps-contracts.html
+@@ -48,7 +48,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -253,7 +253,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/websites-apps-contracts/hosting-and-cloud-services-contract.html b/services/websites-apps-contracts/hosting-and-cloud-services-contract.html
+index 0c250a3..de10f45 100644
+--- a/services/websites-apps-contracts/hosting-and-cloud-services-contract.html
++++ b/services/websites-apps-contracts/hosting-and-cloud-services-contract.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -209,7 +209,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/websites-apps-contracts/privacy-policy-what-to-include.html b/services/websites-apps-contracts/privacy-policy-what-to-include.html
+index 553dc87..acd0415 100644
+--- a/services/websites-apps-contracts/privacy-policy-what-to-include.html
++++ b/services/websites-apps-contracts/privacy-policy-what-to-include.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -201,7 +201,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/services/websites-apps-contracts/terms-of-use-for-websites.html b/services/websites-apps-contracts/terms-of-use-for-websites.html
+index 2bdd9c5..9b36519 100644
+--- a/services/websites-apps-contracts/terms-of-use-for-websites.html
++++ b/services/websites-apps-contracts/terms-of-use-for-websites.html
+@@ -46,7 +46,7 @@
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/terms.html">الشروط</a>
+-      <a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
+     </nav>
+   </div>
+ </header>
+@@ -213,7 +213,7 @@
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+         <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+         <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/mas2ouliya.html">إخلاء المسؤولية</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+diff --git a/sitemap.xml b/sitemap.xml
+index b09d694..5b0c74e 100644
+--- a/sitemap.xml
++++ b/sitemap.xml
+@@ -101,5 +101,5 @@
+   <url><loc>https://arabiccontracts.com/en/services/contract-review.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+   <url><loc>https://arabiccontracts.com/en/services/services-contracts.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+   <url><loc>https://arabiccontracts.com/en/services/legal-consultation.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+-  <url><loc>https://arabiccontracts.com/mas2ouliya.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
++  <url><loc>https://arabiccontracts.com/disclaimer.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+ </urlset>
+-- 
+2.34.1
+
