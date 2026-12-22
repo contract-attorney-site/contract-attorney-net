@@ -1,0 +1,59 @@
+From 2d9f3425e01daa1de948b05742b27f18fdaf8bde Mon Sep 17 00:00:00 2001
+From: contract-attorney-bot <bot@arabiccontracts.com>
+Date: Tue, 22 Dec 2026 13:18:56 +0200
+Subject: [PATCH] =?UTF-8?q?style(home):=20tighten=20mobile=20hero=20(?=
+ =?UTF-8?q?=E2=89=A4560px)=20to=20shorten=20above-the-fold?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+- تصغير العنوان 1.28rem وضبط المسافات داخل صندوق الإجابة والأزرار وشريط الثقة
+- style.css?v=20261222f
+---
+ assets/css/style.css | 18 +++++++++---------
+ index.html           |  2 +-
+ 2 files changed, 10 insertions(+), 10 deletions(-)
+
+diff --git a/assets/css/style.css b/assets/css/style.css
+index f2e8f44..fe2403f 100755
+--- a/assets/css/style.css
++++ b/assets/css/style.css
+@@ -199,13 +199,13 @@ html.js .reveal.in{opacity:1;transform:none}
+ .photo-banner-hero{max-width:var(--wrap);margin:0 auto;padding:0 18px}
+ .photo-banner-hero img{border-radius:16px}
+ @media(max-width:560px){
+-  .hero{padding:10px 0 8px}
+-  .hero-copy h1{font-size:1.4rem;line-height:1.5;margin:0 0 10px}
+-  .answer{padding:12px 14px;margin:0 0 16px}
+-  .answer p{font-size:14.8px;line-height:1.72;margin:0 0 8px}
+-  .answer .q{font-size:15.4px;margin-bottom:4px}
+-  .hero-btns{gap:8px}
+-  .btn-lg,.btn-wa{min-height:48px;padding:12px 18px;font-size:1rem;margin-bottom:0}
+-  .trust{gap:6px 14px;margin:10px 0 0}
+-  .trust li{font-size:14.5px}
++  .hero{padding:8px 0 6px}
++  .hero-copy h1{font-size:1.28rem;line-height:1.42;margin:0 0 8px}
++  .answer{padding:10px 12px;margin:0 0 10px}
++  .answer p{font-size:14.4px;line-height:1.62;margin:0 0 6px}
++  .answer .q{font-size:15px;margin-bottom:3px}
++  .hero-btns{gap:6px}
++  .btn-lg,.btn-wa{min-height:46px;padding:10px 16px;font-size:.97rem;margin-bottom:0}
++  .trust{gap:5px 12px;margin:8px 0 0}
++  .trust li{font-size:13.6px}
+ }
+diff --git a/index.html b/index.html
+index 779424f..48a1f98 100644
+--- a/index.html
++++ b/index.html
+@@ -26,7 +26,7 @@
+   <link rel="icon" href="https://arabiccontracts.com/assets/img/logo-icon.svg" type="image/svg+xml">
+   <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
+   <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+-  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222e">
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222f">
+   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}}]}</script>
+   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كم تستغرق صياغة العقد؟","acceptedAnswer":{"@type":"Answer","text":"المدة المعتادة ٤٨ ساعة من استلام المعلومات الكاملة. المشاريع ذات الملاحق الفنية أو الأطراف المتعددة تحتاج وقتًا أطول يُحدد قبل البدء."}},{"@type":"Question","name":"هل تعملون مع عملاء خارج مصر؟","acceptedAnswer":{"@type":"Answer","text":"نعم، الخدمة تُقدَّم عن بُعد لعملاء في العالم العربي، ونحدد القانون الواجب التطبيق في كل وثيقة."}},{"@type":"Question","name":"هل بياناتي سرية؟","acceptedAnswer":{"@type":"Answer","text":"نعم. ما ترسله يُستخدم لصياغة وثيقتك فقط، ويمكن توقيع اتفاقية سرية قبل إرسال أي تفاصيل حساسة."}},{"@type":"Question","name":"هل تقديم الخدمة يشمل الترافع أمام المحاكم؟","acceptedAnswer":{"@type":"Answer","text":"لا. الخدمة صياغة ومراجعة واستشارة تعاقدية. إذا احتاج الأمر إجراءً قضائيًا، نوضح ما يحتاجه من محامٍ مرخّص لمتابعته."}},{"@type":"Question","name":"كيف أبدأ؟","acceptedAnswer":{"@type":"Answer","text":"أرسل وصف العلاقة أو نسخة العقد على واتساب، ونرسل لك قائمة المعلومات المطلوبة قبل البدء."}}]}</script>
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
+-- 
+2.34.1
+
