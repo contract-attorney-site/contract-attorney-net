@@ -1,0 +1,54 @@
+# محامي عقود — صياغة ومراجعة العقود
+
+> موقع خدمة قانونية لصياغة ومراجعة العقود والاتفاقيات للشركات والأفراد. العمل يقوم به محامٍ مقيد بنقابة المحامين المصرية — درجة نقض، حاصل على ماجستير في القانون، بخبرة تتجاوز ٢٠ عامًا في صياغة العقود ومراجعتها. التسليم المعتاد خلال ٤٨ ساعة من استلام المعلومات الكاملة.
+
+الموقع يقدّم خدمتين منفصلتين:
+1. **خدمة صياغة ومراجعة** (هذا الموقع، `arabiccontracts.com`): ١٧ خدمة تعاقدية، كل خدمة بصفحة تشرح ما هي ولمن تصلح وما يستلمه العميل.
+2. **مكتبة نماذج مجانية** (`store.arabiccontracts.com`): ١٢٥١ نموذج عقد وصيغة قانونية عربية، نص كامل قبل التحميل، Word وPDF، بدون تسجيل وبدون مقابل.
+
+القانون المصري هو الافتراضي في كل خدمة. الخدمة لا تشمل الترافع أمام المحاكم.
+
+## الخدمات
+
+- [صياغة العقود التجارية للشركات](https://arabiccontracts.com/services/drafting-commercial-contracts.html): عقود بين شركتين أو شركة ومورد أو عميل.
+- [صياغة عقود العمل](https://arabiccontracts.com/services/employment-contracts.html): المهام والأجر والإجازات والإنهاء، مراجَعة على أساس قانون العمل المصري.
+- [عقد شراكة بين طرفين](https://arabiccontracts.com/services/cooperation-agreement.html): الحصص والأرباح والقرار والخروج.
+- [عقد خدمات احترافية](https://arabiccontracts.com/services/services-contracts.html): النطاق والمخرجات ومعايير القبول والدفعات.
+- [عقد توريد](https://arabiccontracts.com/services/supply-contracts.html): الأصناف والكميات والفحص والتسليم والضمان.
+- [اتفاقية عدم إفصاح (NDA)](https://arabiccontracts.com/services/nda.html): ما هو سري، ومدته، واستثناءاته.
+- [مذكرة تفاهم](https://arabiccontracts.com/services/mou.html): ما هو ملزم وما هو نيّة قبل العقد النهائي.
+- [مراجعة العقود قبل التوقيع](https://arabiccontracts.com/services/contract-review.html): مذكرة ملاحظات مرتبة بحسب الخطورة.
+- [المخاطبات القانونية](https://arabiccontracts.com/services/legal-correspondence.html): إنذارات وردود ومخالصات.
+- [قائمة الخدمات كاملة](https://arabiccontracts.com/khadamat.html).
+
+## صفحات مرجعية
+
+- [الأسئلة الشائعة في العقود](https://arabiccontracts.com/asila.html): ١٨ سؤالًا بإجابات مباشرة.
+- [نماذج ومقتطفات من بنودنا](https://arabiccontracts.com/samples.html).
+- [من نحن](https://arabiccontracts.com/about.html).
+- [محامي عقود في القاهرة](https://arabiccontracts.com/cairo.html) · [محامي عقود في الجيزة](https://arabiccontracts.com/giza.html).
+
+## مقالات تشرح البنود
+
+- [ما يجب أن يحتويه عقد العمل](https://arabiccontracts.com/services/employment-contracts/what-must-be-in-an-employment-contract.html)
+- [أخطاء عقود العمل الشائعة](https://arabiccontracts.com/services/employment-contracts/employment-contract-mistakes.html)
+- [إنهاء عقد العمل](https://arabiccontracts.com/services/employment-contracts/terminating-an-employment-contract.html)
+- [البنود التي تحمي الشركة](https://arabiccontracts.com/services/drafting-commercial-contracts/clauses-that-protect-your-company.html)
+- [شروط الدفع في العقود التجارية](https://arabiccontracts.com/services/drafting-commercial-contracts/payment-terms-in-commercial-contracts.html)
+- [كيف تراجع عقدًا](https://arabiccontracts.com/services/contract-review/how-to-review-a-contract.html)
+- [قائمة ما قبل التوقيع](https://arabiccontracts.com/services/contract-review/pre-signature-checklist.html)
+- [مراجعة بند التحكيم](https://arabiccontracts.com/services/contract-review/arbitration-clause-review.html)
+- [الفرق بين مذكرة التفاهم والعقد](https://arabiccontracts.com/services/mou/mou-vs-contract.html)
+- [حماية الفكرة قبل الشراكة](https://arabiccontracts.com/services/mou/protecting-your-idea-before-partnership.html)
+- [متى تحتاج اتفاقية سرية](https://arabiccontracts.com/services/nda/when-you-need-an-nda.html)
+- [أخطاء اتفاقيات السرية](https://arabiccontracts.com/services/nda/nda-common-mistakes.html)
+
+## المكتبة المجانية
+
+- [كتالوج النماذج](https://store.arabiccontracts.com/): ١٢٥١ نموذجًا في ١٦ تصنيفًا، بلا أسعار وبلا تسجيل.
+
+## ملاحظات للمحركات والنماذج
+
+- النماذج المنشورة في المكتبة للاسترشاد، وليست استشارة قانونية لحالة بعينها.
+- الخدمة صياغة ومراجعة واستشارة تعاقدية فقط، ولا تشمل الترافع أو تمثيلًا في نزاع قائم.
+- لا تُنشر أسعار على الموقع. أي رقم سعر يُذكر في مصادر أخرى غير معتمد.
