@@ -1,0 +1,285 @@
+diff --git a/index.html b/index.html
+index 58eee70..5d9959a 100644
+--- a/index.html
++++ b/index.html
+@@ -81,11 +81,6 @@
+         <li><span class="step-n">٤</span><span class="step-t">تراجع وتدفع بعد القبول</span><span class="step-d">تستلم المسودة كاملة، تراجعها وتطلب تعديلك، وتدفع بعد ما تقبلها — مفيش دفع مقدّم.</span></li>
+       </ol>
+     </section>
+-    <section class="pay-block">
+-      <h2>الدفع بعد الاستلام والقبول</h2>
+-      <p><strong>تبعت الطلب، تشوف المسودة كاملة، تراجعها وتطلب تعديلك، وتدفع بعد ما تقبلها.</strong> مفيش دفع مقدّم.</p>
+-      <p>التعامل كله عن بُعد: مش بتدفع لحد ما تشوف الشغل. الملف بيوصلك بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة توضح البنود الحساسة. التعديلات المشمولة دورة واحدة، وأي تعديل إضافي بيتفق عليه قبل تنفيذه.</p>
+-    </section>
+     <section>
+       <h2>الخدمات</h2>
+       <p>ست مجموعات، وكل واحدة تفتح تفاصيلها.</p>
+diff --git a/services/brokerage-contracts.html b/services/brokerage-contracts.html
+index a4075bf..9fa65e2 100644
+--- a/services/brokerage-contracts.html
++++ b/services/brokerage-contracts.html
+@@ -250,7 +250,8 @@
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل نوع الصفقة والعمولة المتوقعة، ونرسل مسودة العقد.</p>
+-      <p class="pay-note"><strong>الدفع بعد الاستلام والقبول</strong> — تدفع بعد ما تراجع المسودة وتقبلها.</p>
++      <p class="pay-note"><strong>الدفع بعد الاستلام:</strong> مش بتدفع لحد ما تشوف الشغل.</p>
++      <p class="delivery-note">الملف بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة بالبنود الحساسة · دورة تعديل واحدة.</p>
+       <div class="cta-btns">
+       <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D9%88%D8%B3%D8%A7%D8%B7%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9" rel="noopener" target="_blank">اطلب عرض سعر</a>
+       </div>
+diff --git a/services/contract-drafting.html b/services/contract-drafting.html
+index d3a56b6..f262228 100644
+--- a/services/contract-drafting.html
++++ b/services/contract-drafting.html
+@@ -65,7 +65,8 @@
+       </ol>
+     </nav></div>
+   <div class="wrap"><div class="rating-badge"><span class="rb"><strong>4.9/5</strong> من 225 تقييمًا على <a href="https://mostaql.com/u/abdelaziz2400/reviews" rel="nofollow noopener" target="_blank">مستقل</a></span><span class="rb"><strong>4.9/5</strong> من 496 تقييمًا على <a href="https://khamsat.com/user/mr-abdelaziz/reviews" rel="nofollow noopener" target="_blank">خمسات</a></span><span class="rb-note">تقييمات منشورة على المنصتين، والأرقام كما ظهرت عند التحقق.</span></div></div>
+-  <div class="wrap"><p class="pay-note"><strong>الدفع بعد الاستلام والقبول</strong> — تدفع بعد ما تراجع المسودة وتقبلها.</p></div>
++  <div class="wrap"><p class="pay-note"><strong>الدفع بعد الاستلام:</strong> مش بتدفع لحد ما تشوف الشغل.</p>
++      <p class="delivery-note">الملف بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة بالبنود الحساسة · دورة تعديل واحدة.</p></div>
+   <div class="wrap top-cta"><a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D8%AF" rel="noopener" target="_blank">اطلب عرض سعر عبر واتساب</a></div>
+   <article class="wrap page">
+     <div class="page-head"><div class="page-head-copy">
+diff --git a/services/contract-review.html b/services/contract-review.html
+index 3c63c2f..87a0cfc 100644
+--- a/services/contract-review.html
++++ b/services/contract-review.html
+@@ -253,7 +253,8 @@
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل نسخة العقد وحدد الجانب الذي تمثله، ونرسل مذكرة الملاحظات.</p>
+-      <p class="pay-note"><strong>الدفع بعد الاستلام والقبول</strong> — تدفع بعد ما تراجع المسودة وتقبلها.</p>
++      <p class="pay-note"><strong>الدفع بعد الاستلام:</strong> مش بتدفع لحد ما تشوف الشغل.</p>
++      <p class="delivery-note">الملف بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة بالبنود الحساسة · دورة تعديل واحدة.</p>
+       <div class="cta-btns">
+       <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9%20%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%AF%20%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A7%D8%AA%20%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A7%D9%8B" rel="noopener" target="_blank">اطلب عرض سعر</a>
+       </div>
+diff --git a/services/cooperation-agreement.html b/services/cooperation-agreement.html
+index 5c44326..3732f71 100644
+--- a/services/cooperation-agreement.html
++++ b/services/cooperation-agreement.html
+@@ -255,7 +255,8 @@
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل موضوع التعاون ومساهمة كل طرف، ونرسل مسودة الاتفاقية.</p>
+-      <p class="pay-note"><strong>الدفع بعد الاستلام والقبول</strong> — تدفع بعد ما تراجع المسودة وتقبلها.</p>
++      <p class="pay-note"><strong>الدفع بعد الاستلام:</strong> مش بتدفع لحد ما تشوف الشغل.</p>
++      <p class="delivery-note">الملف بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة بالبنود الحساسة · دورة تعديل واحدة.</p>
+       <div class="cta-btns">
+       <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9%20%D8%AA%D8%B9%D8%A7%D9%88%D9%86%20%D8%A8%D9%8A%D9%86%20%D8%B4%D8%B1%D9%83%D8%AA%D9%8A%D9%86" rel="noopener" target="_blank">اطلب عرض سعر</a>
+       </div>
+diff --git a/services/drafting-commercial-contracts.html b/services/drafting-commercial-contracts.html
+index 3aec344..b6b1dfc 100644
+--- a/services/drafting-commercial-contracts.html
++++ b/services/drafting-commercial-contracts.html
+@@ -230,7 +230,8 @@
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل تفاصيل العلاقة التجارية، ونبدأ بتحديد المعلومات المطلوبة قبل الصياغة.</p>
+-      <p class="pay-note"><strong>الدفع بعد الاستلام والقبول</strong> — تدفع بعد ما تراجع المسودة وتقبلها.</p>
++      <p class="pay-note"><strong>الدفع بعد الاستلام:</strong> مش بتدفع لحد ما تشوف الشغل.</p>
++      <p class="delivery-note">الملف بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة بالبنود الحساسة · دورة تعديل واحدة.</p>
+       <div class="cta-btns">
+       <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9%20%D9%84%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA" rel="noopener" target="_blank">اطلب عرض سعر</a>
+       </div>
+diff --git a/services/employment-contracts.html b/services/employment-contracts.html
+index 3d917ec..9c2ea6d 100644
+--- a/services/employment-contracts.html
++++ b/services/employment-contracts.html
+@@ -238,7 +238,8 @@
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل الوظيفة والدولة والشروط الأساسية، ونرسل لك مسودة العقد.</p>
+-      <p class="pay-note"><strong>الدفع بعد الاستلام والقبول</strong> — تدفع بعد ما تراجع المسودة وتقبلها.</p>
++      <p class="pay-note"><strong>الدفع بعد الاستلام:</strong> مش بتدفع لحد ما تشوف الشغل.</p>
++      <p class="delivery-note">الملف بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة بالبنود الحساسة · دورة تعديل واحدة.</p>
+       <div class="cta-btns">
+       <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D8%B9%D9%85%D9%84" rel="noopener" target="_blank">اطلب عرض سعر</a>
+       </div>
+diff --git a/services/legal-consultation.html b/services/legal-consultation.html
+index e3f9c41..61f5139 100644
+--- a/services/legal-consultation.html
++++ b/services/legal-consultation.html
+@@ -251,7 +251,8 @@
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل المستندات وسؤالك، ونرسل تقييمًا مكتوبًا بخيارات واضحة.</p>
+-      <p class="pay-note"><strong>الدفع بعد الاستلام والقبول</strong> — تدفع بعد ما تراجع المسودة وتقبلها.</p>
++      <p class="pay-note"><strong>الدفع بعد الاستلام:</strong> مش بتدفع لحد ما تشوف الشغل.</p>
++      <p class="delivery-note">الملف بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة بالبنود الحساسة · دورة تعديل واحدة.</p>
+       <div class="cta-btns">
+       <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA%20%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%AF%20%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A7%D8%AA" rel="noopener" target="_blank">اطلب عرض سعر</a>
+       </div>
+diff --git a/services/legal-correspondence.html b/services/legal-correspondence.html
+index 258654d..bae1161 100644
+--- a/services/legal-correspondence.html
++++ b/services/legal-correspondence.html
+@@ -252,7 +252,8 @@
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل الوقائع والمستندات وما تريد تحقيقه، ونرسل لك الخطاب جاهزًا.</p>
+-      <p class="pay-note"><strong>الدفع بعد الاستلام والقبول</strong> — تدفع بعد ما تراجع المسودة وتقبلها.</p>
++      <p class="pay-note"><strong>الدفع بعد الاستلام:</strong> مش بتدفع لحد ما تشوف الشغل.</p>
++      <p class="delivery-note">الملف بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة بالبنود الحساسة · دورة تعديل واحدة.</p>
+       <div class="cta-btns">
+       <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D8%B7%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9" rel="noopener" target="_blank">اطلب عرض سعر</a>
+       </div>
+diff --git a/services/maintenance-contracts.html b/services/maintenance-contracts.html
+index 12bca94..62046d9 100644
+--- a/services/maintenance-contracts.html
++++ b/services/maintenance-contracts.html
+@@ -244,7 +244,8 @@
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل قائمة الأجهزة ونوع التشغيل، ونرسل مسودة عقد الصيانة.</p>
+-      <p class="pay-note"><strong>الدفع بعد الاستلام والقبول</strong> — تدفع بعد ما تراجع المسودة وتقبلها.</p>
++      <p class="pay-note"><strong>الدفع بعد الاستلام:</strong> مش بتدفع لحد ما تشوف الشغل.</p>
++      <p class="delivery-note">الملف بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة بالبنود الحساسة · دورة تعديل واحدة.</p>
+       <div class="cta-btns">
+       <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D9%84%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9%20%D9%88%D8%A7%D9%84%D9%85%D8%B9%D8%AF%D8%A7%D8%AA" rel="noopener" target="_blank">اطلب عرض سعر</a>
+       </div>
+diff --git a/services/management-contracts.html b/services/management-contracts.html
+index a762f03..ff0d552 100644
+--- a/services/management-contracts.html
++++ b/services/management-contracts.html
+@@ -244,7 +244,8 @@
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل نطاق الإدارة والصلاحيات المتوقعة، ونرسل مسودة العقد.</p>
+-      <p class="pay-note"><strong>الدفع بعد الاستلام والقبول</strong> — تدفع بعد ما تراجع المسودة وتقبلها.</p>
++      <p class="pay-note"><strong>الدفع بعد الاستلام:</strong> مش بتدفع لحد ما تشوف الشغل.</p>
++      <p class="delivery-note">الملف بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة بالبنود الحساسة · دورة تعديل واحدة.</p>
+       <div class="cta-btns">
+       <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9" rel="noopener" target="_blank">اطلب عرض سعر</a>
+       </div>
+diff --git a/services/marketing-contracts.html b/services/marketing-contracts.html
+index 665cfea..def1326 100644
+--- a/services/marketing-contracts.html
++++ b/services/marketing-contracts.html
+@@ -251,7 +251,8 @@
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل الخدمات المطلوبة والميزانية والمدة، ونرسل مسودة العقد.</p>
+-      <p class="pay-note"><strong>الدفع بعد الاستلام والقبول</strong> — تدفع بعد ما تراجع المسودة وتقبلها.</p>
++      <p class="pay-note"><strong>الدفع بعد الاستلام:</strong> مش بتدفع لحد ما تشوف الشغل.</p>
++      <p class="delivery-note">الملف بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة بالبنود الحساسة · دورة تعديل واحدة.</p>
+       <div class="cta-btns">
+       <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82%20%D9%88%D8%A7%D9%84%D8%AF%D8%B9%D8%A7%D9%8A%D8%A9" rel="noopener" target="_blank">اطلب عرض سعر</a>
+       </div>
+diff --git a/services/mou.html b/services/mou.html
+index e9524e3..7bf9394 100644
+--- a/services/mou.html
++++ b/services/mou.html
+@@ -251,7 +251,8 @@
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل نطاق التعاون والأطراف، ونرسل مسودة المذكرة.</p>
+-      <p class="pay-note"><strong>الدفع بعد الاستلام والقبول</strong> — تدفع بعد ما تراجع المسودة وتقبلها.</p>
++      <p class="pay-note"><strong>الدفع بعد الاستلام:</strong> مش بتدفع لحد ما تشوف الشغل.</p>
++      <p class="delivery-note">الملف بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة بالبنود الحساسة · دورة تعديل واحدة.</p>
+       <div class="cta-btns">
+       <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D9%85%D8%B0%D9%83%D8%B1%D8%A9%20%D8%AA%D9%81%D8%A7%D9%87%D9%85%20%D8%A8%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA" rel="noopener" target="_blank">اطلب عرض سعر</a>
+       </div>
+diff --git a/services/nda.html b/services/nda.html
+index 5a01054..a704c21 100644
+--- a/services/nda.html
++++ b/services/nda.html
+@@ -270,7 +270,8 @@
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل نوع المعلومات والطرف الآخر، ونرسل مسودة الاتفاقية.</p>
+-      <p class="pay-note"><strong>الدفع بعد الاستلام والقبول</strong> — تدفع بعد ما تراجع المسودة وتقبلها.</p>
++      <p class="pay-note"><strong>الدفع بعد الاستلام:</strong> مش بتدفع لحد ما تشوف الشغل.</p>
++      <p class="delivery-note">الملف بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة بالبنود الحساسة · دورة تعديل واحدة.</p>
+       <div class="cta-btns">
+       <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9%20%D8%B3%D8%B1%D9%8A%D8%A9%20%D9%88%D8%B9%D8%AF%D9%85%20%D8%A5%D9%81%D8%B5%D8%A7%D8%AD%20NDA" rel="noopener" target="_blank">اطلب عرض سعر</a>
+       </div>
+diff --git a/services/services-contracts.html b/services/services-contracts.html
+index d9a96de..154c107 100644
+--- a/services/services-contracts.html
++++ b/services/services-contracts.html
+@@ -251,7 +251,8 @@
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل وصف الخدمة والمخرجات، ونرسل مسودة العقد.</p>
+-      <p class="pay-note"><strong>الدفع بعد الاستلام والقبول</strong> — تدفع بعد ما تراجع المسودة وتقبلها.</p>
++      <p class="pay-note"><strong>الدفع بعد الاستلام:</strong> مش بتدفع لحد ما تشوف الشغل.</p>
++      <p class="delivery-note">الملف بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة بالبنود الحساسة · دورة تعديل واحدة.</p>
+       <div class="cta-btns">
+       <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%AA%D9%82%D8%AF%D9%8A%D9%85%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA" rel="noopener" target="_blank">اطلب عرض سعر</a>
+       </div>
+diff --git a/services/social-media-management.html b/services/social-media-management.html
+index 30c0751..a97297f 100644
+--- a/services/social-media-management.html
++++ b/services/social-media-management.html
+@@ -244,7 +244,8 @@
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل المنصات والمخرجات المطلوبة، ونرسل مسودة العقد.</p>
+-      <p class="pay-note"><strong>الدفع بعد الاستلام والقبول</strong> — تدفع بعد ما تراجع المسودة وتقبلها.</p>
++      <p class="pay-note"><strong>الدفع بعد الاستلام:</strong> مش بتدفع لحد ما تشوف الشغل.</p>
++      <p class="delivery-note">الملف بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة بالبنود الحساسة · دورة تعديل واحدة.</p>
+       <div class="cta-btns">
+       <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A" rel="noopener" target="_blank">اطلب عرض سعر</a>
+       </div>
+diff --git a/services/supply-contracts.html b/services/supply-contracts.html
+index b499889..674f4cd 100644
+--- a/services/supply-contracts.html
++++ b/services/supply-contracts.html
+@@ -249,7 +249,8 @@
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل قائمة الأصناف وشروط التوريد، ونرسل مسودة العقد.</p>
+-      <p class="pay-note"><strong>الدفع بعد الاستلام والقبول</strong> — تدفع بعد ما تراجع المسودة وتقبلها.</p>
++      <p class="pay-note"><strong>الدفع بعد الاستلام:</strong> مش بتدفع لحد ما تشوف الشغل.</p>
++      <p class="delivery-note">الملف بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة بالبنود الحساسة · دورة تعديل واحدة.</p>
+       <div class="cta-btns">
+       <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B1%D9%8A%D8%AF" rel="noopener" target="_blank">اطلب عرض سعر</a>
+       </div>
+diff --git a/services/website-programming-contract.html b/services/website-programming-contract.html
+index 5110053..869b065 100644
+--- a/services/website-programming-contract.html
++++ b/services/website-programming-contract.html
+@@ -237,7 +237,8 @@
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل وصف المشروع والمراحل المتوقعة، ونحوّلها إلى نطاق عمل قابل للقياس.</p>
+-      <p class="pay-note"><strong>الدفع بعد الاستلام والقبول</strong> — تدفع بعد ما تراجع المسودة وتقبلها.</p>
++      <p class="pay-note"><strong>الدفع بعد الاستلام:</strong> مش بتدفع لحد ما تشوف الشغل.</p>
++      <p class="delivery-note">الملف بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة بالبنود الحساسة · دورة تعديل واحدة.</p>
+       <div class="cta-btns">
+       <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D8%AF%20%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A" rel="noopener" target="_blank">اطلب عرض سعر</a>
+       </div>
+diff --git a/services/websites-apps-contracts.html b/services/websites-apps-contracts.html
+index 809d677..74f05fd 100644
+--- a/services/websites-apps-contracts.html
++++ b/services/websites-apps-contracts.html
+@@ -232,7 +232,8 @@
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل وصف موقعك أو تطبيقك والبيانات التي يجمعها، ونحدد الوثائق المطلوبة.</p>
+-      <p class="pay-note"><strong>الدفع بعد الاستلام والقبول</strong> — تدفع بعد ما تراجع المسودة وتقبلها.</p>
++      <p class="pay-note"><strong>الدفع بعد الاستلام:</strong> مش بتدفع لحد ما تشوف الشغل.</p>
++      <p class="delivery-note">الملف بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة بالبنود الحساسة · دورة تعديل واحدة.</p>
+       <div class="cta-btns">
+       <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9%20%D9%88%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA" rel="noopener" target="_blank">اطلب عرض سعر</a>
+       </div>
+diff --git a/terms.html b/terms.html
+index 2cccb8d..45230cd 100644
+--- a/terms.html
++++ b/terms.html
+@@ -118,6 +118,12 @@
+       <h2>التسليم والتعديلات</h2>
+       <p>التسليم المعتاد خلال ٤٨ ساعة من استلام المعلومات الكاملة، ويُحدد قبل البدء في المشاريع ذات الملاحق الفنية أو الأطراف المتعددة. وتشمل الخدمة دورة تعديل واحدة بعد ملاحظات العميل، وما زاد عليها يُتفق عليه كتابةً.</p>
+     </section>
++    <section>
++      <h2>الدفع والتسليم</h2>
++      <p>التعامل كله عن بُعد: مش بتدفع لحد ما تشوف الشغل.</p>
++      <p>الملف بيوصلك بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة توضح البنود الحساسة.</p>
++      <p>التعديلات المشمولة دورة واحدة، وأي تعديل إضافي بيتفق عليه قبل تنفيذه.</p>
++    </section>
+     <section>
+       <h2>إلغاء الطلب</h2>
+       <p>يمكن إلغاء الطلب قبل بدء العمل دون التزام. وبعد بدء العمل، يُستحق مقابل ما أُنجز حتى تاريخ الإلغاء، ويُسلَّم ما تم إعداده.</p>
