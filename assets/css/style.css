@@ -319,3 +319,5 @@ body.kg-lock{overflow:hidden}
   .kg-wa{bottom:12px;inset-inline-end:12px;padding:11px 15px;font-size:14px}
   .kg-trust{margin-bottom:84px}
 }
+.kg-stage{position:relative}
+.kg-feat{position:absolute;inset-inline-start:14px;top:14px;z-index:3;background:#B08D57;color:#fff;font-size:12.5px;font-weight:800;padding:6px 12px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
