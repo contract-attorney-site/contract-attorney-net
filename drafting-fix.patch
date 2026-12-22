@@ -1,0 +1,102 @@
+diff --git a/en/services/contract-drafting.html b/en/services/contract-drafting.html
+index 748669b..819227b 100644
+--- a/en/services/contract-drafting.html
++++ b/en/services/contract-drafting.html
+@@ -35,7 +35,28 @@
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
+ <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["EG","AR"],"knowsLanguage":["ar","en"],"contactPoint":{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar","en"],"url":"https://wa.me/201094475294"}},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"Service","@id":"https://arabiccontracts.com/en/services/contract-drafting.html#service","name":"Contract drafting","serviceType":"Contract drafting","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","EG","AR"],"availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":["ar","en"]},"url":"https://arabiccontracts.com/en/services/contract-drafting.html"},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/en/services/contract-drafting.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://arabiccontracts.com/en/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://arabiccontracts.com/en/services.html"},{"@type":"ListItem","position":3,"name":"Contract drafting","item":"https://arabiccontracts.com/en/services/contract-drafting.html"}]}]}</script>
+ <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the contract in Arabic or English?","acceptedAnswer":{"@type":"Answer","text":"Both are available, and a bilingual version can be delivered."}},{"@type":"Question","name":"Do you review a contract someone else wrote?","acceptedAnswer":{"@type":"Answer","text":"Yes. Send the contract and I return it with comments and edits."}},{"@type":"Question","name":"Is the contract enforceable in Saudi Arabia?","acceptedAnswer":{"@type":"Answer","text":"Clauses are drafted under the applicable Saudi regulations, and enforcement depends on the facts of each engagement."}},{"@type":"Question","name":"Is my data confidential?","acceptedAnswer":{"@type":"Answer","text":"Yes. Neither the contract nor your data is shared with any party."}},{"@type":"Question","name":"What does the service not include?","acceptedAnswer":{"@type":"Answer","text":"Representation before courts and judicial bodies, and formal notarisation of contracts."}}]}</script>
+-</head><main id="main">
++</head>
++<body>
++<header class="site-header">
++  <div class="wrap">
++    <a class="brand" href="https://arabiccontracts.com/en/">
++      <img src="https://arabiccontracts.com/assets/img/logo-horizontal-dark.svg" alt="Contract Lawyer" width="180" height="60" loading="eager" decoding="async">
++      <span class="sr-only">Contract Lawyer</span>
++    </a>
++    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
++    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
++      <a href="https://arabiccontracts.com/en/">Home</a>
++      <a href="https://arabiccontracts.com/en/services.html">Services</a>
++      <a href="https://arabiccontracts.com/en/samples.html">Samples</a>
++      <a href="https://arabiccontracts.com/en/about.html">About</a>
++      <a href="https://arabiccontracts.com/en/contact.html">Contact</a>
++      <a href="https://arabiccontracts.com/en/terms.html">Terms</a>
++      <a href="https://arabiccontracts.com/en/disclaimer.html">Disclaimer</a>
++      <a class="lang-switch" href="https://arabiccontracts.com/services/contract-drafting.html" hreflang="ar" lang="ar">العربية</a>
++    </nav>
++  </div>
++</header>
++<main id="main">
+   <div class="wrap"><nav class="crumbs" aria-label="Breadcrumb">
+       <ol>
+         <li><a href="https://arabiccontracts.com/en/">Home</a></li>
+@@ -44,9 +65,11 @@
+       </ol>
+     </nav></div>
+   <article class="wrap page">
++    <div class="page-head"><div class="page-head-copy">
+     <h1>Contract drafting</h1>
+     <p>I draft the contract and review it before signature, in Arabic and English, under the regulations of the Kingdom of Saudi Arabia: the Civil Transactions Law, the Labor Law, and the Companies Law.</p>
+     <p>A contract is what the parties rely on when they disagree, not just a document to be signed. I therefore start from understanding the contractual relationship, then draft the clauses to protect the party you represent.</p>
++    </div></div>
+     <section>
+       <h2>What you receive</h2>
+       <ul>
+@@ -94,6 +117,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/services/contract-drafting.html b/services/contract-drafting.html
+index 471e8b5..6acb4a2 100644
+--- a/services/contract-drafting.html
++++ b/services/contract-drafting.html
+@@ -33,7 +33,30 @@
+ 
+ <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["EG","AR"],"knowsLanguage":["ar","en"],"contactPoint":{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar","en"],"url":"https://wa.me/201094475294"}},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"Service","@id":"https://arabiccontracts.com/services/contract-drafting.html#service","name":"صياغة العقود","serviceType":"Contract drafting","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","EG","AR"],"availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":["ar","en"]},"url":"https://arabiccontracts.com/services/contract-drafting.html"},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/contract-drafting.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"صياغة العقود","item":"https://arabiccontracts.com/services/contract-drafting.html"}]}]}</script>
+ <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل العقد بالعربي أم بالإنجليزي؟","acceptedAnswer":{"@type":"Answer","text":"الاثنان متاحان، ويمكن تسليم نسخة ثنائية اللغة."}},{"@type":"Question","name":"هل تراجع عقداً كتبه غيري؟","acceptedAnswer":{"@type":"Answer","text":"نعم. أرسل العقد وأعيده بملاحظات وتعديلات."}},{"@type":"Question","name":"هل العقد ملزم في السعودية؟","acceptedAnswer":{"@type":"Answer","text":"البنود تُصاغ على الأنظمة السعودية السارية، والتنفيذ يبقى بحسب وقائع كل تعامل."}},{"@type":"Question","name":"هل بياناتي سرية؟","acceptedAnswer":{"@type":"Answer","text":"نعم، لا يُشارك العقد ولا بياناتك مع أي طرف."}},{"@type":"Question","name":"ما الذي لا تشمله الخدمة؟","acceptedAnswer":{"@type":"Answer","text":"التمثيل أمام المحاكم والجهات القضائية، وتوثيق العقود رسمياً."}}]}</script>
+-</head><main id="main">
++</head>
++<body>
++<a class="skip" href="#main">انتقل إلى المحتوى</a>
++<header class="site-header">
++  <div class="wrap">
++    <a class="brand" href="https://arabiccontracts.com/">
++      <img src="https://arabiccontracts.com/assets/img/logo-horizontal-dark.svg" alt="شعار محامي عقود" width="180" height="60" loading="eager" decoding="async">
++      <span class="sr-only">محامي عقود</span>
++    </a>
++    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">القائمة</button>
++    <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
++      <a href="https://arabiccontracts.com/">الرئيسية</a>
++      <a href="https://arabiccontracts.com/khadamat.html">الخدمات</a>
++      <a href="https://arabiccontracts.com/samples.html">النماذج</a>
++      <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
++      <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/terms.html">الشروط</a>
++      <a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a>
++    <a class="lang-switch" href="https://arabiccontracts.com/en/services/contract-drafting.html" hreflang="en" lang="en">English</a>
++    </nav>
++  </div>
++</header>
++<main id="main">
+   <div class="wrap"><nav class="crumbs" aria-label="مسار التنقل">
+       <ol>
+         <li><a href="https://arabiccontracts.com/">الرئيسية</a></li>
+@@ -44,9 +67,11 @@
+   <div class="wrap"><div class="rating-badge"><span class="rb"><strong>4.9/5</strong> من 225 تقييمًا على <a href="https://mostaql.com/u/abdelaziz2400/reviews" rel="nofollow noopener" target="_blank">مستقل</a></span><span class="rb"><strong>4.9/5</strong> من 496 تقييمًا على <a href="https://khamsat.com/user/mr-abdelaziz/reviews" rel="nofollow noopener" target="_blank">خمسات</a></span><span class="rb-note">تقييمات منشورة على المنصتين، والأرقام كما ظهرت عند التحقق.</span></div></div>
+   <div class="wrap top-cta"><a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D8%AF" rel="noopener" target="_blank">اطلب عرض سعر عبر واتساب</a></div>
+   <article class="wrap page">
++    <div class="page-head"><div class="page-head-copy">
+     <h1>صياغة العقود</h1>
+     <p>أصوغ العقد وأراجع العقد قبل التوقيع، بالعربية والإنجليزية، وفق أنظمة المملكة العربية السعودية: نظام المعاملات المدنية، ونظام العمل، ونظام الشركات.</p>
+     <p>العقد هو ما يُحتكم إليه حين يختلف الطرفان، وليس ورقة تُوقَّع فقط. لذلك أبدأ من فهم العلاقة التعاقدية، ثم أصوغ البنود بما يحمي الطرف الذي تمثله.</p>
++    </div></div>
+     <section>
+       <h2>ماذا تحصل عليه</h2>
+       <ul>
