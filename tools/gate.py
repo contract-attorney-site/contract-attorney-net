@@ -115,8 +115,12 @@ def check_text(rep):
 def check_dates(rep):
     for p in pages():
         src = read(p)
-        for m in re.finditer(r'(?is)<time\b[^>]*>(.*?)</time>', src):
-            inner = re.sub(r"<[^>]+>", "", m.group(1)).strip()
+        for m in re.finditer(r'(?is)<time\b([^>]*)>(.*?)</time>', src):
+            attrs = m.group(1)
+            dm = re.search(r'datetime="([^"]*)"', attrs)
+            if dm and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", dm.group(1)):
+                rep.add("DATE", p, "datetime مش ISO: " + dm.group(1))
+            inner = re.sub(r"<[^>]+>", "", m.group(2)).strip()
             if re.fullmatch(r"\d{4}-\d{2}-\d{2}|\d{2}[-/]\d{2}[-/]\d{4}", inner):
                 rep.add("DATE", p, "تاريخ رقمي في <time>: " + inner)
 
