@@ -1,0 +1,22 @@
+From 3252f8ab98bf6d5c89c6bd873e2e0303e8200bf1 Mon Sep 17 00:00:00 2001
+From: contract-attorney-bot <bot@arabiccontracts.com>
+Date: Tue, 22 Dec 2026 12:12:16 +0200
+Subject: [PATCH] design: hero photo fills its grid column on desktop
+
+---
+ assets/css/style.css | 2 ++
+ 1 file changed, 2 insertions(+)
+
+diff --git a/assets/css/style.css b/assets/css/style.css
+index 8f2b3dd..57c3be0 100755
+--- a/assets/css/style.css
++++ b/assets/css/style.css
+@@ -187,3 +187,5 @@ html.js .reveal.in{opacity:1;transform:none}
+ .hero-photo{width:100%;height:100%;max-width:none;object-fit:cover;border-radius:var(--radius);box-shadow:0 10px 26px rgba(18,38,58,.14);filter:saturate(.85) contrast(1.03)}
+ @media(max-width:859px){.hero-photo{max-height:240px}}
+ .photo-band figcaption{font-size:14px;color:var(--muted);margin-top:8px;text-align:center}
++
++@media(min-width:860px){.hero-grid{align-items:stretch}.hero-art img{max-width:none;width:100%;height:100%;object-fit:cover;border-radius:var(--radius);box-shadow:0 10px 26px rgba(18,38,58,.14)}}
+-- 
+2.34.1
+
