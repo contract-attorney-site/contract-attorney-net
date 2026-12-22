@@ -1,0 +1,125 @@
+diff --git a/assets/css/style.css b/assets/css/style.css
+index 99929e5..c53f891 100755
+--- a/assets/css/style.css
++++ b/assets/css/style.css
+@@ -353,3 +353,55 @@ body.kg-lock{overflow:hidden}
+ .page-head h1{font-size:23px;line-height:1.35}
+ .answer p{font-size:14.5px;line-height:1.7}
+ @media(max-width:700px){.page-head h1{font-size:21px}}
++/* tighter service page: 3-screen target on mobile */
++@media(max-width:700px){
++  .kg-samples .kg-big img{max-height:210px}
++  .kg-get-list{grid-template-columns:1fr 1fr;gap:4px 12px}
++  .kg-get-list li{font-size:13.2px;line-height:1.5;padding-inline-start:18px}
++  .kg-get-list li:before{width:6px;height:6px;top:.55em}
++  .kg-step-list{grid-template-columns:1fr 1fr;gap:8px}
++  .kg-step-list li{padding:9px 8px 9px 40px;font-size:13px;line-height:1.55}
++  .kg-step-list li:before{width:22px;height:22px;font-size:12px;inset-inline-start:8px;top:9px}
++  .kg-meta{gap:6px;margin:8px 0 12px}
++  .kg-m{padding:7px 9px}
++  .kg-k{font-size:11px;margin-bottom:2px}
++  .kg-v{font-size:12.5px}
++  .kg-trust{padding:12px;margin:14px 0 80px}
++  .kg-trust h2{font-size:15px;margin-bottom:8px}
++  .kg-trust-list li{padding:6px;font-size:12px}
++  .faq-item>summary{padding:10px 12px;font-size:13.5px}
++  .kg-samples h2,.kg-steps h2,.kg-get h2{font-size:17px}
++  .kg-sub{font-size:12.5px;line-height:1.6}
++  .kg-cap{font-size:12px}
++  .answer p{font-size:13.5px;line-height:1.6}
++  .page-head h1{font-size:19px}
++  .cta .btn{font-size:14px;padding:10px 18px}
++  /* footer compaction */
++  .site-footer{padding-top:18px;padding-bottom:14px}
++  .site-footer .foot-logo{height:34px;width:auto}
++  .site-footer .foot-col p{font-size:12.5px;line-height:1.6;margin:6px 0}
++  .site-footer .note{display:none}
++  .site-footer .foot-col ul{columns:2;column-gap:18px;margin:6px 0}
++  .site-footer .foot-col li{font-size:12.5px;margin:0 0 6px}
++  .foot-bottom p{font-size:11.5px;margin:6px 0}
++}
++@media(max-width:700px){
++  .page-head{margin-bottom:4px}
++  .page-head h1{font-size:17.5px;line-height:1.3;margin:0 0 6px}
++  .answer{padding:10px 12px;margin:0}
++  .answer p{font-size:13px;line-height:1.55}
++  .answer .q{font-size:13px;margin:0 0 4px}
++  .kg-samples .kg-big img{max-height:150px}
++  .kg-th{flex-basis:44px;width:44px}
++  .kg-thumbs{padding:6px 2px 2px;gap:5px}
++  .kg-samples{margin:10px 0 14px}
++  .kg-steps{margin:10px 0 14px}
++  .page>section{margin-bottom:10px}
++  .cta.wrap{display:none}
++  .kg-more{margin:8px 0 10px}
++  .kg-more>summary{padding:10px 12px;font-size:13.5px}
++  .faq-item{margin-bottom:5px}
++  .updated{margin:6px 0;font-size:11.5px}
++  .crumbs{font-size:11px;margin:6px 0}
++  .kg-trust{margin:10px 0 76px}
++}
+diff --git a/services/drafting-commercial-contracts.html b/services/drafting-commercial-contracts.html
+index b4bdfe8..c03b716 100644
+--- a/services/drafting-commercial-contracts.html
++++ b/services/drafting-commercial-contracts.html
+@@ -26,7 +26,7 @@
+   <link rel="icon" href="https://arabiccontracts.com/assets/img/logo-icon.svg" type="image/svg+xml">
+   <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
+   <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+-  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222s">
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222v">
+   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/drafting-commercial-contracts.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"صياغة العقود التجارية للشركات","item":"https://arabiccontracts.com/services/drafting-commercial-contracts.html"}]}]}</script>
+   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كم تستغرق صياغة العقد التجاري؟","acceptedAnswer":{"@type":"Answer","text":"المدة المعتادة 48 ساعة من استلام المعلومات الكاملة. العقود ذات الملاحق الفنية أو الأطراف المتعددة قد تحتاج وقتًا أطول، ويُحدد الموعد قبل البدء."}},{"@type":"Question","name":"هل تعملون على عقود بين شركات في دول مختلفة؟","acceptedAnswer":{"@type":"Answer","text":"نعم. في هذه الحالة نحدد القانون الحاكم ولغة العقد وجهة فض النزاع بشكل صريح، لأن هذه البنود تصبح أهم من بقية العقد عند اختلاف الدول."}},{"@type":"Question","name":"هل يمكن تعديل العقد بعد التسليم؟","acceptedAnswer":{"@type":"Answer","text":"نعم، دورة التعديل الأولى مشمولة، وتُدار عبر قائمة ملاحظات مكتوبة حتى يكون واضحًا ما تغيّر وما بقي."}},{"@type":"Question","name":"هل العقد يُغني عن مراجعة محامٍ محلي؟","acceptedAnswer":{"@type":"Answer","text":"العقد يُصاغ ليكون مكتملًا وقابلًا للتنفيذ، لكن بعض الدول تشترط إجراءات شكلية مثل التصديق أو التسجيل. ننبه إلى ما يحتاج خطوة إضافية داخل الدولة المعنية."}}]}</script>
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
+diff --git a/services/employment-contracts.html b/services/employment-contracts.html
+index 4620e12..ebba8c9 100644
+--- a/services/employment-contracts.html
++++ b/services/employment-contracts.html
+@@ -26,7 +26,7 @@
+   <link rel="icon" href="https://arabiccontracts.com/assets/img/logo-icon.svg" type="image/svg+xml">
+   <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
+   <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+-  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222s">
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222v">
+   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/employment-contracts.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"صياغة عقود العمل","item":"https://arabiccontracts.com/services/employment-contracts.html"}]}]}</script>
+   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل تصوغون عقودًا تتوافق مع قانون العمل المصري؟","acceptedAnswer":{"@type":"Answer","text":"نعم، نصوغ العقد بما يتوافق مع قانون العمل المصري، ونشير إلى الحدود الدنيا التي لا يجوز النزول عنها. ونعمل على عقود يكون العمل فيها داخل مصر."}},{"@type":"Question","name":"كم عقدًا أحتاج إذا كان لدي عدة وظائف؟","acceptedAnswer":{"@type":"Answer","text":"عقد أساسي واحد وملاحق لكل وظيفة، أو عقد لكل موظف إذا كانت الشروط تختلف كثيرًا. الخيار يعتمد على عدد الموظفين ودرجة اختلاف الشروط."}},{"@type":"Question","name":"هل يمكن استخدام العقد لموظف يعمل عن بُعد؟","acceptedAnswer":{"@type":"Answer","text":"نعم، مع بنود إضافية عن مكان العمل وأدواته وساعات التواصل وحماية بيانات العمل."}},{"@type":"Question","name":"ماذا لو كان العقد الحالي موقعًا بالفعل؟","acceptedAnswer":{"@type":"Answer","text":"يمكن مراجعته وتحديد البنود التي تحتاج تصحيحًا، ثم صياغة ملحق تعديل موقّع من الطرفين بدل إعادة التوقيع على عقد جديد."}}]}</script>
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
+diff --git a/services/mou.html b/services/mou.html
+index 9d813c0..76949fb 100644
+--- a/services/mou.html
++++ b/services/mou.html
+@@ -26,7 +26,7 @@
+   <link rel="icon" href="https://arabiccontracts.com/assets/img/logo-icon.svg" type="image/svg+xml">
+   <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
+   <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+-  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222s">
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222v">
+   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/mou.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"صياغة مذكرة تفاهم بين الشركات","item":"https://arabiccontracts.com/services/mou.html"}]}]}</script>
+   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل مذكرة التفاهم ملزمة قانونًا؟","acceptedAnswer":{"@type":"Answer","text":"تعتمد على صياغتها. غالبًا تكون غير ملزمة في مجملها، مع بنود ملزمة صراحةً مثل السرية. نحدد ذلك بوضوح في النص."}},{"@type":"Question","name":"هل يمكن تحويل المذكرة إلى عقد لاحقًا؟","acceptedAnswer":{"@type":"Answer","text":"نعم، وهذا شائع. نضع في المذكرة إشارة إلى الخطوة التالية، ونصوغ العقد النهائي بما يتوافق مع ما ورد فيها."}},{"@type":"Question","name":"كم تستغرق صياغة المذكرة؟","acceptedAnswer":{"@type":"Answer","text":"المدة المعتادة 48 ساعة من استلام نطاق التعاون وبيانات الأطراف."}},{"@type":"Question","name":"هل نحتاج مذكرة أم اتفاقية مباشرة؟","acceptedAnswer":{"@type":"Answer","text":"إذا كان التعاون جاهزًا للتنفيذ ومحددًا، فالأنسب اتفاقية أو عقد. المذكرة للمرحلة التي تسبق التحديد الكامل."}},{"@type":"Question","name":"هل يمكن تعديل المذكرة بعد التوقيع؟","acceptedAnswer":{"@type":"Answer","text":"نعم، بتعديل مكتوب وموقّع من الطرفين. التعديل بالمراسلة الإلكترونية قد لا يُعتمد إذا نصّت المذكرة على الكتابة الموقّعة."}}]}</script>
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
+diff --git a/services/nda.html b/services/nda.html
+index 8b6dc87..1db1702 100644
+--- a/services/nda.html
++++ b/services/nda.html
+@@ -26,7 +26,7 @@
+   <link rel="icon" href="https://arabiccontracts.com/assets/img/logo-icon.svg" type="image/svg+xml">
+   <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
+   <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+-  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222s">
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222v">
+   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/nda.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"صياغة اتفاقية سرية وعدم إفصاح NDA","item":"https://arabiccontracts.com/services/nda.html"}]}]}</script>
+   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل أحتاج اتفاقية قبل عرض فكرتي؟","acceptedAnswer":{"@type":"Answer","text":"نعم، إذا كانت الفكرة قابلة للتقليد. الاتفاقية تحدد ما أُفصح عنه ومدة الالتزام، وهذا يفيد حتى لو لم يحدث إخلال."}},{"@type":"Question","name":"هل الاتفاقية تحمي كل ما أذكره؟","acceptedAnswer":{"@type":"Answer","text":"تحمي ما يشمله التعريف. لذلك نضع تعريفًا واضحًا وجدولًا للمعلومات الحساسة عند الحاجة."}},{"@type":"Question","name":"ما المدة المعتادة للالتزام؟","acceptedAnswer":{"@type":"Answer","text":"تختلف بحسب نوع المعلومة. الشائع من سنتين إلى خمس سنوات بعد انتهاء العلاقة، ويمكن تقسيم المدة بحسب نوع المعلومة."}},{"@type":"Question","name":"هل تصلح للتوظيف؟","acceptedAnswer":{"@type":"Answer","text":"نعم، مع تعديلات تناسب علاقة العمل، ويمكن أن تكون جزءًا من عقد العمل أو وثيقة منفصلة."}},{"@type":"Question","name":"هل يمكن توقيع اتفاقية سرية إلكترونيًا؟","acceptedAnswer":{"@type":"Answer","text":"نعم، التوقيع الإلكتروني مقبول في كثير من الحالات، ما لم يشترط النظام أو الجهة المعنية توقيعًا أصليًا أو تصديقًا."}}]}</script>
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
+diff --git a/services/services-contracts.html b/services/services-contracts.html
+index 7a43b4d..0fd8987 100644
+--- a/services/services-contracts.html
++++ b/services/services-contracts.html
+@@ -26,7 +26,7 @@
+   <link rel="icon" href="https://arabiccontracts.com/assets/img/logo-icon.svg" type="image/svg+xml">
+   <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
+   <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+-  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222s">
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222v">
+   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/services-contracts.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"صياغة عقود تقديم الخدمات","item":"https://arabiccontracts.com/services/services-contracts.html"}]}]}</script>
+   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل يصلح العقد للخدمات الشهرية؟","acceptedAnswer":{"@type":"Answer","text":"نعم، مع تحديد المخرجات الشهرية والتقارير وإجراء التجديد والإنهاء."}},{"@type":"Question","name":"من يملك المخرجات؟","acceptedAnswer":{"@type":"Answer","text":"يُحدد في العقد. الشائع انتقالها للعميل بعد السداد الكامل، مع حق استخدام عام لمقدم الخدمة إن اتفق الطرفان."}},{"@type":"Question","name":"كيف تُحسب التعديلات؟","acceptedAnswer":{"@type":"Answer","text":"بموافقة مكتوبة وتقدير للوقت والمقابل قبل التنفيذ، مع حد لعدد الدورات المشمولة في المقابل الأساسي."}},{"@type":"Question","name":"هل يشمل العقد بند سرية؟","acceptedAnswer":{"@type":"Answer","text":"نعم، ويشمل بيانات العميل، مع التزام بحذفها عند انتهاء العقد إن طُلب ذلك."}},{"@type":"Question","name":"هل يمكن تعديل العقد بعد بدء التنفيذ؟","acceptedAnswer":{"@type":"Answer","text":"نعم، بملحق تعديل موقّع يحدد ما تغيّر من نطاق أو مقابل أو موعد. التعديل الشفهي يترك الطرفين بلا مرجع عند الخلاف."}}]}</script>
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
