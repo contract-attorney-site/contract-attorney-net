@@ -1,0 +1,813 @@
+From cbbfd690da49c3d9644445a89994af173bf79378 Mon Sep 17 00:00:00 2001
+From: contract-attorney-bot <bot@arabiccontracts.com>
+Date: Tue, 22 Dec 2026 09:40:29 +0200
+Subject: [PATCH] content: 4 new service pages (construction, commercial lease,
+ cairo, giza) + sitemap + internal links + fix en relative links
+
+---
+ cairo.html                                    | 103 ++++++++++++++++
+ en/about.html                                 |   2 +-
+ en/contact.html                               |   2 +-
+ en/index.html                                 |   2 +-
+ en/privacy.html                               |   2 +-
+ en/samples.html                               |   2 +-
+ en/services/brokerage-contracts.html          |   2 +-
+ en/services/contract-review.html              |   2 +-
+ en/services/cooperation-agreement.html        |   2 +-
+ .../drafting-commercial-contracts.html        |   2 +-
+ en/services/employment-contracts.html         |   2 +-
+ en/services/legal-consultation.html           |   2 +-
+ en/services/legal-correspondence.html         |   2 +-
+ en/services/maintenance-contracts.html        |   2 +-
+ en/services/management-contracts.html         |   2 +-
+ en/services/marketing-contracts.html          |   2 +-
+ en/services/mou.html                          |   2 +-
+ en/services/nda.html                          |   2 +-
+ en/services/services-contracts.html           |   2 +-
+ en/services/social-media-management.html      |   2 +-
+ en/services/supply-contracts.html             |   2 +-
+ en/services/website-programming-contract.html |   2 +-
+ en/services/websites-apps-contracts.html      |   2 +-
+ giza.html                                     | 101 ++++++++++++++++
+ khadamat.html                                 |   6 +
+ services/commercial-lease.html                | 111 +++++++++++++++++
+ services/construction-contracts.html          | 114 ++++++++++++++++++
+ sitemap.xml                                   |   4 +
+ 28 files changed, 461 insertions(+), 22 deletions(-)
+ create mode 100644 cairo.html
+ create mode 100644 giza.html
+ create mode 100644 services/commercial-lease.html
+ create mode 100644 services/construction-contracts.html
+
+diff --git a/cairo.html b/cairo.html
+new file mode 100644
+index 0000000..dc71b48
+--- /dev/null
++++ b/cairo.html
+@@ -0,0 +1,103 @@
++<!doctype html>
++<html lang="ar" dir="rtl">
++<head>
++  <meta charset="utf-8">
++  <meta name="viewport" content="width=device-width, initial-scale=1">
++  <title>محامي عقود في القاهرة: صياغة ومراجعة | محامي عقود</title>
++  <meta name="description" content="صياغة ومراجعة العقود في القاهرة عن بُعد: شراكة وعمل وخدمات وتوريد وإيجار تجاري، بمحامٍ مقيد بنقابة المحامين المصرية — درجة نقض.">
++  <link rel="canonical" href="https://arabiccontracts.com/cairo.html">
++  <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/services/nda.html">
++  <link rel="alternate" hreflang="en" href="https://arabiccontracts.com/en/services/nda.html">
++  <link rel="alternate" hreflang="x-default" href="https://arabiccontracts.com/services/nda.html">
++  <meta name="robots" content="index,follow,max-image-preview:large">
++  <meta name="theme-color" content="#12263A">
++  <meta property="og:type" content="website">
++  <meta property="og:site_name" content="محامي عقود">
++  <meta property="og:locale" content="ar_AR">
++  <meta property="og:title" content="اتفاقية سرية وعدم إفصاح NDA: 5 بنود أساسية | محامي عقود">
++  <meta property="og:description" content="اتفاقية سرية تحمي المعلومات التجارية عند التفاوض أو التعاون، وتحدد المعلومات المشمولة ومدة الالتزام والاستثناءات.">
++  <meta property="og:url" content="https://arabiccontracts.com/services/nda.html">
++  <meta property="og:image" content="https://arabiccontracts.com/assets/img/og-cover.png">
++  <meta property="og:image:width" content="1200">
++  <meta property="og:image:height" content="630">
++  <meta name="twitter:card" content="summary_large_image">
++  <link rel="icon" href="https://arabiccontracts.com/assets/img/favicon.svg" type="image/svg+xml">
++  <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
++  <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=81266298">
++  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/nda.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"صياغة اتفاقية سرية وعدم إفصاح NDA","item":"https://arabiccontracts.com/"}]}]}</script>
++  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل أحتاج اتفاقية قبل عرض فكرتي؟","acceptedAnswer":{"@type":"Answer","text":"نعم، إذا كانت الفكرة قابلة للتقليد. الاتفاقية تحدد ما أُفصح عنه ومدة الالتزام، وهذا يفيد حتى لو لم يحدث إخلال."}},{"@type":"Question","name":"هل الاتفاقية تحمي كل ما أذكره؟","acceptedAnswer":{"@type":"Answer","text":"تحمي ما يشمله التعريف. لذلك نضع تعريفًا واضحًا وجدولًا للمعلومات الحساسة عند الحاجة."}},{"@type":"Question","name":"ما المدة المعتادة للالتزام؟","acceptedAnswer":{"@type":"Answer","text":"تختلف بحسب نوع المعلومة. الشائع من سنتين إلى خمس سنوات بعد انتهاء العلاقة، ويمكن تقسيم المدة بحسب نوع المعلومة."}},{"@type":"Question","name":"هل تصلح للتوظيف؟","acceptedAnswer":{"@type":"Answer","text":"نعم، مع تعديلات تناسب علاقة العمل، ويمكن أن تكون جزءًا من عقد العمل أو وثيقة منفصلة."}},{"@type":"Question","name":"هل يمكن توقيع اتفاقية سرية إلكترونيًا؟","acceptedAnswer":{"@type":"Answer","text":"نعم، التوقيع الإلكتروني مقبول في كثير من الحالات، ما لم يشترط النظام أو الجهة المعنية توقيعًا أصليًا أو تصديقًا."}}]}</script>
++<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "هل لازم أجيلكم في مكتب؟", "acceptedAnswer": {"@type": "Answer", "text": "لا، الخدمة تُقدَّم عن بُعد: تبعت وصف العلاقة أو نسخة العقد، وتستلم مسودة وملاحظات."}}, {"@type": "Question", "name": "هل تقبلون تكليفات من شركات خارج القاهرة؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، نعمل مع عملاء في مصر كلها، والصفحة دي مخصصة للقاهرة لأن الباحث بيدوّر على محامي قريب منه."}}, {"@type": "Question", "name": "كم يستغرق التسليم؟", "acceptedAnswer": {"@type": "Answer", "text": "التسليم المعتاد خلال ٤٨ ساعة من استلام المعلومات الكاملة."}}, {"@type": "Question", "name": "هل تراجعون عقدًا بالإنجليزية؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، بالعربية والإنجليزية، مع توضيح أي نسخة تحكم عند الاختلاف."}}, {"@type": "Question", "name": "هل الخدمة تشمل الترافع؟", "acceptedAnswer": {"@type": "Answer", "text": "لا، الخدمة صياغة ومراجعة واستشارة تعاقدية فقط."}}, {"@type": "Question", "name": "إزاي أبدأ؟", "acceptedAnswer": {"@type": "Answer", "text": "تبعت وصف العلاقة أو نسخة العقد، ونرد بقائمة المعلومات المطلوبة ونطاق العمل."}}]}</script>
++</head>
++<body>
++<a class="skip" href="#main">انتقل إلى المحتوى</a>
++<header class="site-header">
++  <div class="wrap">
++    <a class="brand" href="https://arabiccontracts.com/">
++      <img src="https://arabiccontracts.com/assets/img/logo.svg" alt="شعار محامي عقود" width="40" height="40" loading="eager" decoding="async">
++      <span>محامي عقود</span>
++    </a>
++    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">القائمة</button>
++    <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
++      <a href="https://arabiccontracts.com/">الرئيسية</a>
++      <a href="https://arabiccontracts.com/khadamat.html">الخدمات</a>
++      <a href="https://arabiccontracts.com/samples.html">النماذج</a>
++      <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
++      <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++    </nav>
++  </div>
++</header>
++<main id="main">
++<div class="wrap"><h1>محامي عقود في القاهرة: صياغة ومراجعة العقود عن بُعد</h1>
++<p class="lede">خدمة صياغة ومراجعة العقود في القاهرة تُقدَّم عن بُعد بمستندات رقمية، من محامٍ مقيد بنقابة المحامين المصرية — درجة نقض، حاصل على ماجستير في القانون، بخبرة تتجاوز ٢٠ عامًا. نعمل مع شركات ومكاتب وأفراد في القاهرة على عقود الشراكة والعمل والخدمات والتوريد والإيجار، بمسودة قابلة للتوقيع ومذكرة بالبنود الحساسة.</p>
++<h2>ما الذي يُطلب من القاهرة أكثر؟</h2>
++<p>عقود الخدمات والتوريد لشركات صغيرة ومتوسطة، عقود العمل للمكاتب والشركات الناشئة، عقود الشراكة بين مؤسسين، ومراجعة عقود إيجار مكاتب.</p>
++<h2>كيف تعمل الخدمة عن بُعد؟</h2>
++<ul><li>ترسل وصف العلاقة أو نسخة العقد عبر واتساب أو البريد.</li><li>نرسل قائمة معلومات محددة بحسب نوع الخدمة.</li><li>نعمل على الوثيقة ونحدد المخاطر والبدائل.</li><li>تستلم مسودة Word وPDF ومذكرة ملاحظات، ودورة تعديل واحدة.</li></ul>
++<h2>هل أحتاج لقاءً في مكتب؟</h2>
++<p>لا. الخدمة كلها عن بُعد، والتوقيع يتم بين أطراف العقد. لو احتاج الأمر إجراءً أمام جهة قضائية أو إدارية، نوضح ما يحتاجه من محامٍ مرخّص لمتابعته.</p>
++<h2>الخدمات المتاحة لعملاء القاهرة</h2>
++<p>عقد شراكة · عقد عمل · عقد خدمات · عقد توريد · عقد إيجار تجاري · عقد مقاولات · اتفاقية سرية · مذكرة تفاهم · مراجعة عقد قبل التوقيع · مخاطبة قانونية. (١٧ خدمة، كل واحدة بصفحة مستقلة.)</p>
++<h2>أسئلة شائعة</h2>
++<h3>هل لازم أجيلكم في مكتب؟</h3><p>لا، الخدمة تُقدَّم عن بُعد: تبعت وصف العلاقة أو نسخة العقد، وتستلم مسودة وملاحظات.</p>
++<h3>هل تقبلون تكليفات من شركات خارج القاهرة؟</h3><p>نعم، نعمل مع عملاء في مصر كلها، والصفحة دي مخصصة للقاهرة لأن الباحث بيدوّر على محامي قريب منه.</p>
++<h3>كم يستغرق التسليم؟</h3><p>التسليم المعتاد خلال ٤٨ ساعة من استلام المعلومات الكاملة.</p>
++<h3>هل تراجعون عقدًا بالإنجليزية؟</h3><p>نعم، بالعربية والإنجليزية، مع توضيح أي نسخة تحكم عند الاختلاف.</p>
++<h3>هل الخدمة تشمل الترافع؟</h3><p>لا، الخدمة صياغة ومراجعة واستشارة تعاقدية فقط.</p>
++<h3>إزاي أبدأ؟</h3><p>تبعت وصف العلاقة أو نسخة العقد، ونرد بقائمة المعلومات المطلوبة ونطاق العمل.</p>
++</div>
++</main>
++<footer class="site-footer">
++  <div class="wrap">
++    <div class="foot-col">
++      <p class="foot-brand">محامي عقود</p>
++      <p>صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.</p>
++      <p class="note">الخدمة صياغة ومراجعة واستشارة تعاقدية، ولا تشمل الترافع أمام المحاكم.</p>
++    </div>
++    <div class="foot-col">
++      <p class="foot-title">روابط</p>
++      <ul>
++        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
++        <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
++        <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
++        <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
++      </ul>
++    </div>
++    <div class="foot-col">
++      <p class="foot-title">تواصل</p>
++      <a class="wa-btn" href="https://wa.me/201094475294" rel="noopener" aria-label="تواصل عبر واتساب">
++        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.02h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.35c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.2-8.24 8.2zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.06-.39-2.02-1.25-.75-.66-1.25-1.48-1.4-1.73-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
++        <span>واتساب</span>
++      </a>
++    </div>
++  </div>
++  <div class="wrap foot-bottom">
++    <p>© <span id="year">2026</span> محامي عقود. جميع الحقوق محفوظة.</p>
++  </div>
++</footer>
++<script src="https://arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
++</body>
++</html>
+diff --git a/en/about.html b/en/about.html
+index 8d5f672..ce918a2 100644
+--- a/en/about.html
++++ b/en/about.html
+@@ -90,7 +90,7 @@
+     </section>
+     <section>
+       <h2>6. Related pages</h2>
+-      <ul><li><a href="khadamat.html">All services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact</a></li></ul>
++      <ul><li><a href="services.html">All services</a></li><li><a href="../samples.html">Sample clauses</a></li><li><a href="../contact.html">Contact</a></li></ul>
+     </section>
+ </article>
+     <section>
+diff --git a/en/contact.html b/en/contact.html
+index 2ae5771..bd0a83c 100644
+--- a/en/contact.html
++++ b/en/contact.html
+@@ -85,7 +85,7 @@
+     </section>
+     <section>
+       <h2>5. Related pages</h2>
+-      <ul><li><a href="khadamat.html">All services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="about.html">About the practice</a></li></ul>
++      <ul><li><a href="services.html">All services</a></li><li><a href="../samples.html">Sample clauses</a></li><li><a href="../about.html">About the practice</a></li></ul>
+     </section>
+ </article>
+     <section>
+diff --git a/en/index.html b/en/index.html
+index b1d757a..bfd5490 100644
+--- a/en/index.html
++++ b/en/index.html
+@@ -114,7 +114,7 @@
+     </section>
+     <section>
+       <h2>8. Related pages</h2>
+-      <ul><li><a href="khadamat.html">All services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact</a></li></ul>
++      <ul><li><a href="services.html">All services</a></li><li><a href="../samples.html">Sample clauses</a></li><li><a href="../contact.html">Contact</a></li></ul>
+     </section>
+ </article>
+     <section>
+diff --git a/en/privacy.html b/en/privacy.html
+index 796b880..79c60d4 100644
+--- a/en/privacy.html
++++ b/en/privacy.html
+@@ -94,7 +94,7 @@
+     </section>
+     <section>
+       <h2>7. Related pages</h2>
+-      <ul><li><a href="khadamat.html">All services</a></li><li><a href="about.html">About the practice</a></li><li><a href="contact.html">Contact</a></li></ul>
++      <ul><li><a href="services.html">All services</a></li><li><a href="../about.html">About the practice</a></li><li><a href="../contact.html">Contact</a></li></ul>
+     </section>
+ </article>
+     <section>
+diff --git a/en/samples.html b/en/samples.html
+index 54069db..bc9f348 100644
+--- a/en/samples.html
++++ b/en/samples.html
+@@ -116,7 +116,7 @@
+     </section>
+     <section>
+       <h2>8. Related pages</h2>
+-      <ul><li><a href="khadamat.html">All services</a></li><li><a href="about.html">About the practice</a></li><li><a href="contact.html">Contact</a></li></ul>
++      <ul><li><a href="services.html">All services</a></li><li><a href="../about.html">About the practice</a></li><li><a href="../contact.html">Contact</a></li></ul>
+     </section>
+ </article>
+     <section>
+diff --git a/en/services/brokerage-contracts.html b/en/services/brokerage-contracts.html
+index fb7ffca..4e8272b 100644
+--- a/en/services/brokerage-contracts.html
++++ b/en/services/brokerage-contracts.html
+@@ -94,7 +94,7 @@
+     </section>
+     <section>
+       <h2>Related pages</h2>
+-      <ul><li><a href="samples.html">Sample clauses</a></li><li><a href="khadamat.html">All services</a></li><li><a href="khadamat.html">All contract services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact the team</a></li></ul>
++      <ul><li><a href="../samples.html">Sample clauses</a></li><li><a href="../services.html">All services</a></li><li><a href="../services.html">All contract services</a></li><li><a href="../samples.html">Sample clauses</a></li><li><a href="../contact.html">Contact the team</a></li></ul>
+     </section>
+     <section>
+       <h2>Comparison: A protected mandate, and an open one</h2>
+diff --git a/en/services/contract-review.html b/en/services/contract-review.html
+index d2df41b..c332a43 100644
+--- a/en/services/contract-review.html
++++ b/en/services/contract-review.html
+@@ -94,7 +94,7 @@
+     </section>
+     <section>
+       <h2>Related pages</h2>
+-      <ul><li><a href="samples.html">Sample clauses</a></li><li><a href="khadamat.html">All services</a></li><li><a href="khadamat.html">All contract services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact the team</a></li></ul>
++      <ul><li><a href="../samples.html">Sample clauses</a></li><li><a href="../services.html">All services</a></li><li><a href="../services.html">All contract services</a></li><li><a href="../samples.html">Sample clauses</a></li><li><a href="../contact.html">Contact the team</a></li></ul>
+     </section>
+     <section>
+       <h2>Comparison: A review with priorities, and a general read</h2>
+diff --git a/en/services/cooperation-agreement.html b/en/services/cooperation-agreement.html
+index 678d86e..c8826c1 100644
+--- a/en/services/cooperation-agreement.html
++++ b/en/services/cooperation-agreement.html
+@@ -94,7 +94,7 @@
+     </section>
+     <section>
+       <h2>Related pages</h2>
+-      <ul><li><a href="samples.html">Sample clauses</a></li><li><a href="khadamat.html">All services</a></li><li><a href="khadamat.html">All contract services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact the team</a></li></ul>
++      <ul><li><a href="../samples.html">Sample clauses</a></li><li><a href="../services.html">All services</a></li><li><a href="../services.html">All contract services</a></li><li><a href="../samples.html">Sample clauses</a></li><li><a href="../contact.html">Contact the team</a></li></ul>
+     </section>
+     <section>
+       <h2>Comparison: Roles written, and roles assumed</h2>
+diff --git a/en/services/drafting-commercial-contracts.html b/en/services/drafting-commercial-contracts.html
+index 043db1e..d59a627 100644
+--- a/en/services/drafting-commercial-contracts.html
++++ b/en/services/drafting-commercial-contracts.html
+@@ -94,7 +94,7 @@
+     </section>
+     <section>
+       <h2>Related pages</h2>
+-      <ul><li><a href="samples.html">Sample clauses</a></li><li><a href="khadamat.html">All services</a></li><li><a href="khadamat.html">All contract services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact the team</a></li></ul>
++      <ul><li><a href="../samples.html">Sample clauses</a></li><li><a href="../services.html">All services</a></li><li><a href="../services.html">All contract services</a></li><li><a href="../samples.html">Sample clauses</a></li><li><a href="../contact.html">Contact the team</a></li></ul>
+     </section>
+     <section>
+       <h2>Comparison: A contract that holds, and one that gets argued about</h2>
+diff --git a/en/services/employment-contracts.html b/en/services/employment-contracts.html
+index b5a3d9b..f2b1eb4 100644
+--- a/en/services/employment-contracts.html
++++ b/en/services/employment-contracts.html
+@@ -94,7 +94,7 @@
+     </section>
+     <section>
+       <h2>Related pages</h2>
+-      <ul><li><a href="samples.html">Sample clauses</a></li><li><a href="khadamat.html">All services</a></li><li><a href="khadamat.html">All contract services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact the team</a></li></ul>
++      <ul><li><a href="../samples.html">Sample clauses</a></li><li><a href="../services.html">All services</a></li><li><a href="../services.html">All contract services</a></li><li><a href="../samples.html">Sample clauses</a></li><li><a href="../contact.html">Contact the team</a></li></ul>
+     </section>
+     <section>
+       <h2>Comparison: A compliant contract, and one that creates claims</h2>
+diff --git a/en/services/legal-consultation.html b/en/services/legal-consultation.html
+index f7fd2a9..6cb1b13 100644
+--- a/en/services/legal-consultation.html
++++ b/en/services/legal-consultation.html
+@@ -94,7 +94,7 @@
+     </section>
+     <section>
+       <h2>Related pages</h2>
+-      <ul><li><a href="samples.html">Sample clauses</a></li><li><a href="khadamat.html">All services</a></li><li><a href="khadamat.html">All contract services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact the team</a></li></ul>
++      <ul><li><a href="../samples.html">Sample clauses</a></li><li><a href="../services.html">All services</a></li><li><a href="../services.html">All contract services</a></li><li><a href="../samples.html">Sample clauses</a></li><li><a href="../contact.html">Contact the team</a></li></ul>
+     </section>
+     <section>
+       <h2>Comparison: A consultation that decides, and one that circles</h2>
+diff --git a/en/services/legal-correspondence.html b/en/services/legal-correspondence.html
+index 64595bf..328c3fb 100644
+--- a/en/services/legal-correspondence.html
++++ b/en/services/legal-correspondence.html
+@@ -94,7 +94,7 @@
+     </section>
+     <section>
+       <h2>Related pages</h2>
+-      <ul><li><a href="samples.html">Sample clauses</a></li><li><a href="khadamat.html">All services</a></li><li><a href="khadamat.html">All contract services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact the team</a></li></ul>
++      <ul><li><a href="../samples.html">Sample clauses</a></li><li><a href="../services.html">All services</a></li><li><a href="../services.html">All contract services</a></li><li><a href="../samples.html">Sample clauses</a></li><li><a href="../contact.html">Contact the team</a></li></ul>
+     </section>
+     <section>
+       <h2>Comparison: A notice that works, and one that does not</h2>
+diff --git a/en/services/maintenance-contracts.html b/en/services/maintenance-contracts.html
+index 996b35b..0e87623 100644
+--- a/en/services/maintenance-contracts.html
++++ b/en/services/maintenance-contracts.html
+@@ -94,7 +94,7 @@
+     </section>
+     <section>
+       <h2>Related pages</h2>
+-      <ul><li><a href="samples.html">Sample clauses</a></li><li><a href="khadamat.html">All services</a></li><li><a href="khadamat.html">All contract services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact the team</a></li></ul>
++      <ul><li><a href="../samples.html">Sample clauses</a></li><li><a href="../services.html">All services</a></li><li><a href="../services.html">All contract services</a></li><li><a href="../samples.html">Sample clauses</a></li><li><a href="../contact.html">Contact the team</a></li></ul>
+     </section>
+     <section>
+       <h2>Comparison: Coverage written, and coverage assumed</h2>
+diff --git a/en/services/management-contracts.html b/en/services/management-contracts.html
+index f5cb7f0..0c85d11 100644
+--- a/en/services/management-contracts.html
++++ b/en/services/management-contracts.html
+@@ -94,7 +94,7 @@
+     </section>
+     <section>
+       <h2>Related pages</h2>
+-      <ul><li><a href="samples.html">Sample clauses</a></li><li><a href="khadamat.html">All services</a></li><li><a href="khadamat.html">All contract services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact the team</a></li></ul>
++      <ul><li><a href="../samples.html">Sample clauses</a></li><li><a href="../services.html">All services</a></li><li><a href="../services.html">All contract services</a></li><li><a href="../samples.html">Sample clauses</a></li><li><a href="../contact.html">Contact the team</a></li></ul>
+     </section>
+     <section>
+       <h2>Comparison: Authority defined, and authority assumed</h2>
+diff --git a/en/services/marketing-contracts.html b/en/services/marketing-contracts.html
+index ef039d7..a6e558f 100644
+--- a/en/services/marketing-contracts.html
++++ b/en/services/marketing-contracts.html
+@@ -94,7 +94,7 @@
+     </section>
+     <section>
+       <h2>Related pages</h2>
+-      <ul><li><a href="samples.html">Sample clauses</a></li><li><a href="khadamat.html">All services</a></li><li><a href="khadamat.html">All contract services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact the team</a></li></ul>
++      <ul><li><a href="../samples.html">Sample clauses</a></li><li><a href="../services.html">All services</a></li><li><a href="../services.html">All contract services</a></li><li><a href="../samples.html">Sample clauses</a></li><li><a href="../contact.html">Contact the team</a></li></ul>
+     </section>
+     <section>
+       <h2>Comparison: Commission defined, and commission assumed</h2>
+diff --git a/en/services/mou.html b/en/services/mou.html
+index 9b04968..5e32162 100644
+--- a/en/services/mou.html
++++ b/en/services/mou.html
+@@ -94,7 +94,7 @@
+     </section>
+     <section>
+       <h2>Related pages</h2>
+-      <ul><li><a href="samples.html">Sample clauses</a></li><li><a href="khadamat.html">All services</a></li><li><a href="khadamat.html">All contract services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact the team</a></li></ul>
++      <ul><li><a href="../samples.html">Sample clauses</a></li><li><a href="../services.html">All services</a></li><li><a href="../services.html">All contract services</a></li><li><a href="../samples.html">Sample clauses</a></li><li><a href="../contact.html">Contact the team</a></li></ul>
+     </section>
+     <section>
+       <h2>Comparison: A memorandum with effect, and one without</h2>
+diff --git a/en/services/nda.html b/en/services/nda.html
+index e397af0..afa29ba 100644
+--- a/en/services/nda.html
++++ b/en/services/nda.html
+@@ -94,7 +94,7 @@
+     </section>
+     <section>
+       <h2>Related pages</h2>
+-      <ul><li><a href="samples.html">Sample clauses</a></li><li><a href="khadamat.html">All services</a></li><li><a href="khadamat.html">All contract services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact the team</a></li></ul>
++      <ul><li><a href="../samples.html">Sample clauses</a></li><li><a href="../services.html">All services</a></li><li><a href="../services.html">All contract services</a></li><li><a href="../samples.html">Sample clauses</a></li><li><a href="../contact.html">Contact the team</a></li></ul>
+     </section>
+     <section>
+       <h2>Comparison: An NDA that holds, and one that protects nothing</h2>
+diff --git a/en/services/services-contracts.html b/en/services/services-contracts.html
+index a6e20a3..11ce953 100644
+--- a/en/services/services-contracts.html
++++ b/en/services/services-contracts.html
+@@ -94,7 +94,7 @@
+     </section>
+     <section>
+       <h2>Related pages</h2>
+-      <ul><li><a href="samples.html">Sample clauses</a></li><li><a href="khadamat.html">All services</a></li><li><a href="khadamat.html">All contract services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact the team</a></li></ul>
++      <ul><li><a href="../samples.html">Sample clauses</a></li><li><a href="../services.html">All services</a></li><li><a href="../services.html">All contract services</a></li><li><a href="../samples.html">Sample clauses</a></li><li><a href="../contact.html">Contact the team</a></li></ul>
+     </section>
+     <section>
+       <h2>Comparison: Scope protected, and scope open</h2>
+diff --git a/en/services/social-media-management.html b/en/services/social-media-management.html
+index 4127979..e4bdb68 100644
+--- a/en/services/social-media-management.html
++++ b/en/services/social-media-management.html
+@@ -94,7 +94,7 @@
+     </section>
+     <section>
+       <h2>Related pages</h2>
+-      <ul><li><a href="samples.html">Sample clauses</a></li><li><a href="khadamat.html">All services</a></li><li><a href="khadamat.html">All contract services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact the team</a></li></ul>
++      <ul><li><a href="../samples.html">Sample clauses</a></li><li><a href="../services.html">All services</a></li><li><a href="../services.html">All contract services</a></li><li><a href="../samples.html">Sample clauses</a></li><li><a href="../contact.html">Contact the team</a></li></ul>
+     </section>
+     <section>
+       <h2>Comparison: Owned by the client, and held by the agency</h2>
+diff --git a/en/services/supply-contracts.html b/en/services/supply-contracts.html
+index ee34bae..41f5e5f 100644
+--- a/en/services/supply-contracts.html
++++ b/en/services/supply-contracts.html
+@@ -94,7 +94,7 @@
+     </section>
+     <section>
+       <h2>Related pages</h2>
+-      <ul><li><a href="samples.html">Sample clauses</a></li><li><a href="khadamat.html">All services</a></li><li><a href="khadamat.html">All contract services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact the team</a></li></ul>
++      <ul><li><a href="../samples.html">Sample clauses</a></li><li><a href="../services.html">All services</a></li><li><a href="../services.html">All contract services</a></li><li><a href="../samples.html">Sample clauses</a></li><li><a href="../contact.html">Contact the team</a></li></ul>
+     </section>
+     <section>
+       <h2>Comparison: Specified supply, and vague supply</h2>
+diff --git a/en/services/website-programming-contract.html b/en/services/website-programming-contract.html
+index 10748cc..97d8d16 100644
+--- a/en/services/website-programming-contract.html
++++ b/en/services/website-programming-contract.html
+@@ -93,7 +93,7 @@
+     </section>
+     <section>
+       <h2>Related pages</h2>
+-      <ul><li><a href="samples.html">Sample clauses</a></li><li><a href="khadamat.html">All services</a></li><li><a href="khadamat.html">All contract services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact the team</a></li></ul>
++      <ul><li><a href="../samples.html">Sample clauses</a></li><li><a href="../services.html">All services</a></li><li><a href="../services.html">All contract services</a></li><li><a href="../samples.html">Sample clauses</a></li><li><a href="../contact.html">Contact the team</a></li></ul>
+     </section>
+     <section>
+       <h2>Comparison: A project with controls, and one without</h2>
+diff --git a/en/services/websites-apps-contracts.html b/en/services/websites-apps-contracts.html
+index 108bf6b..b404f8b 100644
+--- a/en/services/websites-apps-contracts.html
++++ b/en/services/websites-apps-contracts.html
+@@ -94,7 +94,7 @@
+     </section>
+     <section>
+       <h2>Related pages</h2>
+-      <ul><li><a href="samples.html">Sample clauses</a></li><li><a href="khadamat.html">All services</a></li><li><a href="khadamat.html">All contract services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact the team</a></li></ul>
++      <ul><li><a href="../samples.html">Sample clauses</a></li><li><a href="../services.html">All services</a></li><li><a href="../services.html">All contract services</a></li><li><a href="../samples.html">Sample clauses</a></li><li><a href="../contact.html">Contact the team</a></li></ul>
+     </section>
+     <section>
+       <h2>Comparison: A documented product, and an undocumented one</h2>
+diff --git a/giza.html b/giza.html
+new file mode 100644
+index 0000000..5445b81
+--- /dev/null
++++ b/giza.html
+@@ -0,0 +1,101 @@
++<!doctype html>
++<html lang="ar" dir="rtl">
++<head>
++  <meta charset="utf-8">
++  <meta name="viewport" content="width=device-width, initial-scale=1">
++  <title>محامي عقود في الجيزة: صياغة ومراجعة | محامي عقود</title>
++  <meta name="description" content="صياغة ومراجعة العقود في الجيزة و٦ أكتوبر والشيخ زايد عن بُعد: توريد ومقاولات وإيجار تجاري وعقود عمل، بمحامٍ مقيد بنقابة المحامين المصرية.">
++  <link rel="canonical" href="https://arabiccontracts.com/giza.html">
++  <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/services/nda.html">
++  <link rel="alternate" hreflang="en" href="https://arabiccontracts.com/en/services/nda.html">
++  <link rel="alternate" hreflang="x-default" href="https://arabiccontracts.com/services/nda.html">
++  <meta name="robots" content="index,follow,max-image-preview:large">
++  <meta name="theme-color" content="#12263A">
++  <meta property="og:type" content="website">
++  <meta property="og:site_name" content="محامي عقود">
++  <meta property="og:locale" content="ar_AR">
++  <meta property="og:title" content="اتفاقية سرية وعدم إفصاح NDA: 5 بنود أساسية | محامي عقود">
++  <meta property="og:description" content="اتفاقية سرية تحمي المعلومات التجارية عند التفاوض أو التعاون، وتحدد المعلومات المشمولة ومدة الالتزام والاستثناءات.">
++  <meta property="og:url" content="https://arabiccontracts.com/services/nda.html">
++  <meta property="og:image" content="https://arabiccontracts.com/assets/img/og-cover.png">
++  <meta property="og:image:width" content="1200">
++  <meta property="og:image:height" content="630">
++  <meta name="twitter:card" content="summary_large_image">
++  <link rel="icon" href="https://arabiccontracts.com/assets/img/favicon.svg" type="image/svg+xml">
++  <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
++  <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=81266298">
++  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/nda.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"صياغة اتفاقية سرية وعدم إفصاح NDA","item":"https://arabiccontracts.com/"}]}]}</script>
++  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل أحتاج اتفاقية قبل عرض فكرتي؟","acceptedAnswer":{"@type":"Answer","text":"نعم، إذا كانت الفكرة قابلة للتقليد. الاتفاقية تحدد ما أُفصح عنه ومدة الالتزام، وهذا يفيد حتى لو لم يحدث إخلال."}},{"@type":"Question","name":"هل الاتفاقية تحمي كل ما أذكره؟","acceptedAnswer":{"@type":"Answer","text":"تحمي ما يشمله التعريف. لذلك نضع تعريفًا واضحًا وجدولًا للمعلومات الحساسة عند الحاجة."}},{"@type":"Question","name":"ما المدة المعتادة للالتزام؟","acceptedAnswer":{"@type":"Answer","text":"تختلف بحسب نوع المعلومة. الشائع من سنتين إلى خمس سنوات بعد انتهاء العلاقة، ويمكن تقسيم المدة بحسب نوع المعلومة."}},{"@type":"Question","name":"هل تصلح للتوظيف؟","acceptedAnswer":{"@type":"Answer","text":"نعم، مع تعديلات تناسب علاقة العمل، ويمكن أن تكون جزءًا من عقد العمل أو وثيقة منفصلة."}},{"@type":"Question","name":"هل يمكن توقيع اتفاقية سرية إلكترونيًا؟","acceptedAnswer":{"@type":"Answer","text":"نعم، التوقيع الإلكتروني مقبول في كثير من الحالات، ما لم يشترط النظام أو الجهة المعنية توقيعًا أصليًا أو تصديقًا."}}]}</script>
++<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "إيه الفرق بينكم وبين مكتب محلي في الجيزة؟", "acceptedAnswer": {"@type": "Answer", "text": "الخدمة نفسها عن بُعد، والفرق في التخصص: عقود فقط، بلا ترافع، وبمذكرة مكتوبة تشرح البنود قبل التوقيع."}}, {"@type": "Question", "name": "هل تخدمون المنشآت الصناعية في ٦ أكتوبر؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، عقود التوريد والمقاولات والصيانة هي أكثر ما يُطلب من المنشآت الصناعية."}}, {"@type": "Question", "name": "هل تصوغون عقودًا لمصنع بمواصفات فنية؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، بملحق مواصفات ومعايير فحص وقبول."}}, {"@type": "Question", "name": "هل تشمل الخدمة عقود العمل داخل المصنع؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، عقود عمل ببنود سرية وعدم منافسة عند الحاجة."}}, {"@type": "Question", "name": "كم يستغرق التسليم؟", "acceptedAnswer": {"@type": "Answer", "text": "٤٨ ساعة من استلام المعلومات الكاملة."}}, {"@type": "Question", "name": "إزاي أبدأ؟", "acceptedAnswer": {"@type": "Answer", "text": "تبعت وصف العلاقة أو نسخة العقد، ونرد بقائمة المعلومات المطلوبة."}}]}</script>
++</head>
++<body>
++<a class="skip" href="#main">انتقل إلى المحتوى</a>
++<header class="site-header">
++  <div class="wrap">
++    <a class="brand" href="https://arabiccontracts.com/">
++      <img src="https://arabiccontracts.com/assets/img/logo.svg" alt="شعار محامي عقود" width="40" height="40" loading="eager" decoding="async">
++      <span>محامي عقود</span>
++    </a>
++    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">القائمة</button>
++    <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
++      <a href="https://arabiccontracts.com/">الرئيسية</a>
++      <a href="https://arabiccontracts.com/khadamat.html">الخدمات</a>
++      <a href="https://arabiccontracts.com/samples.html">النماذج</a>
++      <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
++      <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++    </nav>
++  </div>
++</header>
++<main id="main">
++<div class="wrap"><h1>محامي عقود في الجيزة: صياغة ومراجعة العقود عن بُعد</h1>
++<p class="lede">خدمة صياغة ومراجعة العقود في الجيزة تُقدَّم عن بُعد، بمسودة قابلة للتوقيع ومذكرة بالبنود الحساسة. نعمل مع شركات ومصانع ومكاتب في الجيزة و٦ أكتوبر والشيخ زايد على عقود التوريد والمقاولات والإيجار التجاري وعقود العمل، من محامٍ مقيد بنقابة المحامين المصرية — درجة نقض.</p>
++<h2>ما الذي يُطلب من الجيزة أكثر؟</h2>
++<p>عقود التوريد للمنشآت الصناعية في ٦ أكتوبر وأبو رواش، عقود مقاولات وصيانة، عقود إيجار مخازن ومصانع، وعقود عمل للمصانع.</p>
++<h2>كيف تعمل الخدمة عن بُعد؟</h2>
++<p>نفس المسار: وصف العلاقة أو نسخة العقد، قائمة معلومات، مسودة ومذكرة، دورة تعديل واحدة، وتسليم معتاد خلال ٤٨ ساعة.</p>
++<h2>فرق مهم بين التوريد والمقاولات</h2>
++<div class="table-wrap"><table><thead><tr><th>البند</th><th>عقد توريد</th><th>عقد مقاولات</th></tr></thead><tbody><tr><td>محل الالتزام</td><td>تسليم أصناف</td><td>تنفيذ عمل</td></tr><tr><td>المعيار</td><td>مواصفات وكميات</td><td>نطاق ومراحل</td></tr><tr><td>المخاطر</td><td>نقطة انتقال الملكية</td><td>التلف أثناء التنفيذ</td></tr><tr><td>التأخير</td><td>غرامة على الموعد</td><td>غرامة ومهلة إضافية</td></tr></tbody></table></div>
++<h2>أسئلة شائعة</h2>
++<h3>إيه الفرق بينكم وبين مكتب محلي في الجيزة؟</h3><p>الخدمة نفسها عن بُعد، والفرق في التخصص: عقود فقط، بلا ترافع، وبمذكرة مكتوبة تشرح البنود قبل التوقيع.</p>
++<h3>هل تخدمون المنشآت الصناعية في ٦ أكتوبر؟</h3><p>نعم، عقود التوريد والمقاولات والصيانة هي أكثر ما يُطلب من المنشآت الصناعية.</p>
++<h3>هل تصوغون عقودًا لمصنع بمواصفات فنية؟</h3><p>نعم، بملحق مواصفات ومعايير فحص وقبول.</p>
++<h3>هل تشمل الخدمة عقود العمل داخل المصنع؟</h3><p>نعم، عقود عمل ببنود سرية وعدم منافسة عند الحاجة.</p>
++<h3>كم يستغرق التسليم؟</h3><p>٤٨ ساعة من استلام المعلومات الكاملة.</p>
++<h3>إزاي أبدأ؟</h3><p>تبعت وصف العلاقة أو نسخة العقد، ونرد بقائمة المعلومات المطلوبة.</p>
++</div>
++</main>
++<footer class="site-footer">
++  <div class="wrap">
++    <div class="foot-col">
++      <p class="foot-brand">محامي عقود</p>
++      <p>صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.</p>
++      <p class="note">الخدمة صياغة ومراجعة واستشارة تعاقدية، ولا تشمل الترافع أمام المحاكم.</p>
++    </div>
++    <div class="foot-col">
++      <p class="foot-title">روابط</p>
++      <ul>
++        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
++        <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
++        <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
++        <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
++      </ul>
++    </div>
++    <div class="foot-col">
++      <p class="foot-title">تواصل</p>
++      <a class="wa-btn" href="https://wa.me/201094475294" rel="noopener" aria-label="تواصل عبر واتساب">
++        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.02h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.35c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.2-8.24 8.2zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.06-.39-2.02-1.25-.75-.66-1.25-1.48-1.4-1.73-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
++        <span>واتساب</span>
++      </a>
++    </div>
++  </div>
++  <div class="wrap foot-bottom">
++    <p>© <span id="year">2026</span> محامي عقود. جميع الحقوق محفوظة.</p>
++  </div>
++</footer>
++<script src="https://arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
++</body>
++</html>
+diff --git a/khadamat.html b/khadamat.html
+index 6aca0b8..a977d64 100644
+--- a/khadamat.html
++++ b/khadamat.html
+@@ -172,6 +172,12 @@
+       </div>
+     </aside>
+ <a class="sticky-wa" href="https://wa.me/201094475294" rel="noopener" aria-label="تواصل عبر واتساب"><svg class="wa-ico" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path fill="#ffffff" d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.6 4.7-1.3A9.8 9.8 0 1 0 12 2.2zm0 1.9a7.9 7.9 0 1 1-4 14.7l-.3-.2-2.7.7.7-2.6-.2-.3A7.9 7.9 0 0 1 12 4.1z"/><path fill="#ffffff" d="M9.1 7.6c.2 0 .4 0 .5.3l.9 2c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .6.4.7 1 1.3 1.7 1.8.6.4 1.1.6 1.4.7.2.1.4 0 .5-.1l.6-.7c.2-.2.3-.2.5-.1l2 .9c.2.1.3.2.3.4 0 .6-.2 1.4-.7 1.8-.4.4-1 .7-1.7.6-1.2-.1-2.7-.8-4-2-1.3-1.2-2.2-2.6-2.4-3.7-.1-.7.1-1.4.5-1.9.2-.3.6-.5.9-.5z"/></svg><span>تواصل واتساب</span></a>
++<div class="wrap"><h2>خدمات مرتبطة</h2><ul>
++<li><a href="https://arabiccontracts.com/services/construction-contracts.html">عقد مقاولات: 8 بنود تمنع نزاع النطاق والدفعات</a></li>
++<li><a href="https://arabiccontracts.com/services/commercial-lease.html">عقد إيجار تجاري: 7 بنود تحمي المالك والمستأجر</a></li>
++<li><a href="https://arabiccontracts.com/cairo.html">محامي عقود في القاهرة</a></li>
++<li><a href="https://arabiccontracts.com/giza.html">محاي عقود في الجيزة</a></li>
++</ul></div>
+ </main>
+ <footer class="site-footer">
+   <div class="wrap">
+diff --git a/services/commercial-lease.html b/services/commercial-lease.html
+new file mode 100644
+index 0000000..11c21b4
+--- /dev/null
++++ b/services/commercial-lease.html
+@@ -0,0 +1,111 @@
++<!doctype html>
++<html lang="ar" dir="rtl">
++<head>
++  <meta charset="utf-8">
++  <meta name="viewport" content="width=device-width, initial-scale=1">
++  <title>عقد إيجار تجاري: 7 بنود تحمي المالك والمستأجر | محامي عقود</title>
++  <meta name="description" content="صياغة عقود إيجار محلات ومكاتب ومخازن في مصر: مدة وتجديد، مقابل وزيادة سنوية، نشاط مسموح، صيانة، تنازل وإخلاء، وتأمين.">
++  <link rel="canonical" href="https://arabiccontracts.com/services/commercial-lease.html">
++  <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/services/nda.html">
++  <link rel="alternate" hreflang="en" href="https://arabiccontracts.com/en/services/nda.html">
++  <link rel="alternate" hreflang="x-default" href="https://arabiccontracts.com/services/nda.html">
++  <meta name="robots" content="index,follow,max-image-preview:large">
++  <meta name="theme-color" content="#12263A">
++  <meta property="og:type" content="website">
++  <meta property="og:site_name" content="محامي عقود">
++  <meta property="og:locale" content="ar_AR">
++  <meta property="og:title" content="اتفاقية سرية وعدم إفصاح NDA: 5 بنود أساسية | محامي عقود">
++  <meta property="og:description" content="اتفاقية سرية تحمي المعلومات التجارية عند التفاوض أو التعاون، وتحدد المعلومات المشمولة ومدة الالتزام والاستثناءات.">
++  <meta property="og:url" content="https://arabiccontracts.com/services/nda.html">
++  <meta property="og:image" content="https://arabiccontracts.com/assets/img/og-cover.png">
++  <meta property="og:image:width" content="1200">
++  <meta property="og:image:height" content="630">
++  <meta name="twitter:card" content="summary_large_image">
++  <link rel="icon" href="https://arabiccontracts.com/assets/img/favicon.svg" type="image/svg+xml">
++  <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
++  <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=81266298">
++  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/nda.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"صياغة اتفاقية سرية وعدم إفصاح NDA","item":"https://arabiccontracts.com/"}]}]}</script>
++  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل أحتاج اتفاقية قبل عرض فكرتي؟","acceptedAnswer":{"@type":"Answer","text":"نعم، إذا كانت الفكرة قابلة للتقليد. الاتفاقية تحدد ما أُفصح عنه ومدة الالتزام، وهذا يفيد حتى لو لم يحدث إخلال."}},{"@type":"Question","name":"هل الاتفاقية تحمي كل ما أذكره؟","acceptedAnswer":{"@type":"Answer","text":"تحمي ما يشمله التعريف. لذلك نضع تعريفًا واضحًا وجدولًا للمعلومات الحساسة عند الحاجة."}},{"@type":"Question","name":"ما المدة المعتادة للالتزام؟","acceptedAnswer":{"@type":"Answer","text":"تختلف بحسب نوع المعلومة. الشائع من سنتين إلى خمس سنوات بعد انتهاء العلاقة، ويمكن تقسيم المدة بحسب نوع المعلومة."}},{"@type":"Question","name":"هل تصلح للتوظيف؟","acceptedAnswer":{"@type":"Answer","text":"نعم، مع تعديلات تناسب علاقة العمل، ويمكن أن تكون جزءًا من عقد العمل أو وثيقة منفصلة."}},{"@type":"Question","name":"هل يمكن توقيع اتفاقية سرية إلكترونيًا؟","acceptedAnswer":{"@type":"Answer","text":"نعم، التوقيع الإلكتروني مقبول في كثير من الحالات، ما لم يشترط النظام أو الجهة المعنية توقيعًا أصليًا أو تصديقًا."}}]}</script>
++<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "إيه أهم بند في عقد الإيجار التجاري؟", "acceptedAnswer": {"@type": "Answer", "text": "مدة الإيجار وقيمة الزيادة السنوية وحدود النشاط المسموح، لأنها أكثر البنود اللي تنشأ عنها المنازعات."}}, {"@type": "Question", "name": "الصيانة على المالك أم المستأجر؟", "acceptedAnswer": {"@type": "Answer", "text": "تُكتب صراحة: من يتولى الإصلاح الجوهري ومن يتولى البسيط، لأن الترك مفتوحًا هو مصدر الخلاف المعتاد."}}, {"@type": "Question", "name": "هل يجوز التنازل عن الإيجار لطرف آخر؟", "acceptedAnswer": {"@type": "Answer", "text": "حسب ما يُكتب في العقد، والأفضل حسمه كتابةً بشروط وموافقة مكتوبة."}}, {"@type": "Question", "name": "إيه اللي يحصل لو المستأجر تأخر في السداد؟", "acceptedAnswer": {"@type": "Answer", "text": "يُكتب في العقد إخطار وغرامة ومهلة، وما يترتب على تجاوزها."}}, {"@type": "Question", "name": "هل تصوغون عقد إيجار سكني؟", "acceptedAnswer": {"@type": "Answer", "text": "الخدمة تركّز على الإيجار التجاري والإداري، ويمكن صياغة السكني عند الطلب."}}, {"@type": "Question", "name": "إمتى أطلب الصياغة؟", "acceptedAnswer": {"@type": "Answer", "text": "قبل التوقيع وقبل تسليم أي مبلغ تأمين."}}]}</script>
++</head>
++<body>
++<a class="skip" href="#main">انتقل إلى المحتوى</a>
++<header class="site-header">
++  <div class="wrap">
++    <a class="brand" href="https://arabiccontracts.com/">
++      <img src="https://arabiccontracts.com/assets/img/logo.svg" alt="شعار محامي عقود" width="40" height="40" loading="eager" decoding="async">
++      <span>محامي عقود</span>
++    </a>
++    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">القائمة</button>
++    <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
++      <a href="https://arabiccontracts.com/">الرئيسية</a>
++      <a href="https://arabiccontracts.com/khadamat.html">الخدمات</a>
++      <a href="https://arabiccontracts.com/samples.html">النماذج</a>
++      <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
++      <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++    </nav>
++  </div>
++</header>
++<main id="main">
++<div class="wrap"><h1>عقد إيجار تجاري: 7 بنود تحمي المالك والمستأجر</h1>
++<p class="lede">عقد الإيجار التجاري يُكتب بمدة محددة وقيمة إيجار وزيادة سنوية مكتوبة وحدود استخدام واضحة، لأن أي فراغ فيه يُفسَّر لغير مصلحة الطرف الأضعف. نصوغ عقود إيجار المحلات والمكاتب والمخازن في مصر، للمالك والمستأجر، مع بنود صيانة وتنازل وإخلاء وتجديد.</p>
++<h2>ما هي خدمة صياغة عقد الإيجار التجاري؟</h2>
++<p>وثيقة تنظم انتفاع المستأجر بعين مخصصة لنشاط تجاري مقابل إيجار، وتحدد المدة والمقابل والاستخدام والالتزامات، وما يحدث عند التأخر أو الإخلال أو رغبة أحد الطرفين في الإنهاء.</p>
++<h2>لمن تصلح؟</h2>
++<ul><li>صاحب محل أو مكتب أو مخزن يستأجر مكانًا لنشاطه.</li><li>مالك عقار يؤجر وحدة لنشاط تجاري.</li><li>شركة تفتح فرعًا وتحتاج عقدًا بمدة والتزامات واضحة.</li><li>مستأجر حالي يريد تجديد عقد منتهي أو تعديله.</li></ul>
++<h2>البنود السبعة</h2>
++<p>1. <strong>المدة والتجديد:</strong> تاريخ البدء والانتهاء، وشروط التجديد وإخطاره.</p>
++<p>2. <strong>الإيجار والزيادة:</strong> القيمة، موعد السداد، الزيادة السنوية، وغرامة التأخير.</p>
++<p>3. <strong>النشاط المسموح:</strong> ما يجوز وما لا يجوز، وما يحدث عند تغييره.</p>
++<p>4. <strong>الصيانة والترميم:</strong> ما على المالك وما على المستأجر، والفرق بين الإصلاح الجوهري والبسيط.</p>
++<p>5. <strong>التنازل والإخلاء:</strong> هل يجوز التنازل للغير، وما مهلة الإخلاء وما شروطه.</p>
++<p>6. <strong>التأمين والمرافق:</strong> مبلغ التأمين ومتى يُرد، ومن يتحمل الكهرباء والمياه والصيانة المشتركة.</p>
++<p>7. <strong>الإنهاء وفض النزاع:</strong> حالات الإنهاء قبل المدة، والإخطار، وطريقة حل الخلاف.</p>
++<h2>أخطاء شائعة</h2>
++<ul><li>ترك الزيادة السنوية بلا نسبة أو آلية.</li><li>عدم تحديد النشاط، ثم استخدام المكان في نشاط أعلى خطرًا.</li><li>صيانة مكتوبة بجملة عامة «على المستأجر».</li><li>عدم كتابة مآل التأمين عند الإخلاء.</li></ul>
++<h2>ما يستلمه العميل</h2>
++<p>مسودة Word وPDF، مذكرة بالبنود التي تحتاج انتباهًا، دورة تعديل واحدة، وتوضيح ما يحتاج تسجيلًا أو إجراءً رسميًا.</p>
++<h2>أسئلة شائعة</h2>
++<h3>إيه أهم بند في عقد الإيجار التجاري؟</h3><p>مدة الإيجار وقيمة الزيادة السنوية وحدود النشاط المسموح، لأنها أكثر البنود اللي تنشأ عنها المنازعات.</p>
++<h3>الصيانة على المالك أم المستأجر؟</h3><p>تُكتب صراحة: من يتولى الإصلاح الجوهري ومن يتولى البسيط، لأن الترك مفتوحًا هو مصدر الخلاف المعتاد.</p>
++<h3>هل يجوز التنازل عن الإيجار لطرف آخر؟</h3><p>حسب ما يُكتب في العقد، والأفضل حسمه كتابةً بشروط وموافقة مكتوبة.</p>
++<h3>إيه اللي يحصل لو المستأجر تأخر في السداد؟</h3><p>يُكتب في العقد إخطار وغرامة ومهلة، وما يترتب على تجاوزها.</p>
++<h3>هل تصوغون عقد إيجار سكني؟</h3><p>الخدمة تركّز على الإيجار التجاري والإداري، ويمكن صياغة السكني عند الطلب.</p>
++<h3>إمتى أطلب الصياغة؟</h3><p>قبل التوقيع وقبل تسليم أي مبلغ تأمين.</p>
++</div>
++</main>
++<footer class="site-footer">
++  <div class="wrap">
++    <div class="foot-col">
++      <p class="foot-brand">محامي عقود</p>
++      <p>صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.</p>
++      <p class="note">الخدمة صياغة ومراجعة واستشارة تعاقدية، ولا تشمل الترافع أمام المحاكم.</p>
++    </div>
++    <div class="foot-col">
++      <p class="foot-title">روابط</p>
++      <ul>
++        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
++        <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
++        <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
++        <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
++      </ul>
++    </div>
++    <div class="foot-col">
++      <p class="foot-title">تواصل</p>
++      <a class="wa-btn" href="https://wa.me/201094475294" rel="noopener" aria-label="تواصل عبر واتساب">
++        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.02h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.35c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.2-8.24 8.2zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.06-.39-2.02-1.25-.75-.66-1.25-1.48-1.4-1.73-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
++        <span>واتساب</span>
++      </a>
++    </div>
++  </div>
++  <div class="wrap foot-bottom">
++    <p>© <span id="year">2026</span> محامي عقود. جميع الحقوق محفوظة.</p>
++  </div>
++</footer>
++<script src="https://arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
++</body>
++</html>
+diff --git a/services/construction-contracts.html b/services/construction-contracts.html
+new file mode 100644
+index 0000000..2f3d694
+--- /dev/null
++++ b/services/construction-contracts.html
+@@ -0,0 +1,114 @@
++<!doctype html>
++<html lang="ar" dir="rtl">
++<head>
++  <meta charset="utf-8">
++  <meta name="viewport" content="width=device-width, initial-scale=1">
++  <title>عقد مقاولات: 8 بنود تمنع نزاع النطاق والدفعات | محامي عقود</title>
++  <meta name="description" content="صياغة عقود مقاولات وأعمال إنشائية وتشطيبات في مصر: نطاق ومواصفات وجدول زمني ودفعات وضمان ومعالجة تأخير وتغييرات، بملحق كميات.">
++  <link rel="canonical" href="https://arabiccontracts.com/services/construction-contracts.html">
++  <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/services/nda.html">
++  <link rel="alternate" hreflang="en" href="https://arabiccontracts.com/en/services/nda.html">
++  <link rel="alternate" hreflang="x-default" href="https://arabiccontracts.com/services/nda.html">
++  <meta name="robots" content="index,follow,max-image-preview:large">
++  <meta name="theme-color" content="#12263A">
++  <meta property="og:type" content="website">
++  <meta property="og:site_name" content="محامي عقود">
++  <meta property="og:locale" content="ar_AR">
++  <meta property="og:title" content="اتفاقية سرية وعدم إفصاح NDA: 5 بنود أساسية | محامي عقود">
++  <meta property="og:description" content="اتفاقية سرية تحمي المعلومات التجارية عند التفاوض أو التعاون، وتحدد المعلومات المشمولة ومدة الالتزام والاستثناءات.">
++  <meta property="og:url" content="https://arabiccontracts.com/services/nda.html">
++  <meta property="og:image" content="https://arabiccontracts.com/assets/img/og-cover.png">
++  <meta property="og:image:width" content="1200">
++  <meta property="og:image:height" content="630">
++  <meta name="twitter:card" content="summary_large_image">
++  <link rel="icon" href="https://arabiccontracts.com/assets/img/favicon.svg" type="image/svg+xml">
++  <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
++  <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=81266298">
++  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/nda.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"صياغة اتفاقية سرية وعدم إفصاح NDA","item":"https://arabiccontracts.com/"}]}]}</script>
++  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل أحتاج اتفاقية قبل عرض فكرتي؟","acceptedAnswer":{"@type":"Answer","text":"نعم، إذا كانت الفكرة قابلة للتقليد. الاتفاقية تحدد ما أُفصح عنه ومدة الالتزام، وهذا يفيد حتى لو لم يحدث إخلال."}},{"@type":"Question","name":"هل الاتفاقية تحمي كل ما أذكره؟","acceptedAnswer":{"@type":"Answer","text":"تحمي ما يشمله التعريف. لذلك نضع تعريفًا واضحًا وجدولًا للمعلومات الحساسة عند الحاجة."}},{"@type":"Question","name":"ما المدة المعتادة للالتزام؟","acceptedAnswer":{"@type":"Answer","text":"تختلف بحسب نوع المعلومة. الشائع من سنتين إلى خمس سنوات بعد انتهاء العلاقة، ويمكن تقسيم المدة بحسب نوع المعلومة."}},{"@type":"Question","name":"هل تصلح للتوظيف؟","acceptedAnswer":{"@type":"Answer","text":"نعم، مع تعديلات تناسب علاقة العمل، ويمكن أن تكون جزءًا من عقد العمل أو وثيقة منفصلة."}},{"@type":"Question","name":"هل يمكن توقيع اتفاقية سرية إلكترونيًا؟","acceptedAnswer":{"@type":"Answer","text":"نعم، التوقيع الإلكتروني مقبول في كثير من الحالات، ما لم يشترط النظام أو الجهة المعنية توقيعًا أصليًا أو تصديقًا."}}]}</script>
++<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "إيه أهم بند في عقد المقاولات؟", "acceptedAnswer": {"@type": "Answer", "text": "نطاق العمل والمواصفات، لأن أي وصف عام يفتح باب الخلاف على ما هو داخل العقد وما هو إضافة تُدفع منفصلة."}}, {"@type": "Question", "name": "كيف تُعالج التغييرات أثناء التنفيذ؟", "acceptedAnswer": {"@type": "Answer", "text": "بأمر تغيير مكتوب يحدد الإضافة في التكلفة والمدة قبل التنفيذ."}}, {"@type": "Question", "name": "مين يتحمل مخاطر التلف أثناء العمل؟", "acceptedAnswer": {"@type": "Answer", "text": "يُكتب صراحة في العقد مع بند تأمين، ولا يُترك للعرف."}}, {"@type": "Question", "name": "هل العقد يشمل المواد؟", "acceptedAnswer": {"@type": "Answer", "text": "حسب الاتفاق: توريد كامل، أو توريد المالك، أو مختلط، ويُكتب في ملحق منفصل."}}, {"@type": "Question", "name": "هل تصوغون عقد مقاولة بين شريكين لا مالك ومقاول؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، ويُكتب فيه ما يقدمه كل شريك وكيف تُوزع الأرباح."}}, {"@type": "Question", "name": "إمتى أطلب الصياغة؟", "acceptedAnswer": {"@type": "Answer", "text": "قبل توقيع أي التزام أو استلام دفعة مقدمة، لأن التعديل بعد البدء يقلل الخيارات."}}]}</script>
++</head>
++<body>
++<a class="skip" href="#main">انتقل إلى المحتوى</a>
++<header class="site-header">
++  <div class="wrap">
++    <a class="brand" href="https://arabiccontracts.com/">
++      <img src="https://arabiccontracts.com/assets/img/logo.svg" alt="شعار محامي عقود" width="40" height="40" loading="eager" decoding="async">
++      <span>محامي عقود</span>
++    </a>
++    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">القائمة</button>
++    <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
++      <a href="https://arabiccontracts.com/">الرئيسية</a>
++      <a href="https://arabiccontracts.com/khadamat.html">الخدمات</a>
++      <a href="https://arabiccontracts.com/samples.html">النماذج</a>
++      <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
++      <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++    </nav>
++  </div>
++</header>
++<main id="main">
++<div class="wrap"><h1>عقد مقاولات: 8 بنود تمنع نزاع النطاق والدفعات</h1>
++<p class="lede">عقد المقاولات يُكتب على نطاق عمل محدد ومواصفات مكتوبة ومراحل تسليم، وتُربط كل دفعة بمرحلة منجزة لا بتاريخ. نصوغ عقود المقاولات والأعمال الإنشائية والتشطيبات في مصر، بملحق كميات ومخططات، وبنود تأخير وتغييرات وضمان، ومذكرة توضح ما يحمي الطرف الذي تمثله قبل التوقيع.</p>
++<h2>ما هي خدمة صياغة عقد المقاولات؟</h2>
++<p>وثيقة تنظم تنفيذ عمل مقابل مقابل مالي: يحدد فيها نطاق الأعمال والمواصفات والمواد والجدول الزمني والدفعات والضمان، وكيف تُعالج التغييرات والتأخير. تصلح للمقاول الذي ينفذ، وللمالك أو الشركة التي تتعاقد على التنفيذ.</p>
++<h2>لمن تصلح؟</h2>
++<ul><li>مالك عقار أو شركة تبني أو تشطب مقرًا.</li><li>مقاول أو شركة مقاولات تتعاقد مع عميل.</li><li>شركة تُسند أعمال صيانة أو ترميم بصفة دورية.</li><li>شريك يشارك في مشروع بمقابل أو بحصة.</li></ul>
++<h2>البنود الثمانية</h2>
++<p>1. <strong>نطاق العمل والمواصفات:</strong> ما يُنفذ بالتفصيل، والمواد ومواصفاتها، وما هو خارج النطاق صراحة.</p>
++<p>2. <strong>الجدول الزمني والمراحل:</strong> تاريخ البدء، ومراحل التسليم، وما يوقف حساب المدة.</p>
++<p>3. <strong>الدفعات:</strong> قيمة كل مرحلة، وشرط الاستحقاق، ومحتجز الضمان إن وُجد.</p>
++<p>4. <strong>التغييرات:</strong> أمر تغيير مكتوب يحدد التكلفة والمدة قبل التنفيذ.</p>
++<p>5. <strong>التأخير والجزاء:</strong> غرامة تأخير محددة، ومهلة إضافية قبل حق الاستعانة ببديل.</p>
++<p>6. <strong>الضمان والصيانة:</strong> مدة الضمان ونطاقه، وما لا يشمله.</p>
++<p>7. <strong>المسؤولية والتأمين:</strong> من يتحمل التلف والحوادث، ومن يؤمّن على العمل والعمال.</p>
++<p>8. <strong>فض النزاع:</strong> ما يُتفق عليه قبل اللجوء لأي جهة، ومن يتحمل تكلفته.</p>
++<h2>جدول: الفرق بين العقد على نطاق محدد والعقد على وصف عام</h2>
++<div class="table-wrap"><table><thead><tr><th>البند</th><th>نطاق محدد (الأفضل)</th><th>وصف عام (الخطر)</th></tr></thead><tbody><tr><td>الأعمال</td><td>بند بند بمواصفات</td><td>«تشطيب كامل»</td></tr><tr><td>الدفعات</td><td>مرتبطة بمرحلة منجزة</td><td>مرتبطة بالتاريخ</td></tr><tr><td>التغييرات</td><td>أمر تغيير مكتوب</td><td>شغل بالاتفاق الشفهي</td></tr><tr><td>التأخير</td><td>غرامة ومهلة واضحة</td><td>«يلتزم المقاول بالإسراع»</td></tr><tr><td>الضمان</td><td>مدة ونطاق مكتوب</td><td>غير مذكور</td></tr></tbody></table></div>
++<h2>أخطاء شائعة</h2>
++<ul><li>وصف الأعمال في سطر واحد وإحالة التفاصيل إلى «ما يتفق عليه الطرفان».</li><li>دفعات مقدمة كبيرة بلا مقابل منجز.</li><li>ترك المواد بلا تحديد (النوع والدرجة والمصدر).</li><li>عدم كتابة ما يحدث لو تأخر المالك في تسليم الموقع أو الاعتمادات.</li></ul>
++<h2>ما يستلمه العميل</h2>
++<p>مسودة Word وPDF، ملحق كميات، مذكرة بالبنود الحساسة، دورة تعديل واحدة، وتوضيح ما يحتاج إجراءً رسميًا قبل التنفيذ.</p>
++<h2>أسئلة شائعة</h2>
++<h3>إيه أهم بند في عقد المقاولات؟</h3><p>نطاق العمل والمواصفات، لأن أي وصف عام يفتح باب الخلاف على ما هو داخل العقد وما هو إضافة تُدفع منفصلة.</p>
++<h3>كيف تُعالج التغييرات أثناء التنفيذ؟</h3><p>بأمر تغيير مكتوب يحدد الإضافة في التكلفة والمدة قبل التنفيذ.</p>
++<h3>مين يتحمل مخاطر التلف أثناء العمل؟</h3><p>يُكتب صراحة في العقد مع بند تأمين، ولا يُترك للعرف.</p>
++<h3>هل العقد يشمل المواد؟</h3><p>حسب الاتفاق: توريد كامل، أو توريد المالك، أو مختلط، ويُكتب في ملحق منفصل.</p>
++<h3>هل تصوغون عقد مقاولة بين شريكين لا مالك ومقاول؟</h3><p>نعم، ويُكتب فيه ما يقدمه كل شريك وكيف تُوزع الأرباح.</p>
++<h3>إمتى أطلب الصياغة؟</h3><p>قبل توقيع أي التزام أو استلام دفعة مقدمة، لأن التعديل بعد البدء يقلل الخيارات.</p>
++</div>
++</main>
++<footer class="site-footer">
++  <div class="wrap">
++    <div class="foot-col">
++      <p class="foot-brand">محامي عقود</p>
++      <p>صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.</p>
++      <p class="note">الخدمة صياغة ومراجعة واستشارة تعاقدية، ولا تشمل الترافع أمام المحاكم.</p>
++    </div>
++    <div class="foot-col">
++      <p class="foot-title">روابط</p>
++      <ul>
++        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
++        <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
++        <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
++        <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
++      </ul>
++    </div>
++    <div class="foot-col">
++      <p class="foot-title">تواصل</p>
++      <a class="wa-btn" href="https://wa.me/201094475294" rel="noopener" aria-label="تواصل عبر واتساب">
++        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.02h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.35c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.2-8.24 8.2zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.06-.39-2.02-1.25-.75-.66-1.25-1.48-1.4-1.73-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
++        <span>واتساب</span>
++      </a>
++    </div>
++  </div>
++  <div class="wrap foot-bottom">
++    <p>© <span id="year">2026</span> محامي عقود. جميع الحقوق محفوظة.</p>
++  </div>
++</footer>
++<script src="https://arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
++</body>
++</html>
+diff --git a/sitemap.xml b/sitemap.xml
+index fce562b..1c3bcd5 100644
+--- a/sitemap.xml
++++ b/sitemap.xml
+@@ -74,4 +74,8 @@
+   <url><loc>https://arabiccontracts.com/contact.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+   <url><loc>https://arabiccontracts.com/privacy.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+   <url><loc>https://arabiccontracts.com/asila.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
++  <url><loc>https://arabiccontracts.com/services/construction-contracts.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
++  <url><loc>https://arabiccontracts.com/services/commercial-lease.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
++  <url><loc>https://arabiccontracts.com/cairo.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
++  <url><loc>https://arabiccontracts.com/giza.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+ </urlset>
+-- 
+2.34.1
+
