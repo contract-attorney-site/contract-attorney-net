@@ -330,3 +330,26 @@ body.kg-lock{overflow:hidden}
 .kg-more-body{padding:0 16px 16px;border-top:1px solid rgba(18,38,58,.08)}
 .kg-more-body h2{font-size:17px;margin:18px 0 8px}
 .kg-more-body p{font-size:15px;line-height:1.85}
+/* compact service page */
+.page>section{margin-bottom:18px}
+.kg-samples .kg-big img{max-height:300px;object-fit:cover;object-position:top center}
+.kg-thumbs{padding-top:8px}
+.kg-steps .kg-step-list li{padding-top:10px;padding-bottom:10px;font-size:15px;line-height:1.7}
+.kg-get{padding:14px 16px}
+.kg-get-list{gap:6px 18px}
+.kg-get-list li{font-size:15px;line-height:1.65}
+.kg-meta{gap:8px;margin:10px 0 16px}
+.kg-m .kg-v{font-size:14px}
+.kg-trust{padding:16px;margin:20px 0 84px}
+.kg-trust h2{font-size:17px;margin-bottom:10px}
+.kg-trust-list li{padding:8px;font-size:13.5px}
+.faq-item{border:1px solid rgba(18,38,58,.12);border-radius:10px;background:#fff;margin-bottom:8px;padding:0}
+.faq-item>summary{cursor:pointer;list-style:none;padding:12px 14px;font-weight:700;color:#12263A;font-size:15px;display:flex;justify-content:space-between;gap:10px}
+.faq-item>summary::-webkit-details-marker{display:none}
+.faq-item>summary:after{content:"+";color:#B08D57;font-size:20px;line-height:1}
+.faq-item[open]>summary:after{content:"−"}
+.faq-item p{margin:0;padding:0 14px 12px;font-size:14.5px;line-height:1.75}
+.page-head{margin-bottom:8px}
+.page-head h1{font-size:23px;line-height:1.35}
+.answer p{font-size:14.5px;line-height:1.7}
+@media(max-width:700px){.page-head h1{font-size:21px}}
