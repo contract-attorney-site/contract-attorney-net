@@ -3,4 +3,3 @@ Allow: /
 Disallow: /404.html
 
 Sitemap: https://arabiccontracts.com/sitemap.xml
-Sitemap: https://arabiccontracts.com/en/sitemap.xml
