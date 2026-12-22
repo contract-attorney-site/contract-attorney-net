@@ -87,7 +87,7 @@ def exists(p):
 # ---------------------------------------------------------------- الفحوص
 BANNED = [
     (r"(٢٠|20|عشرين)\s*(سنة|عامًا|عاما|عام)\s*(من\s*)?(الخبرة|خبرة|تجربة)|(خبرة|تجربة)[^.،]{0,24}(٢٠|20|عشرين)\s*(سنة|عامًا|عاما|عام)", "ادعاء خبرة عشرين سنة"),
-    (r"المملكة\s+العربية\s+السعودية|السعودية|في\s+المملكة", "اسم دولة (السعودية)"),
+    (r"المملكة\s+العربية\s+السعودية|السعودي(ة|ون|ين)?|في\s+المملكة", "اسم دولة (السعودية)"),
     (r"وزارة\s+التجارة\s+في\s+المملكة|الهيئة\s+المختصة|مرخّ?ص\s+في\s+المملكة", "إحالة جهة سعودية"),
     (r"ر\.\s*س\b|ريال\s*سعودي|دولار\b|\$\s*\d|أضف\s+إلى\s+السلة|الدفع\s+الآن|اشترِ\s+الخدمة", "سعر أو شراء"),
     (r"عبد\s*العزيز|عبدالعزيز|abdelaziz", "اسم المالك"),
@@ -96,13 +96,29 @@ CLAIM_RE = re.compile(r"\d+\s*(تقييم|عميل|مشروع|قضية|حكم|د
 REDIRECTED_PREFIXES = ("en/", "legal/terms")
 
 
+# محتوى قانوني قديم مستثنى صراحةً (قرار المالك ٢٣ ديسمبر) — مش صفحات بيع ولا نماذج
+TEXT_EXEMPT_PREFIXES = ("articles/", "explained/", "clauses/", "legal/a-")
+
+
 def check_text(rep):
     for p in pages():
         txt = plain(read(p))
+        exempt = p.startswith(TEXT_EXEMPT_PREFIXES)
         for pat, label in BANNED:
+            if exempt and label == "اسم دولة (السعودية)":
+                continue
             for m in re.finditer(pat, txt, re.I):
                 s = max(0, m.start() - 40)
                 rep.add("TEXT", p, "%s :: …%s…" % (label, txt[s:m.end() + 40]))
+
+
+def check_dates(rep):
+    for p in pages():
+        src = read(p)
+        for m in re.finditer(r'(?is)<time\b[^>]*>(.*?)</time>', src):
+            inner = re.sub(r"<[^>]+>", "", m.group(1)).strip()
+            if re.fullmatch(r"\d{4}-\d{2}-\d{2}|\d{2}[-/]\d{2}[-/]\d{4}", inner):
+                rep.add("DATE", p, "تاريخ رقمي في <time>: " + inner)
 
 
 def check_images(rep):
@@ -116,6 +132,8 @@ def check_images(rep):
                 continue
             if not exists(local_path(val, p)):
                 rep.add("IMG", p, "ملف مش موجود: " + val)
+            if "width=" not in tag or "height=" not in tag:
+                rep.add("IMG", p, "بدون width/height: " + val[:60])
             a = re.search(r'\balt\s*=\s*"([^"]*)"', tag)
             if a is None or not a.group(1).strip():
                 rep.add("IMG", p, "alt فاضي: " + val)
@@ -184,6 +202,7 @@ def check_duplicates(rep):
 
 CHECKS = [
     ("TEXT", check_text),
+    ("DATE", check_dates),
     ("IMG", check_images),
     ("LINK", check_links),
     ("SITEMAP", check_sitemap),
@@ -241,7 +260,7 @@ def main():
         if stale:
             print("ملاحظة: %d بند في خط الأساس اتصلح — اشيله بـ--write-baseline" % len(stale))
         return 0
-    for check in ("TEXT", "IMG", "LINK", "SITEMAP", "CLAIM", "DUP"):
+    for check in ("TEXT", "DATE", "IMG", "LINK", "SITEMAP", "CLAIM", "DUP"):
         rows = by_check.get(check, [])
         if not rows:
             continue
