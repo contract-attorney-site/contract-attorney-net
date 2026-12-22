@@ -247,3 +247,12 @@ html.js .reveal.in{opacity:1;transform:none}
   .cards .card-center{grid-column:auto;justify-self:auto;width:auto}
   .cards-row>.card{max-width:none}
 }
+
+/* ---------- trust line: larger, readable on mobile ---------- */
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;list-style:none;padding:0;margin:14px 0 0}
+.trust li{font-size:16.5px;line-height:1.6;color:var(--navy)}
+.trust li strong{font-weight:800}
+@media(max-width:560px){
+  .trust{gap:6px 14px;margin-top:12px}
+  .trust li{font-size:15.5px}
+}
