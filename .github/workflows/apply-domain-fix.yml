@@ -19,12 +19,19 @@ jobs:
           git config user.name "contract-attorney-bot"
           git config user.email "bot@arabiccontracts.com"
           shopt -s nullglob
+          failed=0
           for p in *.patch; do
             echo "applying $p"
-            git am --3way "$p" && continue
-            git am --abort || true
-            git apply -p1 "$p" || true
+            if git apply -p1 --3way "$p"; then
+              echo "applied $p"
+            elif git apply -p1 "$p"; then
+              echo "applied $p (plain)"
+            else
+              echo "::error::PATCH FAILED: $p"
+              failed=1
+            fi
           done
+          if [ "$failed" = "1" ]; then exit 1; fi
       - name: Gate
         run: python3 tools/gate.py
       - name: Remove patch artifacts
