@@ -1,0 +1,473 @@
+From d70a719d5e7a995aa2d98e8b23c94984402aa863 Mon Sep 17 00:00:00 2001
+From: contract-attorney-bot <bot@arabiccontracts.com>
+Date: Tue, 22 Dec 2026 14:39:12 +0200
+Subject: [PATCH] =?UTF-8?q?fix(site):=20remove=20=C2=AB=D9=81=D9=8A=20?=
+ =?UTF-8?q?=D9=85=D8=B5=D8=B1=C2=BB=20from=20marketing=20copy,=20cairo=20o?=
+ =?UTF-8?q?g/breadcrumb,=20en=20titles,=20one=20WhatsApp=20CTA?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+- ٤٠ موضع «في مصر» اتشال من العناوين والأوصاف وog والمتن التسويقي في ١٥ صفحة
+- ٨ مواضع اتسابت لأنها حقيقة قانونية («قابل للتنفيذ في مصر» · «ملزمة قانونًا في مصر» · «مشروعًا في مصر» · «قانون العمل … في مصر»)
+- cairo.html: og:title/description/url بقت للقاهرة + breadcrumb آخر عنصر «محامي عقود في القاهرة» + العنوان بقى «صياغة ومراجعة العقود»
+- en/terms.html: Terms of Use | en/disclaimer.html: Disclaimer (كانوا نسخة من عنوان about)
+- الرئيسية: زر واتساب واحد (الهيرو)؛ CTA والفوتر بقوا /contact.html، والزر العائم اتشال
+---
+ about.html                                  |  8 ++++----
+ cairo.html                                  | 14 +++++++-------
+ en/disclaimer.html                          |  2 +-
+ en/terms.html                               |  2 +-
+ index.html                                  |  7 +++----
+ khadamat.html                               |  8 ++++----
+ services/commercial-lease.html              |  4 ++--
+ services/construction-contracts.html        |  4 ++--
+ services/contract-review.html               | 10 +++++-----
+ services/cooperation-agreement.html         |  2 +-
+ services/drafting-commercial-contracts.html | 10 +++++-----
+ services/employment-contracts.html          | 12 ++++++------
+ services/mou.html                           |  2 +-
+ services/nda.html                           |  2 +-
+ services/services-contracts.html            |  6 +++---
+ services/supply-contracts.html              |  6 +++---
+ terms.html                                  |  2 +-
+ 17 files changed, 50 insertions(+), 51 deletions(-)
+
+diff --git a/about.html b/about.html
+index 391c57e..42d744b 100644
+--- a/about.html
++++ b/about.html
+@@ -63,13 +63,13 @@
+   <article class="wrap page">
+     <div class="page-head"><div class="page-head-copy"><h1>من نحن: فريق محامي عقود بخبرة تزيد على 20 عامًا في صياغة العقود</h1>
+ <section class="ai-answer">
+-<p class="ai-direct"><strong>نحن فريق يصوغ ويراجع العقود والاتفاقيات للشركات والأفراد في مصر والعالم العربي، عن بُعد، بمسودة قابلة للتوقيع ومذكرة توضح البنود الحساسة.</strong></p>
++<p class="ai-direct"><strong>نحن فريق يصوغ ويراجع العقود والاتفاقيات للشركات والأفراد في العالم العربي، عن بُعد، بمسودة قابلة للتوقيع ومذكرة توضح البنود الحساسة.</strong></p>
+ <p>العمل يقوم به محامٍ مقيد بنقابة المحامين المصرية، بدرجة نقض، وحاصل على ماجستير في القانون، وبخبرة تتجاوز عشرين عامًا في صياغة العقود ومراجعتها. نعمل عن بُعد مع الشركات والأفراد، ونسلّم المسودة خلال ٤٨ ساعة من استلام المعلومات الكاملة، مع دورة تعديل واحدة.</p>
+ <ul class="ai-do"><li><strong>افعل:</strong> أرسل المستندات والملاحق كاملة قبل البدء.</li><li><strong>افعل:</strong> حدد الطرف الذي تمثله بوضوح حتى تُكتب البنود لحمايته.</li><li><strong>لا تفعل:</strong> تفترض أن المسودة تغني عن قراءتها قبل التوقيع.</li></ul>
+-<h3>هل تعملون خارج مصر؟</h3><p>نعمل عن بُعد مع عملاء في مصر والعالم العربي، والعقود تُكتب بما يتوافق مع قانون العمل والتنفيذ في مصر عند تنفيذها فيها.</p>
++<h3>هل تعملون خارج مصر؟</h3><p>نعمل عن بُعد مع عملاء في العالم العربي، والعقود تُكتب بما يتوافق مع قانون العمل والتنفيذ في مصر عند تنفيذها فيها.</p>
+ <h3>هل الخدمة تشمل الترافع؟</h3><p>لا. الخدمة صياغة ومراجعة تحريرية، ولا تشمل الترافع أو التمثيل أمام أي جهة.</p>
+ </section><div class="answer"><p class="q">من هو محامي عقود وأين يعمل؟</p>
+-      <p>فريق متخصص في صياغة ومراجعة العقود التجارية والمدنية والاتفاقيات والمخاطبات القانونية، بخبرة تزيد على 20 عامًا. يخدم الشركات والأفراد في مصر والعالم العربي عن بُعد، من مصر، بسرية تامة وتسليم معتاد خلال 48 ساعة. والعمل يجري عن بُعد بمستندات رقمية موقّعة.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-about.svg" alt="رسم توضيحي: من نحن: فريق محامي عقود بخبرة تزيد على 20 عامًا في صياغة العقود" width="200" height="150" loading="lazy" decoding="async"></div>
++      <p>فريق متخصص في صياغة ومراجعة العقود التجارية والمدنية والاتفاقيات والمخاطبات القانونية، بخبرة تزيد على 20 عامًا. يخدم الشركات والأفراد في العالم العربي عن بُعد، بسرية تامة وتسليم معتاد خلال 48 ساعة. والعمل يجري عن بُعد بمستندات رقمية موقّعة.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-about.svg" alt="رسم توضيحي: من نحن: فريق محامي عقود بخبرة تزيد على 20 عامًا في صياغة العقود" width="200" height="150" loading="lazy" decoding="async"></div>
+     <section>
+       <h2>1. ما نفعله بالضبط</h2>
+       <p>نعمل على الوثائق التعاقدية: نصوغ عقودًا جديدة، ونراجع عقودًا مكتوبة، ونقدم استشارات تعاقدية، ونكتب مخاطبات قانونية. كل خدمة تُقدَّم لوثيقة محددة، لا كاستشارة عامة.</p>
+@@ -87,7 +87,7 @@
+     </section>
+     <section>
+       <h2>3. أين نعمل وكيف نصل إلى العميل</h2>
+-      <p>نعمل عن بُعد من مصر، ونخدم عملاء في مصر والعالم العربي. التواصل والملفات تمر عبر قنوات رقمية، والتوقيع يتم بين أطراف العقد مباشرة.</p>
++      <p>نعمل عن بُعد، ونخدم عملاء في العالم العربي. التواصل والملفات تمر عبر قنوات رقمية، والتوقيع يتم بين أطراف العقد مباشرة.</p>
+       <p>عند اختلاف الدول، نحدد في الوثيقة القانون الواجب التطبيق وجهة فض النزاع، ونوضح ما يحتاج خطوة محلية مثل التصديق أو التسجيل.</p>
+     </section>
+     <section>
+diff --git a/cairo.html b/cairo.html
+index 33ddf56..37bc6f4 100644
+--- a/cairo.html
++++ b/cairo.html
+@@ -3,7 +3,7 @@
+ <head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+-  <title>محامي عقود في القاهرة: صياغة ومراجعة | محامي عقود</title>
++  <title>محامي عقود في القاهرة: صياغة ومراجعة العقود | محامي عقود</title>
+   <meta name="description" content="صياغة ومراجعة العقود في القاهرة عن بُعد: شراكة وعمل وخدمات وتوريد وإيجار تجاري، بمحامٍ مقيد بنقابة المحامين المصرية — درجة نقض.">
+   <link rel="canonical" href="https://arabiccontracts.com/cairo.html">
+   <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/cairo.html">
+@@ -13,9 +13,9 @@
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="محامي عقود">
+   <meta property="og:locale" content="ar_AR">
+-  <meta property="og:title" content="اتفاقية سرية وعدم إفصاح NDA: 5 بنود أساسية | محامي عقود">
+-  <meta property="og:description" content="اتفاقية سرية تحمي المعلومات التجارية عند التفاوض أو التعاون، وتحدد المعلومات المشمولة ومدة الالتزام والاستثناءات.">
+-  <meta property="og:url" content="https://arabiccontracts.com/services/nda.html">
++  <meta property="og:title" content="محامي عقود في القاهرة: صياغة ومراجعة العقود | محامي عقود">
++  <meta property="og:description" content="صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد في القاهرة، عن بُعد، بمسودة قابلة للتوقيع ومذكرة توضح البنود الحساسة.">
++  <meta property="og:url" content="https://arabiccontracts.com/cairo.html">
+   <meta property="og:image" content="https://arabiccontracts.com/assets/img/og/cairo.jpg">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+@@ -26,9 +26,9 @@
+   <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
+   <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+   <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222d">
+-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/nda.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"صياغة اتفاقية سرية وعدم إفصاح NDA","item":"https://arabiccontracts.com/cairo.html"}]}]}</script>
++  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/cairo.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"محامي عقود في القاهرة","item":"https://arabiccontracts.com/cairo.html"}]}]}</script>
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
+-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "هل لازم أجيلكم في مكتب؟", "acceptedAnswer": {"@type": "Answer", "text": "لا، الخدمة تُقدَّم عن بُعد: تبعت وصف العلاقة أو نسخة العقد، وتستلم مسودة وملاحظات."}}, {"@type": "Question", "name": "هل تقبلون تكليفات من شركات خارج القاهرة؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، نعمل مع عملاء في مصر كلها، والصفحة دي مخصصة للقاهرة لأن الباحث بيدوّر على محامي قريب منه."}}, {"@type": "Question", "name": "كم يستغرق التسليم؟", "acceptedAnswer": {"@type": "Answer", "text": "التسليم المعتاد خلال ٤٨ ساعة من استلام المعلومات الكاملة."}}, {"@type": "Question", "name": "هل تراجعون عقدًا بالإنجليزية؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، بالعربية والإنجليزية، مع توضيح أي نسخة تحكم عند الاختلاف."}}, {"@type": "Question", "name": "هل الخدمة تشمل الترافع؟", "acceptedAnswer": {"@type": "Answer", "text": "لا، الخدمة صياغة ومراجعة واستشارة تعاقدية فقط."}}, {"@type": "Question", "name": "إزاي أبدأ؟", "acceptedAnswer": {"@type": "Answer", "text": "تبعت وصف العلاقة أو نسخة العقد، ونرد بقائمة المعلومات المطلوبة ونطاق العمل."}}]}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "هل لازم أجيلكم في مكتب؟", "acceptedAnswer": {"@type": "Answer", "text": "لا، الخدمة تُقدَّم عن بُعد: تبعت وصف العلاقة أو نسخة العقد، وتستلم مسودة وملاحظات."}}, {"@type": "Question", "name": "هل تقبلون تكليفات من شركات خارج القاهرة؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، نعمل مع عملاء في القاهرة وكل المحافظات، والصفحة دي مخصصة للقاهرة لأن الباحث بيدوّر على محامي قريب منه."}}, {"@type": "Question", "name": "كم يستغرق التسليم؟", "acceptedAnswer": {"@type": "Answer", "text": "التسليم المعتاد خلال ٤٨ ساعة من استلام المعلومات الكاملة."}}, {"@type": "Question", "name": "هل تراجعون عقدًا بالإنجليزية؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، بالعربية والإنجليزية، مع توضيح أي نسخة تحكم عند الاختلاف."}}, {"@type": "Question", "name": "هل الخدمة تشمل الترافع؟", "acceptedAnswer": {"@type": "Answer", "text": "لا، الخدمة صياغة ومراجعة واستشارة تعاقدية فقط."}}, {"@type": "Question", "name": "إزاي أبدأ؟", "acceptedAnswer": {"@type": "Answer", "text": "تبعت وصف العلاقة أو نسخة العقد، ونرد بقائمة المعلومات المطلوبة ونطاق العمل."}}]}</script>
+ </head>
+ <body>
+ <a class="skip" href="#main">انتقل إلى المحتوى</a>
+@@ -81,7 +81,7 @@
+ <p>عقد شراكة · عقد عمل · عقد خدمات · عقد توريد · عقد إيجار تجاري · عقد مقاولات · اتفاقية سرية · مذكرة تفاهم · مراجعة عقد قبل التوقيع · مخاطبة قانونية. (١٧ خدمة، كل واحدة بصفحة مستقلة.)</p>
+ <h2>أسئلة شائعة</h2>
+ <h3>هل لازم أجيلكم في مكتب؟</h3><p>لا، الخدمة تُقدَّم عن بُعد: تبعت وصف العلاقة أو نسخة العقد، وتستلم مسودة وملاحظات.</p>
+-<h3>هل تقبلون تكليفات من شركات خارج القاهرة؟</h3><p>نعم، نعمل مع عملاء في مصر كلها، والصفحة دي مخصصة للقاهرة لأن الباحث بيدوّر على محامي قريب منه.</p>
++<h3>هل تقبلون تكليفات من شركات خارج القاهرة؟</h3><p>نعم، نعمل مع عملاء في القاهرة وكل المحافظات، والصفحة دي مخصصة للقاهرة لأن الباحث بيدوّر على محامي قريب منه.</p>
+ <h3>كم يستغرق التسليم؟</h3><p>التسليم المعتاد خلال ٤٨ ساعة من استلام المعلومات الكاملة.</p>
+ <h3>هل تراجعون عقدًا بالإنجليزية؟</h3><p>نعم، بالعربية والإنجليزية، مع توضيح أي نسخة تحكم عند الاختلاف.</p>
+ <h3>هل الخدمة تشمل الترافع؟</h3><p>لا، الخدمة صياغة ومراجعة واستشارة تعاقدية فقط.</p>
+diff --git a/en/disclaimer.html b/en/disclaimer.html
+index 0032bd8..4cb7ceb 100644
+--- a/en/disclaimer.html
++++ b/en/disclaimer.html
+@@ -3,7 +3,7 @@
+ <head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+-  <title>About the Practice | Contract Lawyer</title>
++  <title>Disclaimer | Contract Lawyer</title>
+   <meta name="description" content="The content on this site is general information, not legal advice on a specific matter, and free templates are for personal use and need review before signing.">
+   <link rel="canonical" href="https://arabiccontracts.com/en/disclaimer.html">
+   <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/disclaimer.html">
+diff --git a/en/terms.html b/en/terms.html
+index b958f12..10074fc 100644
+--- a/en/terms.html
++++ b/en/terms.html
+@@ -3,7 +3,7 @@
+ <head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+-  <title>About the Practice | Contract Lawyer</title>
++  <title>Terms of Use | Contract Lawyer</title>
+   <meta name="description" content="The terms that govern use of the Contract Lawyer site and its drafting and review services: scope, limits of liability, ownership, confidentiality and governing law.">
+   <link rel="canonical" href="https://arabiccontracts.com/en/terms.html">
+   <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/terms.html">
+diff --git a/index.html b/index.html
+index b4275bd..84e1dc0 100644
+--- a/index.html
++++ b/index.html
+@@ -27,7 +27,7 @@
+   <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
+   <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+   <link rel="preload" as="image" href="https://arabiccontracts.com/assets/img/hero-contract-signing.webp" fetchpriority="high">
+-  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222h">
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222i">
+   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}}]}</script>
+   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كم تستغرق صياغة العقد؟","acceptedAnswer":{"@type":"Answer","text":"المدة المعتادة ٤٨ ساعة من استلام المعلومات الكاملة. المشاريع ذات الملاحق الفنية أو الأطراف المتعددة تحتاج وقتًا أطول يُحدد قبل البدء."}},{"@type":"Question","name":"هل تعملون مع عملاء خارج مصر؟","acceptedAnswer":{"@type":"Answer","text":"نعم، الخدمة تُقدَّم عن بُعد لعملاء في العالم العربي، ونحدد القانون الواجب التطبيق في كل وثيقة."}},{"@type":"Question","name":"هل بياناتي سرية؟","acceptedAnswer":{"@type":"Answer","text":"نعم. ما ترسله يُستخدم لصياغة وثيقتك فقط، ويمكن توقيع اتفاقية سرية قبل إرسال أي تفاصيل حساسة."}},{"@type":"Question","name":"هل تقديم الخدمة يشمل الترافع أمام المحاكم؟","acceptedAnswer":{"@type":"Answer","text":"لا. الخدمة صياغة ومراجعة واستشارة تعاقدية. إذا احتاج الأمر إجراءً قضائيًا، نوضح ما يحتاجه من محامٍ مرخّص لمتابعته."}},{"@type":"Question","name":"كيف أبدأ؟","acceptedAnswer":{"@type":"Answer","text":"أرسل وصف العلاقة أو نسخة العقد على واتساب، ونرسل لك قائمة المعلومات المطلوبة قبل البدء."}}]}</script>
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
+@@ -253,11 +253,10 @@
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل وصف العلاقة أو نسخة العقد، ونرسل قائمة المعلومات المطلوبة.</p>
+       <div class="cta-btns">
+-      <a class="btn" href="https://wa.me/201094475294" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path fill="#ffffff" d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.6 4.7-1.3A9.8 9.8 0 1 0 12 2.2zm0 1.9a7.9 7.9 0 1 1-4 14.7l-.3-.2-2.7.7.7-2.6-.2-.3A7.9 7.9 0 0 1 12 4.1z"/><path fill="#ffffff" d="M9.1 7.6c.2 0 .4 0 .5.3l.9 2c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .6.4.7 1 1.3 1.7 1.8.6.4 1.1.6 1.4.7.2.1.4 0 .5-.1l.6-.7c.2-.2.3-.2.5-.1l2 .9c.2.1.3.2.3.4 0 .6-.2 1.4-.7 1.8-.4.4-1 .7-1.7.6-1.2-.1-2.7-.8-4-2-1.3-1.2-2.2-2.6-2.4-3.7-.1-.7.1-1.4.5-1.9.2-.3.6-.5.9-.5z"/></svg><span>اطلب الخدمة عبر واتساب</span></a>
++      <a class="btn" href="https://arabiccontracts.com/contact.html"><span>اطلب الخدمة</span></a>
+       
+       </div>
+     </aside>
+-<a class="sticky-wa" href="https://wa.me/201094475294" rel="noopener" aria-label="تواصل عبر واتساب"><svg class="wa-ico" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path fill="#ffffff" d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.6 4.7-1.3A9.8 9.8 0 1 0 12 2.2zm0 1.9a7.9 7.9 0 1 1-4 14.7l-.3-.2-2.7.7.7-2.6-.2-.3A7.9 7.9 0 0 1 12 4.1z"/><path fill="#ffffff" d="M9.1 7.6c.2 0 .4 0 .5.3l.9 2c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .6.4.7 1 1.3 1.7 1.8.6.4 1.1.6 1.4.7.2.1.4 0 .5-.1l.6-.7c.2-.2.3-.2.5-.1l2 .9c.2.1.3.2.3.4 0 .6-.2 1.4-.7 1.8-.4.4-1 .7-1.7.6-1.2-.1-2.7-.8-4-2-1.3-1.2-2.2-2.6-2.4-3.7-.1-.7.1-1.4.5-1.9.2-.3.6-.5.9-.5z"/></svg><span>تواصل واتساب</span></a>
+ </main>
+ <footer class="site-footer">
+   <div class="wrap">
+@@ -281,7 +280,7 @@
+     </div>
+     <div class="foot-col">
+       <p class="foot-title">تواصل</p>
+-      <a class="wa-btn" href="https://wa.me/201094475294" rel="noopener" aria-label="تواصل عبر واتساب">
++      <a class="wa-btn" href="https://arabiccontracts.com/contact.html" aria-label="تواصل معنا">
+         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.02h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.35c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.2-8.24 8.2zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.06-.39-2.02-1.25-.75-.66-1.25-1.48-1.4-1.73-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+         <span>واتساب</span>
+       </a>
+diff --git a/khadamat.html b/khadamat.html
+index 3f7e2d9..cb83635 100644
+--- a/khadamat.html
++++ b/khadamat.html
+@@ -3,8 +3,8 @@
+ <head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+-  <title>خدمات صياغة ومراجعة العقود في مصر: 17 خدمة | محامي عقود</title>
+-  <meta name="description" content="١٧ خدمة صياغة ومراجعة عقود في مصر، مرتبة بحسب حاجتك: شراكة وعمل وخدمات وتوريد وإيجار ومراجعة عقد ومخاطبة قانونية، مع وصف كل خدمة.">
++  <title>خدمات صياغة ومراجعة العقود: ١٧ خدمة | محامي عقود</title>
++  <meta name="description" content="١٧ خدمة صياغة ومراجعة عقود، مرتبة بحسب حاجتك: شراكة وعمل وخدمات وتوريد وإيجار ومراجعة عقد ومخاطبة قانونية، مع وصف كل خدمة.">
+   <link rel="canonical" href="https://arabiccontracts.com/khadamat.html">
+   <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/khadamat.html">
+   <link rel="alternate" hreflang="x-default" href="https://arabiccontracts.com/khadamat.html">
+@@ -13,8 +13,8 @@
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="محامي عقود">
+   <meta property="og:locale" content="ar_AR">
+-  <meta property="og:title" content="خدمات صياغة ومراجعة العقود في مصر: 17 خدمة | محامي عقود">
+-  <meta property="og:description" content="١٧ خدمة صياغة ومراجعة عقود في مصر، مرتبة بحسب حاجتك: شراكة وعمل وخدمات وتوريد وإيجار ومراجعة عقد ومخاطبة قانونية، مع وصف كل خدمة.">
++  <meta property="og:title" content="خدمات صياغة ومراجعة العقود: ١٧ خدمة | محامي عقود">
++  <meta property="og:description" content="١٧ خدمة صياغة ومراجعة عقود، مرتبة بحسب حاجتك: شراكة وعمل وخدمات وتوريد وإيجار ومراجعة عقد ومخاطبة قانونية، مع وصف كل خدمة.">
+   <meta property="og:url" content="https://arabiccontracts.com/khadamat.html">
+   <meta property="og:image" content="https://arabiccontracts.com/assets/img/og/khadamat.jpg">
+   <meta property="og:image:width" content="1200">
+diff --git a/services/commercial-lease.html b/services/commercial-lease.html
+index 172b124..f60b601 100644
+--- a/services/commercial-lease.html
++++ b/services/commercial-lease.html
+@@ -4,7 +4,7 @@
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>عقد إيجار تجاري: 7 بنود تحمي المالك والمستأجر | محامي عقود</title>
+-  <meta name="description" content="صياغة عقود إيجار محلات ومكاتب ومخازن في مصر: مدة وتجديد، مقابل وزيادة سنوية، نشاط مسموح، صيانة، تنازل وإخلاء، وتأمين.">
++  <meta name="description" content="صياغة عقود إيجار محلات ومكاتب ومخازن: مدة وتجديد، مقابل وزيادة سنوية، نشاط مسموح، صيانة، تنازل وإخلاء، وتأمين.">
+   <link rel="canonical" href="https://arabiccontracts.com/services/commercial-lease.html">
+   <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/services/commercial-lease.html">
+   <link rel="alternate" hreflang="x-default" href="https://arabiccontracts.com/services/commercial-lease.html">
+@@ -54,7 +54,7 @@
+ </header>
+ <main id="main">
+ <div class="wrap"><h1>عقد إيجار تجاري: 7 بنود تحمي المالك والمستأجر</h1>
+-<p class="lede">عقد الإيجار التجاري يُكتب بمدة محددة وقيمة إيجار وزيادة سنوية مكتوبة وحدود استخدام واضحة، لأن أي فراغ فيه يُفسَّر لغير مصلحة الطرف الأضعف. نصوغ عقود إيجار المحلات والمكاتب والمخازن في مصر، للمالك والمستأجر، مع بنود صيانة وتنازل وإخلاء وتجديد.</p>
++<p class="lede">عقد الإيجار التجاري يُكتب بمدة محددة وقيمة إيجار وزيادة سنوية مكتوبة وحدود استخدام واضحة، لأن أي فراغ فيه يُفسَّر لغير مصلحة الطرف الأضعف. نصوغ عقود إيجار المحلات والمكاتب والمخازن، للمالك والمستأجر، مع بنود صيانة وتنازل وإخلاء وتجديد.</p>
+     <section>
+       <h2>التأمين والصيانة</h2>
+       <p>التأمين يحمي المؤجر من الإخلال، لكنه يجب أن يكون قابلًا للرد بشروط واضحة. والصيانة تُقسَّم: ما يتحمله المؤجر في الهيكل والأساسات، وما يتحمله المستأجر في التجهيزات والتشغيل، وما يُستهلك بالاستخدام العادي.</p>
+diff --git a/services/construction-contracts.html b/services/construction-contracts.html
+index f90ddcd..c5971f4 100644
+--- a/services/construction-contracts.html
++++ b/services/construction-contracts.html
+@@ -4,7 +4,7 @@
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>عقد مقاولات: 8 بنود تمنع نزاع النطاق والدفعات | محامي عقود</title>
+-  <meta name="description" content="صياغة عقود مقاولات وأعمال إنشائية وتشطيبات في مصر: نطاق ومواصفات وجدول زمني ودفعات وضمان ومعالجة تأخير وتغييرات، بملحق كميات.">
++  <meta name="description" content="صياغة عقود مقاولات وأعمال إنشائية وتشطيبات: نطاق ومواصفات وجدول زمني ودفعات وضمان ومعالجة تأخير وتغييرات، بملحق كميات.">
+   <link rel="canonical" href="https://arabiccontracts.com/services/construction-contracts.html">
+   <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/services/construction-contracts.html">
+   <link rel="alternate" hreflang="x-default" href="https://arabiccontracts.com/services/construction-contracts.html">
+@@ -54,7 +54,7 @@
+ </header>
+ <main id="main">
+ <div class="wrap"><h1>عقد مقاولات: 8 بنود تمنع نزاع النطاق والدفعات</h1>
+-<p class="lede">عقد المقاولات يُكتب على نطاق عمل محدد ومواصفات مكتوبة ومراحل تسليم، وتُربط كل دفعة بمرحلة منجزة لا بتاريخ. نصوغ عقود المقاولات والأعمال الإنشائية والتشطيبات في مصر، بملحق كميات ومخططات، وبنود تأخير وتغييرات وضمان، ومذكرة توضح ما يحمي الطرف الذي تمثله قبل التوقيع.</p>
++<p class="lede">عقد المقاولات يُكتب على نطاق عمل محدد ومواصفات مكتوبة ومراحل تسليم، وتُربط كل دفعة بمرحلة منجزة لا بتاريخ. نصوغ عقود المقاولات والأعمال الإنشائية والتشطيبات، بملحق كميات ومخططات، وبنود تأخير وتغييرات وضمان، ومذكرة توضح ما يحمي الطرف الذي تمثله قبل التوقيع.</p>
+ <section class="ai-answer">
+ <p class="ai-direct"><strong>عقد المقاولات هو اتفاق قانوني ينظم تنفيذ الأعمال والالتزامات والمستحقات ومواعيد التسليم بين المقاول وصاحب العمل.</strong></p>
+ <p>تتطلب صياغة عقد مقاولات تحديد نطاق الأعمال المطلوب تنفيذها، والمواصفات الفنية، والخامات المستخدمة، والجدول الزمني، وآلية استلام الأعمال، وطريقة إثبات مراحل التنفيذ. وينبغي أن يتضمن العقد التزامات المقاول وصاحب العمل، وشروط تعديل الأعمال، والتعامل مع التأخير والعيوب الفنية، وضمان جودة التنفيذ، وآلية تسوية النزاعات. وتساعد الصياغة القانونية الدقيقة على تقليل الخلافات المتعلقة بالمستحقات أو اختلاف المواصفات أو الإخلال بمواعيد التسليم. وتُراعى طبيعة المشروع وظروف تنفيذه عند إعداد العقد.</p>
+diff --git a/services/contract-review.html b/services/contract-review.html
+index d120287..382a550 100644
+--- a/services/contract-review.html
++++ b/services/contract-review.html
+@@ -3,8 +3,8 @@
+ <head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+-  <title>مراجعة العقود قبل التوقيع في مصر: 7 نقاط | محامي عقود</title>
+-  <meta name="description" content="مراجعة قانونية للعقود التجارية وعقود الخدمة وعقود العمل قبل التوقيع في مصر: كشف الثغرات والبنود الخطرة واقتراح تعديلات تحمي مصلحتك.">
++  <title>مراجعة العقود قبل التوقيع: ٧ نقاط | محامي عقود</title>
++  <meta name="description" content="مراجعة قانونية للعقود التجارية وعقود الخدمة وعقود العمل قبل التوقيع: كشف الثغرات والبنود الخطرة واقتراح تعديلات تحمي مصلحتك.">
+   <link rel="canonical" href="https://arabiccontracts.com/services/contract-review.html">
+   <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/services/contract-review.html">
+   <link rel="alternate" hreflang="en" href="https://arabiccontracts.com/en/services/contract-review.html">
+@@ -14,8 +14,8 @@
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="محامي عقود">
+   <meta property="og:locale" content="ar_AR">
+-  <meta property="og:title" content="مراجعة العقود قبل التوقيع في مصر: 7 نقاط | محامي عقود">
+-  <meta property="og:description" content="مراجعة قانونية للعقود التجارية وعقود الخدمة وعقود العمل قبل التوقيع في مصر: كشف الثغرات والبنود الخطرة واقتراح تعديلات تحمي مصلحتك.">
++  <meta property="og:title" content="مراجعة العقود قبل التوقيع: ٧ نقاط | محامي عقود">
++  <meta property="og:description" content="مراجعة قانونية للعقود التجارية وعقود الخدمة وعقود العمل قبل التوقيع: كشف الثغرات والبنود الخطرة واقتراح تعديلات تحمي مصلحتك.">
+   <meta property="og:url" content="https://arabiccontracts.com/services/contract-review.html">
+   <meta property="og:image" content="https://arabiccontracts.com/assets/img/og/services-contract-review.jpg">
+   <meta property="og:image:width" content="1200">
+@@ -72,7 +72,7 @@
+ <ul class="ai-do"><li><strong>افعل:</strong> اقرأ جميع بنود العقد وملاحقه قبل التوقيع.</li><li><strong>لا تفعل:</strong> توقع عقدًا لا تفهم آثاره أو التزاماتك الواردة فيه.</li><li><strong>افعل:</strong> اطلب توضيح البنود المتعلقة بالمسؤولية والتعويض والفسخ وإنهاء الاتفاق.</li></ul>
+ <h3>هل ينفع أبعت العقد للمراجعة قبل ما أمضي؟</h3><p>نعم، يمكن إرسال نسخة العقد قبل التوقيع لدراسة بنوده وتحديد الالتزامات والمخاطر المحتملة، وتوضيح التعديلات المقترحة قبل إتمام الاتفاق.</p>
+ <h3>المحامي بيراجع إيه في العقد بالضبط؟</h3><p>يراجع المحامي هوية الأطراف، وموضوع العقد، والالتزامات، والمواعيد، والمسؤولية، والتعويض، والفسخ، وتسوية النزاعات، ومدى وضوح البنود وتوافقها مع القانون.</p>
+-</section><div class="answer"><p class="q">ما هي خدمة مراجعة العقود؟</p><p>مراجعة العقد قبل التوقيع تكشف البنود التي تُلزمك بما لم تتوقعه: الدفع، والمسؤولية، والإنهاء، وفض النزاع. نراجع العقود التجارية وعقود الخدمة وعقود العمل في مصر، ونُسلّم مذكرة ملاحظات مرتبة بحسب الخطورة مع نسخة معدّلة عند الحاجة، خلال ٤٨ ساعة من استلام العقد وملاحقه.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-contract-review.svg" alt="رسم توضيحي: عقد مفتوح بجانبه قائمة ملاحظات" width="200" height="150" loading="lazy" decoding="async"></div>
++</section><div class="answer"><p class="q">ما هي خدمة مراجعة العقود؟</p><p>مراجعة العقد قبل التوقيع تكشف البنود التي تُلزمك بما لم تتوقعه: الدفع، والمسؤولية، والإنهاء، وفض النزاع. نراجع العقود التجارية وعقود الخدمة وعقود العمل، ونُسلّم مذكرة ملاحظات مرتبة بحسب الخطورة مع نسخة معدّلة عند الحاجة، خلال ٤٨ ساعة من استلام العقد وملاحقه.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-contract-review.svg" alt="رسم توضيحي: عقد مفتوح بجانبه قائمة ملاحظات" width="200" height="150" loading="lazy" decoding="async"></div>
+ <div class="review-strip" aria-label="رأي عميل">
+       <blockquote class="rev"><p>«شكرا جزيلا ماقصرت»</p><footer>مستقل — مراجعة وتدقيق عقد</footer></blockquote>
+       <blockquote class="rev"><p>«شكراً لكم»</p><footer>مستقل — استشارة ومراجعة عقود عمل</footer></blockquote>
+diff --git a/services/cooperation-agreement.html b/services/cooperation-agreement.html
+index 87d0cf2..dcf2bae 100644
+--- a/services/cooperation-agreement.html
++++ b/services/cooperation-agreement.html
+@@ -72,7 +72,7 @@
+ <ul class="ai-do"><li><strong>افعل:</strong> حدد مساهمة كل شريك وحصته ومسؤولياته بصورة واضحة.</li><li><strong>لا تفعل:</strong> تترك توزيع الأرباح والخسائر لاتفاقات شفهية غير موثقة.</li><li><strong>افعل:</strong> نظم آلية اتخاذ القرارات والانسحاب وتسوية الخلافات داخل العقد.</li></ul>
+ <h3>أكتب إيه في عقد الشراكة بيني وبين شريكي؟</h3><p>اكتب بيانات الشركاء، وطبيعة النشاط، ومساهمة كل طرف، ونسب المشاركة، ومسؤوليات الإدارة، وطريقة توزيع الأرباح والخسائر، وشروط الانسحاب وإنهاء الشراكة.</p>
+ <h3>هل لازم عقد الشراكة يتكتب عند محامي؟</h3><p>الاستعانة بمحامٍ تساعد على صياغة الالتزامات بصورة قانونية واضحة، واكتشاف الثغرات المحتملة، وتنظيم حقوق الشركاء بما يتناسب مع طبيعة المشروع واتفاق الأطراف.</p>
+-</section><div class="answer"><p class="q">ما هي خدمة صياغة اتفاقية تعاون بين شركتين؟</p><p>عقد الشراكة بين طرفين يُكتب قبل بدء العمل، ويحدد ما يقدمه كل شريك، ونصيبه في الملكية والأرباح، ومن يتخذ القرار، وكيف ينتهي العقد أو يخرج شريك. نصوغ عقود الشراكة واتفاقيات التعاون بين الشركات في مصر، بمسودة ملزمة وملحق مالي، ومذكرة توضح البنود التي تحمي كل طرف قبل التوقيع.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-cooperation-agreement.svg" alt="رسم توضيحي: وثيقة تعاون بين شركتين" width="200" height="150" loading="lazy" decoding="async"></div>
++</section><div class="answer"><p class="q">ما هي خدمة صياغة اتفاقية تعاون بين شركتين؟</p><p>عقد الشراكة بين طرفين يُكتب قبل بدء العمل، ويحدد ما يقدمه كل شريك، ونصيبه في الملكية والأرباح، ومن يتخذ القرار، وكيف ينتهي العقد أو يخرج شريك. نصوغ عقود الشراكة واتفاقيات التعاون بين الشركات، بمسودة ملزمة وملحق مالي، ومذكرة توضح البنود التي تحمي كل طرف قبل التوقيع.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-cooperation-agreement.svg" alt="رسم توضيحي: وثيقة تعاون بين شركتين" width="200" height="150" loading="lazy" decoding="async"></div>
+ <div class="review-strip" aria-label="رأي عميل">
+       <blockquote class="rev"><p>«شكرا جزيلا ماقصرت»</p><footer>مستقل — مراجعة وتدقيق عقد</footer></blockquote>
+       <blockquote class="rev"><p>«يعطيه العافية ما قصر»</p><footer>مستقل — مراجعة قانونية لعقود واتفاقيات</footer></blockquote>
+diff --git a/services/drafting-commercial-contracts.html b/services/drafting-commercial-contracts.html
+index fdc6ad4..a217df9 100644
+--- a/services/drafting-commercial-contracts.html
++++ b/services/drafting-commercial-contracts.html
+@@ -3,8 +3,8 @@
+ <head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+-  <title>صياغة عقود الشركات التجارية في مصر: 9 بنود | محامي عقود</title>
+-  <meta name="description" content="صياغة عقود الشركات والمؤسسات في مصر: التزامات ودفع وضمانات وفض نزاع، بمسودة قابلة للتعديل ومذكرة بالبنود الحساسة قبل التوقيع.">
++  <title>صياغة عقود الشركات التجارية: ٩ بنود | محامي عقود</title>
++  <meta name="description" content="صياغة عقود الشركات والمؤسسات: التزامات ودفع وضمانات وفض نزاع، بمسودة قابلة للتعديل ومذكرة بالبنود الحساسة قبل التوقيع.">
+   <link rel="canonical" href="https://arabiccontracts.com/services/drafting-commercial-contracts.html">
+   <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/services/drafting-commercial-contracts.html">
+   <link rel="alternate" hreflang="en" href="https://arabiccontracts.com/en/services/drafting-commercial-contracts.html">
+@@ -14,8 +14,8 @@
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="محامي عقود">
+   <meta property="og:locale" content="ar_AR">
+-  <meta property="og:title" content="صياغة عقود الشركات التجارية في مصر: 9 بنود | محامي عقود">
+-  <meta property="og:description" content="صياغة عقود الشركات والمؤسسات في مصر: التزامات ودفع وضمانات وفض نزاع، بمسودة قابلة للتعديل ومذكرة بالبنود الحساسة قبل التوقيع.">
++  <meta property="og:title" content="صياغة عقود الشركات التجارية: ٩ بنود | محامي عقود">
++  <meta property="og:description" content="صياغة عقود الشركات والمؤسسات: التزامات ودفع وضمانات وفض نزاع، بمسودة قابلة للتعديل ومذكرة بالبنود الحساسة قبل التوقيع.">
+   <meta property="og:url" content="https://arabiccontracts.com/services/drafting-commercial-contracts.html">
+   <meta property="og:image" content="https://arabiccontracts.com/assets/img/og-cover-new.png">
+   <meta property="og:image:width" content="1200">
+@@ -65,7 +65,7 @@
+   <div class="wrap"><div class="rating-badge"><span class="rb"><strong>4.9/5</strong> من 225 تقييمًا على <a href="https://mostaql.com/u/abdelaziz2400/reviews" rel="nofollow noopener" target="_blank">مستقل</a></span><span class="rb"><strong>4.9/5</strong> من 496 تقييمًا على <a href="https://khamsat.com/user/mr-abdelaziz/reviews" rel="nofollow noopener" target="_blank">خمسات</a></span><span class="rb-note">تقييمات منشورة على المنصتين، والأرقام كما ظهرت عند التحقق.</span></div></div>
+   <div class="wrap top-cta"><a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9%20%D9%84%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA" rel="noopener" target="_blank">اطلب عرض سعر عبر واتساب</a></div>
+   <article class="wrap page">
+-    <div class="page-head"><div class="page-head-copy"><h1>صياغة العقود التجارية للشركات: 9 بنود تفصل بين عقد ينفذ وعقد يُنازع عليه</h1><div class="answer"><p class="q">ما هي خدمة صياغة العقود التجارية للشركات؟</p><p>عقود الشركات تُكتب من العلاقة نفسها لا من نموذج جاهز، لأن كل عقد يحتاج تحديد الالتزام والدفع والضمان والإنهاء. نصوغ عقود الشركات والمؤسسات في مصر: تجارية وخدمية وتوريد وشراكة، مع ملاحق تشغيلية ومذكرة بالبنود التي تحمي الشركة قبل التوقيع.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-drafting-commercial-contracts.svg" alt="رسم توضيحي: وثيقة عقد تجاري بقلم وختم" width="200" height="150" loading="lazy" decoding="async"></div>
++    <div class="page-head"><div class="page-head-copy"><h1>صياغة العقود التجارية للشركات: 9 بنود تفصل بين عقد ينفذ وعقد يُنازع عليه</h1><div class="answer"><p class="q">ما هي خدمة صياغة العقود التجارية للشركات؟</p><p>عقود الشركات تُكتب من العلاقة نفسها لا من نموذج جاهز، لأن كل عقد يحتاج تحديد الالتزام والدفع والضمان والإنهاء. نصوغ عقود الشركات والمؤسسات: تجارية وخدمية وتوريد وشراكة، مع ملاحق تشغيلية ومذكرة بالبنود التي تحمي الشركة قبل التوقيع.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-drafting-commercial-contracts.svg" alt="رسم توضيحي: وثيقة عقد تجاري بقلم وختم" width="200" height="150" loading="lazy" decoding="async"></div>
+ <div class="review-strip" aria-label="رأي عميل">
+       <blockquote class="rev"><p>«يعطيه العافية ما قصر»</p><footer>مستقل — مراجعة قانونية لعقود واتفاقيات</footer></blockquote>
+       <blockquote class="rev"><p>«شكرا جزيلا ماقصرت»</p><footer>مستقل — مراجعة وتدقيق عقد</footer></blockquote>
+diff --git a/services/employment-contracts.html b/services/employment-contracts.html
+index 139ec58..46da704 100644
+--- a/services/employment-contracts.html
++++ b/services/employment-contracts.html
+@@ -3,8 +3,8 @@
+ <head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+-  <title>صياغة عقود العمل في مصر: 8 عناصر أساسية | محامي عقود</title>
+-  <meta name="description" content="صياغة عقود عمل في مصر تحدد المهام والراتب والمدة والإجازات والإنهاء بوضوح، لصاحب العمل والموظف، مع مسودة قابلة للتعديل.">
++  <title>صياغة عقود العمل: ٨ عناصر أساسية | محامي عقود</title>
++  <meta name="description" content="صياغة عقود عمل تحدد المهام والراتب والمدة والإجازات والإنهاء بوضوح، لصاحب العمل والموظف، مع مسودة قابلة للتعديل.">
+   <link rel="canonical" href="https://arabiccontracts.com/services/employment-contracts.html">
+   <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/services/employment-contracts.html">
+   <link rel="alternate" hreflang="en" href="https://arabiccontracts.com/en/services/employment-contracts.html">
+@@ -14,8 +14,8 @@
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="محامي عقود">
+   <meta property="og:locale" content="ar_AR">
+-  <meta property="og:title" content="صياغة عقود العمل في مصر: 8 عناصر أساسية | محامي عقود">
+-  <meta property="og:description" content="صياغة عقود عمل في مصر تحدد المهام والراتب والمدة والإجازات والإنهاء بوضوح، لصاحب العمل والموظف، مع مسودة قابلة للتعديل.">
++  <meta property="og:title" content="صياغة عقود العمل: ٨ عناصر أساسية | محامي عقود">
++  <meta property="og:description" content="صياغة عقود عمل تحدد المهام والراتب والمدة والإجازات والإنهاء بوضوح، لصاحب العمل والموظف، مع مسودة قابلة للتعديل.">
+   <meta property="og:url" content="https://arabiccontracts.com/services/employment-contracts.html">
+   <meta property="og:image" content="https://arabiccontracts.com/assets/img/og/services-employment-contracts.jpg">
+   <meta property="og:image:width" content="1200">
+@@ -65,14 +65,14 @@
+   <div class="wrap"><div class="rating-badge"><span class="rb"><strong>4.9/5</strong> من 225 تقييمًا على <a href="https://mostaql.com/u/abdelaziz2400/reviews" rel="nofollow noopener" target="_blank">مستقل</a></span><span class="rb"><strong>4.9/5</strong> من 496 تقييمًا على <a href="https://khamsat.com/user/mr-abdelaziz/reviews" rel="nofollow noopener" target="_blank">خمسات</a></span><span class="rb-note">تقييمات منشورة على المنصتين، والأرقام كما ظهرت عند التحقق.</span></div></div>
+   <div class="wrap top-cta"><a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D8%B9%D9%85%D9%84" rel="noopener" target="_blank">اطلب عرض سعر عبر واتساب</a></div>
+   <article class="wrap page">
+-    <div class="page-head"><div class="page-head-copy"><h1>صياغة عقود العمل في مصر: 8 عناصر يجب أن تكون مكتوبة قبل أول يوم عمل</h1>
++    <div class="page-head"><div class="page-head-copy"><h1>صياغة عقود العمل: ٨ عناصر يجب أن تكون مكتوبة قبل أول يوم عمل</h1>
+ <section class="ai-answer">
+ <p class="ai-direct"><strong>عقد العمل يحدد حقوق الموظف وصاحب العمل وواجباتهما وطبيعة الوظيفة وشروط أداء العمل وانتهاء العلاقة التعاقدية.</strong></p>
+ <p>عقد العمل هو اتفاق ينظم العلاقة بين صاحب العمل والعامل، ويوضح طبيعة الوظيفة والمهام المطلوبة وشروط أداء العمل والحقوق والالتزامات المتبادلة. ويتولى صاحب العمل تحديد احتياجات الوظيفة وشروطها، بينما يجب أن تكون الالتزامات المتفق عليها واضحة للطرفين. ويحتاج صاحب الشركة إلى صياغة العقد عند تعيين موظف جديد أو تنظيم علاقة عمل قائمة أو تعديل شروطها. وتشمل الصياغة تحديد طبيعة العمل والأجر وساعات العمل والإجازات والسرية وشروط انتهاء العلاقة، مع مراعاة أحكام قانون العمل المصري السارية.</p>
+ <ul class="ai-do"><li><strong>افعل:</strong> حدد المسمى الوظيفي والمهام والمسؤوليات بدقة.</li><li><strong>لا تفعل:</strong> تضع شروطًا غامضة بشأن الأجر أو ساعات العمل أو الإجازات.</li><li><strong>افعل:</strong> راجع توافق بنود العقد مع أحكام قانون العمل المصري السارية.</li></ul>
+ <h3>إيه البيانات اللي لازم تكون موجودة في عقد العمل؟</h3><p>يتضمن العقد بيانات الطرفين، وطبيعة الوظيفة، ومكان العمل، والأجر، وساعات العمل، والإجازات، والالتزامات المهنية، وشروط انتهاء العلاقة وفق القانون.</p>
+ <h3>ينفع أعمل عقد عمل محدد المدة؟</h3><p>يمكن تنظيم عقد العمل محدد المدة وفق الضوابط القانونية المصرية المطبقة، مع ضرورة تحديد المدة وشروط التجديد والالتزامات المرتبطة بانتهاء العلاقة التعاقدية.</p>
+-</section><div class="answer"><p class="q">ما هي خدمة صياغة عقود العمل؟</p><p>عقد العمل يُكتب قبل أول يوم عمل، ويحدد المهام والراتب والمزايا وساعات العمل والإجازات ومدة العقد وشروط الإنهاء. نصوغه لصاحب العمل والموظف في مصر، مراجَعًا على أساس قانون العمل المصري الساري، مع مسودة قابلة للتعديل ومذكرة بالبنود الحساسة، والتسليم المعتاد خلال ٤٨ ساعة.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-employment-contracts.svg" alt="رسم توضيحي: عقد عمل بجانبه ملف موظف" width="200" height="150" loading="lazy" decoding="async"></div>
++</section><div class="answer"><p class="q">ما هي خدمة صياغة عقود العمل؟</p><p>عقد العمل يُكتب قبل أول يوم عمل، ويحدد المهام والراتب والمزايا وساعات العمل والإجازات ومدة العقد وشروط الإنهاء. نصوغه لصاحب العمل والموظف، مراجَعًا على أساس قانون العمل المصري الساري، مع مسودة قابلة للتعديل ومذكرة بالبنود الحساسة، والتسليم المعتاد خلال ٤٨ ساعة.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-employment-contracts.svg" alt="رسم توضيحي: عقد عمل بجانبه ملف موظف" width="200" height="150" loading="lazy" decoding="async"></div>
+ <div class="review-strip" aria-label="رأي عميل">
+       <blockquote class="rev"><p>«شخص ممتاز ذو خبره ومحترف ومحترم جدا»</p><footer>خمسات — مشروع صياغة عقد عمل</footer></blockquote>
+       <blockquote class="rev"><p>«شكراً لكم»</p><footer>مستقل — استشارة ومراجعة عقود عمل</footer></blockquote>
+diff --git a/services/mou.html b/services/mou.html
+index 6fe3a6b..ead2342 100644
+--- a/services/mou.html
++++ b/services/mou.html
+@@ -72,7 +72,7 @@
+ <ul class="ai-do"><li><strong>افعل:</strong> حدد أطراف مذكرة التفاهم وصفاتهم القانونية وموضوع التعاون بدقة.</li><li><strong>افعل:</strong> وضح البنود الملزمة وغير الملزمة والمدة وآلية إنهاء المذكرة.</li><li><strong>لا تفعل:</strong> تستخدم عبارات عامة أو غامضة قد تؤدي إلى اختلاف تفسير الالتزامات بين الأطراف.</li></ul>
+ <h3>هل مذكرة التفاهم تعتبر عقدًا ملزمًا قانونًا؟</h3><p>تتحدد قوة مذكرة التفاهم وفقًا لمضمونها وصياغة بنودها وإرادة الأطراف، فقد تتضمن التزامات ملزمة أو تقتصر على تسجيل التفاهمات الأولية.</p>
+ <h3>ما الفرق بين مذكرة التفاهم والعقد النهائي؟</h3><p>تسجل مذكرة التفاهم المبادئ والتفاهمات الأولية غالبًا، بينما ينظم العقد النهائي الالتزامات التعاقدية بصورة تفصيلية، وفقًا لطبيعة العلاقة واتفاق الأطراف.</p>
+-</section><div class="answer"><p class="q">ما هي خدمة صياغة مذكرة تفاهم؟</p><p>مذكرة التفاهم توثق ما اتفقتم عليه قبل العقد النهائي، وتكون غير ملزمة إلا في بنود محددة مثل السرية. نصوغ مذكرات تفاهم بين الشركات في مصر تحدد نطاق التعاون وأهدافه والالتزامات الأولية والمدة، وتفصل صراحة بين ما هو ملزم وما هو نيّة.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-mou.svg" alt="رسم توضيحي: مذكرة تفاهم موقّعة بجانب عقد" width="200" height="150" loading="lazy" decoding="async"></div>
++</section><div class="answer"><p class="q">ما هي خدمة صياغة مذكرة تفاهم؟</p><p>مذكرة التفاهم توثق ما اتفقتم عليه قبل العقد النهائي، وتكون غير ملزمة إلا في بنود محددة مثل السرية. نصوغ مذكرات تفاهم بين الشركات تحدد نطاق التعاون وأهدافه والالتزامات الأولية والمدة، وتفصل صراحة بين ما هو ملزم وما هو نيّة.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-mou.svg" alt="رسم توضيحي: مذكرة تفاهم موقّعة بجانب عقد" width="200" height="150" loading="lazy" decoding="async"></div>
+ <div class="review-strip" aria-label="رأي عميل">
+       <blockquote class="rev"><p>«شكرا جزيلا ماقصرت»</p><footer>مستقل — مراجعة وتدقيق عقد</footer></blockquote>
+       <blockquote class="rev"><p>«يعطيه العافية ما قصر»</p><footer>مستقل — مراجعة قانونية لعقود واتفاقيات</footer></blockquote>
+diff --git a/services/nda.html b/services/nda.html
+index 682adaf..ed9d170 100644
+--- a/services/nda.html
++++ b/services/nda.html
+@@ -90,7 +90,7 @@
+ <h3>ما هي اتفاقية عدم الإفصاح؟</h3>
+ <p>اتفاقية عدم الإفصاح عقد بين طرفين، واحد منهم بيفصح عن معلومات والثاني بيتعهد بالحفاظ عليها وعدم استعمالها لغير الغرض المتفق عليه.</p>
+ </section>
+-<div class="answer"><p class="q">ما هي خدمة صياغة اتفاقية سرية وعدم إفصاح؟</p><p>اتفاقية عدم الإفصاح تُوقَّع قبل تبادل المعلومات لا بعده، وتحدد ما هو سري، وما يجوز فعله به، ومدته، واستثناءاته. نصوغ اتفاقيات سرية باتجاه واحد أو اتجاهين للتفاوض والتوظيف والشراكة في مصر، ونسلّم مسودة قابلة للتوقيع مع مذكرة توضح ما يحمي كل طرف.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-nda.svg" alt="رسم توضيحي: مغلف مختوم يحمل وثيقة سرية" width="200" height="150" loading="lazy" decoding="async"></div>
++<div class="answer"><p class="q">ما هي خدمة صياغة اتفاقية سرية وعدم إفصاح؟</p><p>اتفاقية عدم الإفصاح تُوقَّع قبل تبادل المعلومات لا بعده، وتحدد ما هو سري، وما يجوز فعله به، ومدته، واستثناءاته. نصوغ اتفاقيات سرية باتجاه واحد أو اتجاهين للتفاوض والتوظيف والشراكة، ونسلّم مسودة قابلة للتوقيع مع مذكرة توضح ما يحمي كل طرف.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-nda.svg" alt="رسم توضيحي: مغلف مختوم يحمل وثيقة سرية" width="200" height="150" loading="lazy" decoding="async"></div>
+ <div class="review-strip" aria-label="رأي عميل">
+       <blockquote class="rev"><p>«يعطيه العافية ما قصر»</p><footer>مستقل — مراجعة قانونية لعقود واتفاقيات</footer></blockquote>
+       <blockquote class="rev"><p>«شكرا جزيلا ماقصرت»</p><footer>مستقل — مراجعة وتدقيق عقد</footer></blockquote>
+diff --git a/services/services-contracts.html b/services/services-contracts.html
+index fde71cf..8d9e55c 100644
+--- a/services/services-contracts.html
++++ b/services/services-contracts.html
+@@ -4,7 +4,7 @@
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>عقد خدمات احترافية: 6 بنود تحدد النطاق | محامي عقود</title>
+-  <meta name="description" content="صياغة عقود خدمات استشارية وتسويقية وتقنية وتدريبية في مصر: النطاق والمخرجات والمقابل والدفعات والسرية، بملحق مخرجات يحمي الطرفين.">
++  <meta name="description" content="صياغة عقود خدمات استشارية وتسويقية وتقنية وتدريبية: النطاق والمخرجات والمقابل والدفعات والسرية، بملحق مخرجات يحمي الطرفين.">
+   <link rel="canonical" href="https://arabiccontracts.com/services/services-contracts.html">
+   <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/services/services-contracts.html">
+   <link rel="alternate" hreflang="en" href="https://arabiccontracts.com/en/services/services-contracts.html">
+@@ -15,7 +15,7 @@
+   <meta property="og:site_name" content="محامي عقود">
+   <meta property="og:locale" content="ar_AR">
+   <meta property="og:title" content="عقد خدمات احترافية: 6 بنود تحدد النطاق | محامي عقود">
+-  <meta property="og:description" content="صياغة عقود خدمات استشارية وتسويقية وتقنية وتدريبية في مصر: النطاق والمخرجات والمقابل والدفعات والسرية، بملحق مخرجات يحمي الطرفين.">
++  <meta property="og:description" content="صياغة عقود خدمات استشارية وتسويقية وتقنية وتدريبية: النطاق والمخرجات والمقابل والدفعات والسرية، بملحق مخرجات يحمي الطرفين.">
+   <meta property="og:url" content="https://arabiccontracts.com/services/services-contracts.html">
+   <meta property="og:image" content="https://arabiccontracts.com/assets/img/og/services-services-contracts.jpg">
+   <meta property="og:image:width" content="1200">
+@@ -72,7 +72,7 @@
+ <ul class="ai-do"><li><strong>افعل:</strong> اكتب وصفًا تفصيليًا للخدمات المطلوبة وحدود تنفيذها.</li><li><strong>لا تفعل:</strong> تترك مواعيد التسليم ومعايير قبول الخدمة دون تحديد.</li><li><strong>افعل:</strong> نظم الالتزامات المالية والسرية والمسؤولية عن الإخلال بالاتفاق.</li></ul>
+ <h3>إزاي أعمل عقد بيني وبين شركة بتقدم لي خدمات؟</h3><p>حدد بيانات الطرفين، ووصف الخدمات، ونطاق العمل، ومواعيد التنفيذ، والمقابل، والتزامات كل طرف، وشروط التسليم والسرية وإنهاء الاتفاق.</p>
+ <h3>هل عقد الخدمات يحفظ حقي لو الشركة ما نفذتش الاتفاق؟</h3><p>يوضح عقد الخدمات الالتزامات المتفق عليها ومسؤولية كل طرف، ويساعد على إثبات شروط الاتفاق وتقييم الإخلال بها وفق المستندات والأحكام القانونية المطبقة.</p>
+-</section><div class="answer"><p class="q">ما هي خدمة صياغة عقود تقديم الخدمات؟</p><p>عقد الخدمات يحدد نطاق الخدمة والمخرجات والمقابل والدفعات ومعايير القبول قبل البدء، وهذا ما يمنع توسّع النطاق بلا مقابل. نصوغ عقود الخدمات الاستشارية والتسويقية والتقنية والتدريبية في مصر، مع ملحق مخرجات وجدول دفعات، والتسليم المعتاد خلال ٤٨ ساعة.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-services-contracts.svg" alt="رسم توضيحي: جدول مخرجات خدمة مع بنودها" width="200" height="150" loading="lazy" decoding="async"></div>
++</section><div class="answer"><p class="q">ما هي خدمة صياغة عقود تقديم الخدمات؟</p><p>عقد الخدمات يحدد نطاق الخدمة والمخرجات والمقابل والدفعات ومعايير القبول قبل البدء، وهذا ما يمنع توسّع النطاق بلا مقابل. نصوغ عقود الخدمات الاستشارية والتسويقية والتقنية والتدريبية، مع ملحق مخرجات وجدول دفعات، والتسليم المعتاد خلال ٤٨ ساعة.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-services-contracts.svg" alt="رسم توضيحي: جدول مخرجات خدمة مع بنودها" width="200" height="150" loading="lazy" decoding="async"></div>
+ <div class="review-strip" aria-label="رأي عميل">
+       <blockquote class="rev"><p>«شكرا جزيلا ماقصرت»</p><footer>مستقل — مراجعة وتدقيق عقد</footer></blockquote>
+       <blockquote class="rev"><p>«يعطيه العافية ما قصر»</p><footer>مستقل — مراجعة قانونية لعقود واتفاقيات</footer></blockquote>
+diff --git a/services/supply-contracts.html b/services/supply-contracts.html
+index a631687..4c4857a 100644
+--- a/services/supply-contracts.html
++++ b/services/supply-contracts.html
+@@ -4,7 +4,7 @@
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>صياغة عقد توريد: 7 بنود تمنع نزاع الكمية | محامي عقود</title>
+-  <meta name="description" content="صياغة عقد توريد في مصر: الأصناف والكميات والمواصفات والفحص وشروط التسليم والدفع والضمان والجزاء على التأخير، بملحق أصناف.">
++  <meta name="description" content="صياغة عقد توريد: الأصناف والكميات والمواصفات والفحص وشروط التسليم والدفع والضمان والجزاء على التأخير، بملحق أصناف.">
+   <link rel="canonical" href="https://arabiccontracts.com/services/supply-contracts.html">
+   <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/services/supply-contracts.html">
+   <link rel="alternate" hreflang="en" href="https://arabiccontracts.com/en/services/supply-contracts.html">
+@@ -15,7 +15,7 @@
+   <meta property="og:site_name" content="محامي عقود">
+   <meta property="og:locale" content="ar_AR">
+   <meta property="og:title" content="صياغة عقد توريد: 7 بنود تمنع نزاع الكمية | محامي عقود">
+-  <meta property="og:description" content="صياغة عقد توريد في مصر: الأصناف والكميات والمواصفات والفحص وشروط التسليم والدفع والضمان والجزاء على التأخير، بملحق أصناف.">
++  <meta property="og:description" content="صياغة عقد توريد: الأصناف والكميات والمواصفات والفحص وشروط التسليم والدفع والضمان والجزاء على التأخير، بملحق أصناف.">
+   <meta property="og:url" content="https://arabiccontracts.com/services/supply-contracts.html">
+   <meta property="og:image" content="https://arabiccontracts.com/assets/img/og/services-supply-contracts.jpg">
+   <meta property="og:image:width" content="1200">
+@@ -70,7 +70,7 @@
+ <ul class="ai-do"><li><strong>افعل:</strong> حدد مواصفات المنتجات والكميات ومعايير الجودة بصورة دقيقة.</li><li><strong>لا تفعل:</strong> تترك مواعيد التوريد أو إجراءات الاستلام دون تنظيم.</li><li><strong>افعل:</strong> أدرج شروط التعامل مع المنتجات المعيبة والتأخير والإخلال بالالتزامات.</li></ul>
+ <h3>إيه أهم البنود في عقد توريد بضاعة؟</h3><p>أهم البنود هي وصف البضاعة ومواصفاتها وكمياتها، ومواعيد التسليم، ومكان الاستلام، وشروط الفحص، والالتزامات المالية، والمسؤولية عن التأخير والعيوب.</p>
+ <h3>أعمل عقد توريد إزاي لو التوريد هيكون على دفعات؟</h3><p>حدد عدد الدفعات وكميات كل دفعة ومواعيدها ومواصفات المنتجات وإجراءات الاستلام والفحص، ونظم الالتزامات المالية والمسؤولية عن عدم الالتزام بالجدول المتفق عليه.</p>
+-</section><div class="answer"><p class="q">ما هي خدمة صياغة عقود التوريد؟</p><p>عقد التوريد يمنع نزاع الكمية والموعد بأن يحدد الأصناف والكميات ومعايير الفحص وشروط التسليم والدفع والجزاء على التأخير. نصوغ عقود التوريد للموردين والشركات في مصر، مع ملحق أصناف وجدول تسليم، ومذكرة توضح ما يحمي الطرف الذي نمثله.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-supply-contracts.svg" alt="رسم توضيحي: شحنة وصناديق مع كشف استلام" width="200" height="150" loading="lazy" decoding="async"></div>
++</section><div class="answer"><p class="q">ما هي خدمة صياغة عقود التوريد؟</p><p>عقد التوريد يمنع نزاع الكمية والموعد بأن يحدد الأصناف والكميات ومعايير الفحص وشروط التسليم والدفع والجزاء على التأخير. نصوغ عقود التوريد للموردين والشركات، مع ملحق أصناف وجدول تسليم، ومذكرة توضح ما يحمي الطرف الذي نمثله.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-supply-contracts.svg" alt="رسم توضيحي: شحنة وصناديق مع كشف استلام" width="200" height="150" loading="lazy" decoding="async"></div>
+ <div class="review-strip" aria-label="رأي عميل">
+       <blockquote class="rev"><p>«يعطيه العافية ما قصر»</p><footer>مستقل — مراجعة قانونية لعقود واتفاقيات</footer></blockquote>
+       <blockquote class="rev"><p>«شكرا جزيلا ماقصرت»</p><footer>مستقل — مراجعة وتدقيق عقد</footer></blockquote>
+diff --git a/terms.html b/terms.html
+index 88bd428..9d7b19c 100644
+--- a/terms.html
++++ b/terms.html
+@@ -74,7 +74,7 @@
+ </section></div></div>
+     <section>
+       <h2>1. نطاق الخدمة</h2>
+-      <p>يقدم الموقع خدمات صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد، عن بُعد، في مصر والعالم العربي. الخدمة تحريرية: تُنتج مسودة أو مذكرة ملاحظات، ولا تتضمن تمثيلًا أمام المحاكم أو الجهات الإدارية.</p>
++      <p>يقدم الموقع خدمات صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد، عن بُعد، في العالم العربي. الخدمة تحريرية: تُنتج مسودة أو مذكرة ملاحظات، ولا تتضمن تمثيلًا أمام المحاكم أو الجهات الإدارية.</p>
+       <p>نطاق كل طلب يُحدد في المراسلة قبل البدء: نوع الوثيقة، والأطراف، والملاحق، والمدة المتفق عليها للتسليم.</p>
+     </section>
+     <section>
+-- 
+2.34.1
+
