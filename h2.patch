@@ -1,0 +1,1399 @@
+diff --git a/about.html b/about.html
+index 4b8e6a1..223d2f2 100644
+--- a/about.html
++++ b/about.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+@@ -57,21 +58,18 @@
+     </nav></div>
+   <article class="wrap page">
+     <div class="page-head"><div class="page-head-copy"><h1>من نحن: فريق محامي عقود بخبرة تزيد على 20 عامًا في صياغة العقود</h1>
+-<section class="ai-answer">
++
++<details class="kg-more"><summary>التفاصيل الكاملة<span class="kg-more-n">13 بندًا</span></summary><div class="kg-more-body"><section class="ai-answer">
+ <p class="ai-direct"><strong>نحن فريق يصوغ ويراجع العقود والاتفاقيات للشركات والأفراد في العالم العربي، عن بُعد، بمسودة قابلة للتوقيع ومذكرة توضح البنود الحساسة.</strong></p>
+ <p>العمل يقوم به محامٍ مقيد بنقابة المحامين المصرية، بدرجة نقض، وحاصل على ماجستير في القانون، وبخبرة تتجاوز عشرين عامًا في صياغة العقود ومراجعتها. نعمل عن بُعد مع الشركات والأفراد، ونسلّم المسودة خلال ٤٨ ساعة من استلام المعلومات الكاملة، مع دورة تعديل واحدة.</p>
+ <ul class="ai-do"><li><strong>افعل:</strong> أرسل المستندات والملاحق كاملة قبل البدء.</li><li><strong>افعل:</strong> حدد الطرف الذي تمثله بوضوح حتى تُكتب البنود لحمايته.</li><li><strong>لا تفعل:</strong> تفترض أن المسودة تغني عن قراءتها قبل التوقيع.</li></ul>
+ <h3>هل تعملون خارج مصر؟</h3><p>نعمل عن بُعد مع عملاء في العالم العربي، والعقود تُكتب بما يتوافق مع قانون العمل والتنفيذ في مصر عند تنفيذها فيها.</p>
+ <h3>هل الخدمة تشمل الترافع؟</h3><p>لا. الخدمة صياغة ومراجعة تحريرية، ولا تشمل الترافع أو التمثيل أمام أي جهة.</p>
+-</section><div class="answer"><p class="q">من هو محامي عقود وأين يعمل؟</p>
+-      <p>فريق متخصص في صياغة ومراجعة العقود التجارية والمدنية والاتفاقيات والمخاطبات القانونية، بخبرة تزيد على 20 عامًا. يخدم الشركات والأفراد في العالم العربي عن بُعد، بسرية تامة وتسليم معتاد خلال 48 ساعة. والعمل يجري عن بُعد بمستندات رقمية موقّعة.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-about.svg" alt="رسم توضيحي: من نحن: فريق محامي عقود بخبرة تزيد على 20 عامًا في صياغة العقود" width="200" height="150" loading="lazy" decoding="async"></div>
+-    <section>
++</section><section>
+       <h2>1. ما نفعله بالضبط</h2>
+       <p>نعمل على الوثائق التعاقدية: نصوغ عقودًا جديدة، ونراجع عقودًا مكتوبة، ونقدم استشارات تعاقدية، ونكتب مخاطبات قانونية. كل خدمة تُقدَّم لوثيقة محددة، لا كاستشارة عامة.</p>
+       <p>الخدمة صياغة ومراجعة واستشارة تعاقدية، ولا تشمل الترافع أمام المحاكم أو تمثيل العميل في نزاع قائم.</p>
+-    </section>
+-  <figure class="photo-band"><img src="https://arabiccontracts.com/assets/img/signing.webp" alt="يد توقّع نسخة مطبوعة من عقد بقلم على مكتب" width="1200" height="675" loading="lazy" decoding="async"></figure>
+-    <section>
++    </section><section>
+       <h2>2. لمن نعمل</h2>
+       <ul>
+         <li>شركات صغيرة ومتوسطة توقّع عقودًا مع موردين أو عملاء أو موظفين.</li>
+@@ -79,13 +77,11 @@
+         <li>مؤسسون يبدأون أول علاقة تعاقدية مكتوبة مع شريك أو مستثمر.</li>
+         <li>أفراد أمامهم عقد يحتاج قراءة مستقلة قبل التوقيع.</li>
+       </ul>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>3. أين نعمل وكيف نصل إلى العميل</h2>
+       <p>نعمل عن بُعد، ونخدم عملاء في العالم العربي. التواصل والملفات تمر عبر قنوات رقمية، والتوقيع يتم بين أطراف العقد مباشرة.</p>
+       <p>عند اختلاف الدول، نحدد في الوثيقة القانون الواجب التطبيق وجهة فض النزاع، ونوضح ما يحتاج خطوة محلية مثل التصديق أو التسجيل.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>4. كيف نعمل: أربع مراحل</h2>
+       <ul>
+         <li><strong>الفهم:</strong> نقرأ ما لديك ونطرح أسئلة محددة عن العلاقة والالتزامات.</li>
+@@ -93,20 +89,16 @@
+         <li><strong>التسليم:</strong> مسودة ومذكرة ملاحظات خلال المدة المتفق عليها.</li>
+         <li><strong>التعديل:</strong> نطبق ملاحظاتك في دورة تعديل، ثم نسلّم النسخة النهائية.</li>
+       </ul>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>5. الخبرة وما تعنيه عمليًا</h2>
+       <p>خبرة تزيد على 20 عامًا في صياغة ومراجعة العقود تعني أننا رأينا أنواعًا متكررة من الأخطاء، ونعرف أي بند يُستخدم فعليًا عند الخلاف وأي بند يبقى زخرفة. هذه الخبرة لا تُترجم إلى ضمان نتيجة، بل إلى صياغة أدق وأسئلة أفضل قبل الكتابة.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>6. السرية</h2>
+       <p>ما ترسله يُستخدم لصياغة وثيقتك فقط، ولا يُشارك مع طرف آخر. إذا كان المستند حساسًا، نوقّع اتفاقية سرية قبل الاطلاع عليه. ويمكن أن تُطلب الوثيقة نفسها كاتفاقية سرية منفصلة عبر <a href="https://arabiccontracts.com/services/nda.html">صفحة اتفاقية السرية</a>.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>7. اللغة والتسليم</h2>
+       <p>نعمل بالعربية، ويمكن تسليم نسخة إنجليزية عند الحاجة مع توضيح النسخة المعتمدة عند التعارض. التسليم بصيغة Word وPDF، والتسليم المعتاد خلال 48 ساعة من استلام المعلومات الكاملة.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>8. ما لا نفعله</h2>
+       <ul>
+         <li>لا نترافع أمام المحاكم ولا نمثّل العميل في نزاع قائم.</li>
+@@ -114,8 +106,7 @@
+         <li>لا ننشر أسعارًا أو وعودًا بنتائج.</li>
+         <li>لا نستخدم بيانات عميل لصالح عميل آخر.</li>
+       </ul>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>9. كيف تعرف أن التعامل معنا مناسب لك؟</h2>
+       <ul>
+         <li>تحتاج وثيقة مكتوبة لا رأيًا عامًا.</li>
+@@ -123,24 +114,36 @@
+         <li>تقبل أن تُطرح عليك أسئلة قبل الكتابة.</li>
+         <li>تفضّل التسليم المكتوب على المكالمات الطويلة.</li>
+       </ul>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>10. الخلاصة</h2>
+       <p>نحن فريق يعمل على وثائق، لا على وعود. مقياس نجاحنا أن تكون وثيقتك واضحة بما يكفي لتنفيذها بلا تفسير إضافي.</p>
+       <p>القرار: إذا كان ما تحتاجه وثيقة تعاقدية، فابدأ من <a href="https://arabiccontracts.com/khadamat.html">صفحة الخدمات</a>.</p>
+-    </section>
+-        <section>
++    </section><section>
+       <h2>لماذا يثق العميل في العمل عن بُعد؟</h2>
+       <p>لأن الثقة في العمل التعاقدي تُبنى على ثلاثة أمور يمكن التحقق منها: مؤهل مهني واضح، ومخرج مكتوب قابل للمراجعة، وسرية منظمة. المؤهل هو قيد بنقابة المحامين المصرية ودرجة النقض والماجستير وخبرة تتجاوز عشرين عامًا. والمخرج مسودة تُقرأ وتُعدَّل، لا وعد شفهي. والسرية بند مكتوب عند الحاجة.</p>
+       <p>ولأن العمل عن بُعد يعني أن كل شيء موثق: الطلب، والمعلومات، والمسودة، والملاحظات. هذا ما يجعل المراجعة ممكنة ويقلل الاعتماد على الذاكرة أو المجاملة.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>أسئلة شائعة عن الفريق</h2>
+       <div class="faq-item"><h3>هل تعملون مع أفراد أم شركات فقط؟</h3><p>مع الاثنين. الأكثر شيوعًا عقود الشركات، لكن الأفراد يحتاجون مراجعة عقود و مخاطبات بشكل متكرر.</p></div>
+       <div class="faq-item"><h3>هل تظهر أسماء العملاء؟</h3><p>لا. لا ننشر أسماء عملاء أو تفاصيل أعمالهم.</p></div>
+       <div class="faq-item"><h3>هل يمكن التعامل بالبريد بدل واتساب؟</h3><p>يمكن الاتفاق على قناة التواصل المناسبة بعد أول طلب. البدء يكون عبر <a href="https://arabiccontracts.com/contact.html">صفحة التواصل</a>.</p></div>
+       <div class="faq-item"><h3>ما الذي يميز الفريق؟</h3><p>العمل على وثيقة محددة بمدة محددة، مع مذكرة توضح البنود الحساسة، بدل استشارة عامة بلا مخرج ملموس.</p></div>
+-    </section>
++    </section></div></details>
++<div class="answer"><p class="q">من هو محامي عقود وأين يعمل؟</p>
++      <p>فريق متخصص في صياغة ومراجعة العقود التجارية والمدنية والاتفاقيات والمخاطبات القانونية، بخبرة تزيد على 20 عامًا. يخدم الشركات والأفراد في العالم العربي عن بُعد، بسرية تامة وتسليم معتاد خلال 48 ساعة. والعمل يجري عن بُعد بمستندات رقمية موقّعة.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-about.svg" alt="رسم توضيحي: من نحن: فريق محامي عقود بخبرة تزيد على 20 عامًا في صياغة العقود" width="200" height="150" loading="lazy" decoding="async"></div>
++    
++  <figure class="photo-band"><img src="https://arabiccontracts.com/assets/img/signing.webp" alt="يد توقّع نسخة مطبوعة من عقد بقلم على مكتب" width="1200" height="675" loading="lazy" decoding="async"></figure>
++    
++    
++    
++    
++    
++    
++    
++    
++    
++        
++    
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل طلبك عبر واتساب، ونرسل قائمة المعلومات المطلوبة.</p>
+diff --git a/asila.html b/asila.html
+index 3b74376..a2d8c10 100644
+--- a/asila.html
++++ b/asila.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/cairo.html b/cairo.html
+index 463b48e..72ba415 100644
+--- a/cairo.html
++++ b/cairo.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/contact.html b/contact.html
+index 7e77db3..ba86ab4 100644
+--- a/contact.html
++++ b/contact.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/disclaimer.html b/disclaimer.html
+index bb5e253..7823dfd 100644
+--- a/disclaimer.html
++++ b/disclaimer.html
+@@ -47,6 +47,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+@@ -62,46 +63,48 @@
+   
+   <div class="wrap top-cta"></div>
+   <article class="wrap page"><div class="page-head"><div class="page-head-copy"><h1>إخلاء المسؤولية</h1>
+-<section class="ai-answer">
++
++<details class="kg-more"><summary>التفاصيل الكاملة<span class="kg-more-n">9 بندًا</span></summary><div class="kg-more-body"><section class="ai-answer">
+ <p class="ai-direct"><strong>المحتوى المنشور على هذا الموقع تعريفي عام، ولا يُعد استشارة قانونية لحالة بعينها، ولا يُغني عن مراجعة مستنداتك.</strong></p>
+ <p>نكتب هنا شروحًا عامة لبنود العقود وأسئلة شائعة، وهي مبنية على الممارسة العملية في صياغة العقود ومراجعتها. لكن كل عقد يختلف بحسب الأطراف والنشاط والقانون الواجب التطبيق، وما يصلح لحالة قد لا يصلح لأخرى. والنماذج المجانية المتاحة للاستخدام الشخصي تُقدَّم كما هي، ويبقى على من يستخدمها مراجعة ملاءمتها لحالته.</p>
+ <ul class="ai-do"><li><strong>افعل:</strong> استخدم المحتوى لفهم السؤال الذي تطرحه، ثم راجع حالتك بمستنداتها.</li><li><strong>افعل:</strong> تحقق من أي مدة أو إجراء قبل الاعتماد عليه في تعامل رسمي.</li><li><strong>لا تفعل:</strong> تبني قرارًا ماليًا أو تعاقديًا على مقال فقط.</li></ul>
+ <h3>هل المقالات استشارة قانونية؟</h3><p>لا. المقالات شروح عامة، والاستشارة تحتاج معرفة الوقائع والمستندات وطبيعة العلاقة.</p>
+ <h3>هل النماذج المجانية صالحة للتوقيع كما هي؟</h3><p>هي نقطة بداية. تحتاج تعديلًا بحسب أطرافك وملاحقك، ومراجعة قبل التوقيع.</p>
+-</section></div></div>
+-    <section>
++</section><section>
+       <h2>1. طبيعة المحتوى</h2>
+       <p>كل ما يُنشر على الموقع من مقالات وشروح وأسئلة شائعة هو محتوى تعريفي عام. لا يُقصد به تقديم رأي قانوني في واقعة معينة، ولا يُنشئ علاقة تكليف أو تمثيل.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>2. النماذج المجانية</h2>
+       <p>النماذج المتاحة للتحميل تُقدَّم للاستخدام الشخصي كما هي، وقد تحتاج تعديلًا بحسب حالتك. لا نضمن ملاءمتها لواقعة بعينها، ولا نتحمل مسؤولية استخدامها دون مراجعة.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>3. الدقة والتحديث</h2>
+       <p>نراجع المحتوى دوريًا، لكن الأنظمة والإجراءات تتغير. أي رقم أو مدة أو إجراء مذكور في مقال يجب التحقق منه قبل الاعتماد عليه في تعامل رسمي، ونرحب بمن ينبهنا إلى ما يحتاج تحديثًا.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>4. الروابط الخارجية</h2>
+       <p>قد يشير المقال إلى مصادر خارجية. لا نتحكم في محتواها ولا نتحمل مسؤوليته، وذكرها لا يعني اعتمادًا لكل ما فيها.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>5. المحتوى ليس وعدًا بنتيجة</h2>
+       <p>لا يتضمن الموقع أي وعد بنتيجة قضائية أو تجارية. نتائج أي إجراء تعتمد على وقائع الحالة والمستندات والجهة المختصة.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>6. التواصل</h2>
+       <p>لو احتجت رأيًا في حالتك، أرسل وصفًا موجزًا ومستنداتك من صفحة <a href="https://arabiccontracts.com/contact.html">تواصل</a>.</p>
+       <p class="note">آخر تحديث: ٢٢ ديسمبر ٢٠٢٦.</p>
+-    </section>
+-      <section>
++    </section><section>
+       <h2>كيف تستخدم المحتوى؟</h2>
+       <p>اقرأ المقال لتفهم السؤال، ثم انظر إلى مستنداتك: من الأطراف، وما مدة العلاقة، وما القانون الذي ينفذ العقد في بلد التنفيذ. المقال يعطيك الإطار، والمستندات تعطي الجواب.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>لا ضمان ولا تعويض عن الاستخدام</h2>
+       <p>يُقدَّم المحتوى والنماذج كما هي دون ضمان ملاءمتها لواقعة معينة. ومن يستخدمها يتحمل مسؤولية مراجعتها مع مستنداته قبل الاعتماد عليها في تعامل رسمي.</p>
+-    </section>
++    </section></div></details>
++</div></div>
++    
++    
++    
++    
++    
++    
++      
++    
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل نطاق التعاون والأطراف، ونرسل مسودة المذكرة.</p>
+diff --git a/giza.html b/giza.html
+index 4dc05ed..e6e4cfc 100644
+--- a/giza.html
++++ b/giza.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/index.html b/index.html
+index 7a27335..990076a 100644
+--- a/index.html
++++ b/index.html
+@@ -46,6 +46,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/khadamat.html b/khadamat.html
+index 8b77362..356b14c 100644
+--- a/khadamat.html
++++ b/khadamat.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/map.html b/map.html
+index e46dd60..155a43b 100644
+--- a/map.html
++++ b/map.html
+@@ -29,6 +29,7 @@
+     <a href="https://arabiccontracts.com/khadamat.html">الخدمات</a>
+     <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+     <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+   </nav>
+ </div></header>
+ <main id="main">
+diff --git a/privacy.html b/privacy.html
+index fef63bf..f246f99 100644
+--- a/privacy.html
++++ b/privacy.html
+@@ -44,6 +44,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+@@ -56,16 +57,14 @@
+     </nav></div>
+   <article class="wrap page">
+     <h1>سياسة الخصوصية: 6 نقاط تشرح كيف نتعامل مع بياناتك</h1>
+-<section class="ai-answer">
++
++<details class="kg-more"><summary>التفاصيل الكاملة<span class="kg-more-n">13 بندًا</span></summary><div class="kg-more-body"><section class="ai-answer">
+ <p class="ai-direct"><strong>نجمع ما ترسله لنا لتنفيذ طلبك فقط: بيانات التواصل، ووصف الطلب، والمستندات التي تختار إرسالها، ولا نبيعها ولا نشاركها مع طرف آخر.</strong></p>
+ <p>التواصل يبدأ عادة عبر واتساب أو البريد، فتُحفظ الرسائل والمستندات المرفقة لتنفيذ الطلب وللمراجعة بعده. والموقع نفسه يستخدم أدوات تحليل وإعلانات (Google AdSense) التي قد تستخدم الكوكيز لعرض إعلانات مناسبة، دون أن نطّلع على بيانات شخصية محددة من خلالها.</p>
+ <ul class="ai-do"><li><strong>افعل:</strong> أرسل فقط ما يلزم لتنفيذ طلبك.</li><li><strong>افعل:</strong> اطلب حذف مستنداتك بعد التسليم إن أردت.</li><li><strong>لا تفعل:</strong> ترسل بيانات حساسة لا يحتاجها الطلب.</li></ul>
+ <h3>هل تشاركون بياناتي مع طرف آخر؟</h3><p>لا. تُستخدم لتنفيذ طلبك فقط، ولا تُشارك مع أي طرف ثالث.</p>
+ <h3>هل الموقع يستخدم الكوكيز؟</h3><p>نعم، عبر أدوات تحليل وإعلانات مثل Google AdSense، ويمكنك ضبط الكوكيز من إعدادات متصفحك.</p>
+-</section>
+-    <div class="answer"><p class="q">ما البيانات التي نجمعها وكيف نستخدمها؟</p>
+-      <p>نجمع فقط ما ترسله لتنفيذ طلبك: بيانات التواصل، ووصف الطلب، والوثائق التي تشاركها. نستخدمها لصياغة أو مراجعة وثيقتك ولا نشاركها مع أي طرف آخر. يمكنك طلب حذف بياناتك في أي وقت، وتفاصيل الاحتفاظ موضحة في النقاط التالية. ولا تُستخدم بياناتك في أي تسويق.</p></div>
+-    <section>
++</section><section>
+       <h2>1. ما الذي نجمعه؟</h2>
+       <ul>
+         <li>بيانات التواصل التي ترسلها عبر واتساب.</li>
+@@ -73,20 +72,16 @@
+         <li>المراسلات المتعلقة بالطلب.</li>
+       </ul>
+       <p>لا نطلب بيانات دفع عبر المحادثة، ولا نجمع بيانات عن تصفحك داخل الموقع.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>2. لماذا نجمعه؟</h2>
+       <p>لغرض واحد: تنفيذ الخدمة المطلوبة. لا نستخدم بياناتك في تسويق، ولا نبيعها، ولا نشاركها مع أي طرف ثالث إلا إذا طلبت ذلك كتابةً أو ألزمنا القانون.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>3. مدة الاحتفاظ</h2>
+       <p>نحتفظ بالوثائق والمراسلات للمدة اللازمة لإتمام العمل والرجوع إليها عند الحاجة، ثم نحذفها عند طلبك. إذا كان الاحتفاظ مطلوبًا لالتزام نظامي، نوضح ذلك عند الطلب.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>4. من يصل إلى بياناتك؟</h2>
+       <p>من يعمل على طلبك فقط. لا تُشارك الوثائق مع أي طرف آخر، ولا تُستخدم بيانات عميل في عمل عميل آخر.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>5. حقوقك</h2>
+       <ul>
+         <li>طلب نسخة من بياناتك.</li>
+@@ -94,38 +89,46 @@
+         <li>طلب حذف بياناتك بعد انتهاء العمل.</li>
+         <li>سحب موافقتك على الاحتفاظ بالوثائق.</li>
+       </ul>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>6. أمان البيانات</h2>
+       <p>نستخدم قنوات تواصل مباشرة، ولا نطلب كلمات مرور أو رموز تحقق. إذا احتجت إرسال مستند حساس، يمكن توقيع اتفاقية سرية أولًا عبر <a href="https://arabiccontracts.com/services/nda.html">صفحة اتفاقية السرية</a>، وقبل إرسال أي طلب يمكنك مراجعة <a href="https://arabiccontracts.com/khadamat.html">قائمة الخدمات</a> لتحديد ما تحتاجه بدقة.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>7. الموقع والتحليلات</h2>
+       <p>هذا الموقع صفحات ثابتة لا تسجّل حسابات ولا تستخدم أدوات تتبع إعلانية. إذا أُضيفت أداة تحليلات لاحقًا، تُحدَّث هذه الصفحة ويُذكر نوع البيانات التي تجمعها.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>8. الخلاصة</h2>
+       <p>بياناتك تُجمع لغرض تنفيذ طلبك فقط، ويمكنك طلب حذفها متى شئت. أي تغيير في هذه السياسة يُنشر على هذه الصفحة، ويمكنك مراجعة <a href="https://arabiccontracts.com/contact.html">صفحة التواصل</a> لطلب أي تعديل.</p>
+-    </section>
+-      <section>
++    </section><section>
+       <h2>الكوكيز والإعلانات</h2>
+       <p>يستخدم الموقع Google AdSense لعرض إعلانات، وقد تستخدم جوجل كوكيز لعرض إعلانات مبنية على زياراتك لموقعنا ومواقع أخرى. يمكنك تعطيل الكوكيز من إعدادات المتصفح أو من إعدادات إعلانات جوجل، مع العلم أن التعطيل قد يؤثر في عرض بعض العناصر.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>حقوق الزائر</h2>
+       <ul><li>طلب نسخة من بياناتك المحفوظة عندنا.</li><li>طلب تصحيح أي بيانات غير دقيقة.</li><li>طلب حذف مستنداتك بعد التسليم.</li><li>سحب موافقتك على التواصل في أي وقت.</li></ul>
+       <p>لتنفيذ أي من هذه الحقوق، أرسل طلبك من صفحة <a href="https://arabiccontracts.com/contact.html">تواصل</a>.</p>
+-    </section>
+-        <section>
++    </section><section>
+       <h2>من يصل إلى البيانات؟</h2>
+       <p>من ينفذ الطلب فقط. لا تُشارك المستندات مع طرف ثالث، ولا تُستخدم لأي غرض غير تنفيذ الطلب. وأدوات التحليل والإعلانات ترى بيانات مجمّعة عن الزيارات لا محتوى رسائلك.</p>
+       <p>وعند استخدام مزوّد استضافة أو بريد، تُعالج البيانات على خوادمه بحدود ما يحتاجه التشغيل، ولا تُباع لأي جهة.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>مدة الاحتفاظ وتفاصيل الأمان</h2>
+       <p>نحفظ المستندات لمدة تنفيذ الطلب ولمدة مراجعة معقولة بعده، ثم يمكن حذفها بناءً على طلبك. ونستخدم كلمات مرور ووصولًا محدودًا لحسابات التواصل والبريد، ونطلب من العميل عدم إرسال كلمات مرور أو أرقام بطاقات في المراسلة.</p>
+       <p>ولو حدث أي وصول غير مصرح به، نُبلغ العميل المعني ونتخذ إجراءً فوريًا لتقييد الوصول.</p>
+-    </section>
++    </section></div></details>
++
++    <div class="answer"><p class="q">ما البيانات التي نجمعها وكيف نستخدمها؟</p>
++      <p>نجمع فقط ما ترسله لتنفيذ طلبك: بيانات التواصل، ووصف الطلب، والوثائق التي تشاركها. نستخدمها لصياغة أو مراجعة وثيقتك ولا نشاركها مع أي طرف آخر. يمكنك طلب حذف بياناتك في أي وقت، وتفاصيل الاحتفاظ موضحة في النقاط التالية. ولا تُستخدم بياناتك في أي تسويق.</p></div>
++    
++    
++    
++    
++    
++    
++    
++    
++      
++    
++        
++    
+   </article>
+ </main>
+ <footer class="site-footer">
+diff --git a/samples.html b/samples.html
+index 1c3b83e..f331519 100644
+--- a/samples.html
++++ b/samples.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/brokerage-contracts.html b/services/brokerage-contracts.html
+index 7536fa1..4d42da0 100644
+--- a/services/brokerage-contracts.html
++++ b/services/brokerage-contracts.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/brokerage-contracts/brokerage-confidentiality-in-business-sale.html b/services/brokerage-contracts/brokerage-confidentiality-in-business-sale.html
+index c571b68..f9d5927 100644
+--- a/services/brokerage-contracts/brokerage-confidentiality-in-business-sale.html
++++ b/services/brokerage-contracts/brokerage-confidentiality-in-business-sale.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/brokerage-contracts/exclusive-vs-nonexclusive-brokerage.html b/services/brokerage-contracts/exclusive-vs-nonexclusive-brokerage.html
+index 2c172ad..629c34f 100644
+--- a/services/brokerage-contracts/exclusive-vs-nonexclusive-brokerage.html
++++ b/services/brokerage-contracts/exclusive-vs-nonexclusive-brokerage.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/brokerage-contracts/protecting-broker-commission.html b/services/brokerage-contracts/protecting-broker-commission.html
+index 6263d84..b0de805 100644
+--- a/services/brokerage-contracts/protecting-broker-commission.html
++++ b/services/brokerage-contracts/protecting-broker-commission.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/commercial-lease.html b/services/commercial-lease.html
+index 01de6b2..6327f20 100644
+--- a/services/commercial-lease.html
++++ b/services/commercial-lease.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/construction-contracts.html b/services/construction-contracts.html
+index 97ae3b2..319484d 100644
+--- a/services/construction-contracts.html
++++ b/services/construction-contracts.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/contract-drafting.html b/services/contract-drafting.html
+index 5c3d0ca..b388be4 100644
+--- a/services/contract-drafting.html
++++ b/services/contract-drafting.html
+@@ -48,6 +48,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/contract-review.html b/services/contract-review.html
+index c36947b..62790e5 100644
+--- a/services/contract-review.html
++++ b/services/contract-review.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/contract-review/arbitration-clause-review.html b/services/contract-review/arbitration-clause-review.html
+index 8c8c820..2dd7b0d 100644
+--- a/services/contract-review/arbitration-clause-review.html
++++ b/services/contract-review/arbitration-clause-review.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/contract-review/how-to-review-a-contract.html b/services/contract-review/how-to-review-a-contract.html
+index 2cf0470..7cad7c5 100644
+--- a/services/contract-review/how-to-review-a-contract.html
++++ b/services/contract-review/how-to-review-a-contract.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/contract-review/pre-signature-checklist.html b/services/contract-review/pre-signature-checklist.html
+index c7d7f6f..ab95546 100644
+--- a/services/contract-review/pre-signature-checklist.html
++++ b/services/contract-review/pre-signature-checklist.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/cooperation-agreement.html b/services/cooperation-agreement.html
+index 6a210cd..dc9e9da 100644
+--- a/services/cooperation-agreement.html
++++ b/services/cooperation-agreement.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/cooperation-agreement/ending-a-cooperation-agreement.html b/services/cooperation-agreement/ending-a-cooperation-agreement.html
+index 1a206e6..a71a4f8 100644
+--- a/services/cooperation-agreement/ending-a-cooperation-agreement.html
++++ b/services/cooperation-agreement/ending-a-cooperation-agreement.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/cooperation-agreement/profit-sharing-in-cooperation.html b/services/cooperation-agreement/profit-sharing-in-cooperation.html
+index b08180e..ea2d0f4 100644
+--- a/services/cooperation-agreement/profit-sharing-in-cooperation.html
++++ b/services/cooperation-agreement/profit-sharing-in-cooperation.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/cooperation-agreement/roles-and-contributions-in-cooperation.html b/services/cooperation-agreement/roles-and-contributions-in-cooperation.html
+index e39a2ad..9de37d5 100644
+--- a/services/cooperation-agreement/roles-and-contributions-in-cooperation.html
++++ b/services/cooperation-agreement/roles-and-contributions-in-cooperation.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/drafting-commercial-contracts.html b/services/drafting-commercial-contracts.html
+index c8a8de6..21e7b48 100644
+--- a/services/drafting-commercial-contracts.html
++++ b/services/drafting-commercial-contracts.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/drafting-commercial-contracts/clauses-that-protect-your-company.html b/services/drafting-commercial-contracts/clauses-that-protect-your-company.html
+index b0d55a5..0b9c306 100644
+--- a/services/drafting-commercial-contracts/clauses-that-protect-your-company.html
++++ b/services/drafting-commercial-contracts/clauses-that-protect-your-company.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/drafting-commercial-contracts/liquidated-damages-in-commercial-contracts.html b/services/drafting-commercial-contracts/liquidated-damages-in-commercial-contracts.html
+index 6e3a9d0..ef1ba18 100644
+--- a/services/drafting-commercial-contracts/liquidated-damages-in-commercial-contracts.html
++++ b/services/drafting-commercial-contracts/liquidated-damages-in-commercial-contracts.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/drafting-commercial-contracts/payment-terms-in-commercial-contracts.html b/services/drafting-commercial-contracts/payment-terms-in-commercial-contracts.html
+index 8e1af49..b0018b6 100644
+--- a/services/drafting-commercial-contracts/payment-terms-in-commercial-contracts.html
++++ b/services/drafting-commercial-contracts/payment-terms-in-commercial-contracts.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/employment-contracts.html b/services/employment-contracts.html
+index 4da619b..1fd887a 100644
+--- a/services/employment-contracts.html
++++ b/services/employment-contracts.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/employment-contracts/employment-contract-mistakes.html b/services/employment-contracts/employment-contract-mistakes.html
+index 6d2b5c7..268e1c4 100644
+--- a/services/employment-contracts/employment-contract-mistakes.html
++++ b/services/employment-contracts/employment-contract-mistakes.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/employment-contracts/terminating-an-employment-contract.html b/services/employment-contracts/terminating-an-employment-contract.html
+index 37ffad0..8e97a54 100644
+--- a/services/employment-contracts/terminating-an-employment-contract.html
++++ b/services/employment-contracts/terminating-an-employment-contract.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/employment-contracts/what-must-be-in-an-employment-contract.html b/services/employment-contracts/what-must-be-in-an-employment-contract.html
+index 33a25cd..0eb80f1 100644
+--- a/services/employment-contracts/what-must-be-in-an-employment-contract.html
++++ b/services/employment-contracts/what-must-be-in-an-employment-contract.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/index.html b/services/index.html
+index d3284b7..800a9e2 100644
+--- a/services/index.html
++++ b/services/index.html
+@@ -43,6 +43,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/legal-consultation.html b/services/legal-consultation.html
+index 17fdcf7..ae208ce 100644
+--- a/services/legal-consultation.html
++++ b/services/legal-consultation.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/legal-consultation/how-to-prepare-for-a-legal-consultation.html b/services/legal-consultation/how-to-prepare-for-a-legal-consultation.html
+index 7488d85..6ccbb0f 100644
+--- a/services/legal-consultation/how-to-prepare-for-a-legal-consultation.html
++++ b/services/legal-consultation/how-to-prepare-for-a-legal-consultation.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/legal-consultation/remote-consultation-confidentiality.html b/services/legal-consultation/remote-consultation-confidentiality.html
+index 535e9e9..902639c 100644
+--- a/services/legal-consultation/remote-consultation-confidentiality.html
++++ b/services/legal-consultation/remote-consultation-confidentiality.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/legal-consultation/when-to-ask-a-contract-lawyer.html b/services/legal-consultation/when-to-ask-a-contract-lawyer.html
+index 003daca..e74ab9f 100644
+--- a/services/legal-consultation/when-to-ask-a-contract-lawyer.html
++++ b/services/legal-consultation/when-to-ask-a-contract-lawyer.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/legal-correspondence.html b/services/legal-correspondence.html
+index 975ae48..62e46be 100644
+--- a/services/legal-correspondence.html
++++ b/services/legal-correspondence.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/legal-correspondence/contract-notices-and-how-to-serve-them.html b/services/legal-correspondence/contract-notices-and-how-to-serve-them.html
+index 3e2415b..f1aca81 100644
+--- a/services/legal-correspondence/contract-notices-and-how-to-serve-them.html
++++ b/services/legal-correspondence/contract-notices-and-how-to-serve-them.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/legal-correspondence/how-to-respond-to-a-legal-notice.html b/services/legal-correspondence/how-to-respond-to-a-legal-notice.html
+index 66b25ed..fcbc386 100644
+--- a/services/legal-correspondence/how-to-respond-to-a-legal-notice.html
++++ b/services/legal-correspondence/how-to-respond-to-a-legal-notice.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/legal-correspondence/how-to-write-a-legal-notice.html b/services/legal-correspondence/how-to-write-a-legal-notice.html
+index 76ebc3e..2ec56ad 100644
+--- a/services/legal-correspondence/how-to-write-a-legal-notice.html
++++ b/services/legal-correspondence/how-to-write-a-legal-notice.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/maintenance-contracts.html b/services/maintenance-contracts.html
+index 87a39be..eaa92e6 100644
+--- a/services/maintenance-contracts.html
++++ b/services/maintenance-contracts.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/maintenance-contracts/business-continuity-in-maintenance-contracts.html b/services/maintenance-contracts/business-continuity-in-maintenance-contracts.html
+index 7f4eb81..49637ab 100644
+--- a/services/maintenance-contracts/business-continuity-in-maintenance-contracts.html
++++ b/services/maintenance-contracts/business-continuity-in-maintenance-contracts.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/maintenance-contracts/preventive-maintenance-schedule-in-contracts.html b/services/maintenance-contracts/preventive-maintenance-schedule-in-contracts.html
+index f81d271..6445d92 100644
+--- a/services/maintenance-contracts/preventive-maintenance-schedule-in-contracts.html
++++ b/services/maintenance-contracts/preventive-maintenance-schedule-in-contracts.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/maintenance-contracts/what-a-maintenance-contract-covers.html b/services/maintenance-contracts/what-a-maintenance-contract-covers.html
+index ec48e25..dfe8780 100644
+--- a/services/maintenance-contracts/what-a-maintenance-contract-covers.html
++++ b/services/maintenance-contracts/what-a-maintenance-contract-covers.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/management-contracts.html b/services/management-contracts.html
+index c47aafe..5d66b58 100644
+--- a/services/management-contracts.html
++++ b/services/management-contracts.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/management-contracts/conflicts-of-interest-in-management-contracts.html b/services/management-contracts/conflicts-of-interest-in-management-contracts.html
+index 2b3a5ad..cc02530 100644
+--- a/services/management-contracts/conflicts-of-interest-in-management-contracts.html
++++ b/services/management-contracts/conflicts-of-interest-in-management-contracts.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/management-contracts/manager-authority-and-liability.html b/services/management-contracts/manager-authority-and-liability.html
+index 6638df9..71aa18a 100644
+--- a/services/management-contracts/manager-authority-and-liability.html
++++ b/services/management-contracts/manager-authority-and-liability.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/management-contracts/performance-reporting-in-management-contracts.html b/services/management-contracts/performance-reporting-in-management-contracts.html
+index 97b228d..b2ecbf9 100644
+--- a/services/management-contracts/performance-reporting-in-management-contracts.html
++++ b/services/management-contracts/performance-reporting-in-management-contracts.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/marketing-contracts.html b/services/marketing-contracts.html
+index 5c7c620..934ac59 100644
+--- a/services/marketing-contracts.html
++++ b/services/marketing-contracts.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/marketing-contracts/ad-account-ownership-in-marketing-contracts.html b/services/marketing-contracts/ad-account-ownership-in-marketing-contracts.html
+index 8cbc095..bcd430e 100644
+--- a/services/marketing-contracts/ad-account-ownership-in-marketing-contracts.html
++++ b/services/marketing-contracts/ad-account-ownership-in-marketing-contracts.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/marketing-contracts/marketing-commission-when-deal-cancels.html b/services/marketing-contracts/marketing-commission-when-deal-cancels.html
+index d338011..d9cd8c3 100644
+--- a/services/marketing-contracts/marketing-commission-when-deal-cancels.html
++++ b/services/marketing-contracts/marketing-commission-when-deal-cancels.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/marketing-contracts/marketing-kpis-in-contracts.html b/services/marketing-contracts/marketing-kpis-in-contracts.html
+index 79f0317..d6e22d7 100644
+--- a/services/marketing-contracts/marketing-kpis-in-contracts.html
++++ b/services/marketing-contracts/marketing-kpis-in-contracts.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/mou.html b/services/mou.html
+index c00e761..13fa321 100644
+--- a/services/mou.html
++++ b/services/mou.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/mou/mou-common-mistakes.html b/services/mou/mou-common-mistakes.html
+index bb570c4..3c70364 100644
+--- a/services/mou/mou-common-mistakes.html
++++ b/services/mou/mou-common-mistakes.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/mou/mou-vs-contract.html b/services/mou/mou-vs-contract.html
+index ed21838..4b5d897 100644
+--- a/services/mou/mou-vs-contract.html
++++ b/services/mou/mou-vs-contract.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/mou/protecting-your-idea-before-partnership.html b/services/mou/protecting-your-idea-before-partnership.html
+index 316767b..f2b526e 100644
+--- a/services/mou/protecting-your-idea-before-partnership.html
++++ b/services/mou/protecting-your-idea-before-partnership.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/nda.html b/services/nda.html
+index 845bd83..a693f9f 100644
+--- a/services/nda.html
++++ b/services/nda.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/nda/nda-common-mistakes.html b/services/nda/nda-common-mistakes.html
+index 8cd611b..43eb5ba 100644
+--- a/services/nda/nda-common-mistakes.html
++++ b/services/nda/nda-common-mistakes.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/nda/when-you-need-an-nda.html b/services/nda/when-you-need-an-nda.html
+index f145cad..36fe5a7 100644
+--- a/services/nda/when-you-need-an-nda.html
++++ b/services/nda/when-you-need-an-nda.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/services-contracts.html b/services/services-contracts.html
+index 2fa910b..129f3aa 100644
+--- a/services/services-contracts.html
++++ b/services/services-contracts.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/services-contracts/how-to-write-scope-of-work.html b/services/services-contracts/how-to-write-scope-of-work.html
+index 2a54bf7..b831cef 100644
+--- a/services/services-contracts/how-to-write-scope-of-work.html
++++ b/services/services-contracts/how-to-write-scope-of-work.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/services-contracts/preventing-scope-creep-in-services-contracts.html b/services/services-contracts/preventing-scope-creep-in-services-contracts.html
+index 1e18d3c..b4be4a8 100644
+--- a/services/services-contracts/preventing-scope-creep-in-services-contracts.html
++++ b/services/services-contracts/preventing-scope-creep-in-services-contracts.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/services-contracts/service-level-in-services-contracts.html b/services/services-contracts/service-level-in-services-contracts.html
+index 28c8bae..494ff71 100644
+--- a/services/services-contracts/service-level-in-services-contracts.html
++++ b/services/services-contracts/service-level-in-services-contracts.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/social-media-management.html b/services/social-media-management.html
+index 020f286..2e02851 100644
+--- a/services/social-media-management.html
++++ b/services/social-media-management.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/social-media-management/content-ownership-and-creator-rights.html b/services/social-media-management/content-ownership-and-creator-rights.html
+index d5cc87d..9d07b24 100644
+--- a/services/social-media-management/content-ownership-and-creator-rights.html
++++ b/services/social-media-management/content-ownership-and-creator-rights.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/social-media-management/measuring-social-media-results.html b/services/social-media-management/measuring-social-media-results.html
+index 533884c..7f4705f 100644
+--- a/services/social-media-management/measuring-social-media-results.html
++++ b/services/social-media-management/measuring-social-media-results.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/social-media-management/social-media-management-clauses.html b/services/social-media-management/social-media-management-clauses.html
+index db4a19e..c244334 100644
+--- a/services/social-media-management/social-media-management-clauses.html
++++ b/services/social-media-management/social-media-management-clauses.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/supply-contracts.html b/services/supply-contracts.html
+index ea509b3..a174977 100644
+--- a/services/supply-contracts.html
++++ b/services/supply-contracts.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/supply-contracts/international-supply-terms.html b/services/supply-contracts/international-supply-terms.html
+index b531410..d362a1e 100644
+--- a/services/supply-contracts/international-supply-terms.html
++++ b/services/supply-contracts/international-supply-terms.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/supply-contracts/quality-and-inspection-in-supply-contracts.html b/services/supply-contracts/quality-and-inspection-in-supply-contracts.html
+index dd9966d..abb5926 100644
+--- a/services/supply-contracts/quality-and-inspection-in-supply-contracts.html
++++ b/services/supply-contracts/quality-and-inspection-in-supply-contracts.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/supply-contracts/supply-contract-delivery-terms.html b/services/supply-contracts/supply-contract-delivery-terms.html
+index 4fb2652..15961b4 100644
+--- a/services/supply-contracts/supply-contract-delivery-terms.html
++++ b/services/supply-contracts/supply-contract-delivery-terms.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/website-programming-contract.html b/services/website-programming-contract.html
+index b44ea83..8b4fb8a 100644
+--- a/services/website-programming-contract.html
++++ b/services/website-programming-contract.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/website-programming-contract/handover-and-warranty-in-programming-contracts.html b/services/website-programming-contract/handover-and-warranty-in-programming-contracts.html
+index 9dec220..2cfbb7a 100644
+--- a/services/website-programming-contract/handover-and-warranty-in-programming-contracts.html
++++ b/services/website-programming-contract/handover-and-warranty-in-programming-contracts.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/website-programming-contract/mobile-app-development-contract.html b/services/website-programming-contract/mobile-app-development-contract.html
+index 5938213..d83810f 100644
+--- a/services/website-programming-contract/mobile-app-development-contract.html
++++ b/services/website-programming-contract/mobile-app-development-contract.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/website-programming-contract/programming-contract-scope-and-delivery.html b/services/website-programming-contract/programming-contract-scope-and-delivery.html
+index ef9eb5f..a01f86b 100644
+--- a/services/website-programming-contract/programming-contract-scope-and-delivery.html
++++ b/services/website-programming-contract/programming-contract-scope-and-delivery.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/websites-apps-contracts.html b/services/websites-apps-contracts.html
+index 3b7819b..e5dad9a 100644
+--- a/services/websites-apps-contracts.html
++++ b/services/websites-apps-contracts.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/websites-apps-contracts/hosting-and-cloud-services-contract.html b/services/websites-apps-contracts/hosting-and-cloud-services-contract.html
+index 1c6d45b..75b707f 100644
+--- a/services/websites-apps-contracts/hosting-and-cloud-services-contract.html
++++ b/services/websites-apps-contracts/hosting-and-cloud-services-contract.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/websites-apps-contracts/privacy-policy-what-to-include.html b/services/websites-apps-contracts/privacy-policy-what-to-include.html
+index a06d3d7..af419cb 100644
+--- a/services/websites-apps-contracts/privacy-policy-what-to-include.html
++++ b/services/websites-apps-contracts/privacy-policy-what-to-include.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/services/websites-apps-contracts/terms-of-use-for-websites.html b/services/websites-apps-contracts/terms-of-use-for-websites.html
+index 608d942..01469de 100644
+--- a/services/websites-apps-contracts/terms-of-use-for-websites.html
++++ b/services/websites-apps-contracts/terms-of-use-for-websites.html
+@@ -45,6 +45,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+diff --git a/terms.html b/terms.html
+index 80824bf..a9bbbdf 100644
+--- a/terms.html
++++ b/terms.html
+@@ -47,6 +47,7 @@
+       <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
+     </nav>
+   </div>
+ </header>
+@@ -62,69 +63,71 @@
+   
+   <div class="wrap top-cta"></div>
+   <article class="wrap page"><div class="page-head"><div class="page-head-copy"><h1>الشروط والأحكام</h1>
+-<section class="ai-answer">
++<section>
++      <h2>التسليم والتعديلات</h2>
++      <p>التسليم المعتاد خلال ٤٨ ساعة من استلام المعلومات الكاملة، ويُحدد قبل البدء في المشاريع ذات الملاحق الفنية أو الأطراف المتعددة. وتشمل الخدمة دورة تعديل واحدة بعد ملاحظات العميل، وما زاد عليها يُتفق عليه كتابةً.</p>
++    </section><section>
++      <h2>الدفع والتسليم</h2>
++      <p>التعامل كله عن بُعد: مش بتدفع لحد ما تشوف الشغل.</p>
++      <p>الملف بيوصلك بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة توضح البنود الحساسة.</p>
++      <p>التعديلات المشمولة دورة واحدة، وأي تعديل إضافي بيتفق عليه قبل تنفيذه.</p>
++    </section><section>
++      <h2>إلغاء الطلب</h2>
++      <p>يمكن إلغاء الطلب قبل بدء العمل دون التزام. وبعد بدء العمل، يُستحق مقابل ما أُنجز حتى تاريخ الإلغاء، ويُسلَّم ما تم إعداده.</p>
++    </section>
++<details class="kg-more"><summary>التفاصيل الكاملة<span class="kg-more-n">11 بندًا</span></summary><div class="kg-more-body"><section class="ai-answer">
+ <p class="ai-direct"><strong>هذه الشروط تحكم استخدام موقع محامي عقود وخدماته: نطاق الخدمة، وحدود المسؤولية، والملكية، والسرية، والقانون الواجب التطبيق.</strong></p>
+ <p>الخدمة التي يقدمها الموقع هي صياغة ومراجعة تحريرية للعقود والاتفاقيات والمخاطبات، وليست تمثيلًا أمام المحاكم ولا استشارة قضائية. باستخدامك الموقع أو طلبك خدمة، فإنك توافق على الشروط الواردة في هذه الصفحة.</p>
+ <ul class="ai-do"><li><strong>افعل:</strong> راجع النطاق والملاحق قبل اعتماد أي مسودة للتوقيع.</li><li><strong>افعل:</strong> أرسل معلومات كاملة ودقيقة لأن جودة المخرج تعتمد عليها.</li><li><strong>لا تفعل:</strong> تعتبر المسودة رأيًا نهائيًا في نزاع قائم دون مراجعة مستنداتك.</li></ul>
+ <h3>هل الخدمة تشمل الترافع أمام المحاكم؟</h3><p>لا. الخدمة صياغة ومراجعة تحريرية للعقود والمخاطبات، ولا تشمل الترافع أو التمثيل أمام أي جهة قضائية أو إدارية.</p>
+ <h3>هل يمكن الاعتماد على المسودة كاستشارة قضائية؟</h3><p>لا تُعد المسودة استشارة قضائية في نزاع قائم. كل حالة لها ملابساتها ومستنداتها، وتحتاج مراجعة منفصلة.</p>
+-</section></div></div>
+-    <section>
++</section><section>
+       <h2>1. نطاق الخدمة</h2>
+       <p>يقدم الموقع خدمات صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد، عن بُعد، في العالم العربي. الخدمة تحريرية: تُنتج مسودة أو مذكرة ملاحظات، ولا تتضمن تمثيلًا أمام المحاكم أو الجهات الإدارية.</p>
+       <p>نطاق كل طلب يُحدد في المراسلة قبل البدء: نوع الوثيقة، والأطراف، والملاحق، والمدة المتفق عليها للتسليم.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>2. ما لا تشمله الخدمة</h2>
+       <ul><li>الترافع أو التمثيل أمام أي جهة قضائية أو إدارية.</li><li>استشارة قضائية في نزاع قائم تحتاج فحص مستندات.</li><li>ضمان نتيجة تجارية أو حكم أو موقف قانوني معين.</li><li>مراجعة مستندات لم تُرسل إلينا قبل التسليم.</li></ul>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>3. التزامات العميل</h2>
+       <p>يلتزم العميل بإرسال معلومات كاملة ودقيقة عن الأطراف والعلاقة والملاحق، وبمراجعة المسودة قبل التوقيع، وبعدم اعتبار أي مسودة نهائية قبل اعتمادها. المعلومات الناقصة تُنتج مسودة ناقصة، ونوضح ذلك عند التسليم.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>4. حدود المسؤولية</h2>
+       <p>تُقدَّم المسودة كعمل تحريري مبني على المعلومات المرسلة. لا نتحمل مسؤولية نتيجة تجارية أو نزاع نشأ عن معلومات غير مكتملة أو عن تعديلات أُجريت على المسودة بعد تسليمها دون علمنا. وتبقى مسؤولية التوقيع وقرار التعاقد على العميل.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>5. الملكية</h2>
+       <p>المسودة المسلّمة ملك للعميل بعد سداد مقابل الخدمة إن وُجد، ويجوز له تعديلها واستخدامها في شأنه الخاص. وتبقى قوالب العمل الداخلية وأدوات الصياغة ملكًا للموقع، ولا يجوز إعادة نشرها أو بيعها كخدمة.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>6. السرية</h2>
+       <p>ما يرسله العميل يُستخدم لتنفيذ طلبه فقط، ولا يُشارك مع طرف آخر. تُحفظ المستندات لمدة تنفيذ الطلب وللمدة اللازمة للمراجعة، ويمكن طلب حذفها بعد التسليم. التفاصيل في صفحة <a href="https://arabiccontracts.com/privacy.html">الخصوصية</a>.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>7. الاستخدام المسموح</h2>
+       <p>لا يجوز استخدام الموقع أو مخرجاته في نشاط مخالف للقانون، أو لتقديم خدمة قانونية للغير باسم الموقع، أو لإعادة بيع المسودات كمنتج جاهز.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>8. التعديلات على الشروط</h2>
+       <p>قد تُحدَّث هذه الشروط عند تغيّر الخدمة. النسخة السارية هي المنشورة على هذه الصفحة، وتاريخ آخر تحديث مذكور في نهاية الصفحة.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>9. القانون الواجب التطبيق</h2>
+       <p>تخضع هذه الشروط للقانون المصري. وأي خلاف يُحاول حله بالتفاهم أولًا، ثم أمام الجهات المختصة وفقًا للقانون المصري.</p>
+-    </section>
+-    <section>
++    </section><section>
+       <h2>10. التواصل</h2>
+       <p>لأي استفسار عن هذه الشروط، تواصل عبر واتساب من زر التواصل في الصفحة، أو من صفحة <a href="https://arabiccontracts.com/contact.html">تواصل</a>.</p>
+       <p class="note">آخر تحديث: ٢٢ ديسمبر ٢٠٢٦.</p>
+-    </section>
+-      <section>
+-      <h2>التسليم والتعديلات</h2>
+-      <p>التسليم المعتاد خلال ٤٨ ساعة من استلام المعلومات الكاملة، ويُحدد قبل البدء في المشاريع ذات الملاحق الفنية أو الأطراف المتعددة. وتشمل الخدمة دورة تعديل واحدة بعد ملاحظات العميل، وما زاد عليها يُتفق عليه كتابةً.</p>
+-    </section>
+-    <section>
+-      <h2>الدفع والتسليم</h2>
+-      <p>التعامل كله عن بُعد: مش بتدفع لحد ما تشوف الشغل.</p>
+-      <p>الملف بيوصلك بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة توضح البنود الحساسة.</p>
+-      <p>التعديلات المشمولة دورة واحدة، وأي تعديل إضافي بيتفق عليه قبل تنفيذه.</p>
+-    </section>
+-    <section>
+-      <h2>إلغاء الطلب</h2>
+-      <p>يمكن إلغاء الطلب قبل بدء العمل دون التزام. وبعد بدء العمل، يُستحق مقابل ما أُنجز حتى تاريخ الإلغاء، ويُسلَّم ما تم إعداده.</p>
+-    </section>
++    </section></div></details>
++</div></div>
++    
++    
++    
++    
++    
++    
++    
++    
++    
++    
++      
++    
++    
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل نطاق التعاون والأطراف، ونرسل مسودة المذكرة.</p>
