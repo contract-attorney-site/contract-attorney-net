@@ -1,0 +1,12 @@
+diff --git a/sitemap.xml b/sitemap.xml
+index 7567e62..3610466 100644
+--- a/sitemap.xml
++++ b/sitemap.xml
+@@ -181,7 +181,6 @@
+   <url><loc>https://arabiccontracts.com/legal/t-supply/</loc><priority>0.7</priority></url>
+   <url><loc>https://arabiccontracts.com/legal/t-trademark/</loc><priority>0.7</priority></url>
+   <url><loc>https://arabiccontracts.com/legal/t-transport/</loc><priority>0.7</priority></url>
+-  <url><loc>https://arabiccontracts.com/legal/terms/</loc><priority>0.7</priority></url>
+   <url><loc>https://arabiccontracts.com/legal/testimonials/</loc><priority>0.7</priority></url>
+   <url><loc>https://arabiccontracts.com/legal/types/</loc><priority>0.7</priority></url>
+   <url><loc>https://arabiccontracts.com/privacy.html</loc><priority>0.8</priority></url>
