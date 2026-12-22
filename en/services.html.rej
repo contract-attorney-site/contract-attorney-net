@@ -1,0 +1,135 @@
+diff a/en/services.html b/en/services.html	(rejected hunks)
+@@ -5,10 +5,10 @@
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Contract Services: 17 Document Types | Contract Lawyer</title>
+   <meta name="description" content="Seventeen contract services: commercial contracts, employment, supply, services, technology, NDA, memorandum of understanding, review and legal correspondence.">
+-  <link rel="canonical" href="https://lawyer.arabiccontracts.com/en/services.html">
+-  <link rel="alternate" hreflang="ar" href="https://lawyer.arabiccontracts.com/">
+-  <link rel="alternate" hreflang="en" href="https://lawyer.arabiccontracts.com/en/services.html">
+-  <link rel="alternate" hreflang="x-default" href="https://lawyer.arabiccontracts.com/">
++  <link rel="canonical" href="https://arabiccontracts.com/en/services.html">
++  <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/">
++  <link rel="alternate" hreflang="en" href="https://arabiccontracts.com/en/services.html">
++  <link rel="alternate" hreflang="x-default" href="https://arabiccontracts.com/">
+   <meta name="robots" content="index,follow,max-image-preview:large">
+   <meta name="theme-color" content="#12263A">
+   <meta property="og:type" content="website">
+@@ -16,41 +16,41 @@
+   <meta property="og:locale" content="en_US">
+   <meta property="og:title" content="Contract Services: 17 Document Types | Contract Lawyer">
+   <meta property="og:description" content="Seventeen contract services: commercial contracts, employment, supply, services, technology, NDA, memorandum of understanding, review and legal correspondence.">
+-  <meta property="og:url" content="https://lawyer.arabiccontracts.com/en/services.html">
+-  <meta property="og:image" content="https://lawyer.arabiccontracts.com/assets/img/og-cover.png">
++  <meta property="og:url" content="https://arabiccontracts.com/en/services.html">
++  <meta property="og:image" content="https://arabiccontracts.com/assets/img/og-cover.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta name="twitter:card" content="summary_large_image">
+-  <link rel="icon" href="https://lawyer.arabiccontracts.com/assets/img/favicon.svg" type="image/svg+xml">
+-  <link rel="apple-touch-icon" href="https://lawyer.arabiccontracts.com/assets/img/apple-touch-icon.png">
+-  <link rel="preload" href="https://lawyer.arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+-  <link rel="stylesheet" href="https://lawyer.arabiccontracts.com/assets/css/style.css?v=ed2f4a45">
+-  <script type="application/ld+json">{"@type":"Organization","@id":"https://lawyer.arabiccontracts.com/en/#organization","name":"Contract Lawyer","alternateName":"Arabic Contracts Lawyer","url":"https://lawyer.arabiccontracts.com/en/","logo":{"@type":"ImageObject","url":"https://lawyer.arabiccontracts.com/assets/img/logo.svg"},"description":"Contract drafting and review practice serving companies and individuals across the Gulf and the wider Arab region."}</script>
+-  <script type="application/ld+json">{"@type":"LegalService","@id":"https://lawyer.arabiccontracts.com/en/services.html#legalservice","name":"Contract Lawyer","alternateName":"Arabic Contracts Lawyer","url":"https://lawyer.arabiccontracts.com/en/","image":"https://lawyer.arabiccontracts.com/assets/img/og-cover.png","description":"Contract drafting and review for companies and individuals, delivered remotely across the Gulf and the wider Arab region.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar","en"],"priceRange":"Quote on request","contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar","en"],"url":"https://wa.me/201094475294"}]}</script>
+-  <script type="application/ld+json">{"@type":"WebSite","@id":"https://lawyer.arabiccontracts.com/en/#website","url":"https://lawyer.arabiccontracts.com/en/","name":"Contract Lawyer","inLanguage":"en","publisher":{"@id":"https://lawyer.arabiccontracts.com/en/#organization"}}</script>
+-  <script type="application/ld+json">{"@type":"BreadcrumbList","@id":"https://lawyer.arabiccontracts.com/en/services.html#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://lawyer.arabiccontracts.com/en/"},{"@type":"ListItem","position":2,"name":"Services"}]}</script>
+-  <script type="application/ld+json">{"@type":"FAQPage","@id":"https://lawyer.arabiccontracts.com/en/services.html#faq","mainEntity":[{"@type":"Question","name":"Can I combine two services?","acceptedAnswer":{"@type":"Answer","text":"Yes. A single engagement often covers a main contract and an annex, or a contract and the notice that follows it."}},{"@type":"Question","name":"Do you review contracts drafted by another lawyer?","acceptedAnswer":{"@type":"Answer","text":"Yes. A review is a separate service with its own written output."}},{"@type":"Question","name":"What if I do not know which document I need?","acceptedAnswer":{"@type":"Answer","text":"Describe the relationship and we will point to the right document before any drafting starts."}}]}</script>
++  <link rel="icon" href="https://arabiccontracts.com/assets/img/favicon.svg" type="image/svg+xml">
++  <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
++  <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=ed2f4a45">
++  <script type="application/ld+json">{"@type":"Organization","@id":"https://arabiccontracts.com/en/#organization","name":"Contract Lawyer","alternateName":"Arabic Contracts Lawyer","url":"https://arabiccontracts.com/en/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"Contract drafting and review practice serving companies and individuals across the Gulf and the wider Arab region."}</script>
++  <script type="application/ld+json">{"@type":"LegalService","@id":"https://arabiccontracts.com/en/services.html#legalservice","name":"Contract Lawyer","alternateName":"Arabic Contracts Lawyer","url":"https://arabiccontracts.com/en/","image":"https://arabiccontracts.com/assets/img/og-cover.png","description":"Contract drafting and review for companies and individuals, delivered remotely across the Gulf and the wider Arab region.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar","en"],"priceRange":"Quote on request","contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar","en"],"url":"https://wa.me/201094475294"}]}</script>
++  <script type="application/ld+json">{"@type":"WebSite","@id":"https://arabiccontracts.com/en/#website","url":"https://arabiccontracts.com/en/","name":"Contract Lawyer","inLanguage":"en","publisher":{"@id":"https://arabiccontracts.com/en/#organization"}}</script>
++  <script type="application/ld+json">{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/en/services.html#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://arabiccontracts.com/en/"},{"@type":"ListItem","position":2,"name":"Services"}]}</script>
++  <script type="application/ld+json">{"@type":"FAQPage","@id":"https://arabiccontracts.com/en/services.html#faq","mainEntity":[{"@type":"Question","name":"Can I combine two services?","acceptedAnswer":{"@type":"Answer","text":"Yes. A single engagement often covers a main contract and an annex, or a contract and the notice that follows it."}},{"@type":"Question","name":"Do you review contracts drafted by another lawyer?","acceptedAnswer":{"@type":"Answer","text":"Yes. A review is a separate service with its own written output."}},{"@type":"Question","name":"What if I do not know which document I need?","acceptedAnswer":{"@type":"Answer","text":"Describe the relationship and we will point to the right document before any drafting starts."}}]}</script>
+ </head>
+ <body>
+ <header class="site-header">
+   <div class="wrap">
+-    <a class="brand" href="https://lawyer.arabiccontracts.com/en/">
+-      <img src="https://lawyer.arabiccontracts.com/assets/img/logo.svg" alt="Contract Lawyer" width="28" height="28" loading="eager" decoding="async">
++    <a class="brand" href="https://arabiccontracts.com/en/">
++      <img src="https://arabiccontracts.com/assets/img/logo.svg" alt="Contract Lawyer" width="28" height="28" loading="eager" decoding="async">
+       <span>Contract Lawyer</span>
+     </a>
+     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+     <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+-      <a href="https://lawyer.arabiccontracts.com/en/">Home</a>
+-      <a href="https://lawyer.arabiccontracts.com/en/services.html">Services</a>
+-      <a href="https://lawyer.arabiccontracts.com/en/samples.html">Samples</a>
+-      <a href="https://lawyer.arabiccontracts.com/en/about.html">About</a>
+-      <a href="https://lawyer.arabiccontracts.com/en/contact.html">Contact</a>
+-      <a href="https://lawyer.arabiccontracts.com/" hreflang="ar" lang="ar">العربية</a>
++      <a href="https://arabiccontracts.com/en/">Home</a>
++      <a href="https://arabiccontracts.com/en/services.html">Services</a>
++      <a href="https://arabiccontracts.com/en/samples.html">Samples</a>
++      <a href="https://arabiccontracts.com/en/about.html">About</a>
++      <a href="https://arabiccontracts.com/en/contact.html">Contact</a>
++      <a href="https://arabiccontracts.com/" hreflang="ar" lang="ar">العربية</a>
+     </nav>
+   </div>
+ </header>
+ <main id="main">
+-  <div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="https://lawyer.arabiccontracts.com/en/">Home</a> / <span aria-current="page">Services</span></nav></div>
++  <div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="https://arabiccontracts.com/en/">Home</a> / <span aria-current="page">Services</span></nav></div>
+ <section class="page-head"><div class="wrap">
+   <h1>Contract services: seventeen document types, one drafting standard</h1>
+   <div class="answer"><p class="q">Which service do I need?</p>
+@@ -60,25 +60,25 @@
+ <article>
+     <section>
+       <h2>1. Commercial and corporate documents</h2>
+-      <ul class="svc-list"><li><a href="https://lawyer.arabiccontracts.com/en/services/drafting-commercial-contracts.html">Commercial contracts</a></li><li><a href="https://lawyer.arabiccontracts.com/en/services/supply-contracts.html">Supply contracts</a></li><li><a href="https://lawyer.arabiccontracts.com/en/services/management-contracts.html">Management contracts</a></li><li><a href="https://lawyer.arabiccontracts.com/en/services/brokerage-contracts.html">Brokerage contracts</a></li><li><a href="https://lawyer.arabiccontracts.com/en/services/cooperation-agreement.html">Cooperation agreements</a></li><li><a href="https://lawyer.arabiccontracts.com/en/services/services-contracts.html">Services contracts</a></li></ul>
++      <ul class="svc-list"><li><a href="https://arabiccontracts.com/en/services/drafting-commercial-contracts.html">Commercial contracts</a></li><li><a href="https://arabiccontracts.com/en/services/supply-contracts.html">Supply contracts</a></li><li><a href="https://arabiccontracts.com/en/services/management-contracts.html">Management contracts</a></li><li><a href="https://arabiccontracts.com/en/services/brokerage-contracts.html">Brokerage contracts</a></li><li><a href="https://arabiccontracts.com/en/services/cooperation-agreement.html">Cooperation agreements</a></li><li><a href="https://arabiccontracts.com/en/services/services-contracts.html">Services contracts</a></li></ul>
+       <p>Commercial contracts carry the payment terms, the delivery obligations and the dispute route. The drafting work is mostly about what happens when performance slips, not about the opening paragraphs.</p>
+     </section>
+ 
+     <section>
+       <h2>2. Employment and people documents</h2>
+-      <ul class="svc-list"><li><a href="https://lawyer.arabiccontracts.com/en/services/employment-contracts.html">Employment contracts</a></li></ul>
++      <ul class="svc-list"><li><a href="https://arabiccontracts.com/en/services/employment-contracts.html">Employment contracts</a></li></ul>
+       <p>Employment documents need to match the labour law that governs them. A clause copied from another country can be unenforceable, and an unenforceable clause is worse than no clause because it creates false confidence.</p>
+     </section>
+ 
+     <section>
+       <h2>3. Technology and marketing documents</h2>
+-      <ul class="svc-list"><li><a href="https://lawyer.arabiccontracts.com/en/services/websites-apps-contracts.html">Websites and apps</a></li><li><a href="https://lawyer.arabiccontracts.com/en/services/website-programming-contract.html">Programming contracts</a></li><li><a href="https://lawyer.arabiccontracts.com/en/services/marketing-contracts.html">Marketing contracts</a></li><li><a href="https://lawyer.arabiccontracts.com/en/services/maintenance-contracts.html">Maintenance contracts</a></li><li><a href="https://lawyer.arabiccontracts.com/en/services/social-media-management.html">Social media contracts</a></li></ul>
++      <ul class="svc-list"><li><a href="https://arabiccontracts.com/en/services/websites-apps-contracts.html">Websites and apps</a></li><li><a href="https://arabiccontracts.com/en/services/website-programming-contract.html">Programming contracts</a></li><li><a href="https://arabiccontracts.com/en/services/marketing-contracts.html">Marketing contracts</a></li><li><a href="https://arabiccontracts.com/en/services/maintenance-contracts.html">Maintenance contracts</a></li><li><a href="https://arabiccontracts.com/en/services/social-media-management.html">Social media contracts</a></li></ul>
+       <p>These contracts combine deliverables with intellectual property. The scope, the acceptance criteria and the ownership of what is produced decide most disputes before they start.</p>
+     </section>
+ 
+     <section>
+       <h2>4. Review, correspondence and advice</h2>
+-      <ul class="svc-list"><li><a href="https://lawyer.arabiccontracts.com/en/services/legal-correspondence.html">Legal correspondence</a></li><li><a href="https://lawyer.arabiccontracts.com/en/services/mou.html">Memorandum of understanding</a></li><li><a href="https://lawyer.arabiccontracts.com/en/services/nda.html">Non-disclosure agreements</a></li><li><a href="https://lawyer.arabiccontracts.com/en/services/contract-review.html">Contract review</a></li><li><a href="https://lawyer.arabiccontracts.com/en/services/legal-consultation.html">Legal consultation</a></li></ul>
++      <ul class="svc-list"><li><a href="https://arabiccontracts.com/en/services/legal-correspondence.html">Legal correspondence</a></li><li><a href="https://arabiccontracts.com/en/services/mou.html">Memorandum of understanding</a></li><li><a href="https://arabiccontracts.com/en/services/nda.html">Non-disclosure agreements</a></li><li><a href="https://arabiccontracts.com/en/services/contract-review.html">Contract review</a></li><li><a href="https://arabiccontracts.com/en/services/legal-consultation.html">Legal consultation</a></li></ul>
+       <p>If a contract already exists, the work is a review with a written list of what to change and why. If a relationship has broken down, the work is usually a legal notice or a reply to one.</p>
+     </section>
+ 
+@@ -101,12 +101,12 @@
+     <div class="foot-brand">Contract Lawyer</div>
+     <div class="foot-title">Services</div>
+     <ul>
+-      <li><a href="https://lawyer.arabiccontracts.com/en/services.html">All contract services</a></li>
+-      <li><a href="https://lawyer.arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+-      <li><a href="https://lawyer.arabiccontracts.com/en/about.html">About us</a></li>
+-      <li><a href="https://lawyer.arabiccontracts.com/en/contact.html">Contact</a></li>
+-      <li><a href="https://lawyer.arabiccontracts.com/en/privacy.html">Privacy policy</a></li>
+-      <li><a href="https://lawyer.arabiccontracts.com/" hreflang="ar" lang="ar">النسخة العربية</a></li>
++      <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
++      <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
++      <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
++      <li><a href="https://arabiccontracts.com/en/privacy.html">Privacy policy</a></li>
++      <li><a href="https://arabiccontracts.com/" hreflang="ar" lang="ar">النسخة العربية</a></li>
+     </ul>
+     <div class="foot-bottom">Contract drafting and review, delivered remotely. This site is informational and is not legal advice for a specific case.</div>
+   </div>
+@@ -114,6 +114,6 @@
+ <a class="sticky-wa" href="https://wa.me/201094475294" rel="noopener" aria-label="Chat on WhatsApp">
+   <svg class="wa-ico" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path fill="#ffffff" d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.6 4.7-1.3A9.8 9.8 0 1 0 12 2.2zm0 1.9a7.9 7.9 0 1 1-4 14.7l-.3-.2-2.7.7.7-2.6-.2-.3A7.9 7.9 0 0 1 12 4.1z"/><path fill="#ffffff" d="M9.1 7.6c.2 0 .4 0 .5.3l.9 2c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .6.4.7 1 1.3 1.7 1.8.6.4 1.1.6 1.4.7.2.1.4 0 .5-.1l.6-.7c.2-.2.3-.2.5-.1l2 .9c.2.1.3.2.3.4 0 .6-.2 1.4-.7 1.8-.4.4-1 .7-1.7.6-1.2-.1-2.7-.8-4-2-1.3-1.2-2.2-2.6-2.4-3.7-.1-.7.1-1.4.5-1.9.2-.3.6-.5.9-.5z"/></svg><span>Chat on WhatsApp</span>
+ </a>
+-<script src="https://lawyer.arabiccontracts.com/assets/js/main.js?v=5f20c5be" defer></script>
++<script src="https://arabiccontracts.com/assets/js/main.js?v=5f20c5be" defer></script>
+ </body>
+ </html>

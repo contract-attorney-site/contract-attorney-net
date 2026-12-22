@@ -1,0 +1,123 @@
+diff a/services/contract-review/how-to-review-a-contract.html b/services/contract-review/how-to-review-a-contract.html	(rejected hunks)
+@@ -5,8 +5,8 @@
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>كيف تراجع عقدًا قبل التوقيع: 7 خطوات عملية | محامي عقود</title>
+   <meta name="description" content="خطوات مراجعة العقد قبل التوقيع: تحديد دورك، قراءة الالتزامات والدفع، فحص المسؤولية والإنهاء، والبحث عن البنود الغائبة.">
+-  <link rel="canonical" href="https://lawyer.arabiccontracts.com/services/contract-review/how-to-review-a-contract.html">
+-  <link rel="alternate" hreflang="ar" href="https://lawyer.arabiccontracts.com/services/contract-review/how-to-review-a-contract.html">
++  <link rel="canonical" href="https://arabiccontracts.com/services/contract-review/how-to-review-a-contract.html">
++  <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/services/contract-review/how-to-review-a-contract.html">
+   <meta name="robots" content="index,follow,max-image-preview:large">
+   <meta name="theme-color" content="#12263A">
+   <meta property="og:type" content="article">
+@@ -14,34 +14,34 @@
+   <meta property="og:locale" content="ar_AR">
+   <meta property="og:title" content="كيف تراجع عقدًا قبل التوقيع: 7 خطوات عملية | محامي عقود">
+   <meta property="og:description" content="خطوات مراجعة العقد قبل التوقيع: تحديد دورك، قراءة الالتزامات والدفع، فحص المسؤولية والإنهاء، والبحث عن البنود الغائبة.">
+-  <meta property="og:url" content="https://lawyer.arabiccontracts.com/services/contract-review/how-to-review-a-contract.html">
+-  <meta property="og:image" content="https://lawyer.arabiccontracts.com/assets/img/og-cover.png">
++  <meta property="og:url" content="https://arabiccontracts.com/services/contract-review/how-to-review-a-contract.html">
++  <meta property="og:image" content="https://arabiccontracts.com/assets/img/og-cover.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta name="twitter:card" content="summary_large_image">
+-  <link rel="icon" href="https://lawyer.arabiccontracts.com/assets/img/favicon.svg" type="image/svg+xml">
+-  <link rel="apple-touch-icon" href="https://lawyer.arabiccontracts.com/assets/img/apple-touch-icon.png">
+-  <link rel="preload" href="https://lawyer.arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+-  <link rel="stylesheet" href="https://lawyer.arabiccontracts.com/assets/css/style.css?v=81266298">
+-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://lawyer.arabiccontracts.com/#organization","name":"محامي عقود","url":"https://lawyer.arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://lawyer.arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://lawyer.arabiccontracts.com/#website","url":"https://lawyer.arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://lawyer.arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://lawyer.arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://lawyer.arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://lawyer.arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://lawyer.arabiccontracts.com/services/contract-review/how-to-review-a-contract.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://lawyer.arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://lawyer.arabiccontracts.com/services.html"},{"@type":"ListItem","position":3,"name":"مراجعة العقود والاتفاقيات قانونياً","item":"https://lawyer.arabiccontracts.com/services/contract-review.html"},{"@type":"ListItem","position":4,"name":"كيف تراجع عقدًا","item":"https://lawyer.arabiccontracts.com/"}]}]}</script>
++  <link rel="icon" href="https://arabiccontracts.com/assets/img/favicon.svg" type="image/svg+xml">
++  <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
++  <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=81266298">
++  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/contract-review/how-to-review-a-contract.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/services.html"},{"@type":"ListItem","position":3,"name":"مراجعة العقود والاتفاقيات قانونياً","item":"https://arabiccontracts.com/services/contract-review.html"},{"@type":"ListItem","position":4,"name":"كيف تراجع عقدًا","item":"https://arabiccontracts.com/"}]}]}</script>
+   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل أحتاج محاميًا لكل عقد؟","acceptedAnswer":{"@type":"Answer","text":"ليس لكل عقد. العقود القياسية قصيرة الأثر يمكن مراجعتها داخليًا، أما العقود طويلة المدة أو كبيرة القيمة فتحتاج مراجعة مستقلة."}},{"@type":"Question","name":"كم وقتًا تحتاج المراجعة الجيدة؟","acceptedAnswer":{"@type":"Answer","text":"عقد من عشر صفحات يحتاج ساعة تقريبًا لمراجعة منظمة. القراءة السريعة لا تُعد مراجعة."}},{"@type":"Question","name":"ماذا أفعل بعد المراجعة؟","acceptedAnswer":{"@type":"Answer","text":"أرسل الملاحظات مرقمة إلى الطرف الآخر، واطلب نسخة معدّلة موقّعة، ولا توقّع على نسخة لم تقرأها."}},{"@type":"Question","name":"هل يمكن مراجعة العقد في يوم واحد؟","acceptedAnswer":{"@type":"Answer","text":"نعم للعقود القصيرة القياسية. أما العقود الطويلة أو كثيرة الملاحق فتحتاج وقتًا يتناسب مع عدد البنود والملاحق، وأي مراجعة سريعة لها تكون قراءة لا فحصًا."}}]}</script>
+ </head>
+ <body>
+ <a class="skip" href="#main">انتقل إلى المحتوى</a>
+ <header class="site-header">
+   <div class="wrap">
+-    <a class="brand" href="https://lawyer.arabiccontracts.com/">
+-      <img src="https://lawyer.arabiccontracts.com/assets/img/logo.svg" alt="شعار محامي عقود" width="40" height="40" loading="eager" decoding="async">
++    <a class="brand" href="https://arabiccontracts.com/">
++      <img src="https://arabiccontracts.com/assets/img/logo.svg" alt="شعار محامي عقود" width="40" height="40" loading="eager" decoding="async">
+       <span>محامي عقود</span>
+     </a>
+     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">القائمة</button>
+     <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
+-      <a href="https://lawyer.arabiccontracts.com/">الرئيسية</a>
+-      <a href="https://lawyer.arabiccontracts.com/services.html">الخدمات</a>
+-      <a href="https://lawyer.arabiccontracts.com/samples.html">النماذج</a>
+-      <a href="https://lawyer.arabiccontracts.com/faq.html">الأسئلة</a>
+-      <a href="https://lawyer.arabiccontracts.com/about.html">من نحن</a>
+-      <a href="https://lawyer.arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/">الرئيسية</a>
++      <a href="https://arabiccontracts.com/services.html">الخدمات</a>
++      <a href="https://arabiccontracts.com/samples.html">النماذج</a>
++      <a href="https://arabiccontracts.com/faq.html">الأسئلة</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
++      <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+     </nav>
+   </div>
+ </header>
+@@ -49,14 +49,14 @@
+   <div class="wrap"><nav class="crumbs" aria-label="مسار التنقل">
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+-        <li><a href="https://lawyer.arabiccontracts.com/services.html">الخدمات</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/services/contract-review.html">مراجعة العقود والاتفاقيات قانونياً</a></li>
++        <li><a href="https://arabiccontracts.com/services.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-review.html">مراجعة العقود والاتفاقيات قانونياً</a></li>
+         <li aria-current="page">كيف تراجع عقدًا</li>
+       </ol>
+     </nav></div>
+   <article class="wrap page">
+-    <div class="page-head"><div class="page-head-copy"><h1>كيف تراجع عقدًا قبل التوقيع: 7 خطوات تكشف الخطر في 20 دقيقة</h1><div class="answer"><p class="q">كيف أراجع عقدًا قبل التوقيع؟</p><p>ابدأ بتحديد دورك في العقد، ثم اقرأ الالتزامات والدفع والمسؤولية والإنهاء قبل أي بند آخر. بعدها ابحث عن البنود الغائبة لا المكتوبة فقط، لأن الغائب هو ما يُكتشف عند الخلاف. وأخيرًا اكتب ملاحظاتك بأرقام البنود حتى تكون قابلة للنقاش والتعديل مع الطرف الآخر.</p></div></div><img class="page-art" src="https://lawyer.arabiccontracts.com/assets/img/art-contract-review.svg" alt="رسم توضيحي: عقد مفتوح بجانبه قائمة ملاحظات" width="200" height="150" loading="lazy" decoding="async"></div>
+-    <p class="parent-link">هذا المقال جزء من صفحة <a href="https://lawyer.arabiccontracts.com/services/contract-review.html">مراجعة العقود والاتفاقيات</a>.</p>
++    <div class="page-head"><div class="page-head-copy"><h1>كيف تراجع عقدًا قبل التوقيع: 7 خطوات تكشف الخطر في 20 دقيقة</h1><div class="answer"><p class="q">كيف أراجع عقدًا قبل التوقيع؟</p><p>ابدأ بتحديد دورك في العقد، ثم اقرأ الالتزامات والدفع والمسؤولية والإنهاء قبل أي بند آخر. بعدها ابحث عن البنود الغائبة لا المكتوبة فقط، لأن الغائب هو ما يُكتشف عند الخلاف. وأخيرًا اكتب ملاحظاتك بأرقام البنود حتى تكون قابلة للنقاش والتعديل مع الطرف الآخر.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-contract-review.svg" alt="رسم توضيحي: عقد مفتوح بجانبه قائمة ملاحظات" width="200" height="150" loading="lazy" decoding="async"></div>
++    <p class="parent-link">هذا المقال جزء من صفحة <a href="https://arabiccontracts.com/services/contract-review.html">مراجعة العقود والاتفاقيات</a>.</p>
+     <section>
+       <h2>1. حدد دورك أولًا</h2>
+       <p>المراجعة تختلف بحسب الجانب الذي تمثله. البند الذي يحمي المشتري قد يضر البائع، والعكس. قبل قراءة أي سطر، اكتب: أنا الطرف الذي يدفع، أو الذي ينفذ، أو الذي يضمن.</p>
+@@ -162,11 +162,11 @@
+     <section>
+       <h2>اقرأ أيضًا</h2>
+       <ul class="related">
+-      <li><a href="https://lawyer.arabiccontracts.com/services/contract-review.html">مراجعة العقود والاتفاقيات</a></li>
+-      <li><a href="https://lawyer.arabiccontracts.com/services/legal-consultation.html">الاستشارة القانونية قبل التوقيع</a></li>
+-      <li><a href="https://lawyer.arabiccontracts.com/services/drafting-commercial-contracts/clauses-that-protect-your-company.html">بنود العقد التجاري التي تحمي شركتك</a></li>
+-      <li><a href="https://lawyer.arabiccontracts.com/services/contract-review/pre-signature-checklist.html">قائمة الفحص قبل التوقيع</a></li>
+-      <li><a href="https://lawyer.arabiccontracts.com/services/contract-review/arbitration-clause-review.html">بند التحكيم</a></li>
++      <li><a href="https://arabiccontracts.com/services/contract-review.html">مراجعة العقود والاتفاقيات</a></li>
++      <li><a href="https://arabiccontracts.com/services/legal-consultation.html">الاستشارة القانونية قبل التوقيع</a></li>
++      <li><a href="https://arabiccontracts.com/services/drafting-commercial-contracts/clauses-that-protect-your-company.html">بنود العقد التجاري التي تحمي شركتك</a></li>
++      <li><a href="https://arabiccontracts.com/services/contract-review/pre-signature-checklist.html">قائمة الفحص قبل التوقيع</a></li>
++      <li><a href="https://arabiccontracts.com/services/contract-review/arbitration-clause-review.html">بند التحكيم</a></li>
+       </ul>
+     </section>
+ <p class="updated">آخر تحديث: <time datetime="2026-12-21">21 ديسمبر 2026</time></p>
+@@ -190,11 +190,11 @@
+     <div class="foot-col">
+       <p class="foot-title">روابط</p>
+       <ul>
+-        <li><a href="https://lawyer.arabiccontracts.com/services.html">الخدمات</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/samples.html">النماذج</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/about.html">من نحن</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/contact.html">تواصل</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
++        <li><a href="https://arabiccontracts.com/services.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
++        <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
++        <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
++        <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+@@ -209,6 +209,6 @@
+     <p>© <span id="year">2026</span> محامي عقود. جميع الحقوق محفوظة.</p>
+   </div>
+ </footer>
+-<script src="https://lawyer.arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
++<script src="https://arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
+ </body>
+ </html>

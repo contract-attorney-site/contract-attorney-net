@@ -1,0 +1,9 @@
+diff a/robots.txt b/robots.txt	(rejected hunks)
+@@ -2,5 +2,5 @@ User-agent: *
+ Allow: /
+ Disallow: /404.html
+ 
+-Sitemap: https://lawyer.arabiccontracts.com/sitemap.xml
+-Sitemap: https://lawyer.arabiccontracts.com/en/sitemap.xml
++Sitemap: https://arabiccontracts.com/sitemap.xml
++Sitemap: https://arabiccontracts.com/en/sitemap.xml
