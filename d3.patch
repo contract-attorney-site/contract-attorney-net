@@ -1,0 +1,269 @@
+diff --git a/services/construction-contracts.html b/services/construction-contracts.html
+index b6e4a34..a76b9e2 100644
+--- a/services/construction-contracts.html
++++ b/services/construction-contracts.html
+@@ -3,7 +3,7 @@
+ <head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+-  <title>عقد مقاولات: 8 بنود تمنع نزاع النطاق والدفعات | محامي عقود</title>
++  <title>عقد مقاولات | محامي عقود</title>
+   <meta name="description" content="صياغة عقود مقاولات وأعمال إنشائية وتشطيبات: نطاق ومواصفات وجدول زمني ودفعات وضمان ومعالجة تأخير وتغييرات، بملحق كميات.">
+   <link rel="canonical" href="https://arabiccontracts.com/services/construction-contracts.html">
+   <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/services/construction-contracts.html">
+@@ -13,7 +13,7 @@
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="محامي عقود">
+   <meta property="og:locale" content="ar_AR">
+-  <meta property="og:title" content="اتفاقية سرية وعدم إفصاح NDA: 5 بنود أساسية | محامي عقود">
++  <meta property="og:title" content="عقد مقاولات | محامي عقود">
+   <meta property="og:description" content="اتفاقية سرية تحمي المعلومات التجارية عند التفاوض أو التعاون، وتحدد المعلومات المشمولة ومدة الالتزام والاستثناءات.">
+   <meta property="og:url" content="https://arabiccontracts.com/services/nda.html">
+   <meta property="og:image" content="https://arabiccontracts.com/assets/img/og/services-construction-contracts.jpg">
+@@ -25,7 +25,7 @@
+   <link rel="icon" href="https://arabiccontracts.com/assets/img/logo-icon.svg" type="image/svg+xml">
+   <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
+   <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+-  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222d">
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222v">
+   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/nda.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"صياغة اتفاقية سرية وعدم إفصاح NDA","item":"https://arabiccontracts.com/services/construction-contracts.html"}]}]}</script>
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
+ <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "إيه أهم بند في عقد المقاولات؟", "acceptedAnswer": {"@type": "Answer", "text": "نطاق العمل والمواصفات، لأن أي وصف عام يفتح باب الخلاف على ما هو داخل العقد وما هو إضافة تُدفع منفصلة."}}, {"@type": "Question", "name": "كيف تُعالج التغييرات أثناء التنفيذ؟", "acceptedAnswer": {"@type": "Answer", "text": "بأمر تغيير مكتوب يحدد الإضافة في التكلفة والمدة قبل التنفيذ."}}, {"@type": "Question", "name": "مين يتحمل مخاطر التلف أثناء العمل؟", "acceptedAnswer": {"@type": "Answer", "text": "يُكتب صراحة في العقد مع بند تأمين، ولا يُترك للعرف."}}, {"@type": "Question", "name": "هل العقد يشمل المواد؟", "acceptedAnswer": {"@type": "Answer", "text": "حسب الاتفاق: توريد كامل، أو توريد المالك، أو مختلط، ويُكتب في ملحق منفصل."}}, {"@type": "Question", "name": "هل تصوغون عقد مقاولة بين شريكين لا مالك ومقاول؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، ويُكتب فيه ما يقدمه كل شريك وكيف تُوزع الأرباح."}}, {"@type": "Question", "name": "إمتى أطلب الصياغة؟", "acceptedAnswer": {"@type": "Answer", "text": "قبل توقيع أي التزام أو استلام دفعة مقدمة، لأن التعديل بعد البدء يقلل الخيارات."}}]}</script>
+@@ -53,9 +53,46 @@
+   </div>
+ </header>
+ <main id="main">
+-<div class="wrap"><h1>عقد مقاولات: 8 بنود تمنع نزاع النطاق والدفعات</h1>
++<div class="wrap"><h1>عقد مقاولات</h1>
+ <p class="lede">عقد المقاولات يُكتب على نطاق عمل محدد ومواصفات مكتوبة ومراحل تسليم، وتُربط كل دفعة بمرحلة منجزة لا بتاريخ. نصوغ عقود المقاولات والأعمال الإنشائية والتشطيبات، بملحق كميات ومخططات، وبنود تأخير وتغييرات وضمان، ومذكرة توضح ما يحمي الطرف الذي تمثله قبل التوقيع.</p>
+-<section class="ai-answer">
++    <div class="kg-meta" aria-label="تفاصيل الخدمة">
++      <div class="kg-m"><span class="kg-k">المدة</span><span class="kg-v">٤٨ ساعة من استلام المعلومات الكاملة</span></div>
++      <div class="kg-m"><span class="kg-k">التعديلات</span><span class="kg-v">دورة تعديل واحدة مشمولة</span></div>
++      <div class="kg-m"><span class="kg-k">التسليم</span><span class="kg-v">Word للتعديل + PDF للتوقيع</span></div>
++      <div class="kg-m"><span class="kg-k">الدفع</span><span class="kg-v">بعد الاستلام والقبول</span></div>
++    </div>
++<section class="kg-get">
++      <h2>ما الذي تحصل عليه</h2>
++      <ul class="kg-get-list">
++        <li>مسودة كاملة بصيغة Word قابلة للتعديل، وPDF جاهز للتوقيع.</li>
++        <li>مذكرة قصيرة تشرح البنود التي تحتاج انتباهًا قبل التوقيع.</li>
++        <li>ملاحق تشغيلية منفصلة عن المتن (مواصفات، جداول، مراحل تنفيذ).</li>
++        <li>دورة تعديل واحدة مشمولة بعد ملاحظاتك المكتوبة.</li>
++        <li>تنبيه للخطوات الشكلية المطلوبة داخل الدولة المعنية، إن وجدت.</li>
++      </ul>
++    </section>
++<section class="kg-samples" id="samples">
++      <h2>نماذج أعمال</h2>
++      <p class="kg-sub">صفحة أولى من نماذج منشورة على الموقع. البيانات التجارية وأسماء الأطراف محذوفة، ولا يُعرض أي ملف عميل.</p>
++      <div class="kg-stage"><span class="kg-feat">نموذج مميّز</span>
++        <button type="button" class="kg-nav kg-prev" aria-label="السابق">‹</button>
++        <button type="button" class="kg-big" aria-label="تكبير الصورة"><img id="kgBig" src="https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p2.webp" alt="إدارة حسابات التواصل الاجتماعي — صفحة ٢" width="1240" height="1752" loading="lazy" decoding="async"></button>
++        <button type="button" class="kg-nav kg-next" aria-label="التالي">›</button>
++      </div>
++      <div class="kg-thumbs" role="tablist"><button type="button" class="kg-th is-on" data-i="0" aria-label="إدارة حسابات التواصل الاجتماعي — صفحة ٢"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p2.webp" alt="إدارة حسابات التواصل الاجتماعي — صفحة ٢" width="1240" height="1752" loading="lazy" decoding="async"></button><button type="button" class="kg-th" data-i="1" aria-label="إدارة حسابات التواصل الاجتماعي — صفحة ٣"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p3.webp" alt="إدارة حسابات التواصل الاجتماعي — صفحة ٣" width="1240" height="1752" loading="lazy" decoding="async"></button><button type="button" class="kg-th" data-i="2" aria-label="إدارة حسابات التواصل الاجتماعي — صفحة ٤"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p4.webp" alt="إدارة حسابات التواصل الاجتماعي — صفحة ٤" width="1240" height="1752" loading="lazy" decoding="async"></button></div>
++      <p class="kg-cap" id="kgCap">إدارة حسابات التواصل الاجتماعي — صفحة ٢</p>
++    </section>
++    <section class="kg-steps">
++      <h2>خطوات العمل</h2>
++      <ol class="kg-step-list">
++        <li><strong>ترسل التفاصيل.</strong> الأطراف وصفاتهم، ومحل الاتفاق، وطريقة الدفع، والمدة — على واتساب في رسالة واحدة.</li>
++        <li><strong>نراجع ونحدد الناقص.</strong> نرد بقائمة الأسئلة التي تحتاج إجابة قبل البدء، ونحدد موعد التسليم.</li>
++        <li><strong>نصوغ المسودة.</strong> تصلك بصيغتي Word وPDF، ومعها مذكرة بالبنود الحساسة.</li>
++        <li><strong>ملاحظاتك ثم النسخة المعدّلة.</strong> ترسل ملاحظاتك في قائمة مكتوبة، ونعيد النسخة في دورة التعديل المشمولة.</li>
++      </ol>
++    </section>
++<details class="kg-more"><summary>التفاصيل الكاملة<span class="kg-more-n">0 بندًا</span></summary><div class="kg-more-body"></div></details>
++    <section class="ai-answer">
+ <p class="ai-direct"><strong>عقد المقاولات هو اتفاق قانوني ينظم تنفيذ الأعمال والالتزامات والمستحقات ومواعيد التسليم بين المقاول وصاحب العمل.</strong></p>
+ <p>تتطلب صياغة عقد مقاولات تحديد نطاق الأعمال المطلوب تنفيذها، والمواصفات الفنية، والخامات المستخدمة، والجدول الزمني، وآلية استلام الأعمال، وطريقة إثبات مراحل التنفيذ. وينبغي أن يتضمن العقد التزامات المقاول وصاحب العمل، وشروط تعديل الأعمال، والتعامل مع التأخير والعيوب الفنية، وضمان جودة التنفيذ، وآلية تسوية النزاعات. وتساعد الصياغة القانونية الدقيقة على تقليل الخلافات المتعلقة بالمستحقات أو اختلاف المواصفات أو الإخلال بمواعيد التسليم. وتُراعى طبيعة المشروع وظروف تنفيذه عند إعداد العقد.</p>
+ <ul class="ai-do"><li><strong>افعل:</strong> حدد الأعمال والمواصفات الفنية والخامات المطلوبة بصورة تفصيلية.</li><li><strong>افعل:</strong> نظم الدفعات ومراحل التنفيذ والاستلام وإثبات الإنجاز.</li><li><strong>لا تفعل:</strong> تترك شروط التأخير أو العيوب أو التعديلات دون تنظيم تعاقدي واضح.</li></ul>
+@@ -89,6 +126,19 @@
+ <h3>هل تصوغون عقد مقاولة بين شريكين لا مالك ومقاول؟</h3><p>نعم، ويُكتب فيه ما يقدمه كل شريك وكيف تُوزع الأرباح.</p>
+ <h3>إمتى أطلب الصياغة؟</h3><p>قبل توقيع أي التزام أو استلام دفعة مقدمة، لأن التعديل بعد البدء يقلل الخيارات.</p>
+ </div>
++  <section class="kg-trust wrap">
++    <h2>لماذا تتعامل معنا</h2>
++    <ul class="kg-trust-list">
++      <li>الدفع بعد الاستلام والقبول</li>
++      <li>أكثر من ٢٠ سنة خبرة</li>
++      <li>٤٨ ساعة تسليم</li>
++      <li>تعامل عن بُعد</li>
++    </ul>
++  </section>
++  <a class="kg-wa" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20" rel="noopener" target="_blank" aria-label="اطلب الخدمة على واتساب">
++    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.6-1.1a.6.6 0 0 0 0-.6c0-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.2 5.3 5.3 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></svg>
++    <span>اطلب الخدمة</span>
++  </a>
+ </main>
+ <footer class="site-footer">
+   <div class="wrap">
+@@ -123,5 +173,25 @@
+   </div>
+ </footer>
+ <script src="https://arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
++<div class="kg-lb" id="kgLb" hidden><button type="button" class="kg-lb-x" aria-label="إغلاق">×</button><button type="button" class="kg-lb-p" aria-label="السابق">‹</button><img id="kgLbImg" src="" alt=""><button type="button" class="kg-lb-n" aria-label="التالي">›</button></div>
++<script>
++(function(){
++  var data=[["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p2.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٢"],["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p3.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٣"],["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p4.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٤"]];
++  var big=document.getElementById('kgBig'),cap=document.getElementById('kgCap'),lb=document.getElementById('kgLb'),lbImg=document.getElementById('kgLbImg'),i=0;
++  if(!big)return;
++  function show(n){i=(n+data.length)%data.length;big.src=data[i][0];big.alt=data[i][1];cap.textContent=data[i][1];
++    var ts=document.querySelectorAll('.kg-th');for(var k=0;k<ts.length;k++){ts[k].classList.toggle('is-on',k===i);}}
++  document.querySelectorAll('.kg-th').forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.i);});});
++  document.querySelector('.kg-prev').addEventListener('click',function(){show(i-1);});
++  document.querySelector('.kg-next').addEventListener('click',function(){show(i+1);});
++  big.addEventListener('click',function(){lbImg.src=data[i][0];lbImg.alt=data[i][1];lb.hidden=false;document.body.classList.add('kg-lock');});
++  function close(){lb.hidden=true;document.body.classList.remove('kg-lock');}
++  lb.querySelector('.kg-lb-x').addEventListener('click',close);
++  lb.querySelector('.kg-lb-p').addEventListener('click',function(e){e.stopPropagation();show(i-1);lbImg.src=data[i][0];});
++  lb.querySelector('.kg-lb-n').addEventListener('click',function(e){e.stopPropagation();show(i+1);lbImg.src=data[i][0];});
++  lb.addEventListener('click',function(e){if(e.target===lb)close();});
++  document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft'){show(i+1);lbImg.src=data[i][0];}if(e.key==='ArrowRight'){show(i-1);lbImg.src=data[i][0];}});
++})();
++</script>
+ </body>
+ </html>
+diff --git a/services/contract-drafting.html b/services/contract-drafting.html
+index d0104ac..a19c552 100644
+--- a/services/contract-drafting.html
++++ b/services/contract-drafting.html
+@@ -3,7 +3,7 @@
+ <head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+-  <title>صياغة العقود بالعربية والإنجليزية وفق الأنظمة السعودية | محامي عقود</title>
++  <title>صياغة العقود | محامي عقود</title>
+   <meta name="description" content="صياغة عقد كامل لتعاملك بالعربية والإنجليزية وفق الأنظمة السعودية، ببنود تحمي حقوقك، وتعديلين مجانيين، وتسليم خلال 24 ساعة.">
+   <link rel="canonical" href="https://arabiccontracts.com/services/contract-drafting.html">
+   <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/services/contract-drafting.html">
+@@ -14,7 +14,7 @@
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="محامي عقود">
+   <meta property="og:locale" content="ar_AR">
+-  <meta property="og:title" content="صياغة العقود بالعربية والإنجليزية وفق الأنظمة السعودية | محامي عقود">
++  <meta property="og:title" content="صياغة العقود | محامي عقود">
+   <meta property="og:description" content="صياغة عقد كامل لتعاملك بالعربية والإنجليزية وفق الأنظمة السعودية، ببنود تحمي حقوقك، وتعديلين مجانيين، وتسليم خلال 24 ساعة.">
+   <meta property="og:url" content="https://arabiccontracts.com/services/contract-drafting.html">
+   <meta property="og:image" content="https://arabiccontracts.com/assets/img/og/services-contract-drafting.jpg">
+@@ -26,7 +26,7 @@
+   <link rel="icon" href="https://arabiccontracts.com/assets/img/logo-icon.svg" type="image/svg+xml">
+   <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
+   <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+-  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222d">
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222v">
+   
+   
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
+@@ -65,17 +65,51 @@
+       </ol>
+     </nav></div>
+   
+-  <div class="wrap"><p class="pay-note"><strong>الدفع بعد الاستلام:</strong> مش بتدفع لحد ما تشوف الشغل.</p>
+-      <p class="delivery-note">الملف بصيغتين، Word للتعديل وPDF للتوقيع، ومعاه مذكرة بالبنود الحساسة · دورة تعديل واحدة.</p></div>
++  <div class="wrap"></div>
+   <div class="wrap top-cta"><a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D8%AF" rel="noopener" target="_blank">اطلب عرض سعر عبر واتساب</a></div>
+   <article class="wrap page">
+     <div class="page-head"><div class="page-head-copy">
+     <h1>صياغة العقود</h1>
+-    <p>أصوغ العقد وأراجع العقد قبل التوقيع، بالعربية والإنجليزية، وفق أنظمة المملكة العربية السعودية: نظام المعاملات المدنية، ونظام العمل، ونظام الشركات.</p>
++    <div class="kg-meta" aria-label="تفاصيل الخدمة">
++      <div class="kg-m"><span class="kg-k">المدة</span><span class="kg-v">٤٨ ساعة من استلام المعلومات الكاملة</span></div>
++      <div class="kg-m"><span class="kg-k">التعديلات</span><span class="kg-v">دورة تعديل واحدة مشمولة</span></div>
++      <div class="kg-m"><span class="kg-k">التسليم</span><span class="kg-v">Word للتعديل + PDF للتوقيع</span></div>
++      <div class="kg-m"><span class="kg-k">الدفع</span><span class="kg-v">بعد الاستلام والقبول</span></div>
++    </div>
++<section class="kg-get">
++      <h2>ما الذي تحصل عليه</h2>
++      <ul class="kg-get-list">
++        <li>مسودة كاملة بصيغة Word قابلة للتعديل، وPDF جاهز للتوقيع.</li>
++        <li>مذكرة قصيرة تشرح البنود التي تحتاج انتباهًا قبل التوقيع.</li>
++        <li>ملاحق تشغيلية منفصلة عن المتن (مواصفات، جداول، مراحل تنفيذ).</li>
++        <li>دورة تعديل واحدة مشمولة بعد ملاحظاتك المكتوبة.</li>
++        <li>تنبيه للخطوات الشكلية المطلوبة داخل الدولة المعنية، إن وجدت.</li>
++      </ul>
++    </section>
++<section class="kg-samples" id="samples">
++      <h2>نماذج أعمال</h2>
++      <p class="kg-sub">صفحة أولى من نماذج منشورة على الموقع. البيانات التجارية وأسماء الأطراف محذوفة، ولا يُعرض أي ملف عميل.</p>
++      <div class="kg-stage"><span class="kg-feat">نموذج مميّز</span>
++        <button type="button" class="kg-nav kg-prev" aria-label="السابق">‹</button>
++        <button type="button" class="kg-big" aria-label="تكبير الصورة"><img id="kgBig" src="https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p2.webp" alt="إدارة حسابات التواصل الاجتماعي — صفحة ٢" width="1240" height="1752" loading="lazy" decoding="async"></button>
++        <button type="button" class="kg-nav kg-next" aria-label="التالي">›</button>
++      </div>
++      <div class="kg-thumbs" role="tablist"><button type="button" class="kg-th is-on" data-i="0" aria-label="إدارة حسابات التواصل الاجتماعي — صفحة ٢"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p2.webp" alt="إدارة حسابات التواصل الاجتماعي — صفحة ٢" width="1240" height="1752" loading="lazy" decoding="async"></button><button type="button" class="kg-th" data-i="1" aria-label="إدارة حسابات التواصل الاجتماعي — صفحة ٣"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p3.webp" alt="إدارة حسابات التواصل الاجتماعي — صفحة ٣" width="1240" height="1752" loading="lazy" decoding="async"></button><button type="button" class="kg-th" data-i="2" aria-label="إدارة حسابات التواصل الاجتماعي — صفحة ٤"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p4.webp" alt="إدارة حسابات التواصل الاجتماعي — صفحة ٤" width="1240" height="1752" loading="lazy" decoding="async"></button></div>
++      <p class="kg-cap" id="kgCap">إدارة حسابات التواصل الاجتماعي — صفحة ٢</p>
++    </section>
++    <section class="kg-steps">
++      <h2>خطوات العمل</h2>
++      <ol class="kg-step-list">
++        <li><strong>ترسل التفاصيل.</strong> الأطراف وصفاتهم، ومحل الاتفاق، وطريقة الدفع، والمدة — على واتساب في رسالة واحدة.</li>
++        <li><strong>نراجع ونحدد الناقص.</strong> نرد بقائمة الأسئلة التي تحتاج إجابة قبل البدء، ونحدد موعد التسليم.</li>
++        <li><strong>نصوغ المسودة.</strong> تصلك بصيغتي Word وPDF، ومعها مذكرة بالبنود الحساسة.</li>
++        <li><strong>ملاحظاتك ثم النسخة المعدّلة.</strong> ترسل ملاحظاتك في قائمة مكتوبة، ونعيد النسخة في دورة التعديل المشمولة.</li>
++      </ol>
++    </section>
++<details class="kg-more"><summary>التفاصيل الكاملة<span class="kg-more-n">3 بندًا</span></summary><div class="kg-more-body"><p>أصوغ العقد وأراجع العقد قبل التوقيع، بالعربية والإنجليزية، وفق أنظمة المملكة العربية السعودية: نظام المعاملات المدنية، ونظام العمل، ونظام الشركات.</p>
+     <p>العقد هو ما يُحتكم إليه حين يختلف الطرفان، وليس ورقة تُوقَّع فقط. لذلك أبدأ من فهم العلاقة التعاقدية، ثم أصوغ البنود بما يحمي الطرف الذي تمثله.</p>
+     </div></div>
+-<figure class="photo-banner photo-banner-hero"><img src="https://arabiccontracts.com/assets/img/svc/contract-drafting.webp?v=2" alt="ورقة بيضاء وفنجان قهوة على مكتب" width="1600" height="900" loading="lazy" decoding="async"></figure>
+-    <section>
++<section>
+       <h2>ماذا تحصل عليه</h2>
+       <ul>
+         <li>عقد واحد كامل مصاغ لتعاملك، لا نموذج جاهز معدّل.</li>
+@@ -99,7 +133,7 @@
+         <li>تطلب تعديلين.</li>
+         <li>أسلّمك النسخة النهائية بصيغتي Word و PDF.</li>
+       </ol>
+-    </section>
++    </section></div></details>
+     <section>
+       <h2>أسئلة يسألها العملاء قبل الطلب</h2>
+       <h3>هل العقد بالعربي أم بالإنجليزي؟</h3>
+@@ -115,6 +149,19 @@
+     </section>
+     <p>يمكنك طلب الخدمة مباشرة من <a href="https://khamsat.com/business/legal-documents/945426" target="_blank" rel="noopener">صفحة الخدمة على خمسات</a>، أو مراسلتي عبر واتساب لبدء الصياغة.</p>
+   </article>
++  <section class="kg-trust wrap">
++    <h2>لماذا تتعامل معنا</h2>
++    <ul class="kg-trust-list">
++      <li>الدفع بعد الاستلام والقبول</li>
++      <li>أكثر من ٢٠ سنة خبرة</li>
++      <li>٤٨ ساعة تسليم</li>
++      <li>تعامل عن بُعد</li>
++    </ul>
++  </section>
++  <a class="kg-wa" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20" rel="noopener" target="_blank" aria-label="اطلب الخدمة على واتساب">
++    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.6-1.1a.6.6 0 0 0 0-.6c0-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.2 5.3 5.3 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></svg>
++    <span>اطلب الخدمة</span>
++  </a>
+ </main>
+ <footer class="site-footer">
+   <div class="wrap">
+@@ -141,5 +188,25 @@
+   </div>
+ </footer>
+ <script src="https://arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
++<div class="kg-lb" id="kgLb" hidden><button type="button" class="kg-lb-x" aria-label="إغلاق">×</button><button type="button" class="kg-lb-p" aria-label="السابق">‹</button><img id="kgLbImg" src="" alt=""><button type="button" class="kg-lb-n" aria-label="التالي">›</button></div>
++<script>
++(function(){
++  var data=[["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p2.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٢"],["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p3.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٣"],["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p4.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٤"]];
++  var big=document.getElementById('kgBig'),cap=document.getElementById('kgCap'),lb=document.getElementById('kgLb'),lbImg=document.getElementById('kgLbImg'),i=0;
++  if(!big)return;
++  function show(n){i=(n+data.length)%data.length;big.src=data[i][0];big.alt=data[i][1];cap.textContent=data[i][1];
++    var ts=document.querySelectorAll('.kg-th');for(var k=0;k<ts.length;k++){ts[k].classList.toggle('is-on',k===i);}}
++  document.querySelectorAll('.kg-th').forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.i);});});
++  document.querySelector('.kg-prev').addEventListener('click',function(){show(i-1);});
++  document.querySelector('.kg-next').addEventListener('click',function(){show(i+1);});
++  big.addEventListener('click',function(){lbImg.src=data[i][0];lbImg.alt=data[i][1];lb.hidden=false;document.body.classList.add('kg-lock');});
++  function close(){lb.hidden=true;document.body.classList.remove('kg-lock');}
++  lb.querySelector('.kg-lb-x').addEventListener('click',close);
++  lb.querySelector('.kg-lb-p').addEventListener('click',function(e){e.stopPropagation();show(i-1);lbImg.src=data[i][0];});
++  lb.querySelector('.kg-lb-n').addEventListener('click',function(e){e.stopPropagation();show(i+1);lbImg.src=data[i][0];});
++  lb.addEventListener('click',function(e){if(e.target===lb)close();});
++  document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft'){show(i+1);lbImg.src=data[i][0];}if(e.key==='ArrowRight'){show(i-1);lbImg.src=data[i][0];}});
++})();
++</script>
+ </body>
+ </html>
