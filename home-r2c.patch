@@ -1,0 +1,32 @@
+From b28b0839990fa76e9c191ecf49928bb8c81b920b Mon Sep 17 00:00:00 2001
+From: contract-attorney-bot <bot@arabiccontracts.com>
+Date: Tue, 22 Dec 2026 13:29:03 +0200
+Subject: [PATCH] fix(home): cache-bust the 4 sample previews (?v=2) after the
+ lease image swap
+
+---
+ index.html | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+diff --git a/index.html b/index.html
+index 332afbe..b4275bd 100644
+--- a/index.html
++++ b/index.html
+@@ -75,10 +75,10 @@
+       <h2>نماذج من العقود: الصفحة الأولى كما تُسلَّم</h2>
+       <p>معاينات من ملفات جاهزة: صفحة أولى كاملة من النموذج قبل التخصيص.</p>
+       <div class="samples">
+-        <a class="sample" href="https://store.arabiccontracts.com/services-agreement.html"><img src="https://arabiccontracts.com/assets/img/samples/services-agreement-preview.webp" alt="الصفحة الأولى من نموذج عقد خدمات" width="480" height="620" loading="lazy" decoding="async"><span class="sample-t">عقد خدمات</span></a>
+-        <a class="sample" href="https://store.arabiccontracts.com/commercial-lease.html"><img src="https://arabiccontracts.com/assets/img/samples/commercial-lease-preview.webp" alt="الصفحة الأولى من نموذج عقد إيجار تجاري" width="480" height="620" loading="lazy" decoding="async"><span class="sample-t">عقد إيجار تجاري</span></a>
+-        <a class="sample" href="https://store.arabiccontracts.com/consulting-agreement.html"><img src="https://arabiccontracts.com/assets/img/samples/consulting-agreement-preview.webp" alt="الصفحة الأولى من نموذج عقد استشارات" width="480" height="620" loading="lazy" decoding="async"><span class="sample-t">عقد استشارات</span></a>
+-        <a class="sample" href="https://store.arabiccontracts.com/franchise-agreement.html"><img src="https://arabiccontracts.com/assets/img/samples/franchise-agreement-preview.webp" alt="الصفحة الأولى من نموذج عقد امتياز تجاري" width="480" height="620" loading="lazy" decoding="async"><span class="sample-t">عقد امتياز تجاري</span></a>
++        <a class="sample" href="https://store.arabiccontracts.com/services-agreement.html"><img src="https://arabiccontracts.com/assets/img/samples/services-agreement-preview.webp?v=2" alt="الصفحة الأولى من نموذج عقد خدمات" width="480" height="620" loading="lazy" decoding="async"><span class="sample-t">عقد خدمات</span></a>
++        <a class="sample" href="https://store.arabiccontracts.com/commercial-lease.html"><img src="https://arabiccontracts.com/assets/img/samples/commercial-lease-preview.webp?v=2" alt="الصفحة الأولى من نموذج عقد إيجار تجاري" width="480" height="620" loading="lazy" decoding="async"><span class="sample-t">عقد إيجار تجاري</span></a>
++        <a class="sample" href="https://store.arabiccontracts.com/consulting-agreement.html"><img src="https://arabiccontracts.com/assets/img/samples/consulting-agreement-preview.webp?v=2" alt="الصفحة الأولى من نموذج عقد استشارات" width="480" height="620" loading="lazy" decoding="async"><span class="sample-t">عقد استشارات</span></a>
++        <a class="sample" href="https://store.arabiccontracts.com/franchise-agreement.html"><img src="https://arabiccontracts.com/assets/img/samples/franchise-agreement-preview.webp?v=2" alt="الصفحة الأولى من نموذج عقد امتياز تجاري" width="480" height="620" loading="lazy" decoding="async"><span class="sample-t">عقد امتياز تجاري</span></a>
+       </div>
+       <p class="samples-more"><a href="https://store.arabiccontracts.com/all-pages.html">كل النماذج في المتجر</a></p>
+     </section>
+-- 
+2.34.1
+
