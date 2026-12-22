@@ -1,0 +1,91 @@
+diff --git a/commercial-lease-builder.html b/commercial-lease-builder.html
+index 1dd9584..e58c963 100755
+--- a/commercial-lease-builder.html
++++ b/commercial-lease-builder.html
+@@ -185,7 +185,7 @@
+ </footer>
+ 
+ <script src="assets/commercial-lease-config.js?v=1"></script>
+-<script src="assets/commercial-lease-data.js?v=2"></script>
++<script src="assets/commercial-lease-data.js?v=3"></script>
+ <script src="assets/amiri-metrics.js?v=81fcd457"></script>
+ <script src="assets/contract-builder.js?v=55e1a6fa"></script>
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+diff --git a/construction-supervision-builder.html b/construction-supervision-builder.html
+index 1ec70d0..01391c7 100755
+--- a/construction-supervision-builder.html
++++ b/construction-supervision-builder.html
+@@ -185,7 +185,7 @@
+ </footer>
+ 
+ <script src="assets/construction-supervision-config.js?v=1"></script>
+-<script src="assets/construction-supervision-data.js?v=2"></script>
++<script src="assets/construction-supervision-data.js?v=3"></script>
+ <script src="assets/amiri-metrics.js?v=81fcd457"></script>
+ <script src="assets/contract-builder.js?v=55e1a6fa"></script>
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+diff --git a/contract-builder.html b/contract-builder.html
+index 8c2c47b..089b2c5 100755
+--- a/contract-builder.html
++++ b/contract-builder.html
+@@ -185,7 +185,7 @@
+ </footer>
+ 
+ <script src="assets/full-time-config.js?v=1"></script>
+-<script src="assets/full-time-data.js?v=1"></script>
++<script src="assets/full-time-data.js?v=3"></script>
+ <script src="assets/amiri-metrics.js?v=81fcd457"></script>
+ <script src="assets/contract-builder.js?v=55e1a6fa"></script>
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+diff --git a/engineering-consultancy-builder.html b/engineering-consultancy-builder.html
+index 0d10c10..37e68cc 100755
+--- a/engineering-consultancy-builder.html
++++ b/engineering-consultancy-builder.html
+@@ -183,7 +183,7 @@
+ </footer>
+ 
+ <script src="assets/engineering-consultancy-config.js?v=1"></script>
+-<script src="assets/engineering-consultancy-data.js?v=2"></script>
++<script src="assets/engineering-consultancy-data.js?v=3"></script>
+ <script src="assets/amiri-metrics.js?v=81fcd457"></script>
+ <script src="assets/contract-builder.js?v=55e1a6fa"></script>
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+diff --git a/equipment-rental-builder.html b/equipment-rental-builder.html
+index 435c023..93c3ed4 100755
+--- a/equipment-rental-builder.html
++++ b/equipment-rental-builder.html
+@@ -183,7 +183,7 @@
+ </footer>
+ 
+ <script src="assets/equipment-rental-config.js?v=1"></script>
+-<script src="assets/equipment-rental-data.js?v=2"></script>
++<script src="assets/equipment-rental-data.js?v=3"></script>
+ <script src="assets/amiri-metrics.js?v=81fcd457"></script>
+ <script src="assets/contract-builder.js?v=55e1a6fa"></script>
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+diff --git a/legal-fees-builder.html b/legal-fees-builder.html
+index 0a11088..d3981bd 100755
+--- a/legal-fees-builder.html
++++ b/legal-fees-builder.html
+@@ -185,7 +185,7 @@
+ </footer>
+ 
+ <script src="assets/legal-fees-config.js?v=1"></script>
+-<script src="assets/legal-fees-data.js?v=2"></script>
++<script src="assets/legal-fees-data.js?v=3"></script>
+ <script src="assets/amiri-metrics.js?v=81fcd457"></script>
+ <script src="assets/contract-builder.js?v=55e1a6fa"></script>
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+diff --git a/residential-lease-builder.html b/residential-lease-builder.html
+index 9085f29..306f573 100755
+--- a/residential-lease-builder.html
++++ b/residential-lease-builder.html
+@@ -185,7 +185,7 @@
+ </footer>
+ 
+ <script src="assets/residential-lease-config.js?v=1"></script>
+-<script src="assets/residential-lease-data.js?v=2"></script>
++<script src="assets/residential-lease-data.js?v=3"></script>
+ <script src="assets/amiri-metrics.js?v=81fcd457"></script>
+ <script src="assets/contract-builder.js?v=55e1a6fa"></script>
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
