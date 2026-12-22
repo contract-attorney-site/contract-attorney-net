@@ -1,40 +1,121 @@
 diff a/services/social-media-management/content-ownership-and-creator-rights.html b/services/social-media-management/content-ownership-and-creator-rights.html	(rejected hunks)
-@@ -23,7 +23,7 @@
-   <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
-   <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
-   <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=81266298">
--  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/social-media-management/content-ownership-and-creator-rights.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/services.html"},{"@type":"ListItem","position":3,"name":"صياغة عقود إدارة حسابات التواصل الاجتماعي","item":"https://arabiccontracts.com/services/social-media-management.html"},{"@type":"ListItem","position":4,"name":"ملكية المحتوى","item":"https://arabiccontracts.com/"}]}]}</script>
-+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/social-media-management/content-ownership-and-creator-rights.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"صياغة عقود إدارة حسابات التواصل الاجتماعي","item":"https://arabiccontracts.com/services/social-media-management.html"},{"@type":"ListItem","position":4,"name":"ملكية المحتوى","item":"https://arabiccontracts.com/"}]}]}</script>
+@@ -5,8 +5,8 @@
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>ملكية المحتوى في عقود التواصل | محامي عقود</title>
+   <meta name="description" content="ملكية المحتوى في عقود إدارة الحسابات: من يملك التصميم والفيديو، وترخيص الاستخدام، وحقوق الأشخاص في الصور، والأرشيف عند الإنهاء.">
+-  <link rel="canonical" href="https://lawyer.arabiccontracts.com/services/social-media-management/content-ownership-and-creator-rights.html">
+-  <link rel="alternate" hreflang="ar" href="https://lawyer.arabiccontracts.com/services/social-media-management/content-ownership-and-creator-rights.html">
++  <link rel="canonical" href="https://arabiccontracts.com/services/social-media-management/content-ownership-and-creator-rights.html">
++  <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/services/social-media-management/content-ownership-and-creator-rights.html">
+   <meta name="robots" content="index,follow,max-image-preview:large">
+   <meta name="theme-color" content="#12263A">
+   <meta property="og:type" content="article">
+@@ -14,34 +14,34 @@
+   <meta property="og:locale" content="ar_AR">
+   <meta property="og:title" content="ملكية المحتوى في عقود التواصل | محامي عقود">
+   <meta property="og:description" content="ملكية المحتوى في عقود إدارة الحسابات: من يملك التصميم والفيديو، وترخيص الاستخدام، وحقوق الأشخاص في الصور، والأرشيف عند الإنهاء.">
+-  <meta property="og:url" content="https://lawyer.arabiccontracts.com/services/social-media-management/content-ownership-and-creator-rights.html">
+-  <meta property="og:image" content="https://lawyer.arabiccontracts.com/assets/img/og-cover.png">
++  <meta property="og:url" content="https://arabiccontracts.com/services/social-media-management/content-ownership-and-creator-rights.html">
++  <meta property="og:image" content="https://arabiccontracts.com/assets/img/og-cover.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta name="twitter:card" content="summary_large_image">
+-  <link rel="icon" href="https://lawyer.arabiccontracts.com/assets/img/favicon.svg" type="image/svg+xml">
+-  <link rel="apple-touch-icon" href="https://lawyer.arabiccontracts.com/assets/img/apple-touch-icon.png">
+-  <link rel="preload" href="https://lawyer.arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+-  <link rel="stylesheet" href="https://lawyer.arabiccontracts.com/assets/css/style.css?v=81266298">
+-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://lawyer.arabiccontracts.com/#organization","name":"محامي عقود","url":"https://lawyer.arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://lawyer.arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://lawyer.arabiccontracts.com/#website","url":"https://lawyer.arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://lawyer.arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://lawyer.arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://lawyer.arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://lawyer.arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://lawyer.arabiccontracts.com/services/social-media-management/content-ownership-and-creator-rights.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://lawyer.arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://lawyer.arabiccontracts.com/services.html"},{"@type":"ListItem","position":3,"name":"صياغة عقود إدارة حسابات التواصل الاجتماعي","item":"https://lawyer.arabiccontracts.com/services/social-media-management.html"},{"@type":"ListItem","position":4,"name":"ملكية المحتوى","item":"https://lawyer.arabiccontracts.com/"}]}]}</script>
++  <link rel="icon" href="https://arabiccontracts.com/assets/img/favicon.svg" type="image/svg+xml">
++  <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
++  <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=81266298">
++  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/social-media-management/content-ownership-and-creator-rights.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/services.html"},{"@type":"ListItem","position":3,"name":"صياغة عقود إدارة حسابات التواصل الاجتماعي","item":"https://arabiccontracts.com/services/social-media-management.html"},{"@type":"ListItem","position":4,"name":"ملكية المحتوى","item":"https://arabiccontracts.com/"}]}]}</script>
    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"من يملك التصاميم بعد الدفع؟","acceptedAnswer":{"@type":"Answer","text":"بحسب العقد. الأنسب أن تنتقل للعميل، مع بيان ما يبقى للمنفذ من عناصر قابلة لإعادة الاستخدام."}},{"@type":"Question","name":"هل يمكن للمنفذ عرض العمل في ملفه؟","acceptedAnswer":{"@type":"Answer","text":"بموافقة العميل، وضمن حدود مكتوبة لما يُعرض."}},{"@type":"Question","name":"ما الذي يجب تسليمه عند الإنهاء؟","acceptedAnswer":{"@type":"Answer","text":"الملفات الأصلية بالصيغ المتفق عليها، والمصادر، وأي وصول متبقٍ."}},{"@type":"Question","name":"ماذا لو استخدم المنفذ صورة بلا موافقة؟","acceptedAnswer":{"@type":"Answer","text":"تُحدد المسؤولية بالعقد، ويُفضّل النص على أن المنفذ يتحمل نتيجة أي مادة غير مرخصة."}}]}</script>
  </head>
  <body>
-@@ -37,9 +37,9 @@
+ <a class="skip" href="#main">انتقل إلى المحتوى</a>
+ <header class="site-header">
+   <div class="wrap">
+-    <a class="brand" href="https://lawyer.arabiccontracts.com/">
+-      <img src="https://lawyer.arabiccontracts.com/assets/img/logo.svg" alt="شعار محامي عقود" width="40" height="40" loading="eager" decoding="async">
++    <a class="brand" href="https://arabiccontracts.com/">
++      <img src="https://arabiccontracts.com/assets/img/logo.svg" alt="شعار محامي عقود" width="40" height="40" loading="eager" decoding="async">
+       <span>محامي عقود</span>
+     </a>
      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">القائمة</button>
      <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
-       <a href="https://arabiccontracts.com/">الرئيسية</a>
--      <a href="https://arabiccontracts.com/services.html">الخدمات</a>
-+      <a href="https://arabiccontracts.com/khadamat.html">الخدمات</a>
-       <a href="https://arabiccontracts.com/samples.html">النماذج</a>
--      <a href="https://arabiccontracts.com/faq.html">الأسئلة</a>
-+      <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
-       <a href="https://arabiccontracts.com/about.html">من نحن</a>
-       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+-      <a href="https://lawyer.arabiccontracts.com/">الرئيسية</a>
+-      <a href="https://lawyer.arabiccontracts.com/services.html">الخدمات</a>
+-      <a href="https://lawyer.arabiccontracts.com/samples.html">النماذج</a>
+-      <a href="https://lawyer.arabiccontracts.com/faq.html">الأسئلة</a>
+-      <a href="https://lawyer.arabiccontracts.com/about.html">من نحن</a>
+-      <a href="https://lawyer.arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/">الرئيسية</a>
++      <a href="https://arabiccontracts.com/services.html">الخدمات</a>
++      <a href="https://arabiccontracts.com/samples.html">النماذج</a>
++      <a href="https://arabiccontracts.com/faq.html">الأسئلة</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
++      <a href="https://arabiccontracts.com/contact.html">تواصل</a>
      </nav>
-@@ -49,7 +49,7 @@
+   </div>
+ </header>
+@@ -49,14 +49,14 @@
    <div class="wrap"><nav class="crumbs" aria-label="مسار التنقل">
        <ol>
          <li aria-current="page">الرئيسية</li>
--        <li><a href="https://arabiccontracts.com/services.html">الخدمات</a></li>
-+        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
-         <li><a href="https://arabiccontracts.com/services/social-media-management.html">صياغة عقود إدارة حسابات التواصل الاجتماعي</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/services.html">الخدمات</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/services/social-media-management.html">صياغة عقود إدارة حسابات التواصل الاجتماعي</a></li>
++        <li><a href="https://arabiccontracts.com/services.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/social-media-management.html">صياغة عقود إدارة حسابات التواصل الاجتماعي</a></li>
          <li aria-current="page">ملكية المحتوى</li>
        </ol>
-@@ -202,7 +202,7 @@
+     </nav></div>
+   <article class="wrap page">
+-    <div class="page-head"><div class="page-head-copy"><h1>محتوى حسابات التواصل: 7 بنود تحدد من يملك الصور والفيديو</h1><div class="answer"><p class="q">من يملك المحتوى المنتج في عقد إدارة حسابات التواصل؟</p><p>بسبعة بنود: من يملك التصميم والفيديو، والترخيص الممنوح لكل طرف، وحقوق الأشخاص في الصور، والموسيقى والمقاطع المستخدمة، والأرشيف عند الإنهاء، وما يجوز للمنفذ عرضه في ملفه، وقاعدة التعديل على المحتوى بعد النشر. الغموض هنا يعني أن محتوى دفع العميل ثمنه قد يُستخدم في مكان آخر.</p></div></div><img class="page-art" src="https://lawyer.arabiccontracts.com/assets/img/art-social-media-management.svg" alt="رسم توضيحي: تقويم محتوى بجانب حساب تواصل" width="200" height="150" loading="lazy" decoding="async"></div>
+-    <p class="parent-link">هذا المقال جزء من صفحة <a href="https://lawyer.arabiccontracts.com/services/social-media-management.html">صياغة عقود إدارة حسابات التواصل الاجتماعي</a>.</p>
++    <div class="page-head"><div class="page-head-copy"><h1>محتوى حسابات التواصل: 7 بنود تحدد من يملك الصور والفيديو</h1><div class="answer"><p class="q">من يملك المحتوى المنتج في عقد إدارة حسابات التواصل؟</p><p>بسبعة بنود: من يملك التصميم والفيديو، والترخيص الممنوح لكل طرف، وحقوق الأشخاص في الصور، والموسيقى والمقاطع المستخدمة، والأرشيف عند الإنهاء، وما يجوز للمنفذ عرضه في ملفه، وقاعدة التعديل على المحتوى بعد النشر. الغموض هنا يعني أن محتوى دفع العميل ثمنه قد يُستخدم في مكان آخر.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-social-media-management.svg" alt="رسم توضيحي: تقويم محتوى بجانب حساب تواصل" width="200" height="150" loading="lazy" decoding="async"></div>
++    <p class="parent-link">هذا المقال جزء من صفحة <a href="https://arabiccontracts.com/services/social-media-management.html">صياغة عقود إدارة حسابات التواصل الاجتماعي</a>.</p>
+     <section>
+       <h2>1. من يملك المحتوى</h2>
+       <p>حدد بوضوح: هل ينتقل المحتوى المنتج إلى العميل، أم يبقى ملكًا للمنفذ مع ترخيص استخدام؟</p>
+@@ -175,10 +175,10 @@
+     <section>
+       <h2>اقرأ أيضًا</h2>
+       <ul class="related">
+-      <li><a href="https://lawyer.arabiccontracts.com/services/social-media-management.html">صياغة عقود إدارة حسابات التواصل</a></li>
+-      <li><a href="https://lawyer.arabiccontracts.com/services/social-media-management/social-media-management-clauses.html">بنود عقد إدارة الحسابات</a></li>
+-      <li><a href="https://lawyer.arabiccontracts.com/services/marketing-contracts.html">العقود التسويقية</a></li>
+-      <li><a href="https://lawyer.arabiccontracts.com/services/social-media-management/measuring-social-media-results.html">قياس نتائج التواصل</a></li>
++      <li><a href="https://arabiccontracts.com/services/social-media-management.html">صياغة عقود إدارة حسابات التواصل</a></li>
++      <li><a href="https://arabiccontracts.com/services/social-media-management/social-media-management-clauses.html">بنود عقد إدارة الحسابات</a></li>
++      <li><a href="https://arabiccontracts.com/services/marketing-contracts.html">العقود التسويقية</a></li>
++      <li><a href="https://arabiccontracts.com/services/social-media-management/measuring-social-media-results.html">قياس نتائج التواصل</a></li>
+       </ul>
+     </section>
+ <p class="updated">آخر تحديث: <time datetime="2026-12-21">21 ديسمبر 2026</time></p>
+@@ -202,11 +202,11 @@
      <div class="foot-col">
        <p class="foot-title">روابط</p>
        <ul>
--        <li><a href="https://arabiccontracts.com/services.html">الخدمات</a></li>
-+        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
-         <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
-         <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
-         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/services.html">الخدمات</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/samples.html">النماذج</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/about.html">من نحن</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/contact.html">تواصل</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
++        <li><a href="https://arabiccontracts.com/services.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
++        <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
++        <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
++        <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+@@ -221,6 +221,6 @@
+     <p>© <span id="year">2026</span> محامي عقود. جميع الحقوق محفوظة.</p>
+   </div>
+ </footer>
+-<script src="https://lawyer.arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
++<script src="https://arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
+ </body>
+ </html>

@@ -1,40 +1,121 @@
 diff a/services/supply-contracts/quality-and-inspection-in-supply-contracts.html b/services/supply-contracts/quality-and-inspection-in-supply-contracts.html	(rejected hunks)
-@@ -23,7 +23,7 @@
-   <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
-   <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
-   <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=81266298">
--  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/supply-contracts/quality-and-inspection-in-supply-contracts.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/services.html"},{"@type":"ListItem","position":3,"name":"صياغة عقود التوريد","item":"https://arabiccontracts.com/services/supply-contracts.html"},{"@type":"ListItem","position":4,"name":"المواصفات والفحص","item":"https://arabiccontracts.com/"}]}]}</script>
-+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/supply-contracts/quality-and-inspection-in-supply-contracts.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"صياغة عقود التوريد","item":"https://arabiccontracts.com/services/supply-contracts.html"},{"@type":"ListItem","position":4,"name":"المواصفات والفحص","item":"https://arabiccontracts.com/"}]}]}</script>
+@@ -5,8 +5,8 @@
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>المواصفات والفحص في عقد التوريد | محامي عقود</title>
+   <meta name="description" content="عقد التوريد: مواصفات قابلة للقياس، وعينة مرجعية، وإجراء فحص ومدة قبول، وأنواع العيوب، وحق الاستبدال أو الرفض، وضمان بعد القبول.">
+-  <link rel="canonical" href="https://lawyer.arabiccontracts.com/services/supply-contracts/quality-and-inspection-in-supply-contracts.html">
+-  <link rel="alternate" hreflang="ar" href="https://lawyer.arabiccontracts.com/services/supply-contracts/quality-and-inspection-in-supply-contracts.html">
++  <link rel="canonical" href="https://arabiccontracts.com/services/supply-contracts/quality-and-inspection-in-supply-contracts.html">
++  <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/services/supply-contracts/quality-and-inspection-in-supply-contracts.html">
+   <meta name="robots" content="index,follow,max-image-preview:large">
+   <meta name="theme-color" content="#12263A">
+   <meta property="og:type" content="article">
+@@ -14,34 +14,34 @@
+   <meta property="og:locale" content="ar_AR">
+   <meta property="og:title" content="المواصفات والفحص في عقد التوريد | محامي عقود">
+   <meta property="og:description" content="عقد التوريد: مواصفات قابلة للقياس، وعينة مرجعية، وإجراء فحص ومدة قبول، وأنواع العيوب، وحق الاستبدال أو الرفض، وضمان بعد القبول.">
+-  <meta property="og:url" content="https://lawyer.arabiccontracts.com/services/supply-contracts/quality-and-inspection-in-supply-contracts.html">
+-  <meta property="og:image" content="https://lawyer.arabiccontracts.com/assets/img/og-cover.png">
++  <meta property="og:url" content="https://arabiccontracts.com/services/supply-contracts/quality-and-inspection-in-supply-contracts.html">
++  <meta property="og:image" content="https://arabiccontracts.com/assets/img/og-cover.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta name="twitter:card" content="summary_large_image">
+-  <link rel="icon" href="https://lawyer.arabiccontracts.com/assets/img/favicon.svg" type="image/svg+xml">
+-  <link rel="apple-touch-icon" href="https://lawyer.arabiccontracts.com/assets/img/apple-touch-icon.png">
+-  <link rel="preload" href="https://lawyer.arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+-  <link rel="stylesheet" href="https://lawyer.arabiccontracts.com/assets/css/style.css?v=81266298">
+-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://lawyer.arabiccontracts.com/#organization","name":"محامي عقود","url":"https://lawyer.arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://lawyer.arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://lawyer.arabiccontracts.com/#website","url":"https://lawyer.arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://lawyer.arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://lawyer.arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://lawyer.arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://lawyer.arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://lawyer.arabiccontracts.com/services/supply-contracts/quality-and-inspection-in-supply-contracts.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://lawyer.arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://lawyer.arabiccontracts.com/services.html"},{"@type":"ListItem","position":3,"name":"صياغة عقود التوريد","item":"https://lawyer.arabiccontracts.com/services/supply-contracts.html"},{"@type":"ListItem","position":4,"name":"المواصفات والفحص","item":"https://lawyer.arabiccontracts.com/"}]}]}</script>
++  <link rel="icon" href="https://arabiccontracts.com/assets/img/favicon.svg" type="image/svg+xml">
++  <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
++  <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=81266298">
++  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/supply-contracts/quality-and-inspection-in-supply-contracts.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/services.html"},{"@type":"ListItem","position":3,"name":"صياغة عقود التوريد","item":"https://arabiccontracts.com/services/supply-contracts.html"},{"@type":"ListItem","position":4,"name":"المواصفات والفحص","item":"https://arabiccontracts.com/"}]}]}</script>
    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل القبول يعني فقدان حق المطالبة؟","acceptedAnswer":{"@type":"Answer","text":"لا إذا كان العقد ينص على مدة للعيب الخفي. بلا هذا النص، قد يصعب إثبات أن العيب كان موجودًا عند التسليم."}},{"@type":"Question","name":"من يتحمل تكلفة الفحص؟","acceptedAnswer":{"@type":"Answer","text":"بحسب ما يُكتب. الشائع أن يتحملها المشتري، وتُحمّل على المورد إذا ثبت العيب."}},{"@type":"Question","name":"كيف نتعامل مع شحنة جزئية معيبة؟","acceptedAnswer":{"@type":"Answer","text":"ببند يفصل بين رفض الجزء المعيب وقبول السليم، مع أثر كل منهما على الدفع والمواعيد."}},{"@type":"Question","name":"ما مدة الضمان المناسبة؟","acceptedAnswer":{"@type":"Answer","text":"تتبع طبيعة المنتج وعمره المتوقع، وتُكتب صراحةً مع إجراء المطالبة."}}]}</script>
  </head>
  <body>
-@@ -37,9 +37,9 @@
+ <a class="skip" href="#main">انتقل إلى المحتوى</a>
+ <header class="site-header">
+   <div class="wrap">
+-    <a class="brand" href="https://lawyer.arabiccontracts.com/">
+-      <img src="https://lawyer.arabiccontracts.com/assets/img/logo.svg" alt="شعار محامي عقود" width="40" height="40" loading="eager" decoding="async">
++    <a class="brand" href="https://arabiccontracts.com/">
++      <img src="https://arabiccontracts.com/assets/img/logo.svg" alt="شعار محامي عقود" width="40" height="40" loading="eager" decoding="async">
+       <span>محامي عقود</span>
+     </a>
      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">القائمة</button>
      <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
-       <a href="https://arabiccontracts.com/">الرئيسية</a>
--      <a href="https://arabiccontracts.com/services.html">الخدمات</a>
-+      <a href="https://arabiccontracts.com/khadamat.html">الخدمات</a>
-       <a href="https://arabiccontracts.com/samples.html">النماذج</a>
--      <a href="https://arabiccontracts.com/faq.html">الأسئلة</a>
-+      <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
-       <a href="https://arabiccontracts.com/about.html">من نحن</a>
-       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+-      <a href="https://lawyer.arabiccontracts.com/">الرئيسية</a>
+-      <a href="https://lawyer.arabiccontracts.com/services.html">الخدمات</a>
+-      <a href="https://lawyer.arabiccontracts.com/samples.html">النماذج</a>
+-      <a href="https://lawyer.arabiccontracts.com/faq.html">الأسئلة</a>
+-      <a href="https://lawyer.arabiccontracts.com/about.html">من نحن</a>
+-      <a href="https://lawyer.arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/">الرئيسية</a>
++      <a href="https://arabiccontracts.com/services.html">الخدمات</a>
++      <a href="https://arabiccontracts.com/samples.html">النماذج</a>
++      <a href="https://arabiccontracts.com/faq.html">الأسئلة</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
++      <a href="https://arabiccontracts.com/contact.html">تواصل</a>
      </nav>
-@@ -49,7 +49,7 @@
+   </div>
+ </header>
+@@ -49,14 +49,14 @@
    <div class="wrap"><nav class="crumbs" aria-label="مسار التنقل">
        <ol>
          <li aria-current="page">الرئيسية</li>
--        <li><a href="https://arabiccontracts.com/services.html">الخدمات</a></li>
-+        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
-         <li><a href="https://arabiccontracts.com/services/supply-contracts.html">صياغة عقود التوريد</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/services.html">الخدمات</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/services/supply-contracts.html">صياغة عقود التوريد</a></li>
++        <li><a href="https://arabiccontracts.com/services.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/supply-contracts.html">صياغة عقود التوريد</a></li>
          <li aria-current="page">المواصفات والفحص</li>
        </ol>
-@@ -197,7 +197,7 @@
+     </nav></div>
+   <article class="wrap page">
+-    <div class="page-head"><div class="page-head-copy"><h1>عقد توريد: 7 بنود تحمي المشتري عند اختلاف المواصفات</h1><div class="answer"><p class="q">كيف أحمي نفسي كمشتري في عقد التوريد؟</p><p>بسبعة بنود: مواصفات مكتوبة قابلة للقياس، وعينة مرجعية، وإجراء فحص ومدة للقبول، وتعريف أنواع العيب، وحق الاستبدال أو الرفض، وأثر الرفض على المواعيد والدفع، وضمان بعد القبول. أكثر ما يُضيع حق المشتري وصف عام للمواصفات مع قبول ضمني إذا مرت مدة بلا اعتراض.</p></div></div><img class="page-art" src="https://lawyer.arabiccontracts.com/assets/img/art-supply-contracts.svg" alt="رسم توضيحي: شحنة وصناديق مع كشف استلام" width="200" height="150" loading="lazy" decoding="async"></div>
+-    <p class="parent-link">هذا المقال جزء من صفحة <a href="https://lawyer.arabiccontracts.com/services/supply-contracts.html">صياغة عقود التوريد</a>.</p>
++    <div class="page-head"><div class="page-head-copy"><h1>عقد توريد: 7 بنود تحمي المشتري عند اختلاف المواصفات</h1><div class="answer"><p class="q">كيف أحمي نفسي كمشتري في عقد التوريد؟</p><p>بسبعة بنود: مواصفات مكتوبة قابلة للقياس، وعينة مرجعية، وإجراء فحص ومدة للقبول، وتعريف أنواع العيب، وحق الاستبدال أو الرفض، وأثر الرفض على المواعيد والدفع، وضمان بعد القبول. أكثر ما يُضيع حق المشتري وصف عام للمواصفات مع قبول ضمني إذا مرت مدة بلا اعتراض.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-supply-contracts.svg" alt="رسم توضيحي: شحنة وصناديق مع كشف استلام" width="200" height="150" loading="lazy" decoding="async"></div>
++    <p class="parent-link">هذا المقال جزء من صفحة <a href="https://arabiccontracts.com/services/supply-contracts.html">صياغة عقود التوريد</a>.</p>
+     <section>
+       <h2>1. المواصفات القابلة للقياس</h2>
+       <p>«جودة عالية» ليست مواصفة. المواصفة تكتب برقم أو مقاس أو معيار: مادة، وزن، أبعاد، اختبار معتمد.</p>
+@@ -170,10 +170,10 @@
+     <section>
+       <h2>اقرأ أيضًا</h2>
+       <ul class="related">
+-      <li><a href="https://lawyer.arabiccontracts.com/services/supply-contracts.html">عقود التوريد</a></li>
+-      <li><a href="https://lawyer.arabiccontracts.com/services/supply-contracts/supply-contract-delivery-terms.html">شروط التسليم في عقد التوريد</a></li>
+-      <li><a href="https://lawyer.arabiccontracts.com/services/maintenance-contracts.html">عقود الصيانة</a></li>
+-      <li><a href="https://lawyer.arabiccontracts.com/services/supply-contracts/international-supply-terms.html">التوريد الدولي</a></li>
++      <li><a href="https://arabiccontracts.com/services/supply-contracts.html">عقود التوريد</a></li>
++      <li><a href="https://arabiccontracts.com/services/supply-contracts/supply-contract-delivery-terms.html">شروط التسليم في عقد التوريد</a></li>
++      <li><a href="https://arabiccontracts.com/services/maintenance-contracts.html">عقود الصيانة</a></li>
++      <li><a href="https://arabiccontracts.com/services/supply-contracts/international-supply-terms.html">التوريد الدولي</a></li>
+       </ul>
+     </section>
+ <p class="updated">آخر تحديث: <time datetime="2026-12-21">21 ديسمبر 2026</time></p>
+@@ -197,11 +197,11 @@
      <div class="foot-col">
        <p class="foot-title">روابط</p>
        <ul>
--        <li><a href="https://arabiccontracts.com/services.html">الخدمات</a></li>
-+        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
-         <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
-         <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
-         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/services.html">الخدمات</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/samples.html">النماذج</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/about.html">من نحن</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/contact.html">تواصل</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
++        <li><a href="https://arabiccontracts.com/services.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
++        <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
++        <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
++        <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+@@ -216,6 +216,6 @@
+     <p>© <span id="year">2026</span> محامي عقود. جميع الحقوق محفوظة.</p>
+   </div>
+ </footer>
+-<script src="https://lawyer.arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
++<script src="https://arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
+ </body>
+ </html>
