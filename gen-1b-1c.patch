@@ -1,0 +1,472 @@
+From 2ad2e9f8e6559141a8f7d42ae858702aa98f9c0d Mon Sep 17 00:00:00 2001
+From: contract-attorney-bot <bot@arabiccontracts.com>
+Date: Tue, 22 Dec 2026 15:02:51 +0200
+Subject: [PATCH] =?UTF-8?q?feat(builder):=20batches=201b=20+=201c=20?=
+ =?UTF-8?q?=E2=80=94=20residential=20lease=20+=20legal=20fees=20builders?=
+ =?UTF-8?q?=20(page=20+=20config=20+=20data)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ assets/legal-fees-config.js    |  32 ++++++
+ assets/legal-fees-data.js      |   2 +
+ legal-fees-builder.html        | 195 +++++++++++++++++++++++++++++++++
+ residential-lease-builder.html | 195 +++++++++++++++++++++++++++++++++
+ 4 files changed, 424 insertions(+)
+ create mode 100755 assets/legal-fees-config.js
+ create mode 100755 assets/legal-fees-data.js
+ create mode 100755 legal-fees-builder.html
+ create mode 100755 residential-lease-builder.html
+
+diff --git a/assets/legal-fees-config.js b/assets/legal-fees-config.js
+new file mode 100755
+index 0000000..c46d93e
+--- /dev/null
++++ b/assets/legal-fees-config.js
+@@ -0,0 +1,32 @@
++/* assets/legal-fees-config.js — أسئلة مولّد «عقد أتعاب محاماة» ورموز التعبئة.
++   النص القانوني كله في assets/legal-fees-data.js (مولَّد من files/legal-fees-contract.docx)؛
++   هذا الملف لا يحتوي أي بند، بل الأسئلة فقط + كيف تُكتب الإجابة في الفراغ. */
++window.CB_CONTRACT = {
++  id: 'legal-fees',
++  questions: [
++    { id: 'p1', label: 'اسم الموكِّل', type: 'text', req: true,
++      hint: 'العميل صاحب المصلحة في القضية أو المهمة، كما في التوكيل.' },
++    { id: 'p2', label: 'اسم المحامي', type: 'text', req: true,
++      hint: 'المحامي أو المكتب الذي يتولى المهمة. يُكتب في صدر العقد وفي التوقيع.' },
++    { id: 'project', label: 'وصف القضية أو المهمة', type: 'text', req: true,
++      hint: 'يُكتب في البند الثالث: نوع القضية أو الاستشارة والجهة المختصة.' },
++    { id: 'amount', label: 'قيمة الأتعاب', type: 'digits', req: true, ph: '20000',
++      hint: 'بالأرقام فقط. العملة وطريقة السداد وجدول الدفعات تبقى فراغًا تكتبها أنت.' },
++    { id: 'city', label: 'مدينة تحرير العقد', type: 'text', req: false, ph: 'القاهرة',
++      hint: 'تظهر في أول سطر بعد جدول الأطراف. اتركها فارغة إذا لم تُحدَّد بعد.' }
++  ],
++  names: function (a) { return { p1: a.p1 || '.............', p2: a.p2 || '.............' }; },
++  coverLine: function (a, L) { return 'تاريخ التحرير: ' + L.fmtDate(L.todayISO()); },
++  tokens: function (a, L) {
++    var amount = (+a.amount || 0);
++    return {
++      '{{today}}': L.fmtDate(L.todayISO()),
++      '{{p1}}': L.convDigits(a.p1 || '.............'),
++      '{{p2}}': L.convDigits(a.p2 || '.............'),
++      '{{project}}': L.convDigits(a.project || '.............'),
++      '{{city}}': L.convDigits(a.city || '.............'),
++      '{{amountNum}}': amount ? L.arDigits(amount) : '.............',
++      '{{amountWords}}': amount ? L.numWords(amount) : '.............'
++    };
++  }
++};
+diff --git a/assets/legal-fees-data.js b/assets/legal-fees-data.js
+new file mode 100755
+index 0000000..8debd35
+--- /dev/null
++++ b/assets/legal-fees-data.js
+@@ -0,0 +1,2 @@
++/* assets/legal-fees-data.js — نص «عقد أتعاب محاماة» كما هو في files/legal-fees-contract.docx، بلوكات بالترتيب، والفراغات وحدها صارت رموزًا تُملأ. لا يُحرَّر يدويًا: يُولَّد بـ .github/internal/builder/build-data.py */
++window.CB_DATA = {"id":"legal-fees","title":"عقد أتعاب محاماة","fileBase":"عقد أتعاب محاماة","source":"files/legal-fees-contract.docx","labels":{},"cover":{"p1":"{{p1}}","p2":"{{p2}}","line":"المهمة: {{project}} — تاريخ التحرير: {{today}}"},"blocks":[{"t":"h","x":"بيانات أطراف العقد","lvl":4},{"t":"table","head":1,"rows":[["البيان","الطرف الأول","الطرف الثاني"],["الاسم الكامل","{{p1}}","{{p2}}"],["الجنسية","",""],["رقم البطاقة أو السجل التجاري","",""],["العنوان","",""],["رقم التليفون","",""],["البريد الإلكتروني","",""]],"widths":[3137,3137,3137]},{"t":"p","x":"حُرِّر هذا العقد في مدينة {{city}} بتاريخ {{today}}","b":0,"sz":null},{"t":"title","x":"عقد أتعاب محاماة"},{"t":"p","x":"بيانات العقد","b":0,"sz":12.5},{"t":"table","head":1,"rows":[["الحقل","البيان"],["تاريخ التحرير","{{today}}"],["مكان التحرير","............."]],"widths":[4706,4706]},{"t":"p","x":"الطرف الأول (الموكِّل)","b":0,"sz":12.5},{"t":"table","head":1,"rows":[["الحقل","البيان"],["اسم الطرف الأول / الشركة","{{p1}}"],["رقم الهوية / السجل التجاري","............."],["الصفة / الممثل القانوني","............."],["العنوان","............."],["البريد الإلكتروني","............."],["رقم واتساب","............."]],"widths":[4706,4706]},{"t":"p","x":"الطرف الثاني (المحامي)","b":0,"sz":12.5},{"t":"table","head":1,"rows":[["الحقل","البيان"],["اسم الطرف الثاني / الشركة","{{p2}}"],["رقم الهوية / السجل التجاري","............."],["الصفة / الممثل القانوني","............."],["العنوان","............."],["البريد الإلكتروني","............."],["رقم واتساب","............."]],"widths":[4706,4706]},{"t":"p","x":"التوقيع","b":0,"sz":12.5},{"t":"table","head":1,"rows":[["الطرف الأول (الموكِّل)","الطرف الثاني (المحامي)"],["الاسم: {{p1}}","الاسم: {{p2}}"],["الصفة: .............","الصفة: ............."],["التوقيع والتاريخ: .............","التوقيع والتاريخ: ............."]],"widths":[4706,4706]},{"t":"h","x":"البند الأول: التمهيد والتعريفات","lvl":3},{"t":"p","x":"١-١ يُعد التمهيد الوارد في صدر هذا العقد جزءًا لا يتجزأ من بنوده، ويُقرأ معها قراءة واحدة، ويُعتمد في تفسيرها وتحديد نطاق الالتزامات.","b":0,"sz":12.5},{"t":"p","x":"١-٢ يُقصد بالألفاظ الواردة في هذا العقد معانيها المتعارف عليها في النشاط محل التعاقد، ما لم يقتضِ سياق النص خلاف ذلك.","b":0,"sz":12.5},{"t":"p","x":"١-٣ تُقرأ بنود هذا العقد بعضها مع بعض، ويُحمل كل بند على المعنى الذي يحقق غرض العقد ولا يبطل غيره من البنود.","b":0,"sz":12.5},{"t":"p","x":"١-٤ العناوين الواردة في هذا العقد للدلالة فقط، ولا تُغير من نطاق أي بند أو من أثره.","b":0,"sz":12.5},{"t":"p","x":"١-٥ تُقرأ المفردات بصيغة الإفراد والجمع، ويشمل المذكر المؤنث حيث يقتضي السياق ذلك.","b":0,"sz":12.5},{"t":"p","x":"١-٦ يُصحح الخطأ المادي الظاهر في بيانات العقد أو مبالغه بالاتفاق الكتابي بين الطرفين، ويبقى ما عدا ذلك على أصله.","b":0,"sz":12.5},{"t":"h","x":"البند الثاني: إلزامية التمهيد ووثائق العقد","lvl":3},{"t":"p","x":"٢-١ يتكون هذا العقد من المتن والملاحق والوثائق الموقعة من الطرفين، وتُعد جميعها جزءًا لا يتجزأ منه.","b":0,"sz":12.5},{"t":"p","x":"٢-٢ إذا تعارض المتن مع أي ملحق رُجّح المتن وتُقرأ الملاحق في ضوئه.","b":0,"sz":12.5},{"t":"p","x":"٢-٣ لا يُعتد بأي مستند لم يوقعه الطرفان أو لم يُرفق بالعقد وقت توقيعه، ولا يُحتج بما لم يُسلَّم للطرف الآخر.","b":0,"sz":12.5},{"t":"p","x":"٢-٤ تُرقَّم الملاحق وتُؤرَّخ، ويُشار إلى رقم كل ملحق في البند الذي ينفذه، ولا يُعمل بملحق غير مرقَّم.","b":0,"sz":12.5},{"t":"p","x":"٢-٥ يُسلَّم لكل طرف نسخة موقعة من العقد ومستنداته عند التوقيع، ويُحفظ أصل كل مستند لدى الطرف الذي يقتضيه نشاطه.","b":0,"sz":12.5},{"t":"p","x":"٢-٦ يُعد توقيع الطرف على هذا العقد إقرارًا بالاطلاع على كل بنوده وملاحقه وقبولها، ولا يُقبل التمسك بجهل أي بند بعد التوقيع.","b":0,"sz":12.5},{"t":"h","x":"البند الثالث: نطاق التوكيل والمهمة","lvl":3},{"t":"p","x":"٣-١ يوكل الموكِّل المحامي في {{project}}، ويشمل [الصياغة، الحضور، المرافعة، المتابعة]، دون ما يخرج عنه كالاستئناف والتنفيذ ما لم يتفق عليه كتابةً، بموجب وكالة رقم [........].","b":0,"sz":12.5},{"t":"p","x":"٣-٢ يُقرأ نطاق هذا العقد مع ملاحقه، ولا يُنفَّذ عمل خارجه إلا بطلب كتابي يُعتمده الطرفان.","b":0,"sz":12.5},{"t":"p","x":"٣-٣ لا يشمل العقد أي عمل أو التزام لم يُذكر فيه صراحةً، ولو كان متصلًا بموضوعه.","b":0,"sz":12.5},{"t":"p","x":"٣-٤ أي تعديل في النطاق يُثبت بملحق موقّع يبين أثره على المقابل والمدة قبل تنفيذه.","b":0,"sz":12.5},{"t":"p","x":"٣-٥ لا يُفسر أي نص في هذا البند على نحو يزيد التزامات الطرفين على ما ورد صراحةً في العقد.","b":0,"sz":12.5},{"t":"h","x":"البند الرابع: الأتعاب وطريقة السداد","lvl":3},{"t":"p","x":"٤-١ الأتعاب {{amountNum}} [العملة] [مقطوعة / بالساعة / حسب المرحلة] تسدد: [........]% عند التوقيع، [........]% عند [المرحلة]، [........]% عند [النتيجة / صدور الحكم].","b":0,"sz":12.5},{"t":"p","x":"٤-٢ ولا تعلق الأتعاب كلها على كسب القضية بما يخالف القانون الواجب التطبيق.","b":0,"sz":12.5},{"t":"p","x":"٤-٣ وتُحدد الأتعاب وطريقة دفعها بهذا الاتفاق الكتابي المبرم قبل بدء القضية وفقًا للقانون الواجب التطبيق وقواعد السلوك المهني، فإن لم يوجد اتفاق أو كان باطلًا قدرتها المحكمة بحسب الجهد والنفع، ولا يترتب على التأخر في سداد الأتعاب فائدة أو زيادة.","b":0,"sz":12.5},{"t":"p","x":"٤-٤ ولا تشمل الأتعاب الرسوم والمصاريف القضائية والخبرة والترجمة ونحوها، ويسددها الموكِّل بإيصالاتها.","b":0,"sz":12.5},{"t":"p","x":"٤-٥ تُحسب المدد بالأيام الميلادية من تاريخ التوقيع، وإذا وقع آخر يوم في عطلة رسمية امتد إلى يوم العمل التالي.","b":0,"sz":12.5},{"t":"p","x":"٤-٦ لا يترتب على استمرار التعامل بعد انتهاء المدة تجديد ضمني، ويُشترط لذلك مستند كتابي موقّع.","b":0,"sz":12.5},{"t":"h","x":"البند الخامس: المصاريف","lvl":3},{"t":"p","x":"٥-١ يسدد الموكِّل المصاريف الفعلية المعتمدة مسبقًا، ويقدم المحامي كشفًا بها، ولا ينفق ما يزيد على [........] دون موافقة كتابية.","b":0,"sz":12.5},{"t":"p","x":"٥-٢ تُحفظ المستندات المتعلقة بهذا البند مدة العقد وخمس سنوات بعده، وتُتاح للطرف الآخر عند الطلب خلال........ (........) يوم عمل.","b":0,"sz":12.5},{"t":"p","x":"٥-٣ يُلتزم في تنفيذ هذا البند بما يوجبه القانون من ضوابط ترخيص أو سلامة أو مواصفات، ويُقدم ما يثبت الالتزام بها عند الطلب.","b":0,"sz":12.5},{"t":"p","x":"٥-٤ يُقدم الطرف الذي يطلب تنفيذ هذا البند طلبه كتابةً قبل الموعد بمدة........ (........) يومًا، ويُرد عليه كتابةً بقبوله أو تعديله.","b":0,"sz":12.5},{"t":"h","x":"البند السادس: التقارير والتواصل","lvl":3},{"t":"p","x":"٦-١ يطلع المحامي الموكِّل على سير الأعمال وكل مستجد، ويبلغه بالمواعيد والقرارات خلال [........] ساعة، ويرد على استفساراته خلال [........] أيام.","b":0,"sz":12.5},{"t":"p","x":"٦-٢ تُسدد المستحقات مقابل ما يُنفذ فعليًا، ويُخصم منها ما قابله إخلال لم يُعالج.","b":0,"sz":12.5},{"t":"p","x":"٦-٣ تصدر الفواتير موضحًا فيها ما يقابلها من أعمال، ولا يُستحق مبلغ لم يُبيَّن مقابله.","b":0,"sz":12.5},{"t":"h","x":"البند السابع: التزامات الموكِّل","lvl":3},{"t":"p","x":"٧-١ تقديم المعلومات والمستندات الصحيحة الكاملة، وتمكين المحامي، وحضور ما يلزم حضوره، وسداد الأتعاب والمصاريف، وعدم الاتفاق مع الخصم دون إخطاره.","b":0,"sz":12.5},{"t":"p","x":"٧-٢ يُقدم ما يثبت الوفاء بالالتزامات الواردة في هذا البند عند الطلب خلال........ (........) يومًا من تاريخه.","b":0,"sz":12.5},{"t":"p","x":"٧-٣ يُعد الإخلال بهذا البند جوهريًا إذا استمر........ (........) يومًا بعد الإنذار الكتابي دون معالجة.","b":0,"sz":12.5},{"t":"h","x":"البند الثامن: التزامات المحامي","lvl":3},{"t":"p","x":"٨-١ بذل العناية في إعداد الدعوى والدفاع، والالتزام بالمواعيد القانونية وبقواعد السلوك، والصدق في التقدير والرأي، والرد على الاستفسارات، وإخطار الموكِّل بأي تعارض في المصالح، وتسليم الملف عند الانتهاء.","b":0,"sz":12.5},{"t":"p","x":"٨-٢ إذا تعددت المستندات في هذا البند واختلفت في المعنى رُجّح الأحدث تاريخًا منها، ثم ما وقع عليه الطرفان صراحةً.","b":0,"sz":12.5},{"t":"p","x":"٨-٣ لا يُسأل الطرف عن تعذر تنفيذ هذا البند إذا كان السبب راجعًا إلى إخلال الطرف الآخر بالتزام مقابله في العقد.","b":0,"sz":12.5},{"t":"h","x":"البند التاسع: حقوق الملكية الفكرية","lvl":3},{"t":"p","x":"٩-١ تظل حقوق الملكية الفكرية لكل طرف في علاماته وشعاراته ومواده ومعلوماته مملوكة له وحده، ولا يمنح هذا العقد الطرف الآخر إلا حق الاستخدام المحدد لتنفيذه وطوال مدته.","b":0,"sz":12.5},{"t":"p","x":"٩-٢ ويمتنع كل طرف عن تسجيل أو استخدام ما يخص الآخر خارج هذا النطاق.","b":0,"sz":12.5},{"t":"p","x":"٩-٣ وكل ما ينشأ خلال التنفيذ من مواد خاصة بأحد الطرفين يؤول إليه ما لم يتفق كتابةً على خلاف ذلك: [........].","b":0,"sz":12.5},{"t":"p","x":"٩-٤ البند الحادي عشر - المسؤولية والتعويض.","b":0,"sz":12.5},{"t":"h","x":"البند العاشر: أحكام تنفيذ العقد","lvl":3},{"t":"p","x":"١٠-١ يُعد ما يثبت في هذا البند من بيانات أو أوصاف أو مواعيد أساسًا لقياس الوفاء، ويُصحح الخطأ المادي فيه بالاتفاق الكتابي بين الطرفين.","b":0,"sz":12.5},{"t":"p","x":"١٠-٢ إذا تعذر تنفيذ هذا البند لسبب خارج عن إرادة الطرفين سُوّي أثره بالاتفاق الكتابي، دون إخلال بحقوق أي منهما قبل ذلك.","b":0,"sz":12.5},{"t":"p","x":"١٠-٣ تُسجل الملاحظات على هذا البند في محضر يوقعه الطرفان، ويُعد المحضر حجة بما ورد فيه ما لم يُثبت خلافه.","b":0,"sz":12.5},{"t":"p","x":"١٠-٤ يُخطر الطرف الآخر كتابةً بأي تغيير يؤثر في تنفيذ هذا البند خلال........ (........) يومًا من وقوعه، ويُتحمل ما ينتج عن إهمال الإخطار.","b":0,"sz":12.5},{"t":"p","x":"١٠-٥ تُعد المدد الواردة في هذا البند أجالًا لا تُحسب إلا من تاريخ تحقق شرطها، ولا تُمد إلا بملحق كتابي قبل انقضائها.","b":0,"sz":12.5},{"t":"p","x":"١٠-٦ لا يجوز تعديل البيانات المثبتة في هذا البند إلا بمستند كتابي موقّع، ويبقى ما عداها على أصله.","b":0,"sz":12.5},{"t":"h","x":"البند الحادي عشر: السرية وحماية البيانات","lvl":3},{"t":"p","x":"١١-١ يلتزم كل طرف بالمحافظة على سرية ما يصل إليه من معلومات أو بيانات تتعلق بالطرف الآخر أو نشاطه، وألا يستعملها إلا في تنفيذ هذا العقد.","b":0,"sz":12.5},{"t":"p","x":"١١-٢ لا يُعد معلومًا سرّيًا ما كان معروفًا للطرف قبل التعاقد، أو صار معروفًا من مصدر لا صلة له بالعقد، أو أمر بإفشائه جهة مختصة.","b":0,"sz":12.5},{"t":"p","x":"١١-٣ يبقى التزام السرية قائمًا بعد انتهاء العقد لمدة خمس سنوات، ويشمل بيانات العاملين والمتعاملين.","b":0,"sz":12.5},{"t":"p","x":"١١-٤ يقتصر الاطلاع على المعلومات السرية على من تقتضي مهامهم ذلك، ويُلزم كل مطَّلع كتابيًا بالمحافظة عليها.","b":0,"sz":12.5},{"t":"p","x":"١١-٥ تُرد المستندات والبيانات عند انتهاء العقد أو تُتلف بتأكيد كتابي، ويُحظر الاحتفاظ بنسخ منها بعد ذلك.","b":0,"sz":12.5},{"t":"p","x":"١١-٦ إذا تعلق التعاقد بمعالجة بيانات شخصية فلا تُعالج إلا للأغراض المتفق عليها، وتُتخذ التدابير اللازمة لحمايتها من الفقد أو التعديل أو الوصول غير المصرح به.","b":0,"sz":12.5},{"t":"p","x":"١١-٧ لا تُنقل البيانات إلى جهة خارج نطاق التعاقد أو خارج الدولة إلا بإذن كتابي من الطرف الآخر أو ممن تخصه البيانات.","b":0,"sz":12.5},{"t":"h","x":"البند الثاني عشر: إنهاء العقد","lvl":3},{"t":"p","x":"١٢-١ إذا أخل أحد الطرفين بالتزام جوهري ولم يعالجه خلال........ (........) يومًا من إخطاره كتابةً جاز للطرف الآخر إنهاء العقد دون إخلال بحقه في التعويض.","b":0,"sz":12.5},{"t":"p","x":"١٢-٢ يُعد من الإخلال الجوهري التعذر الكلي أو الجزئي عن التنفيذ، أو تكرار الإخلال بعد الإنذار، أو مخالفة حكم يمس محل العقد.","b":0,"sz":12.5},{"t":"p","x":"١٢-٣ ينتهي العقد بمضي المدة أو بالاتفاق الكتابي أو بالإنهاء، وتُسوّى المستحقات عن ما نُفذ فعليًا حتى تاريخ الانتهاء.","b":0,"sz":12.5},{"t":"p","x":"١٢-٤ تُرد عند الانتهاء المستندات والأصول وما بيد كل طرف للآخر خلال........ (........) يومًا، ويُسلَّم ما أُنجز من أعمال.","b":0,"sz":12.5},{"t":"p","x":"١٢-٥ تظل الأحكام التي تقتضي طبيعتها الاستمرار قائمة بعد الانتهاء، كالسرية والتعويض وتسوية المستحقات.","b":0,"sz":12.5},{"t":"p","x":"١٢-٦ لا يُعد الإنهاء إبراءً من الالتزامات الناشئة قبل تاريخه، ويحفظ لكل طرف ما له من حقوق قبل الطرف الآخر.","b":0,"sz":12.5},{"t":"h","x":"البند الثالث عشر: المسؤولية والتعويض","lvl":3},{"t":"p","x":"١٣-١ يلتزم كل طرف بتعويض الطرف الآخر عن الضرر المباشر الذي يلحقه بسبب إخلاله بالتزاماته المقررة في هذا العقد.","b":0,"sz":12.5},{"t":"p","x":"١٣-٢ لا يُسأل الطرف عن ضرر غير مباشر أو عن فوات كسب لم يكن متوقعًا عند التعاقد، إلا في حالة الغش أو الإهمال الجسيم.","b":0,"sz":12.5},{"t":"p","x":"١٣-٣ لا يُحدد التعويض بمبلغ يقل عن قيمة المقابل المتفق عليه، ولا تُستبعد المسؤولية في حالة المخالفة المتعمدة.","b":0,"sz":12.5},{"t":"p","x":"١٣-٤ لا يخل ما يُقضى به من تعويض بحق الطرف المتضرر في الفسخ أو في تنفيذ الالتزام عينًا.","b":0,"sz":12.5},{"t":"p","x":"١٣-٥ يُخطر الطرف المتضرر بالضرر خلال........ (........) يومًا من علمه به، ويُقدم ما يثبته.","b":0,"sz":12.5},{"t":"h","x":"البند الرابع عشر: القوة القاهرة والمراسلات وأحكام عامة","lvl":3},{"t":"p","x":"١٤-١ يحفظ المحامي أسرار الموكِّل ومستنداته ولا يفشيها ولو بعد انتهاء العقد إلا بما يوجبه القانون الواجب التطبيق، ولا يجمع بين مصلحتين متعارضتين.","b":0,"sz":12.5},{"t":"p","x":"١٤-٢ يبذل المحامي العناية المهنية اللازمة ولا يضمن نتيجة القضية، ويسأل عن الخطأ المهني الجسيم والتقصير في المواعيد القانونية وفق القانون الواجب التطبيق، ولا يسأل عن نتيجة معلومات غير صحيحة قدمها الموكِّل، ولا يسري أي حد لمسؤوليته على إخلاله بواجب السرية أو خطئه الجسيم.","b":0,"sz":12.5},{"t":"p","x":"١٤-٣ يسري من التوقيع حتى انتهاء المهمة، ويجوز للموكِّل العزل وللمحامي التنحي بإخطار كتابي وفي وقت لا يضر بالموكِّل، ويستحق المحامي أتعاب ما أنجز بنسبة العمل، ويرد أصل سند الوكالة للموكِّل عند الانقضاء، ويحق للمحامي حبس المستندات الأصلية حتى سداد الأتعاب والمصاريف الحالة، على أن يسلمها إذا سدد الموكِّل الأتعاب والمصاريف الحالة، ويُعمل في شأن ذلك بقواعد السلوك المهني والقانون الواجب التطبيق.","b":0,"sz":12.5},{"t":"p","x":"١٤-٤ لا يُعد الطرف مسؤولًا عن تأخير أو تعذر تنفيذ التزاماته بسبب قوة قاهرة خارجة عن سيطرته، بشرط إخطار الطرف الآخر كتابةً خلال........ (........) يومًا من وقوعها.","b":0,"sz":12.5},{"t":"p","x":"١٤-٥ يُعد من القوة القاهرة ما لا يمكن دفعه كالكوارث والقرارات العامة وتعطل الخدمات والمرافق، دون ما يرجع إلى إهمال الطرف.","b":0,"sz":12.5},{"t":"p","x":"١٤-٦ يبذل الطرف المتأثر جهدًا معقولًا للتخفيف، ويُخطر بالمدة المتوقعة للتأثر، وإلا سقط تمسكه بالقوة القاهرة.","b":0,"sz":12.5},{"t":"p","x":"١٤-٧ إذا استمر أثر القوة القاهرة أكثر من........ (........) يومًا جاز لكل طرف إنهاء العقد دون تعويض، وتُسوّى المستحقات عن ما نُفذ فعليًا.","b":0,"sz":12.5},{"t":"p","x":"١٤-٨ تكون المراسلات والإخطارات كتابةً إلى العنوان والبريد المثبتين في صدر العقد، ويُعد الإخطار مستلمًا في يوم العمل التالي للإرسال بالبريد الإلكتروني.","b":0,"sz":12.5},{"t":"p","x":"١٤-٩ لا يُعتد بأي إخطار شفهي أو عبر قناة غير مبينة في هذا البند، ويبقى الإخطار إلى البيانات السابقة صحيحًا حتى إبلاغ التغيير كتابةً.","b":0,"sz":12.5},{"t":"p","x":"١٤-١٠ لا يُعدل هذا العقد إلا بمستند كتابي موقّع من الطرفين أو من يمثلهما، ولا يُعتد بأي تعديل شفهي.","b":0,"sz":12.5},{"t":"p","x":"١٤-١١ إذا بطل بند من بنود هذا العقد أو تعذر تنفيذه بقيت بقية البنود نافذة، وأُبدل البند الباطل بما يقارب غرضه ويوافق أحكام القانون.","b":0,"sz":12.5},{"t":"p","x":"١٤-١٢ لا يُعد تساهل أي طرف في تطبيق حكم من أحكام العقد تنازلًا عنه، ويبقى الحكم نافذًا في كل إخلال لاحق.","b":0,"sz":12.5},{"t":"p","x":"١٤-١٣ لا يجوز التنازل عن العقد أو عن أي حق منه للغير دون موافقة كتابية من الطرف الآخر، ويبقى المتنازل مسؤولًا عما ينشأ عن التنازل.","b":0,"sz":12.5},{"t":"p","x":"١٤-١٤ حُرر هذا العقد باللغة العربية، وتُعد نسخته العربية هي المعتمدة عند أي تعارض مع ترجمة، ويُسلَّم كل طرف نسخة موقعة.","b":0,"sz":12.5},{"t":"h","x":"التوقيعات","lvl":4},{"t":"table","head":1,"rows":[["الطرف الأول","الطرف الثاني"],["التوقيع: ........................................","التوقيع: ........................................"],["الاسم: {{p1}}   التاريخ: {{today}}","الاسم: {{p2}}   التاريخ: {{today}}"]],"widths":[4706,4706]},{"t":"h","x":"الشهود","lvl":4},{"t":"table","head":1,"rows":[["الشاهد الأول","الشاهد الثاني"],["التوقيع: ........................................   الاسم: ........................................","التوقيع: ........................................   الاسم: ........................................"]],"widths":[4706,4706]},{"t":"h","x":"ملاحق العقد","lvl":4},{"t":"table","head":1,"rows":[["رقم الملحق","موضوعه","عدد صفحاته"],["١","",""],["٢","",""],["٣","",""]],"widths":[3137,3137,3137]}]};
+diff --git a/legal-fees-builder.html b/legal-fees-builder.html
+new file mode 100755
+index 0000000..0a11088
+--- /dev/null
++++ b/legal-fees-builder.html
+@@ -0,0 +1,195 @@
++<!doctype html>
++<html lang="ar" dir="rtl">
++<head><meta name="google-adsense-account" content="ca-pub-7169278292124775">
++<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
++<title>اعمل عقد أتعاب محاماة — أسئلة قصيرة وعقد جاهز | محامي عقود</title>
++<meta name="description" content="جاوب ٥ أسئلة قصيرة واحصل على عقد أتعاب محاماة جاهز للتحميل بصيغة Word وPDF، من نص النموذج المنشور على الموقع.">
++<link rel="canonical" href="https://store.arabiccontracts.com/legal-fees-builder.html">
++<meta property="og:title" content="اعمل عقد أتعاب محاماة — أسئلة قصيرة وعقد جاهز | محامي عقود"><meta property="og:image" content="https://arabiccontracts.com/og/arabiccontracts-default-1200x630.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta name="twitter:image" content="https://arabiccontracts.com/og/arabiccontracts-default-1200x630.jpg"><meta name="twitter:card" content="summary_large_image">
++<meta property="og:type" content="article">
++<meta property="og:url" content="https://store.arabiccontracts.com/legal-fees-builder.html">
++<meta property="og:locale" content="ar_AR">
++<link rel="icon" href="/icon-192.png" type="image/png">
++<link rel="stylesheet" href="product-blog.css?v=b9600901">
++<link rel="stylesheet" href="/assets/mobile-fixes-v2.css?v=5d1a3aa3">
++<script defer src="assets/mobile-menu.js?v=22be373a"></script>
++<style>
++/* ===== مولّد العقد — كل الأنماط هنا محصورة في cb- ولا تمس أنماط الموقع ===== */
++.cb-wrap{max-width:760px;margin:0 auto;padding:0 16px}
++.cb-head{margin:18px 0 10px}
++.cb-head h1{font-size:clamp(20px,5.4vw,28px);line-height:1.35;margin:0 0 6px}
++.cb-lead{margin:0;color:#4a5a70;font-size:15px;line-height:1.75}
++.cb-card{background:#fff;border:1px solid #e3e8ef;border-radius:14px;padding:18px 16px;margin:14px 0;box-shadow:0 1px 2px rgba(18,38,58,.04)}
++.cb-list{margin:10px 0 0;padding-inline-start:20px;color:#33445c;font-size:15px;line-height:1.9}
++.cb-note-priv{margin:12px 0 0;font-size:13.5px;color:#5a6b80;line-height:1.7}
++.cb-disclaimer{background:#fff8e8;border:1px solid #efd9a8;color:#6b5320;border-radius:10px;padding:10px 12px;font-size:13.5px;line-height:1.7;margin:12px 0 0}
++.cb-progress{height:8px;background:#e9edf3;border-radius:99px;overflow:hidden;margin:0 0 10px}
++.cb-progress span{display:block;height:100%;background:#b08d57;border-radius:99px;transition:width .25s ease}
++.cb-step{font-size:13px;color:#7a8798;margin:0 0 6px}
++.cb-label{display:block;font-size:17px;font-weight:700;color:#12263a;margin:0 0 4px;line-height:1.5}
++.cb-req{font-size:11.5px;font-weight:400;color:#9a5b2a;background:#fdf1e4;border-radius:99px;padding:2px 8px;vertical-align:middle}
++.cb-opt{font-size:11.5px;font-weight:400;color:#5a6b80;background:#eef2f7;border-radius:99px;padding:2px 8px;vertical-align:middle}
++.cb-hint{margin:0 0 10px;font-size:13.5px;color:#5a6b80;line-height:1.7}
++.cb-input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:12px 14px;border:1px solid #cfd8e3;border-radius:10px;background:#fff;color:#12263a}
++.cb-input:focus{outline:2px solid #b08d57;outline-offset:1px;border-color:#b08d57}
++.cb-err{margin:8px 0 0;font-size:13px;color:#b3261e}
++.cb-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:16px;flex-wrap:wrap}
++.cb-nav-right{display:flex;gap:8px;margin-inline-start:auto}
++.cb-btn{font:inherit;font-size:15px;border-radius:10px;padding:11px 18px;border:1px solid transparent;cursor:pointer;text-decoration:none;display:inline-block;line-height:1.2}
++.cb-btn--primary{background:#12263a;color:#fff;border-color:#12263a}
++.cb-btn--primary:hover{background:#1b3552}
++.cb-btn--ghost{background:#fff;color:#12263a;border-color:#cfd8e3}
++.cb-btn--gold{background:#b08d57;color:#fff;border-color:#b08d57}
++.cb-dots{display:flex;gap:6px;margin-top:14px;flex-wrap:wrap}
++.cb-dot{width:22px;height:6px;border-radius:99px;border:0;background:#e0e6ee;padding:0;cursor:pointer}
++.cb-dot.is-done{background:#c9b28a}
++.cb-dot.is-on{background:#12263a}
++.cb-dot:disabled{opacity:.45;cursor:default}
++/* مساحة لمس ٢٤×٤٤ لنقاط التقدّم مع الحفاظ على شكل النقطة ٢٢×٦ */
++.cb-dot{position:relative}
++.cb-dot::after{content:"";position:absolute;left:50%;top:-19px;transform:translateX(-50%);width:24px;height:44px}
++.cb-actions{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 0}
++.cb-status{margin:10px 0 0;font-size:13.5px;color:#3b6b3b;min-height:20px}
++.cb-previewbox{max-height:60vh;overflow:auto;border:1px solid #e3e8ef;border-radius:12px;background:#fbfcfe;padding:14px 12px;margin-top:10px;-webkit-overflow-scrolling:touch}
++.cb-doc-title{font-size:19px;text-align:center;margin:0 0 12px;color:#12263a}
++.cb-doc-h2{font-size:14px;margin:14px 0 6px;color:#12263a}
++.cb-doc-h3{font-size:13.5px;margin:14px 0 6px;color:#12263a}
++.cb-doc-p{font-size:13px;line-height:1.95;margin:0 0 8px;color:#1c2b3a;text-align:justify}
++.cb-t{width:100%;border-collapse:collapse;margin:0 0 6px;table-layout:fixed}
++.cb-t th,.cb-t td{border:1px solid #d6dde6;padding:6px 8px;font-size:12.5px;text-align:start;vertical-align:top;word-break:break-word}
++.cb-t th{background:#f3f6fa;font-weight:700;width:42%}
++.cb-sign th{width:50%}
++.cb-doc-note{font-size:12px;color:#6b5320;text-align:center;margin:12px 0 0;line-height:1.7}
++.cb-foot-links{margin:16px 0 0;font-size:13.5px;color:#5a6b80}
++.cb-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
++@media (max-width:480px){
++ .cb-card{padding:14px 12px;border-radius:12px}
++ .cb-btn{padding:12px 16px;font-size:15px}
++ .cb-nav-right{width:100%;margin-inline-start:0}
++ .cb-nav-right .cb-btn{flex:1}
++ .cb-previewbox{max-height:none}
++}
++</style>
++<style id="hdr-compact-css">@media (min-width:821px){.wrap.bar{display:flex!important;align-items:center!important;gap:18px!important;padding:0 16px!important;flex-wrap:nowrap!important}.wrap.bar .logo{flex:0 0 auto}.wrap.bar nav{display:flex!important;flex-wrap:wrap!important;gap:4px 18px!important;padding:0!important;flex:1 1 auto!important;min-width:0!important;justify-content:flex-end}.wrap.bar nav a{margin:0!important;padding:6px 2px!important;font-size:15px!important;white-space:nowrap!important;line-height:1.4!important}}</style><link rel="stylesheet" href="/assets/ac-blocks.css?v=6fddc5d7"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
++
++<!-- cc-buttons v1 -->
++<link rel="stylesheet" href="/assets/cc-buttons.css?v=ed225a83">
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "محامي عقود", "url": "https://arabiccontracts.com/", "sameAs": ["https://www.contract-attorney.net/"]}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "محامي عقود", "item": "https://arabiccontracts.com/"}, {"@type": "ListItem", "position": 2, "name": "اعمل عقد أتعاب محاماة في ٥ أسئلة", "item": "https://arabiccontracts.com/legal-fees-builder.html"}]}</script>
++<link rel="stylesheet" href="/assets/footer-mobile-fix.css?v=c70e1734">
++<script type="text/javascript">
++    (function(c,l,a,r,i,t,y){
++        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
++        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
++        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
++    })(window, document, "clarity", "script", "zrukkokjlw");
++</script>
++<link rel="stylesheet" href="/assets/adsterra-fix.css?v=d4fd9730"><script src="/adsterra-auto.js?v=595f0914" defer></script><meta property="og:site_name" content="محامي عقود"><link rel="stylesheet" href="/assets/theme-palette.css?v=c5fca741">
++</head>
++<body>
++<header class="top">
++ <div class="wrap bar"><button class="menu-btn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="sitenav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
++ <a class="logo" href="/"><i>§</i><span class="bn"><b>محامي عقود</b><small>نماذج عقود وصيغ قانونية</small></span></a><a class="wa-head" href="https://wa.me/201094475294" target="_blank" rel="noopener" aria-label="تواصل واتساب"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 2.7C8.7 2.7 2.8 8.6 2.8 15.9c0 2.6.8 5 2.1 7L3 29.3l6.6-1.9c1.9 1.2 4.1 1.8 6.4 1.8 7.3 0 13.2-5.9 13.2-13.2S23.3 2.7 16 2.7zm0 24.1c-2.1 0-4.1-.6-5.8-1.7l-.4-.3-3.9 1.1 1.1-3.8-.3-.4c-1.2-1.8-1.9-4-1.9-6.2C4.8 9.9 9.8 4.9 16 4.9s11.2 5 11.2 11.1S22.2 26.8 16 26.8zm6.1-8.2c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-1 .5-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.7-.5z"/></svg></a>
++ <nav class="nav"><a href="catalog.html">العقود المتاحة</a><a href="/hr-forms.html">الموارد البشرية</a><a href="contract-builder.html">اعمل عقدك</a><a href="full-time.html">عقد عمل بدوام كامل</a><a href="index.html#how">كيف يعمل</a><a href="articles/">المقالات</a><a href="about/">من نحن</a><a href="/lawyer/">تعريف مهني</a></nav>
++ </div>
++</header>
++
++<main class="cb-wrap"><div class="adsterra-slot adsterra-auto" data-adsterra="auto"></div>
++ <div class="cb-head">
++  <h1>اعمل عقد أتعاب محاماة في ٥ أسئلة</h1><p class="ac-bbar-src">النموذج الأصلي: <a href="/legal-fees.html">عقد أتعاب محاماة</a></p>
++  <p class="cb-lead">تجاوب على أسئلة قصيرة، وتطلعلك نسخة من عقد أتعاب محاماة مكتوب فيها اسم المؤجر والمستأجر والمدة والأجرة ومبلغ الضمان، جاهزة للتحميل Word وPDF.</p>
++ </div>
++
++ <!-- شاشة البداية -->
++ <section id="cb-intro" class="cb-card" aria-labelledby="cb-intro-h">
++  <h2 id="cb-intro-h" class="cb-label">قبل ما تبدأ</h2>
++  <ul class="cb-list">
++   <li>٥ أسئلة قصيرة، كل سؤال مكتوب تحته سبب طرحه.</li>
++   <li>الأسئلة الاختيارية تقدر تتخطاها، وترجع لأي سؤال في أي وقت.</li>
++   <li>تشوف العقد كامل قبل التحميل، وتنزّله Word وPDF.</li>
++  </ul>
++  <p class="cb-note-priv">إجاباتك تفضل في متصفحك فقط: لا تُسجَّل ولا تُرسَل إلى أي مكان.</p>
++  <div class="cb-disclaimer">هذا النموذج استرشادي وليس رأيًا قانونيًا. يُعدَّل بحسب عقد الإيجار والنظام المطبَّق قبل التقديم.</div>
++  <div class="cb-nav"><span></span><div class="cb-nav-right"><button type="button" class="cb-btn cb-btn--primary" id="cb-start">ابدأ الأسئلة</button></div></div>
++ </section>
++
++ <!-- الأسئلة -->
++ <section id="cb-q" class="cb-card" aria-live="polite" hidden></section>
++
++ <!-- المعاينة والتحميل -->
++ <section id="cb-review" class="cb-card" hidden>
++  <h2 class="cb-label">عقدك جاهز</h2>
++  <p class="cb-hint">راجع النص كامل تحت، وبعدها نزّل الملف بالصيغة التي تفضّلها.</p>
++  <div class="cb-actions">
++   <button type="button" class="cb-btn cb-btn--primary" id="cb-docx">تحميل Word</button>
++   <button type="button" class="cb-btn cb-btn--gold" id="cb-pdf">تحميل PDF</button>
++   <button type="button" class="cb-btn cb-btn--ghost" id="cb-back">تعديل الإجابات</button>
++  </div>
++  <p class="cb-status" id="cb-status" role="status"></p>
++  <div class="cb-disclaimer">هذا النموذج استرشادي وليس رأيًا قانونيًا. يُعدَّل بحسب عقد الإيجار والنظام المطبَّق قبل التقديم.</div>
++  <div class="cb-previewbox" id="cb-preview"></div>
++  <p class="cb-foot-links">النص الأصلي المنشور: <a href="legal-fees.html">عقد أتعاب محاماة</a> · <a href="contract-builder.html">اعمل عقد عمل بدوام كامل</a> — نفس الصياغة، والفرق أن بياناتك صارت مكتوبة.</p>
++ </section>
++<style id="tool-prose">
++#tool-what h2,#tool-when h2,#tool-io h2,#tool-limits h2,#tool-faq h2,#tool-cv h2{font-size:1.15rem;margin:24px 0 8px}
++#tool-what p,#tool-when li,#tool-io li,#tool-limits p,#tool-faq p,#tool-cv p{font-size:16px;line-height:1.95}
++#tool-when ul,#tool-io ul,#tool-cv ul{margin:6px 0 12px;padding-inline-start:22px}
++#tool-faq details{margin:8px 0}
++#tool-faq summary{cursor:pointer;font-weight:700}
++</style>
++
++<section id="tool-what">
++<h2>الأداة دي بتعمل إيه</h2>
++<p>الأداة بتسألك ٥ أسئلة قصيرة، وكل سؤال مكتوب تحته سبب طرحه، وتطلعلك في الآخر نسخة من عقد أتعاب محاماة فيها البيانات التي أدخلتها، جاهزة للتحميل Word وPDF. يعني بدل ما تبدأ من ورقة بيضاء وتدوّر على البنود، بتبدأ من نموذج كامل وتعدّل عليه.</p>
++<p>والأسئلة تغطي عادةً: اسم المؤجر، اسم المستأجر، وصف العين، النشاط المصرح به، مدة الإيجار، الأجرة، مبلغ الضمان. وما تسيبش سؤالًا فارغًا إلا إذا كان اختياريًا فعلًا، لأن الخانة الفاضية في العقد تتحول لاحقًا إلى تفسيرين.</p>
++</section>
++
++<section id="tool-when">
++<h2>إمتى تستخدمها</h2>
++<ul>
++<li>عند تأجير محل أو مكتب لنشاط تجاري أو خدمي.</li>
++<li>عند تجديد أتعاب محاماة بمدة أو أجرة جديدة.</li>
++<li>عندما يبدأ مستأجر نشاطًا ويحتاج تحديد ما هو مصرح به وما لا يجوز.</li>
++</ul>
++<p>وأهم بند في الإيجار التجاري هو النشاط: محل أُجّر لبيع الملابس لا يصبح مطعمًا بغير اتفاق، لأن الترخيص والتجهيزات والرسوم تختلف. ولو كان المستأجر سيغيّر النشاط لاحقًا، فاكتب حكم التغيير من الآن.</p>
++</section>
++
++<section id="tool-io">
++<h2>إيه اللي بتدخله وإيه اللي بتطلع بيه</h2>
++<p><strong>بتدخل:</strong> أسماء الأطراف وصفاتهم، ومحل الاتفاق، والمدة، والمقابل، وأي بيانات يطلبها السؤال. <strong>وبتطلع:</strong> عقد مكتوب بالبنود الأساسية والأحكام العامة، بصيغة Word قابلة للتعديل وPDF جاهز للإرسال.</p>
++<p>وإجاباتك تبقى في متصفحك ولا تُرسل إلى أي مكان، وده مهم لو كانت البيانات تخص طرفًا آخر. وتقدر ترجع لأي سؤال قبل التحميل وتشوف العقد كاملًا قبل ما تنزّله.</p>
++</section>
++
++<section id="tool-limits">
++<h2>حدود الأداة</h2>
++<p>الأداة بتكتب عقدًا استرشاديًا، وليست رأيًا قانونيًا في واقعتك. فهي لا تعرف ظروف السوق، ولا تتحقق من صحة البيانات، ولا تغطي البنود الخاصة التي قد تحتاجها (كالتأمينات والضمانات وشرط التحكيم). ولو كان العقد كبيرًا أو غير محدد المحل، أو كان أحد الطرفين غير قادر على الوفاء، فالأفضل مراجعة محامٍ قبل التوقيع.</p>
++<p>وقاعدة عملية: الأداة توفّر وقت الكتابة، والمراجعة القانونية تحمي النتيجة. والاتنين مش بديلين لبعض.</p>
++</section>
++
++
++<section id="tool-faq">
++<h2>أسئلة سريعة</h2>
++<details><summary>هل يغطي العقد ترخيص النشاط؟</summary><p>لا؛ الترخيص إجراء مستقل عن العقد، والعقد يحدد النشاط المصرح به فقط.</p></details>
++<details><summary>ما مدة الإيجار المناسبة؟</summary><p>تحددها الأطراف، والأهم أن تكون مكتوبة بوضوح مع قاعدة التجديد.</p></details>
++<details><summary>هل أذكر التجهيزات؟</summary><p>نعم إن كانت جزءًا من العين أو سينفذها المستأجر، مع بيان مصيرها عند الإخلاء.</p></details>
++</section>
++
++</main>
++
++<div class="ad-slot" data-slot="page-bottom"><ins class="adsbygoogle" style="display:block;text-align:center" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-7169278292124775" data-ad-slot="5980656117"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
++<footer>
++<p class="legal-note" style="max-width:46rem;margin:0 auto 12px;padding:0 16px;font-size:13.5px;line-height:1.85;color:#d7e0ee;text-align:center">هذا الموقع يقدّم نماذج ووثائق جاهزة للاستخدام ومحتوى تثقيفي عام، وليس استشارة قانونية أو رأيًا قانونيًا في واقعة معينة.</p>
++ <div class="wrap"><span class="fdesc">محامي عقود، نماذج وصياغة العقود</span> · <a href="index.html">محامي عقود</a> · · <a href="/about/">من نحن</a> <a href="/privacy/">الخصوصية</a> · <a href="/cookies/">الكوكيز</a> · <a href="/receipts.html">الإيصالات وسندات القبض</a> · أدلة تنظيمية · <a href="/disclaimer/">إخلاء المسؤولية</a> · <a href="/terms/">الشروط</a> · الاسترجاع والتسليم · <a href="/services-request.html">خدمات الصياغة والمراجعة</a> · <a href="/contact/">اتصل بنا</a></div>
++<p class="rights" style="margin:14px 0 0;font-size:13.5px;color:#5a6b80">© ٢٠٢٦ محامي عقود — جميع الحقوق محفوظة</p><p class="en-switch" style="margin:10px 0 0;font-size:13.5px;text-align:center"><a href="/en/" hreflang="en" lang="en">الإنجليزية</a></p>
++<p class="siteindex" style="margin:12px 0 0;font-size:13.5px;text-align:center"><a href="/all-pages.html">فهرس كل صفحات الموقع</a></p>
++</footer>
++
++<script src="assets/legal-fees-config.js?v=1"></script>
++<script src="assets/legal-fees-data.js?v=2"></script>
++<script src="assets/amiri-metrics.js?v=81fcd457"></script>
++<script src="assets/contract-builder.js?v=55e1a6fa"></script>
++<script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
++<script>window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
++<script data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
++</body>
++</html>
+diff --git a/residential-lease-builder.html b/residential-lease-builder.html
+new file mode 100755
+index 0000000..9085f29
+--- /dev/null
++++ b/residential-lease-builder.html
+@@ -0,0 +1,195 @@
++<!doctype html>
++<html lang="ar" dir="rtl">
++<head><meta name="google-adsense-account" content="ca-pub-7169278292124775">
++<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
++<title>اعمل عقد إيجار سكني — أسئلة قصيرة وعقد جاهز | محامي عقود</title>
++<meta name="description" content="جاوب ٧ أسئلة قصيرة واحصل على عقد إيجار سكني جاهز للتحميل بصيغة Word وPDF، من نص النموذج المنشور على الموقع.">
++<link rel="canonical" href="https://store.arabiccontracts.com/residential-lease-builder.html">
++<meta property="og:title" content="اعمل عقد إيجار سكني — أسئلة قصيرة وعقد جاهز | محامي عقود"><meta property="og:image" content="https://arabiccontracts.com/og/arabiccontracts-default-1200x630.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta name="twitter:image" content="https://arabiccontracts.com/og/arabiccontracts-default-1200x630.jpg"><meta name="twitter:card" content="summary_large_image">
++<meta property="og:type" content="article">
++<meta property="og:url" content="https://store.arabiccontracts.com/residential-lease-builder.html">
++<meta property="og:locale" content="ar_AR">
++<link rel="icon" href="/icon-192.png" type="image/png">
++<link rel="stylesheet" href="product-blog.css?v=b9600901">
++<link rel="stylesheet" href="/assets/mobile-fixes-v2.css?v=5d1a3aa3">
++<script defer src="assets/mobile-menu.js?v=22be373a"></script>
++<style>
++/* ===== مولّد العقد — كل الأنماط هنا محصورة في cb- ولا تمس أنماط الموقع ===== */
++.cb-wrap{max-width:760px;margin:0 auto;padding:0 16px}
++.cb-head{margin:18px 0 10px}
++.cb-head h1{font-size:clamp(20px,5.4vw,28px);line-height:1.35;margin:0 0 6px}
++.cb-lead{margin:0;color:#4a5a70;font-size:15px;line-height:1.75}
++.cb-card{background:#fff;border:1px solid #e3e8ef;border-radius:14px;padding:18px 16px;margin:14px 0;box-shadow:0 1px 2px rgba(18,38,58,.04)}
++.cb-list{margin:10px 0 0;padding-inline-start:20px;color:#33445c;font-size:15px;line-height:1.9}
++.cb-note-priv{margin:12px 0 0;font-size:13.5px;color:#5a6b80;line-height:1.7}
++.cb-disclaimer{background:#fff8e8;border:1px solid #efd9a8;color:#6b5320;border-radius:10px;padding:10px 12px;font-size:13.5px;line-height:1.7;margin:12px 0 0}
++.cb-progress{height:8px;background:#e9edf3;border-radius:99px;overflow:hidden;margin:0 0 10px}
++.cb-progress span{display:block;height:100%;background:#b08d57;border-radius:99px;transition:width .25s ease}
++.cb-step{font-size:13px;color:#7a8798;margin:0 0 6px}
++.cb-label{display:block;font-size:17px;font-weight:700;color:#12263a;margin:0 0 4px;line-height:1.5}
++.cb-req{font-size:11.5px;font-weight:400;color:#9a5b2a;background:#fdf1e4;border-radius:99px;padding:2px 8px;vertical-align:middle}
++.cb-opt{font-size:11.5px;font-weight:400;color:#5a6b80;background:#eef2f7;border-radius:99px;padding:2px 8px;vertical-align:middle}
++.cb-hint{margin:0 0 10px;font-size:13.5px;color:#5a6b80;line-height:1.7}
++.cb-input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:12px 14px;border:1px solid #cfd8e3;border-radius:10px;background:#fff;color:#12263a}
++.cb-input:focus{outline:2px solid #b08d57;outline-offset:1px;border-color:#b08d57}
++.cb-err{margin:8px 0 0;font-size:13px;color:#b3261e}
++.cb-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:16px;flex-wrap:wrap}
++.cb-nav-right{display:flex;gap:8px;margin-inline-start:auto}
++.cb-btn{font:inherit;font-size:15px;border-radius:10px;padding:11px 18px;border:1px solid transparent;cursor:pointer;text-decoration:none;display:inline-block;line-height:1.2}
++.cb-btn--primary{background:#12263a;color:#fff;border-color:#12263a}
++.cb-btn--primary:hover{background:#1b3552}
++.cb-btn--ghost{background:#fff;color:#12263a;border-color:#cfd8e3}
++.cb-btn--gold{background:#b08d57;color:#fff;border-color:#b08d57}
++.cb-dots{display:flex;gap:6px;margin-top:14px;flex-wrap:wrap}
++.cb-dot{width:22px;height:6px;border-radius:99px;border:0;background:#e0e6ee;padding:0;cursor:pointer}
++.cb-dot.is-done{background:#c9b28a}
++.cb-dot.is-on{background:#12263a}
++.cb-dot:disabled{opacity:.45;cursor:default}
++/* مساحة لمس ٢٤×٤٤ لنقاط التقدّم مع الحفاظ على شكل النقطة ٢٢×٦ */
++.cb-dot{position:relative}
++.cb-dot::after{content:"";position:absolute;left:50%;top:-19px;transform:translateX(-50%);width:24px;height:44px}
++.cb-actions{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 0}
++.cb-status{margin:10px 0 0;font-size:13.5px;color:#3b6b3b;min-height:20px}
++.cb-previewbox{max-height:60vh;overflow:auto;border:1px solid #e3e8ef;border-radius:12px;background:#fbfcfe;padding:14px 12px;margin-top:10px;-webkit-overflow-scrolling:touch}
++.cb-doc-title{font-size:19px;text-align:center;margin:0 0 12px;color:#12263a}
++.cb-doc-h2{font-size:14px;margin:14px 0 6px;color:#12263a}
++.cb-doc-h3{font-size:13.5px;margin:14px 0 6px;color:#12263a}
++.cb-doc-p{font-size:13px;line-height:1.95;margin:0 0 8px;color:#1c2b3a;text-align:justify}
++.cb-t{width:100%;border-collapse:collapse;margin:0 0 6px;table-layout:fixed}
++.cb-t th,.cb-t td{border:1px solid #d6dde6;padding:6px 8px;font-size:12.5px;text-align:start;vertical-align:top;word-break:break-word}
++.cb-t th{background:#f3f6fa;font-weight:700;width:42%}
++.cb-sign th{width:50%}
++.cb-doc-note{font-size:12px;color:#6b5320;text-align:center;margin:12px 0 0;line-height:1.7}
++.cb-foot-links{margin:16px 0 0;font-size:13.5px;color:#5a6b80}
++.cb-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
++@media (max-width:480px){
++ .cb-card{padding:14px 12px;border-radius:12px}
++ .cb-btn{padding:12px 16px;font-size:15px}
++ .cb-nav-right{width:100%;margin-inline-start:0}
++ .cb-nav-right .cb-btn{flex:1}
++ .cb-previewbox{max-height:none}
++}
++</style>
++<style id="hdr-compact-css">@media (min-width:821px){.wrap.bar{display:flex!important;align-items:center!important;gap:18px!important;padding:0 16px!important;flex-wrap:nowrap!important}.wrap.bar .logo{flex:0 0 auto}.wrap.bar nav{display:flex!important;flex-wrap:wrap!important;gap:4px 18px!important;padding:0!important;flex:1 1 auto!important;min-width:0!important;justify-content:flex-end}.wrap.bar nav a{margin:0!important;padding:6px 2px!important;font-size:15px!important;white-space:nowrap!important;line-height:1.4!important}}</style><link rel="stylesheet" href="/assets/ac-blocks.css?v=6fddc5d7"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
++
++<!-- cc-buttons v1 -->
++<link rel="stylesheet" href="/assets/cc-buttons.css?v=ed225a83">
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "محامي عقود", "url": "https://arabiccontracts.com/", "sameAs": ["https://www.contract-attorney.net/"]}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "محامي عقود", "item": "https://arabiccontracts.com/"}, {"@type": "ListItem", "position": 2, "name": "اعمل عقد إيجار سكني في ٧ أسئلة", "item": "https://arabiccontracts.com/residential-lease-builder.html"}]}</script>
++<link rel="stylesheet" href="/assets/footer-mobile-fix.css?v=c70e1734">
++<script type="text/javascript">
++    (function(c,l,a,r,i,t,y){
++        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
++        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
++        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
++    })(window, document, "clarity", "script", "zrukkokjlw");
++</script>
++<link rel="stylesheet" href="/assets/adsterra-fix.css?v=d4fd9730"><script src="/adsterra-auto.js?v=595f0914" defer></script><meta property="og:site_name" content="محامي عقود"><link rel="stylesheet" href="/assets/theme-palette.css?v=c5fca741">
++</head>
++<body>
++<header class="top">
++ <div class="wrap bar"><button class="menu-btn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="sitenav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
++ <a class="logo" href="/"><i>§</i><span class="bn"><b>محامي عقود</b><small>نماذج عقود وصيغ قانونية</small></span></a><a class="wa-head" href="https://wa.me/201094475294" target="_blank" rel="noopener" aria-label="تواصل واتساب"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 2.7C8.7 2.7 2.8 8.6 2.8 15.9c0 2.6.8 5 2.1 7L3 29.3l6.6-1.9c1.9 1.2 4.1 1.8 6.4 1.8 7.3 0 13.2-5.9 13.2-13.2S23.3 2.7 16 2.7zm0 24.1c-2.1 0-4.1-.6-5.8-1.7l-.4-.3-3.9 1.1 1.1-3.8-.3-.4c-1.2-1.8-1.9-4-1.9-6.2C4.8 9.9 9.8 4.9 16 4.9s11.2 5 11.2 11.1S22.2 26.8 16 26.8zm6.1-8.2c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-1 .5-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.7-.5z"/></svg></a>
++ <nav class="nav"><a href="catalog.html">العقود المتاحة</a><a href="/hr-forms.html">الموارد البشرية</a><a href="contract-builder.html">اعمل عقدك</a><a href="full-time.html">عقد عمل بدوام كامل</a><a href="index.html#how">كيف يعمل</a><a href="articles/">المقالات</a><a href="about/">من نحن</a><a href="/lawyer/">تعريف مهني</a></nav>
++ </div>
++</header>
++
++<main class="cb-wrap"><div class="adsterra-slot adsterra-auto" data-adsterra="auto"></div>
++ <div class="cb-head">
++  <h1>اعمل عقد إيجار سكني في ٧ أسئلة</h1><p class="ac-bbar-src">النموذج الأصلي: <a href="/residential-lease.html">عقد إيجار سكني</a></p>
++  <p class="cb-lead">تجاوب على أسئلة قصيرة، وتطلعلك نسخة من عقد إيجار سكني مكتوب فيها اسم المؤجر والمستأجر والمدة والأجرة ومبلغ الضمان، جاهزة للتحميل Word وPDF.</p>
++ </div>
++
++ <!-- شاشة البداية -->
++ <section id="cb-intro" class="cb-card" aria-labelledby="cb-intro-h">
++  <h2 id="cb-intro-h" class="cb-label">قبل ما تبدأ</h2>
++  <ul class="cb-list">
++   <li>٧ أسئلة قصيرة، كل سؤال مكتوب تحته سبب طرحه.</li>
++   <li>الأسئلة الاختيارية تقدر تتخطاها، وترجع لأي سؤال في أي وقت.</li>
++   <li>تشوف العقد كامل قبل التحميل، وتنزّله Word وPDF.</li>
++  </ul>
++  <p class="cb-note-priv">إجاباتك تفضل في متصفحك فقط: لا تُسجَّل ولا تُرسَل إلى أي مكان.</p>
++  <div class="cb-disclaimer">هذا النموذج استرشادي وليس رأيًا قانونيًا. يُعدَّل بحسب عقد الإيجار والنظام المطبَّق قبل التقديم.</div>
++  <div class="cb-nav"><span></span><div class="cb-nav-right"><button type="button" class="cb-btn cb-btn--primary" id="cb-start">ابدأ الأسئلة</button></div></div>
++ </section>
++
++ <!-- الأسئلة -->
++ <section id="cb-q" class="cb-card" aria-live="polite" hidden></section>
++
++ <!-- المعاينة والتحميل -->
++ <section id="cb-review" class="cb-card" hidden>
++  <h2 class="cb-label">عقدك جاهز</h2>
++  <p class="cb-hint">راجع النص كامل تحت، وبعدها نزّل الملف بالصيغة التي تفضّلها.</p>
++  <div class="cb-actions">
++   <button type="button" class="cb-btn cb-btn--primary" id="cb-docx">تحميل Word</button>
++   <button type="button" class="cb-btn cb-btn--gold" id="cb-pdf">تحميل PDF</button>
++   <button type="button" class="cb-btn cb-btn--ghost" id="cb-back">تعديل الإجابات</button>
++  </div>
++  <p class="cb-status" id="cb-status" role="status"></p>
++  <div class="cb-disclaimer">هذا النموذج استرشادي وليس رأيًا قانونيًا. يُعدَّل بحسب عقد الإيجار والنظام المطبَّق قبل التقديم.</div>
++  <div class="cb-previewbox" id="cb-preview"></div>
++  <p class="cb-foot-links">النص الأصلي المنشور: <a href="residential-lease.html">عقد إيجار سكني</a> · <a href="contract-builder.html">اعمل عقد عمل بدوام كامل</a> — نفس الصياغة، والفرق أن بياناتك صارت مكتوبة.</p>
++ </section>
++<style id="tool-prose">
++#tool-what h2,#tool-when h2,#tool-io h2,#tool-limits h2,#tool-faq h2,#tool-cv h2{font-size:1.15rem;margin:24px 0 8px}
++#tool-what p,#tool-when li,#tool-io li,#tool-limits p,#tool-faq p,#tool-cv p{font-size:16px;line-height:1.95}
++#tool-when ul,#tool-io ul,#tool-cv ul{margin:6px 0 12px;padding-inline-start:22px}
++#tool-faq details{margin:8px 0}
++#tool-faq summary{cursor:pointer;font-weight:700}
++</style>
++
++<section id="tool-what">
++<h2>الأداة دي بتعمل إيه</h2>
++<p>الأداة بتسألك ٧ أسئلة قصيرة، وكل سؤال مكتوب تحته سبب طرحه، وتطلعلك في الآخر نسخة من عقد إيجار سكني فيها البيانات التي أدخلتها، جاهزة للتحميل Word وPDF. يعني بدل ما تبدأ من ورقة بيضاء وتدوّر على البنود، بتبدأ من نموذج كامل وتعدّل عليه.</p>
++<p>والأسئلة تغطي عادةً: اسم المؤجر، اسم المستأجر، وصف العين، النشاط المصرح به، مدة الإيجار، الأجرة، مبلغ الضمان. وما تسيبش سؤالًا فارغًا إلا إذا كان اختياريًا فعلًا، لأن الخانة الفاضية في العقد تتحول لاحقًا إلى تفسيرين.</p>
++</section>
++
++<section id="tool-when">
++<h2>إمتى تستخدمها</h2>
++<ul>
++<li>عند تأجير محل أو مكتب لسكن أو خدمي.</li>
++<li>عند تجديد إيجار سكني بمدة أو أجرة جديدة.</li>
++<li>عندما يبدأ مستأجر نشاطًا ويحتاج تحديد ما هو مصرح به وما لا يجوز.</li>
++</ul>
++<p>وأهم بند في الإيجار السكني هو النشاط: محل أُجّر لبيع الملابس لا يصبح مطعمًا بغير اتفاق، لأن الترخيص والتجهيزات والرسوم تختلف. ولو كان المستأجر سيغيّر النشاط لاحقًا، فاكتب حكم التغيير من الآن.</p>
++</section>
++
++<section id="tool-io">
++<h2>إيه اللي بتدخله وإيه اللي بتطلع بيه</h2>
++<p><strong>بتدخل:</strong> أسماء الأطراف وصفاتهم، ومحل الاتفاق، والمدة، والمقابل، وأي بيانات يطلبها السؤال. <strong>وبتطلع:</strong> عقد مكتوب بالبنود الأساسية والأحكام العامة، بصيغة Word قابلة للتعديل وPDF جاهز للإرسال.</p>
++<p>وإجاباتك تبقى في متصفحك ولا تُرسل إلى أي مكان، وده مهم لو كانت البيانات تخص طرفًا آخر. وتقدر ترجع لأي سؤال قبل التحميل وتشوف العقد كاملًا قبل ما تنزّله.</p>
++</section>
++
++<section id="tool-limits">
++<h2>حدود الأداة</h2>
++<p>الأداة بتكتب عقدًا استرشاديًا، وليست رأيًا قانونيًا في واقعتك. فهي لا تعرف ظروف السوق، ولا تتحقق من صحة البيانات، ولا تغطي البنود الخاصة التي قد تحتاجها (كالتأمينات والضمانات وشرط التحكيم). ولو كان العقد كبيرًا أو غير محدد المحل، أو كان أحد الطرفين غير قادر على الوفاء، فالأفضل مراجعة محامٍ قبل التوقيع.</p>
++<p>وقاعدة عملية: الأداة توفّر وقت الكتابة، والمراجعة القانونية تحمي النتيجة. والاتنين مش بديلين لبعض.</p>
++</section>
++
++
++<section id="tool-faq">
++<h2>أسئلة سريعة</h2>
++<details><summary>هل يغطي العقد ترخيص النشاط؟</summary><p>لا؛ الترخيص إجراء مستقل عن العقد، والعقد يحدد النشاط المصرح به فقط.</p></details>
++<details><summary>ما مدة الإيجار المناسبة؟</summary><p>تحددها الأطراف، والأهم أن تكون مكتوبة بوضوح مع قاعدة التجديد.</p></details>
++<details><summary>هل أذكر التجهيزات؟</summary><p>نعم إن كانت جزءًا من العين أو سينفذها المستأجر، مع بيان مصيرها عند الإخلاء.</p></details>
++</section>
++
++</main>
++
++<div class="ad-slot" data-slot="page-bottom"><ins class="adsbygoogle" style="display:block;text-align:center" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-7169278292124775" data-ad-slot="5980656117"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
++<footer>
++<p class="legal-note" style="max-width:46rem;margin:0 auto 12px;padding:0 16px;font-size:13.5px;line-height:1.85;color:#d7e0ee;text-align:center">هذا الموقع يقدّم نماذج ووثائق جاهزة للاستخدام ومحتوى تثقيفي عام، وليس استشارة قانونية أو رأيًا قانونيًا في واقعة معينة.</p>
++ <div class="wrap"><span class="fdesc">محامي عقود، نماذج وصياغة العقود</span> · <a href="index.html">محامي عقود</a> · · <a href="/about/">من نحن</a> <a href="/privacy/">الخصوصية</a> · <a href="/cookies/">الكوكيز</a> · <a href="/receipts.html">الإيصالات وسندات القبض</a> · أدلة تنظيمية · <a href="/disclaimer/">إخلاء المسؤولية</a> · <a href="/terms/">الشروط</a> · الاسترجاع والتسليم · <a href="/services-request.html">خدمات الصياغة والمراجعة</a> · <a href="/contact/">اتصل بنا</a></div>
++<p class="rights" style="margin:14px 0 0;font-size:13.5px;color:#5a6b80">© ٢٠٢٦ محامي عقود — جميع الحقوق محفوظة</p><p class="en-switch" style="margin:10px 0 0;font-size:13.5px;text-align:center"><a href="/en/" hreflang="en" lang="en">الإنجليزية</a></p>
++<p class="siteindex" style="margin:12px 0 0;font-size:13.5px;text-align:center"><a href="/all-pages.html">فهرس كل صفحات الموقع</a></p>
++</footer>
++
++<script src="assets/residential-lease-config.js?v=1"></script>
++<script src="assets/residential-lease-data.js?v=2"></script>
++<script src="assets/amiri-metrics.js?v=81fcd457"></script>
++<script src="assets/contract-builder.js?v=55e1a6fa"></script>
++<script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
++<script>window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
++<script data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
++</body>
++</html>
+-- 
+2.34.1
+
