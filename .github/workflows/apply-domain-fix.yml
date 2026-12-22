@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - '.github/workflows/apply-domain-fix.yml'
+      - 'lawyer-repo-fixes.patch'
   workflow_dispatch:
 permissions:
   contents: write
@@ -20,10 +21,8 @@ jobs:
           git config user.email "bot@arabiccontracts.com"
           echo "BEFORE lawyer refs: $(grep -rho 'lawyer\.arabiccontracts\.com' --include='*.html' . | wc -l)"
           echo "BEFORE 226: $(grep -rho '226 تقييمًا' --include='*.html' . | wc -l)"
-          if [ "$(grep -c 'arabiccontracts.com' sitemap.xml)" -gt 0 ] && ! grep -q 'lawyer.arabiccontracts.com' sitemap.xml; then
-            echo "already applied"; exit 0
-          fi
-          git am --3way lawyer-repo-fixes.patch || { git am --abort || true; git apply -p1 lawyer-repo-fixes.patch && git commit -am "fix: canonical/og/sitemap/robots -> arabiccontracts.com + reviews 226->225"; }
+          if [ "$(grep -rho 'lawyer\.arabiccontracts\.com' --include='*.html' . | wc -l)" -eq 0 ]; then echo "already applied"; exit 0; fi
+          git am --3way lawyer-repo-fixes.patch || { git am --abort || true; git apply -p1 --reject lawyer-repo-fixes.patch || true; git commit -am "fix: canonical/og/sitemap/robots -> arabiccontracts.com + reviews 226->225" || true; }
           echo "AFTER lawyer refs: $(grep -rho 'lawyer\.arabiccontracts\.com' --include='*.html' . | wc -l)"
           echo "AFTER 226: $(grep -rho '226 تقييمًا' --include='*.html' . | wc -l)"
           git push origin HEAD:main
