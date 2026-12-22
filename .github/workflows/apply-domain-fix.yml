@@ -16,17 +16,18 @@ jobs:
           fetch-depth: 0
       - name: Apply patches
         run: |
-          set -x
           git config user.name "contract-attorney-bot"
           git config user.email "bot@arabiccontracts.com"
+          shopt -s nullglob
           for p in *.patch; do
-            [ -f "$p" ] || continue
+            echo "applying $p"
             git am --3way "$p" && continue
             git am --abort || true
-            git apply -p1 --reject "$p" || true
-            git add -A && git commit -am "apply $p" || true
+            git apply -p1 "$p" || true
           done
-          echo "adsense pages: $(grep -rl 'ca-pub-7169278292124775' --include='*.html' . | wc -l)"
-          echo "ads.txt: $(test -f ads.txt && echo yes || echo no)"
-          echo "khadamat: $(test -f khadamat.html && echo yes || echo no)"
+      - name: Remove patch artifacts
+        run: |
+          find . -path ./.git -prune -o \( -name '*.patch' -o -name '*.rej' -o -name '*.orig' \) -print -delete
+          git add -A
+          git diff --cached --quiet || git -c user.name="contract-attorney-bot" -c user.email="bot@arabiccontracts.com" commit -m "chore: remove patch artifacts (.patch/.rej)"
           git push origin HEAD:main
