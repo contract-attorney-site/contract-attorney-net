@@ -1,0 +1,1939 @@
+diff --git a/about.html b/about.html
+index b797a00..a6d5b79 100644
+--- a/about.html
++++ b/about.html
+@@ -167,6 +167,7 @@
+       <p class="foot-title">روابط</p>
+       <ul>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
+         <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+diff --git a/asila.html b/asila.html
+index 76b89ef..b55b5fe 100644
+--- a/asila.html
++++ b/asila.html
+@@ -192,6 +192,7 @@
+       <p class="foot-title">روابط</p>
+       <ul>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
+         <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+diff --git a/assets/img/og/services-contract-drafting.jpg b/assets/img/og/services-contract-drafting.jpg
+new file mode 100644
+index 0000000000000000000000000000000000000000..4b8adbf35faccd314632bead97ffb7e6c4bb9544
+GIT binary patch
+literal 33300
+zcmeFZcU)85wk{k5MUjs55|t`drAoEYMT*i(q$mQ?q(ulsK#EkQDgqG@>4c8d(5ry-
+zDjn&NP(px|Z+Z6lzPsOd-+j)#=ic+3-@U(g!Q>CJvNFq<&v?c&#tdnKG!LTJQqxoe
+zk&%HwWWW!IG!423q97;#{R>=Y&r+PFyhurT?i?j871jBR^t22N^tAMJjF&iA7@63Z
+z=;&F%tZbZ|+}zv@ESIl>xvp|>adZ8C2-(@QXDQE7(oj;;a52&|a{W(Vq$Uu<`7_=W
+zCFEpRL1!4q$Qj5;Z6Gkv&$DFza)JK!B0ED)arPYL`3qDRfg396L1)Ow$<I)b1AV6e
+z?)C>>2T?GbWxR6Z&N(K1Ys#zcmu?2W&p6L}x3rnrU=YnGY4bAZ0u>7@8#@QTfS}Md
+zVJT@DS-D&C_wK8zscUFzJ$h_tWNcz;W^4EKnf-GIM-NXgZy)F@-{3bPp<&@~BjVx{
+z5|ffYd`!vA`jY)MCpRy@th}PKs`^_^ZA)ugdq-zichAu9$mrPk#N^b%;?nZUuhq5n
+z4b0yD!6EhtcYN}DTx1~fzYPoc`?rDpX<Q7zxXw^ekW*0p9v9geAE1#lP@KJT;~e81
+zeM)P0rmHst&tJOxKBKhx0<WY2n%U;%AQcOr)B-=|_t5@jWdCCW3;GX@?Ef3se;d~n
+zh?<-XSUhqDkP7ISHbMybVE;^n(C5F}Uvu!64g6&Tf7!tQ-8Mj1otqhfpE<Q%nqwz{
+zx)v6}r{^u;YaNC1GZ+LuhUW?iR1(rjjB;#64hoS#w94VQ9u!x@-3Xzg^Hf5aum5WQ
+zd=8XnGb2RyJ+@<GVfG{tZ&)~d>xw%Gl*Li9>Cpk-lY@p4TUfy-HwtJ`_p|VFC%j9-
+z_?L&kj8<G0%8UU0)&BV$ocaPxrEj20S?Nz!S~Tz{GbS*`qL<cUqY5y+BfyOQc%2y`
+z1p2G}(>WmD-Vn+}$tq9aj{az))rx;M;sY&}*4Rwto5)THJ;2iM{^cwFZC~*h*8X#>
+z{9pAWe_`!^n!or9YyY$S#a~$apQbbXg|&ZS?f-!s`Y){g3v2%;F!7KCnp~YPgFVL>
+zu0*fktK^N+K<U3UKsOuBsUp+K6jR^1$E1!sV0N*P;DzkY&=vGpwwK@2qS@k<t0<9Q
+z>I#H`kB`sf(BOI5cGD%jY_hwK#2&@R%HI3cBeIQT2x#?HM$FgMMJu%VCd~3xRyo}H
+zXv;DzU##`!V$GcnvKjaE&_@0os`rQ%rW_&I9o0*Q?=I=9f-dP>y+yMUwPgcQTh}Ow
+zAzBZ+OS64!``3_DRCvcx`0_PB637xk0^OC4=9nEjG3%&&eyZU3II}T~5D8zdR40L+
+zOve(E8W(ZBBoJR@Cjv{}KmrZYX=Mj!?oD{E?RTcEE>~XCw>(FtdP$E=mHEW>RAemx
+zT#Xa_Jn(hetbV-v3M%2UglOHw&6*825QwMA$k6dr+K<B^XPdh?z+NBX0lR{(4zeNS
+zHS(HInoWEg&N7u+lgZPtQ&9e4YxTMyE{mJ&vLR%;TH{B?VEv6eQ5g&_!aOI^SBO#D
+zg-NWA>s?Vf`}((&k^J?(yVD74Q{u)GxEMed`F=Oz5H-0!-vg|QSAUuhoIfVn+7<ih
+zqqUyhixNZC0Z^P~HzkNiq=fJV{%n&jIK?WtXw5fmWj4{r9eaznapGx=LE*+d;oQq_
+zTw4EiUAjjqA3jth(4`4wR^w>^F`+t?1lr<v2Gj(j3Saul>q5V$_8qR81mZXDgkZTE
+zNuZ&yLZNYNQGv-+5%^hrO{cypb4|Fu>Lt+shDL@xyrd8Lgm?k-TT(gZQoKh3SznAL
+zu#JY9r%RGR?_1kcu=L-6C5txkI^hQ|bPj^qjhB*hfj(sXZOMKw+kaJK9>kr~p#pQP
+zNkY?>b<T)<TdtpEfA?Wzxp=Ufl1*-v;>XW-V!978bX$2#1kM%?pSR90h96beRA}dI
+zi+NxREPL1r)B><KC94IIT+iwigT4fv=MAEBB!r;{B0M4N4)hyS=dzu19fk;#MRS*V
+zHq;GyzsX%~^djV_JgbASnOH$lElD;KOt-(97nrEA5GV~;iM}!Q{yV9u#@wRXDAE4f
+z5B?J5^Bh9Fl;<M0Zk>rZKn9aQ6fkv6yiweo*5j&Sv2a%3g!yB=RordxE6kw!;_Y9J
+z!|1RrSM*%#7$(hVYS*fP{8!SRcZ?zlRL*4wQu<ImR+?vZ>EKyO*0qh;eqoWrXDY8D
+z)HZqr^ZxXKgv}?N`_fBumEaZx1@zJUPC?#UI_uB@;jTiYmv*F|Tg>O4&#%>Ub7O>W
+zI+)a0XJ7g`5V)3E1-rIjY2GnKND9fAY?#f4p7KURk3@BEf3}PBC9@Qp_CR<P<8ELg
+zALAq!9lZQ5njoEvGxo#_S8ReFcU=x;pK6MsrF+yVJ&d;}WP70^eas}{b2>9k9hf4&
+zU5T)j{Me~(FZ_9_gi1bjwR(^QqEoSfUsxM^H?YL{@vu+hwOtT9$Hm9W!7kj5U!q7L
+zPvgSrfC0qCZQJwd=LdUY_U`=x_q~<w6h5e_Df0H}h_<pap9BkTl0a2Q;g!g9Gizv^
+zcmIHKZS{5SJpR_3(XG_o43NZ<hd0~EHzA_q8>@IB*HFj-?{f(5eC6?b3}ern4lZ!9
+zS46|$qPDZq4x3GswXN#Mpj__PAgX%B`JK;&s!$!%?wMct*!av1-@~cNbu+J@glW&9
+zA(q4e{MkFwyNI%*CLPwr?T(y$r=vY?1<gcWfB7?ptD+aqB5;p_l&v1p@p2J1v)39~
+zaUL0p-Ym7xLb9gC*V!n7q_=A(mIQysIE=OlDL*c5Nu!kh{`37Y!u3=h_NeyFgY*ld
+zXKdx(8*&nlZRplbe0N(^c%aV&KN+G!E1l0!SM)vG=7{wH<>EIF)K0MooKB9#r&sk)
+z9f!!Hnq3vUNg)4BW`a`{+NVwTBJ6f`iYxVIl5a|Lb)N}%HS$)+vfR^t+MBnU4+_%-
+zGDq8nHx6ba)R)D41)CtpqO<1!vG@!4gxO!`^aW0#l>;8Q1-o}H)}AulMOtn<dgfZ0
+zCVeNb%+?dx8Lrg#5K;VD5-6^3-u0B~4hfWDgvr~!R>LOuQs+Lw0@+byOuU<nI-Ded
+z4tODDmAKJ-K%X`^BG#!8-#8&CvC$ZRI@rJME+DkTcGR9(7SJu{PGT>_9rhIXK-Hyz
+zQ?gkSXe}(S4bBXU$iNE(Xam5s#&zX4BALs}M&j=+bO}}uR&GDi30fk&@HT#Vx6J!E
+z=pEgXRTf$n>pmWEqiZU-kC43Z0b-Zj|0(4ew*mi>J9oDn&uYY}U@N4|r)7?|DN-Ql
+zq^KpvMVft9%@s%W4iPuTEYiZEq?0$8T4@Hph!@7`F3p7-SZ)w68i-4EKUV6QjeN!H
+zO%YV6p+vT9l+%s?c0ChbBuC<Hy$@ftenp<6c(L>qFY!gT{N+-)W1WEaQ1d1t7y7;|
+zJ<dn9Y-q9O$xu<DHN_jZ3!PS9>lLumz<_VL0_Y4?Ik@1&wrG*hmlQhGn%i7;sG_iz
+z*#MrOYfkf6k_b1~9oCw5z<yTR$q<f9+VG`@Go^A#us1J*biB2+gtwM8tL@a$u8Y__
+zv{So8k;B-a)jjtM)wLBLBMS50L9LHW=&!r^Vfs8tAa0fCea1@`9A3fe`VR7{QK9ZH
+z;y<Qnx;>V>Ww>?$1X9NILpvvxX$c7d>`;R-X@n|qs)2m9W@M%ta2ew_-jEZ?5gwKa
+zB+yx9&Y8P5@H5aC*VuX-N_pXPckUG5vbnbJVg9H{FR!=PpRPN94lRq1ndJl)IkB1;
+zZFUljEyt;#R~H6CJPEpYhxvyq`|fVtyL5f##@lz-Zr)HA4BU%N<|;uZ|Jjk&+Dgmq
+z^QP;$C4M|5hs1$dNTB6>+$OO#dG18-@MP{E{?#3f`#2mq$>nv)cm`FL(;`6u9bV9K
+zOd)|n3%zJ=&*_2@@^RB@GqjC|;|7^uYd-cq{Pd|znIp3iNhoXNf*Lm&HPX7$Joiqq
+zwNjc$oeolL$`q^V-u_1P+6$5Qcoci{()@zB(Iw+yMCn{B;v($s2+SP(wgM_GRUR?<
+znTdtR)K*~2nYVcG*f@_k1k9Hr`TW2ej*ij{sN+!Qqabsy80ciLkb|MF5$`*V+(c;J
+z9!qXDt;YhD$U5RRq%3-_&0GY|2+emm*rnCpH#cv);SNR3c7w0-bW)^Gut^{8yggOM
+z-}vDichQw%ZT~FWoFAyxW5>+0<Lg%edheNB>lJ?g*q#)TLy<N_xoZnxt>%i7P_35k
+z30S#90oM55hRhRi8^bn)8Xth8grgzG)o~(WDD=-$1_x+wm>SoIFP)sFUA&>}ylj`{
+zq2Ybgx%qkt%mbW&pzJ~aAJFLmO+}<vWg!6SN`!g2o*sfpAg(MT>ngyPRy&PIAe24{
+zgz3RSwq}g+r}kt1K6Lms4BelS27{P$87xIe$7FOtp{$QVe_#_ebL#t4pXS1iQ%B8Q
+zRpqW@$C!QRvzPSE=>JA|f0N$-y5=)?p;62Ub-rGkrQpl=f#+K+d(9uhi?a@R%W2(y
+z-of&LM`ABPb96A(p%nx44ot6V1G3Ji2q>xNzn=`GV3-Jo#7ZAgZe3fluN_iUpFe%8
+z?f-U+II7vtKr{s%kOhGYQkL5vJyhKE^s>&EIyPNGRiawi@Z=c&N`>?H%~Zk@ix&;q
+zOny-wb*V6NP6sF$2WCpe<VKiI%#)3z5V#4Y^;a8taSC3!U;K&>I6v&t2lltXs=*KB
+zY>6uYUh6*B?DHlqzV+O@snI%dUHU5z?8kv5lGYSah`LyR!5%%`lp-7E%&Y2T@_0rg
+z>thb@&09))lPA=)qkFsC>Zh8}$lI8w13~yJzMjh^k6FhDLC@mU^rjhNe}Wj|ZuP6(
+z<|1TVdMo9?_ku%~EHUgZ-95+$NF{3+(vvPaUBKyEn#~BmdGD+9iyA-GFCVp@gXE{I
+zwDQYGcdZxCJW0^~Oaj@&azNwTs~e?>bK{4WCgz>bZCH<9KD;XWtp7*bcK<o|HIYG;
+z7b?eB%mxUsDZsgmBEf_}5@_kP6LHwzd)#N$d}>VsbyJPOH-C+jKx##|3T&kIE^)6Z
+z93xT=k65<^=ci37zzn!rlSHI_4Y4nz>zCZ1;T(9E)q({2CbBSf+KOeyC>0F^)!$ht
+zzZ!We0&o}#!K8@$hFyoPY92)NVR5Ps;Zx~ASapT5k_R>rS2jn9Cle@jqW0Jr_YliY
+zc)1s(b~dtv>s|hrrJAN)$VHsfQdpZS6YL&(eMHf|h;7G9!7k~%c*=Rx2l-SVmRjb6
+zqih;W31xVOJY4xgbkR<tEC2Ue{`uMzwq{Xlp`P!c&5A_9X~9Yu7`;o>q6|^l5^(@x
+zlBBZM4)IU^I!-+n>z*oBn|l(A$@qjh4*0~gBN9lxA)wZH8PYCse63LmfbG6rVytfz
+z&sL#T*WvEObSDO<z3BJ6`sJ~=GGDk^R4SQUj^};C%QdAL<8ep@qP3gI2NN0<71is`
+zH!0g-c^^}z_+*7L&(0p?`yTRvWt_=$M%CR_q+L;*FXq0S-IJH+mBOV@;HN4u`!Za^
+z{2G7K^WnCn^QDe5pI`fUGUgJOys)>pYYHE5+2!9)RZPfSFW=h=qNSrSUNhb@M-w+&
+zP;{=9r#LfC1jF~Zwy5g?eQZ}{RCZZkD&2WBTPtRc)kCwCV=m!p7cbPmH5pKT_l;#(
+zH+5GDo1RTcacakdTs-Ok)8RSLy_Qz>29CPymMYp&ulGyl-IO<Iw|{uD%bjx^!{*(+
+z_%cr)>)c~W_W|XC;8gWrq@%;BP2HZGER|mQLHQ-_$yJ0~zV6T+E2h7Xt}Vje)~n~@
+z>L4RteP$lYS-B5}zZ1&*$R@~MQ$7I|qvj>>Nv`DZ2?II;Rc*qpYkS9BJFvrBv7<eI
+zip5VwAkk(>e24^mvmCHswVD$6^EuWZM*|bpMD53LEDhkDC!KaAqELGp^{;>!U15$u
+ze~8}QG6$m0e3jF4Gw`j-Bi0VcF`pF>bd+%K62pB{)iK6h`QR4&-|@OtU<<R4`Y``k
+zr5}w9^{b=uPM43w{Sy6?lx*_=>d~t|@YV|i1Nb3}d`JTj`PasYfPd&=&(@sGEx>6_
+zp!Zq<BK-CK)so@QCRg<o$VN`$UTW@WN@MJ|`A>ClnR6W}h&OoNT;;?Z2Ln#0$O1RT
+z)3;%BoF|!iJ@{{YL7K~CM|b7BBG#JUhu$N9r(P6b88D=Legw~n@o7W)xn7-eJc@Ue
+zNv7bA=PR~&?f<ycK&heq)r4KP?026<&M4Mv2S;0mi@WsDa!t&eT4GJ!M%f*Am#a>v
+zIjJ2~jdynhLGzvmMX}SaM2!^`A!MEe`oUkUg1tZjy%UT^ZT<q-*qyjKx<9<0!~a4p
+z=-~lf{|P~wkWeq;ynqO*r7l&=+%%elyUoAc+PX{B$W<YSd^9}KKjp*ibhabTAM}X{
+z=x*zPI2Arf?w_4`;2OJ=*ffw|o$VZn5(qUh_el3UwS+-2l)=*G5|mJ@!-MseDpup_
+z5{wYFhRGl*EJRdeHL;m%b@`KSB#&ZgEvp`Mxb2$qOY>7T+q#X5Pl(b7tlQ1=Vrt{<
+zQ$A4{L7GyLy^kwW4B6?whm>&sxcNTTOM1`Q@_grH0fU*rs*i#S81@*W+qS!vwdk+D
+zJ>=jnrH4w&b!%fZe-4TdVedpo^!|~jH5HLS<nXTT1=Q&UbNJe5(Tlh;$vT%ULLjo6
+zE)u?H2=fAHYws>W$d};y5C2+h#y{9>--?k(sljdLj<1%IKoeR^B+yf2zaxSDcUTb7
+z3A|kdP?4(INg(Q88VoQcFcPRU`88@Ydv`CiQ3zQ{0=Xh^duUdIX9H1hyq(#^bs^Io
+z+-5(4C{f3Uz&uDG3o(_0YfhWs@PM;rxaftIA6^0^&|6rt(f-V35-8~{SHy}^weys2
+zhV-7#76S=%1;PbT*o(RZDzg(=>>Er~2ATv~5DfP!651XyWSnL92xih+kd5`C);Ky-
+zBO<VA>Y6dCnyvk)9ravgDi<fd=Sm4B-)hw>=g}Ga%wVQ)S8gv8QfunVc<16U#li8_
+z&BgIpS67<lSt-ngZ-Q6G^%K1bpeK|I7QuBITRZJ(G1^RVx<xW|8CutkG?vm#b!JZM
+zu&Ou=68eh-(nE(uNN^DMrlz;Oeae>l?2HVdGb9khaYE3m(@DXI!`LbNRyW+Ic|^qG
+zdva}CS3<@`h8`)wSG*e;$!i^r%7n;nFvooJW{!pZp4sWACHjFDU7l6qYvZ|-hllN^
+zLPi!jmI5o9Gx!96zYWU$pI#Ag!TGV$h;Xa0<sC|t^a+v#qT*agCY+yQC7uxrFc4wB
+z9CU{(NWmB=jJO!QC`h1d6efY18vw&&H5tpfHk~*zm8j8jWUQj4vTzS}6Nqs+?~*`G
+zsznGI*iAG%*cFIETZx>*p1tEyEyHFl3?DC0<ndNL1~(b69O1?3!Vw3`xB?RB+z}XW
+z2}XZYz6$?wx`@Pc&cHEV!L2&Gyidb}P6gMKI}%Kl>7i)(Q1bira=hO{!c{&XyHhq@
+z1FqqA4a&cjH(-!&#ht|&GE**8YR=wb2&F1ZYNp_#cZw@oGw>XK&{1iq|26gpViJxG
+z9#S-3@Rx1zJ;WQO3k=(uKi6puVI34Aqbl9J%y!l{)y`g!=Xg<<66)6>gPFz!-yc5I
+zu;J^dPTCZ2@lE7&#~CksrgM(j3|<}wYd2VO_&i@~yj~sGpL6!!68nJT$Z#V+bXX(s
+z$uJ(Wcu|ht+O~S+YxHd_+3Uibkoua>TMk^RiC<zzAs3<KEyN2>U(q`u*4dR4`Zp@x
+z2!3Ey@QC>~1D8iF($P97iwyG(OE)Ob=?yOn54gGo4u;>N2wrnqMNBNfT=Q@~mKeH7
+z>F8&~UOlMouv(6f=$x?Y+*L|JDs7>z&5{#i^-~LI%TY54biv9};&I)umqPEF*nE1w
+zcc}j8H1!uQ=eu-cHC*6|mBt*cl;vMlVUDOX0UW}$vE<L$Tx!bi!pUP)s7BDMExYHS
+z_w<Q_KVZ^d*Q=+g1N;lGu;p#kaDU_SGyX;Q@2%wUp#!SI`Y;@R?PSuzf1o9n+{&?Z
+zqa3P!Uq0dGg{1WtS*D6jFFD=V1r?Xae}Vs<$9X0(YCF&@W*(_;K6NujQ4qN|jH_j<
+z1E>e>>uTPAO)?dGToKbL+IGYj=d^#1$V%C!djf_Tl0d<Ju|)A$oCTOcWz8RBOr+US
+z!PT;`I5}Kcv^i2=*M?Ezo_#mLao*`(jg%(eYxhhMe1n&qFL3yzKImD*LsOHu?Y#7w
+zUZET$i5p)@{&P2Nos@54z~Mgx$`@&j4es<$Pj?G|aTqCLfoy&7<_+`v1Q{T14#xqT
+z>4FNLcMhGjP69c1o@{q+O{3~o3Ezow+o>4KfVu^`i@4cYmN8FD5tA?%o4Adi0!>Pz
+z;c|Ep46*6}!j6k?ef~%dbFS!X#;SAT^1E2PSBUJJ>Xx=r$oJS0IU)sK>TN4Bu;PsR
+zQQ=_NvYPPNN3_!dF*0}BQQjx`z|VZsl%iySrmR4%HG{Gg`5pDADN$K)gWU)A@=-ek
+zCks%b#dUwPoPEl%EBKtvrvcKAsJ%--vZ8nZxP@Z_{^y%FqkJ6L(<aJqbn`98oBhaK
+zpWW)OG&C4f|1nqUiciV~WPMI|5~yr^2Eq<seh=LzHu<1Vu59ihRL2ipX=Vv^s-qGW
+zy+5**2cNp3yDJVk6M}=+&681=@IHB_Gp4i9@wQ}{WQK}IcVzMuzJ#|@7iO2-p`_q2
+ze15A>YbnR{E?3npVWG_0hi*W0O}-;BS&scOL>pqgK*u@9AH5wR%Ho^49sVrJEsqyY
+zF0|x6AJ|Qa9OX!QpMh)D*6`xwRxloZN;c|pRddl*jh!Mu8n<b7q7qTLOS^gsHXo_j
+zN=20Z)TGtLQ$(!fh3M?7POOLWXFG@>imces>S2m3$=4RPSvs|~ztY^Cy3fnVkjhB;
+zRd@9fF21E!FiHxOvpHp1oNZHf;Xdn)u-o(WoRlcRePmB5CV27k`qJDb5@>!FaP*Nt
+zQ2$5MEkF5!46q@VbDDLo>){yC-$f+wm#1hsi(d?@q{|iQ(!s>g_HQc5a-Umq4p&V7
+z$X49cc=O`%Aw^8q#Q49vOFfB2ve@8Fdg7zQq`m%W{mP`Vy;+e+)8rTLz6TC=W;|+U
+zZqY;wE_^BOpFQ`3%r?HN?^3{R8<g}vSil+y6w-`gB8JT|!~ZsvFD2#X8ax6Lp8lPf
+z)%l~>^(yGF_LQXL1+l9GdR3KlG;K0HNcP#R%h*i_IgXR4?h2%UCbR%Hsa9k@(kOtN
+zHZ4tWHNeD%yS}iuESsL$@X+K69!&fYq+I#ES+T0TU6HZ=QCstn#zX-x`8&X8(fO`r
+zKh%pf@VTC+uceu7i+%Y`fdmRd&>m`Ue%hQnw>CU$sWq%4mDFRVZlireshcka4;b{H
+z`uz_}P%{R=1!w&Ot2M$k*Vh2;ntZE#?#D}i(Gj{8OV=>ijV!48Lk{nduhR}=WZ%<O
+z%P4d@^O|<tA&Dw~^lqN;mU-M;66oG;1Pbj6?1%Or=yJa<7J-Y;5qSaE(1M}$FRBU_
+z#TYvuo8RqV@S%rGc+1)<Nmc|H4oEa1LL-W^nx@VHOaBAWv=rO&KeP&8OUlizk+<F1
+zWjf>qge*F|*nDygoOVry!~Ex2CQgmJ>}OWlJ1y*pURg+-j~2!#Sv<MO0ecdfcFh2L
+zbe@|nud7S>4LKxX?%x~B&~Hn9a`N5T37ic^XEd_Ie?(`%=dTX_kzhEHK!2VE;Eq2t
+z4c(1Vl@Ab;usuZ1EH}<{9(BR-p23g$8`<mQ3)D7#&(Fv`8nN@1rt1J7^Q9{RVHq<C
+zM2v3;u>HrUkFX+`6@7B2EdIMFg1$o$L}$jrVq9knblomSD?+GvIO_kFDrI3OldSZO
+z^Iy}P7kms~ebhcbl5P?h=RQuJ5*h&_Jj0m_27{ZXjA9pPv|1kxz9>o}Tka}0vHf*Z
+zLhrjKAN?(X3eJVtAdWRl*<hHwOW=%vydCHMW}S=Ep3KF!MNdtiBxz(@#d0!R<07Vc
+z<S`nNJtWYZWYawos0O?4e(X{#8{$*@eymh@%w5H}-gF5`jaM0_Sq+zt6uUXex@>Ae
+z3G==WmIOaNhq{G&4v%>RdxjCEakx~~$TdvPpTOvUBo;mNjmt$2MBC(-dVIFMZQMg~
+zoUvP~|K$KL%QNNW5yNaz`LDZmk_DE1=5~Nu>B$D@m$(0;jpy`~$AN>T6cZzK_|19s
+zx#+X>j%!U%okHw7$mZXLs_}gCm}(3pR7?4jHFB?~B#y{noHTRQX)1a?YYiqkuWuNG
+zz&4acFd8Q>rRX+enR3muZ4Y>E+1M0E$<wP}9t*8mbarjqS68ksbmaIlC_WN*va)K&
+z^SVZkIVw+9|KYE}`~)u1fMPSKZgb@P`2%PLLAw6(*poNHjoSChm91Uf_gy#Vq>ryb
+zOR{G+UD~(XqIjQe7%PH%Dp@;tuIgM`i$pqRsVZ`ky%L-pAe8sd4V6C6(j0F1xx?(3
+zH`N8$^+enMxyGH42V$h9ySI7!!hczo{r|7*KJyx!66TkUSHy^(Bo*XnzM`)B#r)jR
+zOyk45m*n)f$SHwc)%G||{$-lnzVvX7=VCTLyMp*?y1v!vf<zP%Jj9QAGlbJ}upM(r
+zhZ?XACMM+aSbSW&dC@)H0%LW~H~q%8sdd3<!8PH8V`nGFw4KV+$byITnjOXsZ9tS;
+z*d~-0Fd#cg99+@F`cEtV%yHSWXJ1eC&dvSy-``xu&gfvGmTL$Jw26Ti*_-8*<p?J=
+z#KYb7VignoQgxUQj<$hBC66+YfGVyA_sHu`N)i?80g7%ZMgk=yF2i5ITj1lz%EtRu
+zSOV=_9=w78`LyaPg1Dh?i2`u`+N>Z6gsdXo{T6Y!_842SWH45%yDOKk9`{fwC_-es
+zkq2-5qn>x3#-sJ<g!AX@96Oapeh5Ex;O%$u@5s0VH>b+mM)S0|Mi%;aDjFJ}8oaR=
+z(K1pDjle3oE_%o3!nn)P2?5;cVrrM(>h!8*@(DM6G_2iu!G%`FEFWQdu8-yzYL0}7
+zeKMcjM12=-x$cx?JbZFT^^)<O5BjS9d6+t)Mocy!t`w;pcpCm%DhKBqW@#r82dDka
+z4Ofa+jleY98MkI<@>knEjSFDxKk#IQ;(%Clp=eo8n=xlH$uIuQ`+b)ucQ`+|cdj{o
+zmx!BHm`<$ljvKYJX8P7_H_)Toc*F8BM%c?<RUp;5sKRIK`%}#hhP1ISfCia|w!M$$
+zDU~Tvbb3WibLqLW0q{5(AJ;2^?A9So0|8;>ZHp{C@dbQSmW*{&kAG_B3OXIh?SdwO
+z$&Z#2;^}j>k$t{rE}8$9;o&ce(u+rTHeRh;O=61S^j0RDZU`2r6Okc&O15e!Gv&t1
+zyNNCNA>Ehv0$#XVk$Ig(U}t`qcI^S7je}jtbSU)5TJwmPc^Ab_q=7=3c`n2o4cXM1
+zw||Sd{xtPlD^t2iPp4K~hhD;L*`T=jp>Dz8iAWmMOZIMN#Gq>tYGEKXw|IJi642H!
+z0<zO031o(io$4hj!hpV7x~L?0jhbJ_n)E;)n(u$z^{-xc760`ZJ#)ZscIv5Yo!OX1
+zh*w$aZHF8V%^ho6Nn*l?T0Q{l+T2FH%Z#z!cCWmiTD7b>d%8U|>)!%((PAj_KjBgZ
+z=J0*bC4FPh=UZP#4{(R<W@1V^yykD2cKK987nPd&t|<sKi_~4pMShk>U4&f?>zw7N
+zs2G_iwx_e}ti>Fr)6dh1c-HXya8EAVl7DsTZ4{V*dgx#h5357OS^T-rys&%M6<8JB
+zY(ZE^KUOhYXnjWCrm1#4uC_7%r?V^M$67(C=dg2*y)%24zN&9$a}nJFv6Q6(=HPdU
+z>3$yeY07d_otw|icWS@-<yP06vY5h6d><CZd#@!<rU|<gjxcGD?D+~iwFiptu#8S_
+zC#f+gP_sNh>oy8={8T9T81nzRMdmS>G)5;jSn+9&lYI2shRUj+wbGyxehuo+n0F6f
+z5k$tMAkjpgDqP4Sm>!^0lHOy!A@zD4KiZ;imXXJ`%5j!S1_i8bTCk-W`WiT<3GyZG
+zdR8_R9XWa$WIc4a^>7M{*G*q5;ts$nX<Ll!T34{R&CGP)G?&mY{O~S#jaG%Kzj&=`
+z$l0X1;5y)s&_#{OUW+=yG%nA=G~*UneyPe$^SoNE9<RLCn<Q=-B)rYb6LA2KO3@9L
+zg43I+&iCeit#EQ1E@V9i9o%yd<J(i$kB``o7@#vX&f&<DLa1j6XUjf(NHhBrfQ2y<
+z=-KYEungjGTZI_>C=z+-%T(mF_jOBNijb|*f~`}Gi#S3|A&KfroW$l<Aoys2N<X~F
+zbePY8bn@_=@mlxeh)LUh0$^fpmk{zX?nWk*&g7E`k92+Lxd<tlJf-eHPKD}sO;IH+
+z^Y*BF(*w_9#>4{dm%h&~HP0;3SfU;bJN~^J2B@_XO^5V-qAROn2p<c+jPNQH1?<a2
+zoXTPofpP|0S%QBnz7IC|_bBQ%@1a{{%^$H`Eq2g=HJ<IjMG2M`=2;z8FS<(^56@L5
+z<DocnV(koEXkEo_0Jn!RCU{m84U8buU^L>8sGEr2Zb027W)p`G16<SUi(&1m-Xstk
+zd^rb-AT~}PQ!R>&XFQr3j@C9?SE*mj<I$AE{ywV5_b(g)X@&E{K<=VrUrP_r&8@lm
+z_`&S1UCqCgaP#b$yAN+ucvAw&WOH2FmkluG3p_tK%sx^-<m#iBgSl_1N(2mD>ON5_
+z($&9G!XMjg=BK8&Pk$8o>5QKf@6^iD>HLH+w;J1=!1M@ZHjsb#BPXelqC2KtM;z|6
+z5<{<PPRd9XZ`lt*YyyT!puLBHLR}ICIiX1W1usM5V^TT^!Lh_>EzI*(o^f(fSN<Ab
+z$YJ%G_rTfi@W;2RH*K5OkQRh5K-EL8C49V4<%H%Hw=YzS1Tx8>8mqqfuv5%2pg$|*
+zUsm|@_doXIpC8rxU%4-C_JT`J#Ccu^fyAJzLfy{<L1ddLC-7EqIU-Do=8|K8+=#4J
+zF3)p3hNhl<3lgN;c$?_80H?~X4qH?SnO%Jz4r#mjlbodmak|NTAiJ&oG|vL3u9Y;(
+z@2@<&R{7($hJo?<zAa^Ign`Ja2TaF4A}csYSygEcqDt^m66F>WeuNa-m;P}u7gm+d
+zTnb3}@$*L^6@iket&%;B_MDB+_)d(Q<x%($SJY-b;)DT-RC%U*ERaJ)eI;r`u519S
+zzzmdP7Vp8=)JnSYYE8cD$O>$YA$=NueSA~1Hk4T8M+_SRQv@(URoaQ<)gy;#yxYbD
+zin&iuA9TN?Bd3}VNZgm|VRX1e4Qiw7Z|oy{f-ffn`Q`Bu66k~(W)FnMU`7(C5uWDt
+zR6750hfUTknRp|e?Skpjq?-)URN}&Y$UWt+IPyjCxs66z-E$Aar=mJEU7THcIb9~w
+zwY+FTsBSbLd&EduSz_uIuH*dj+TmZroX;GGN8RYIjz=cxx<|e9ou~J;JARrrgJspT
+zH0wdnG%ac@-wRcvyc~RptQ7waXA8JcvCUEWbLIW}+hFev(SrldAF&z578dr2w!Ckn
+zKIQ07X&$&Dk9|$XB4flOzl=99XJF<+VYhOj)fVN02VHNHlXWUzy5-9!36_8u0}>C4
+zP))I6jpv80zhPpER{I3c7K;ZAFv+?_e7S)iSg?@YDk}l=YzW*|T=<GgMx3nkxbMbp
+zJ|N`A;h=lnIgI{qCO%gS?)d+ji<#_~+>Uje<}_;*yl%qw*e$}?*@XxnHxRm;CMwyc
+zrPz-hw;fdULI*Dp!de^5EeAbA7{!vOoLyLUd?@ItO3rriQhq}s0$6ccy`4N#C4&;X
+ze3jLy3M^4)1}e3kDbN={`vXIbS>r0pKaGj)Ybpm?#+_yYrCtjJn@+<r|7xR0qJ#0n
+zmscq#4wOgJwG~xgNJIV9mOp7$`#F4Fu}zdS%n^T_81DeKaH@t}BvSDgrJh_>+8R6#
+zXB^R0DAt&<3y=@)*lj`Lj7}HkIux`q&I?_fTc0R0e|2Ad@3YG0DR`QbQ8>Vcb9zYl
+z47>1klY_raZ{wX^+fzkedc`igrmj^AE^o?=T%YGaEogFU&E?YvK2}#6XVz|f-?s$?
+zj;N)=Po|j{Ubc89*j}sG_O6^w*<H8&Q5QAs;3opH{e@&(OEOAV9<6ZZdQlNUD0)J>
+z60}gY=lhP<DFd_GEI|)b9Aq*Y*_Em(N_qNPtguXS=ZS`#oqlY>QL%`6x;BDgLPs(=
+z$-L|5&sb6IAWdYUiUSFBEJzQZP?I2>(K?B;60hQ92yJcusja^1#G}J;y+Er-t!m=9
+zcVV^Vr|qJ-qsW(;iQ6wIp6OQB75nUT$P~am4?7*3F_6$=Jb3ZqHsgr~UtRf=V)P9m
+zO}!aLvNd(b6H2U3S=wcc&XQWolv?#$t{C>@@1m4HZW3+ktC#w++pF7^Uabac#CgYP
+zd>lWcx;NrN`K^l=ou3h#r`TW2T-nR)wV88V`na`2&cw*PnrL5uH^gbq@6zDK8^$Uc
+zz*{G&nl47J72k1USI-@rb}ir7wi5e$ujH?U=_G2T|E9Xz0M+%{r)!}DiXK=2cHT~`
+zY)&xBGZ#Y&m%a2!+5u9R+-zNHZ268<(*gDs0b>x%(t_*BraM0C%ips!?Nd{DXKV;+
+zv#4_~CLa5M1d5elhL3B*SNPrGeM$uQEfoGc3b~?azeI;m*kuBsVj6zM;vbyZrW<4j
+zz>pRcZzmFO>Wlh52Z*E6bX>U5akXJX*m~IjFJa=H|EjC?Nh<B(!Dk#Vy0hs7Cb3v_
+zTSqkYRdV$+(3bqx{mV<!f}6l@ED)>3p-iK(k;x_BUu{-s)B);WCtP@d@O7(F2p^Da
+zeC^usN@cXO-Q}&O{uRovK6Xnp#$izf5atgAEopAKY=2p}%H}hlA0hH4t}aX8r>p9C
+zX9L8<@?q>_Ms2}%qM7u}e6bQQotqWYZ$OyWQdBz{3QZimUvqw%j61(SEb1P=-RB><
+zw0kUj3`pqA&LmL9<}YNB<UPuET^i|TGU}~hmD%SL5=2E+>vw&F&Bm!-?l0jl)jqy?
+zyg3}Xk^IXq0!D*#ns;J*ig}i|+AYYrE8f^2qiz}gMs~wVp#xGr7gmX+tty|_j<aL<
+zXcH*7pHV}OGknV@OIgFd6qCh?MaEbc<J>2}<&_or>7Rn5=Q7L=b|<G*M-FtuZhXz*
+zde2#qCw@8N_C3A_muTr8Bt9d70__{z`WuBqY16H@rxOq@*v;W(Pqj4R#OzS417Gz9
+z%m@(OuB$tqdMuqy?8ruY@AMC`rfe*{$cm6+7w>?+CdVM7@tRk)7saeJespsF{ND5C
+zNv^otjj6_EOmYNeurim$X3*JmZSCh#`XycaZ21|=%^$!m4b(&r>^IG3%Y91;h0c4)
+z;t|V5>`G!p``C5x+4{5d1tRtsVztZ3mkqY5%DH$BKOqC|Qo`2KRJFA0<WUn*^vBeG
+z3#-kPk-?Lci}CK{C0mnxr*1Em=(LV)jYg4PKh>7>M_lY`8os^U)4tMeOQ8I`4N(v1
+zPJX0>jMz5q4ic<-|48wi^<`V!8%R&m)36R}Aw~N!&bZ3)$<b-meIAx<s!?X}v%-_Z
+z(}7RY7dfNFi5ndolH8+(Mbx>z1=pIvACPW1a&&KNfZ|Z)$HU%Rf=OeZ8a)p%^UQpN
+zAxR6?j_@RKgtEY65V=QPtU<o+h7;g6pVA$ZL1T%HHb7+tjrXsKe8gn>?57oH)%8_d
+zYHlHd(`2`$NILoAPvP-<xWN4NDh-370X?XVL3_9%j4ZwznFn`(91BRo$7fW&kADYJ
+z=PJwjzrV+!48GQLV*B^})ZKP@CA_H`1>|yE!!!-r_z5n5q^y4Ge~j`m@HgPSM=%Kz
+z2ogzfno@C+z+uqU1g~#I{W09!G1meCymD0t{%zzC@)=QPkADR%Al3q<H`hcu0<Ht4
+zWe+hb1pn$i=B>GZ{^F%40K4-DKY%3MMV&^g7@wp9LAeh)wn-nRit%+YHt1u1qu0>h
+z+H~733-sijn$Jz_ddkt}SP0e2f=716uSVuKH18^uzd_pJ6wpeIm#39W3oLpaGP6D`
+zncUtNXY*>lMW+5>etFru*k?&Fr~(dx=8J*V)A#IHx<&iEH@<U6y2<2YD#&r;!w9O2
+zmat1h!<tX3)jFOp3cFW1_p8t$QqcRbez)ekRqWGg*#X@%yUo_N!h0c>uYB3ORj3+i
+zdkf&!s@#>oiZiNjOS7BZsqlDL4B{QCcf|&xjY8&Q>DP@?XksU}S1WFIH9B?IRKHKH
+zWBOqbFi<tl0%vu;TpOWLY#Xs)7h`xOF$l<n+$s*n76M0B%I^WF48Ua;M~&NHQCQ!V
+zyN20POaA87R-vO7!VCQRcT{tn8CJp6jhu5Zt#PxCS$$V~mrU(~%(^#@4?*O0JZ?&{
+z+5VI&Ep%_v>1D=zw_B8!Cnh9ZC;8$P?f9NT2P$m>x{th3))@ZJPgxu73=($+7hbE}
+z2C7W_>CE;eBF4-Tb2`k&N8<EX=hXRV=NA@wwx;}EUswJdQK<SrP4aqPh@quiGen1T
+z8sDA6;psM5(Dh~c<UomT3E6@?kCSb_koP=AcTz%U+5Hv5AxSqOw5#<NcbFqaf(*)O
+zfD2wcUy-KZ2y3(({&svN%FA|h1f&oTtOS6StN3_;8*CCK2xm9n5#m{B8iilbRs5Rp
+z7`NY*4^SB@YktO@_mruv=9Z=s=eT#W)wp;g2UAB!oRN;FjQRXP3yQp%B0y;5&A35S
+z@GGdb#D*b#aO}XQDS}g(5vS6ke5Php${D;>-L0rmM)+#qBo^Fy3!MGRr_-|$5;4`?
+z$O!6Ve_ef#rG2`38u{=TnSpYkJLVrp9qv;S!%QGdT2+i+3VN&te-^9{Ys30fyyT1`
+zz9x%LIgR6EBcEp$t-DhDrp3>^b{@04Nj~hdfEa2VtP@FR97WuNDH2k*_y(_x;qARd
+zwfO?v%GDV}HKTs1E3R_Q+j0-&l;EX@73s34H*P=$%pI=mvu>+hO#a}~Jl%U^J3TS>
+z^!Ajad|2zn!=W+F+i}+fO<swezojJq+B<$rB#aP`T4r8!J=vur28|vQuX<r7I6m}L
+zT1AT+R&9Fi|2WZd&$-9IK_8}bk`Bh$6Sa&Z;F~9qRm<e9<9TQDPL8U|a}CzmuA<NC
+zZ(-}aQ`+>pU9Bq7?kE=cayAqQB(jNK8}PC)d|16I31n3Y6y`l^Oy)N5+)Ibbq(pg{
+zc`FtwJ}ylyGd70j{hDJ}RQQT}w8&GC?Z7hktR&F-MtcLoWi2sQRC7bu7ZRM#HVm^~
+z+N2RQ3i(=^a?5nkB7<M=eb;JkkpxiHqSaqRTtN}TwUV)3K%`xi4IjS-oWFQv6a(y#
+zGJmAxFRTyBd~f&VE8fF?bBDf@BxPkN6QHKme3=5`ND5h&KEA*e`(78`0;Z`F;zg*F
+zHpVq}%d^2|d|QUGT|~;tRzNF*H}UczPvsi8(iI<dLPvNdOAK{NB&7bXws$}rcEAZN
+zPE^br+Jasd2wBm}#s=S%$2rW=%i7vS7r_;DL7oy6PA59W!M0dA!OEK&|80*yQu#am
+z!V<h~3Y?QO3IQe!P(#%?R{#E0eX97pxSGD7-x?s_^HkNj5)2au8%_a*wQDsCJ|PER
+z8_&VtKvT8?@OsW18r;rNJh_~>kaRJ!^bBv_X+A4;r^BOhl$QOrG4L7b(LgQa0)QM=
+z^&CjDuykIr?DLP^_RSA}q^g<>w?8z9NX|PP#BrmCJ8Binp;k-X)`{ky6spqnF@uQ{
+zL<^2%+cq<rxlrj|0?+a7+OmYUQ(qbR>sVe2KaNAhWPDq}7u@2KR*LgG$FUU#%_hk!
+zGbr2+1~+*65bCQV+v&E^B8l}k`uPy=W*7AWs4|AVQHg#Um<PEKn?zNqE>{VyMjfJN
+ztgcFJT8~0i1=7+Y5g_2`g==SuQMq!BJ>T9`|66v=bj34Y5VdMfy?FC%vo$!qw53cp
+zm6_=V9krH8DHZbd%~#U9bATbfu2%<K)D8IBxq5{~L42YvAbm|3=@Qt@tVKqW?89@e
+z$zDoKRxOpzYqxgj7Bg4=K*)wKf9M0=<VFHXLZo1TE)n->0e*sqY(lh&L#Vw602M-h
+zgMUP(DAU8cb<ik6fW%?3Vmwh*8os^TH4P>n(*X?aPY&~svUmdOpJ_bC68Pb{@qOS}
+z#`oS6;-f!$%XJ7f${r}s<KXsd_jx&G`XJrYsPwwpjioC;2Yym`1WtcjxAMR^^{Oz#
+z)PV}R{8RUz2TRh2teqcr23n#`J=<MH&(}B8;W4x|9SXMW*a64gj>XMKSs|^1$r2Ts
+zveT+WdnKytiCUG<kiGuO`@Dc~c7aF_joiMmE>m?9Z^q0dCI4o(B6W!$!nLiWB=XDk
+z?UYz-SiN7dgYOF-)#$?0tC4;(gB3i5no52tSk$Bh0TS6*g*Y{<k6lv7CxV&a<6Quq
+zVTmfA8v35UkYn&jKjP<{pUTJ$i};q7LYsKk%tJZ(f0Nz^S{<GW_qsGnjM@5Uu53y2
+z_--?b&#PeOdKwBl8AN4RygpZIEVLRJI(9Hlrgi;Wv4CY*dv>L6uzb(NyB8q|ch7uz
+zzp|tAO)$Pgq#5N<C#IzW&K~X2@;r97H8(x4a9y(I&U)IU+!6D(l`^2Nz!Ah|qq)<E
+zjq*kE$c+yvl@>G06>F8|0XfwdRQ(+Ff?|b_%NJ`;;O&SDirimeJjsyCL41R$=b9iB
+z;j8U_$%C|P?2)1^^Zr@?yd~tZ>^f?T!5N>0gew#oq*>g|5kQK)*!DMCO?&<3DMx(|
+zR=wTpfCP#OV1z2D;nY2lrq78+`AJ550Ny!#EcyP(eaZr<5bJmx)Hs6s2%JS`+$A=T
+zp-wJ&+8gFSDhkz$*X%V{fEa#zV$FWHAg&?#7{NR~OcVs7#BGK7trS94?8?T{gV1?h
+z?8n$$Hi3sjr+(=-B7Q#(lY{@XjKZF)0@ltp>v#7a$p35is;Mb>g+_lFmnmD|APXWA
+zT+pG``>6W3v01k*v+Ea?N5v|bn)t{ERJ2aaEo*TQw7%Gj)j@{cXR+UJCuP3+`BH6(
+z7c;^m8^FA${I<{%3O6YoeSvTuP3V=fJLtOAj8&qm^mkYS(>Tmk&;?5Uw7vf=g4=-l
+zLsZTi8_JK=AK1C(gJYTwqzBU43snWJob`Pb6ik6HK?QyMN``zYts^L1dCC#M+=%nR
+z#0=rhp)b#!3N#DVlxcjiJnrDWKwMvQT50fmSTaZyvUE5xODw4vrMPj;rtR#zGdF$r
+zX#830)CsAL+})H@wzU`<?CPBu`%i2Xw3$*%B+%FdGO^;-at((2&G4;PPwS(9PVBXP
+z<4Z9W6YMi95+EcE*3H%N$ot-v)J7D={z*sJSD7>>s_WPin>zu>&-S(7Rsq&*k?!<-
+zI|=kz)5`u-7=ZZoLIC0cKRQy(1;&TxpP>3UffE_;-%zVe=@PX<#tFW_9{oIi?^GEk
+zhaQNLN^|u0dvI!3HJo{W7FN1_R+D$x8qra+`-i);1A4%FXE0y_?Dt1;?6i%hiN-PI
+z2&84@dv955F{CT&$JN#;`(d!j4w<-d$Z(;}-ivLCrx9#NEK?cb<a}{(CW~#axl5?!
+zEL;JxMe?_!ui-f1l6;wU?x+kOdo#acIoTV?+q>NU-*ABY-#i4K|2?X(&@f?{-t7)D
+z6UKR}*ZVZ5{pq5=xb}GTUH`Jt*RLo~H6|!dgCy4>@`D!8?`Ns)9y@hlr)y<0!t?IT
+zekwhzL~Se0M`~d2WI5?&+!Eogppx8dtF#~v&e2hoA!r?+n(Xjy8Q}!S2~S~JR`1bH
+z#%Qb9;@RFMZIiE6P?_lp>@Voxe!m`hH#e=^uX>o;z2K~ehP>>W#cwzIH(o_MbgNc0
+z=x+l#i;APbZC(cRwUdz>!D;WOZ)fc>jt`({V20UH-Hs9`j`lCrX1<~s88On{{0V`r
+z^zsO^UHpwj$eXb#c$Bfh(4DwnJN6}}Vv(qK>N{gHtG$<3^SIRoxu8#-ljnt0jj}mj
+zMkL0gEO};=CEFH-WiQkSy8Kkq%?HZ5GXuEbKgx4~iZmJ^%;PFZ0(t{fQHfpsTX$ma
+zsym+v#9eS&ju3*~3i4GT%$Lh=I{9}Th2Ty7=Sd*O>CF`Lv)=-{&o8ZbDKcBH-9ctO
+zA>`n%<(hWX4un<G$-Nxxc(2Q*-2M@s2=!@!Fhc!W(#0bmVVJ)h$qcsj(!XVHQE;zG
+zc>g|VF5S<#E+?k(Y*EX`Mf)87sk8;P#LHJ2+?ZUPs22f6!62RIk%NN}(Tw9swp{bx
+zi2j~^!A3g&uoQ|y2Iceg=DOyyWSZwTkn6l;Z-gGsL<L4I*1N->>xS9vnCgZe(urlM
+zl5ff2>CIL4hG&e~G4V?kR<gt9cYb_M;l4H_-M0T4sXY8H<Bpug>sQP3p1TW`eTiuN
+zQ`O!}DbCye$%v1|5;q+k^c}L7{iTbEBUmGBqi!fn<uZK1Z!s50I)d*04uq&GtxxrE
+zK6(}R$MLtk`MHhAxYl%YXN|!{uxeFb_y(3dIZ<`4;b%W&TU2!y-gHtCFo>WX$>ZT1
+z3A9oZb;bevJMq~nHVv(`9AMcWUD(ItQKfCdW<P$;>{uWoto4InF$(%y96I*z9N}2q
+zR?nJtaHS0ORQOUOY$WNO$K?*T%<V(uFrN!M)ma-)d2s_;emljfE0nsbv{U#N5j$>O
+zy><clF}J`%DNui9#b?(CUXS>f&LmbSSAW7H(5l}B*em=UH6BWGPTzjKlylB3P{jcp
+zHmJ$<c7dR87rS$Faykfg@0UA7a8U1?D@BFzX)kdExpKtQi9s!PL}J9JRU<VkM=m?D
+zCVn}!c>a0kVwAHtasA*64veu?#W}bZsTY`SFjeli4HDv{UO3aF?sx&mzmVLSb?`DY
+z31oPZh7c^So7=xdtbR1@2d^aXW@2_w&Wi}PP5Jf|9qyv7UnXNu$Y1;4=Cj8Xdq;@W
+zrZUS3soNEL^gJ|p>8}H!g+}V3zg9XGta}{GR`u1Gvr~8qtGlV)VLo{F@zmgXa+Nk~
+zI84Fg*SsrBoj`PK@wiBAj*8i_Z^Tl^%7+)W21VS)hFP*1kp*`*fGQLpz^EBSdG4*9
+z4BvU(Xl{PnnCHX3yJ0*w2KS0HD<{lL+Vhr?xrp22lh|2zh|r+L#Za`i6Jb>yn+BKo
+zb}|N^@@YDv;q1-ayjia<WLNb%QMt2ku_nzPTlmdcYh;~+Q9O<Fm$i@J?lZ`p>Nh9&
+z(ftr+Pn-`qr4I|i{8G8-{o3hee;^*95uDd<;%h|z${eTZg=gIn1Ws{L5Di^ir{K-3
+z^dFuL9_C$<`|j#Y_9!Nm9oV<RV48V^`cdqu0V;XMA0YcQOz0(INE*O^L4d@FTQR95
+zd{v~hMQzpcAkX1l_KGfBPOPVD??MFh?=5`i9NhQ+z2~cE{7t=1)nUrD9(?IMBeO<N
+zOlSLN;)CQ7l0$`N#9=FnG9z<mCX+yu<?x~>7DR*bZcja&2gPU_5ltLM`mG;v(?uL^
+zI{S3g7FW8&Wf%S2oXOMxxn-9Jk@2cT`-`}r>Oy&TRK%Cm$G*nin&hvbmOQvQ-YsSP
+zOypYYV%GT)R83|%Ky-LH<a!b;Qhj&)A>i#RXe>LU23{$j@9mN4i=t*o#=aa<5;ynT
+z#*&>g+rLb0&`U@54EYyJ>G_=Pkg0=vo*2jIn_8DW5a%g$x{L3v6E9XSGLh373s5hG
+z(cwxn@lw@eS))Z>7p9IEpA)+|WMo47edI|XsP8xecLb@z=tg;^+4Kp-jA1=QovxEL
+zDSu`Js>Kyly&p9j<b)>)s9dUmhaIzN)vxFn_+3WA2#JCrisnTvZ5NhHsXy*eMAjWg
+zpyj8~hzJQhCvtLA-YKM}>czHe-PLq<6JLh*hqj^6LeaHO@37GPJj1Bjt^<iFwU&+X
+zMX#T2gC#*b=dI51hUx`ARF3+Z2fK#r%Z14}yjZS24Tx0Ob$WSfCbMQrhhnEJRxqwm
+z$8;{_L|5cyVhl5zufBZJP~jA!wxj=EclEU+0?(%cQdx~j1K@rWLA=@+!1j?~_yl8O
+z+M8&u>Xie;jqlfb68y`NYGuabMqWg6T=&92c)%5NF$J{|+Yuv{#A3l9vC`b8TW-ty
+z@8o^*l=)zW=$t_5NOKw=?b?RABr<s^7K{eN#p~qaO)-zhZz{{;ucIyBbT53m!TW6>
+z-rDX7qpb7y1-P;fY;XzA27zw2`S^|!N8?@y-w#`POZij(fS@VZ@bXES;oG)bJ*ods
+zduJNdRF=hYx}(s7G%AKoBm#*D38IKVv$`~BL{WAL22{X+5i;zH0aQR}B!ECrwnQ-+
+zAi|R+Ad6s7Hk*A<*caIs0|p|5IO(aLnlDpRQ#CbHHC6e3Z`G?)zjN;Y-gC}7dEFMY
+z-jY!6in|37dBNEUa^8vGRr5nhQZw$^d`FYHL?h<MWMge;p0}yzC<q-bJ<Do&ZfT3e
+zg064I|Ly|qbnf3QfAEg8)dpF*u;sa-^o{*!G9re5h->Cg&~CSVIE97|7UmFaZa)+w
+z2L3V?2pkjWLy!PtpfK;|BOUJ=yZVwWM03`pajfd0^$mG&vqLTqEO_;-R?eHZ2_`i-
+zMF#D8pl(D=)9=W7>t?hTJq79>sdSHg5y@yH8hHEgoeQTmsu%igQY&2i1`29DwZs;D
+zQH-GRR%>jtoQk>T_)~A!d;6b=0d#MEm#+q1tI}RyD?l8m7$#3i-gM-h<-&5%N2%07
+z=D7$+%R@<RvjEe@&muNoRjOkq)f&{eDJSU!LUmdt>_z%sm}*PLMc2DOynhcB*)<<B
+zlbBWK-u6m6b=HcgUq8GS{>0c|fT$o%K<4S?6nz%xvM|ONY2nMldg8k;HBWGqg)*r;
+zl+%%f1F>0%rpTP6;5$Ey9ooirXbNr?qdS~%9;N78YDu4YRUV>~%lJ0zR6e``NV-nD
+z)Y{Oxf^n@RxjOGMGaT5gyv#BkU+gkU4i2&nfu!9kE{D}nTc#=W?U&U%-CFusG63ip
+z<2dS61&;z`7(x6fOzw*dWc0mu$~gmi%XN(UvSFgtkV6S_f*f^jBFf>z#d1OEDc*Bh
+z+w74<MCnQsPR%=f+B}f6G*Ufec{%#UQL_ua_PBGevW+eCud=$YwfUe1U0T+p;=&Qd
+z?8bzX2mLO`O~5UPu`1UzXoRBttY~O}pbr+u{3H+KQmMu2?s2<@n;`xnZf<<2RKtr-
+zBdak@wTZG9uPrDRdJir1OYh&bE=m?bxO&qzVx5_aK5^?|CniSgAiK``1wF4<)H|Wo
+z4knT2R5u2bpZk!Q_5QB39%}UFOND)&_0TOes=ZbI3RT{2y;lQ<iQu}v;-;`I>PA4l
+zh=P;DN9P675kJe42&N2F#m+DOG^IprJiUeFnU-a?#hmKBnMuw@EcI3_G$q&IxrviB
+za%{Nz+dj2N&5t}Dj_jWK^qb#((hM|Z`BI>Xcz=x|6Mv%b4t>}d#@2b@0%HwT$6w$t
+zQl8d{gsvKL3eQjZdyGF@IAfhsd|M04k7Z6v=h<J_hxD(Qf8tVFeh=q}nmOG|b(a%$
+zIxlyh+l&-jQXiA>#LwzT+N+1+EcC&($6+Cu-#9BVvZmrXRg!9#&+{A<>R?Gu#K+fM
+zTQDhd?xwn;m#yB{he-P0C`Q0MbjOb{>4FCnh&jgLSb=B(bbBv{*uJDW25*+JAV}D!
+z_gvRWOF9mkcgvMp0)LsxB1_(e3etdtKQt;pguB)~Q9x6F)5+t!MTH$UjKV(c!T4fG
+zhTDdHUE_<2DlF^noLg9JKn;U?yJ>IA(i<PLMm*;F*&z2kcwJ^c7CA4KZvSVHkX6tv
+zIbuWHhk8F?@<O{mhUeDHJMcRAL6?gts$Mc<Fgp8L`7!gAlz3%Ol0nw){;WQKZN-DP
+zee#Zc()^0EMPF<vg-&FI$8L7@uV;LLB^M8RWPB8FgqmT0oLNn)xx;pT=T*q<x9cnD
+zvZYtOyPJv>`FVfYU;ZXrLaTttvMVDzvre<t_@J_+DhnNJ1C40$aM$X4XOa&bWTQ)c
+zdAd#t#5w9+!{POwy5NkrR0ZFafsH{jD~KU$6%u5iOGjX`i&5|2Z;kzKH@QtQQTm{Q
+zgv8K)eQdIzNqh_cYJvfOz+=fDgZlIuZ3M~Y6`iMA<;=N0KjjKrXg=?`-#uzpinFwH
+zpahh0Q{9gVAoVu2n&yB+z!G21GaV}#;Op_Oc80?SJ&HVaE2AWDu9lLqg#8B@K7_*2
+zVUtuch>!57mDJ?qa<J$#fi=Myrp4w2!t;{sw%QRT`edmCu>B-v6X;p|W*i{s7fi3`
+zRFVb<w}H8XvWWp(xc%Hl$38@t#}W>s-B2Q;2%7&x5!{7*7-iY{8_NtL*@v@zg3EGM
+z5|(@N0#6+S!T0O}#m|s0u7=|;RrQAlVzL72!;n;-8CQ$uDI>#5O9$67m9JXibk?A8
+z`Ns+DhiYrn6(>+SL^&&>ylosG-Aj1mmznkIRnBNw`doyh(cNd<^--&e4u2X=&MSML
+z18GG6WBh6T19CH<!iZ{P>{McWF@n6`$nul#&Q6z)N5nYb<<Q!tonydHvtBpGs(vtf
+z205%>5HB;^$jv+?z3_gfCjdwT089_yjq|2x4_|BQ`du{u<C+|C;+mt3=u3pz#j}x7
+zsN%~J3uo~k_R4n?PQnh;0|x+9jUrp-`S_*V{SI9-t2nPr-!ko=W^EJ3;vc{@;x<Ff
+zPdthzb{kQK(4Cy0|Amef2+jz`KE{+uVu6mF#AkZxPM^6%J@Bd-c)}v)nC9@|nma3w
+zBxTM1p|GnF9zYCK1b;Gj%wN#mEeNfXM1e9ClsD`^iY0BDly<n{()v2UjjxP`9NJwZ
+z1l>HIq~j$OZ1>7`ipJaPY<Vjeh`O8nknx+lKF*oXgQ?^Dm40Dg>YaWfwr>2<M?y-s
+znRMt3S?^A;p`N1a{f@7IDL8f96IpMa^&0T!ExFJ1cg($vFVG<y*$vYTM!ACT(Qo9b
+zq7n=y7j?gj@O+C*RKq)zWZAg;9JIvcZjOhy_vEkft-CE0#(OJ1MkUC;0Z0KzO<2#0
+z+Z#eoQAqYPLYt#1A~14U6y9s(1@QFVaeZ<eJy5=l6LRs+cVQI?c6IzUeAJEAP~Qmg
+zxeybXXp~JnbP!vx)NcbL(5$5`k)9iyN~c}$2c6sNAiEKC$y+R><{ke9A0zR&mT+5i
+z)z$l1r0HtvDXt)E=VYvFQE*rSPLu20gPxmq6zyan;uwh)+we3lll`f^A=HJZ%7-9p
+zOR{^Hz1`6dy{H=b@6JqtQX-S|In#~iHJ&J<tofCA=YlzE%E=Fv!RIaUb7iIH7i8C?
+zxPeDMr*d&uR+)QGZAsSdkZI?YZh&pj+j)xxOL+2bZulud8N^1tl{8-@YKFfFUeg56
+z9aUoZsX<3+7<dbf)%<eRgz{!P7jKx0Qo-^StM(<(L=ybfdT{W>zSoJY6XPtR>W9!I
+zcvC&07V>Rhjdjk;FU#Vahu<C8nchF&{Y{C(PMpNW@Rhk2jMXld^eR_4QL^YgR{36b
+z*Ujw)W~L9)lDKfTlm*vk;=uM<y9cWt-kQ6`%VJ+M%4u%P?vvu!)+2?VLY$RI^5ZIG
+z_}cNbqm=yocK<L}(?5=r^y;}%NtB}xVFd%yn|7nJ{^^Y(U;!dZAC1{GGU#BxOtop(
+z0GJtASA!+SP`-$vlm1L%E&vBVzCPRKcO|u;)7bKpW3*?hS+kaIf^<V@kCF=8n@&Sf
+z^1Q+VpzPPr#Kc?9@A%O?Li(!R$-y%lHuPd`r;;Lq+*JO|y)gEb{?6{WsQvcMO4l+|
+zGj9lf3>o{M)By_j{&(stg?1I%Rmgyl0U-lI280X<84xlcWI)J(kO3hB|3?e}<+(tn
+zph+)cZd6b|BeMQoq^P!*8^JJ9&Z!y6N#w-vv-zf9KwAg4zKg{0q$d>Mf)Q{3SZ^v^
+rEwqV{lRv#j=ncXMA&i=TKTG}x-XQ3queq~cCmcEdZ;gGD`p*0-6AMx2
+
+literal 0
+HcmV?d00001
+
+diff --git a/cairo.html b/cairo.html
+index bac0a6f..b29cb2b 100644
+--- a/cairo.html
++++ b/cairo.html
+@@ -101,6 +101,7 @@
+       <p class="foot-title">روابط</p>
+       <ul>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
+         <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+diff --git a/contact.html b/contact.html
+index 5cfeb62..3b3d5e0 100644
+--- a/contact.html
++++ b/contact.html
+@@ -151,6 +151,7 @@
+       <p class="foot-title">روابط</p>
+       <ul>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
+         <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+diff --git a/disclaimer.html b/disclaimer.html
+index a8975bf..210ed06 100644
+--- a/disclaimer.html
++++ b/disclaimer.html
+@@ -58,6 +58,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li aria-current="page">إخلاء المسؤولية</li>
+       </ol>
+     </nav></div>
+diff --git a/en/about.html b/en/about.html
+index 4c488ee..6644464 100644
+--- a/en/about.html
++++ b/en/about.html
+@@ -131,6 +131,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/contact.html b/en/contact.html
+index 98d8df5..129b0b3 100644
+--- a/en/contact.html
++++ b/en/contact.html
+@@ -140,6 +140,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/disclaimer.html b/en/disclaimer.html
+index ed547ed..0032bd8 100644
+--- a/en/disclaimer.html
++++ b/en/disclaimer.html
+@@ -124,6 +124,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/disclaimer.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/index.html b/en/index.html
+index a9084c5..9255c41 100644
+--- a/en/index.html
++++ b/en/index.html
+@@ -137,6 +137,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/privacy.html b/en/privacy.html
+index d1fd54c..534a3ee 100644
+--- a/en/privacy.html
++++ b/en/privacy.html
+@@ -142,6 +142,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/samples.html b/en/samples.html
+index cadbfb6..06c1031 100644
+--- a/en/samples.html
++++ b/en/samples.html
+@@ -139,6 +139,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/services.html b/en/services.html
+index c017ba0..c14c530 100644
+--- a/en/services.html
++++ b/en/services.html
+@@ -65,7 +65,8 @@
+ <article>
+     <section>
+       <h2>1. Commercial and corporate documents</h2>
+-      <ul class="svc-list"><li><a href="https://arabiccontracts.com/en/services/drafting-commercial-contracts.html">Commercial contracts</a></li><li><a href="https://arabiccontracts.com/en/services/supply-contracts.html">Supply contracts</a></li><li><a href="https://arabiccontracts.com/en/services/management-contracts.html">Management contracts</a></li><li><a href="https://arabiccontracts.com/en/services/brokerage-contracts.html">Brokerage contracts</a></li><li><a href="https://arabiccontracts.com/en/services/cooperation-agreement.html">Cooperation agreements</a></li><li><a href="https://arabiccontracts.com/en/services/services-contracts.html">Services contracts</a></li></ul>
++      <ul class="svc-list">
++<li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting (Arabic and English)</a></li><li><a href="https://arabiccontracts.com/en/services/drafting-commercial-contracts.html">Commercial contracts</a></li><li><a href="https://arabiccontracts.com/en/services/supply-contracts.html">Supply contracts</a></li><li><a href="https://arabiccontracts.com/en/services/management-contracts.html">Management contracts</a></li><li><a href="https://arabiccontracts.com/en/services/brokerage-contracts.html">Brokerage contracts</a></li><li><a href="https://arabiccontracts.com/en/services/cooperation-agreement.html">Cooperation agreements</a></li><li><a href="https://arabiccontracts.com/en/services/services-contracts.html">Services contracts</a></li></ul>
+       <p>Commercial contracts carry the payment terms, the delivery obligations and the dispute route. The drafting work is mostly about what happens when performance slips, not about the opening paragraphs.</p>
+     </section>
+ 
+@@ -126,6 +127,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/services/brokerage-contracts.html b/en/services/brokerage-contracts.html
+index 3dfe7d0..348e8e0 100644
+--- a/en/services/brokerage-contracts.html
++++ b/en/services/brokerage-contracts.html
+@@ -131,6 +131,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/services/contract-drafting.html b/en/services/contract-drafting.html
+new file mode 100644
+index 0000000..748669b
+--- /dev/null
++++ b/en/services/contract-drafting.html
+@@ -0,0 +1,113 @@
++<!doctype html>
++<html lang="en" dir="ltr">
++<head>
++  <meta charset="utf-8">
++  <meta name="viewport" content="width=device-width, initial-scale=1">
++  <title>Contract drafting in Arabic and English, Saudi regulations | Contract Lawyer</title>
++  <meta name="description" content="A complete contract drafted for your engagement in Arabic or English under Saudi regulations, with clauses that protect your rights, two free revisions, and delivery within 24 hours.">
++  <link rel="canonical" href="https://arabiccontracts.com/en/services/contract-drafting.html">
++  <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/services/contract-drafting.html">
++  <link rel="alternate" hreflang="en" href="https://arabiccontracts.com/en/services/contract-drafting.html">
++  <link rel="alternate" hreflang="x-default" href="https://arabiccontracts.com/services/contract-drafting.html">
++  <meta name="robots" content="index,follow,max-image-preview:large">
++  <meta name="theme-color" content="#12263A">
++  <meta property="og:type" content="website">
++  <meta property="og:site_name" content="Contract Lawyer">
++  <meta property="og:locale" content="en_US">
++  <meta property="og:title" content="Contract drafting in Arabic and English, Saudi regulations | Contract Lawyer">
++  <meta property="og:description" content="A complete contract drafted for your engagement in Arabic or English under Saudi regulations, with clauses that protect your rights, two free revisions, and delivery within 24 hours.">
++  <meta property="og:url" content="https://arabiccontracts.com/en/services/contract-drafting.html">
++  <meta property="og:image" content="https://arabiccontracts.com/assets/img/og/services-contract-drafting.jpg">
++  <meta property="og:image:width" content="1200">
++  <meta property="og:image:height" content="630">
++  <meta name="twitter:card" content="summary_large_image">
++  <link rel="icon" href="https://arabiccontracts.com/assets/img/favicon-128.png" sizes="128x128" type="image/png">
++  <link rel="icon" href="https://arabiccontracts.com/assets/img/favicon-256.png" sizes="256x256" type="image/png">
++  <link rel="icon" href="https://arabiccontracts.com/assets/img/logo-icon.svg" type="image/svg+xml">
++  <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
++  <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222d">
++  
++  
++  
++  
++  
++<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
++<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["EG","AR"],"knowsLanguage":["ar","en"],"contactPoint":{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar","en"],"url":"https://wa.me/201094475294"}},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"Service","@id":"https://arabiccontracts.com/en/services/contract-drafting.html#service","name":"Contract drafting","serviceType":"Contract drafting","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","EG","AR"],"availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":["ar","en"]},"url":"https://arabiccontracts.com/en/services/contract-drafting.html"},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/en/services/contract-drafting.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://arabiccontracts.com/en/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://arabiccontracts.com/en/services.html"},{"@type":"ListItem","position":3,"name":"Contract drafting","item":"https://arabiccontracts.com/en/services/contract-drafting.html"}]}]}</script>
++<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the contract in Arabic or English?","acceptedAnswer":{"@type":"Answer","text":"Both are available, and a bilingual version can be delivered."}},{"@type":"Question","name":"Do you review a contract someone else wrote?","acceptedAnswer":{"@type":"Answer","text":"Yes. Send the contract and I return it with comments and edits."}},{"@type":"Question","name":"Is the contract enforceable in Saudi Arabia?","acceptedAnswer":{"@type":"Answer","text":"Clauses are drafted under the applicable Saudi regulations, and enforcement depends on the facts of each engagement."}},{"@type":"Question","name":"Is my data confidential?","acceptedAnswer":{"@type":"Answer","text":"Yes. Neither the contract nor your data is shared with any party."}},{"@type":"Question","name":"What does the service not include?","acceptedAnswer":{"@type":"Answer","text":"Representation before courts and judicial bodies, and formal notarisation of contracts."}}]}</script>
++</head><main id="main">
++  <div class="wrap"><nav class="crumbs" aria-label="Breadcrumb">
++      <ol>
++        <li><a href="https://arabiccontracts.com/en/">Home</a></li>
++        <li><a href="https://arabiccontracts.com/en/services.html">Services</a></li>
++        <li aria-current="page">Contract drafting</li>
++      </ol>
++    </nav></div>
++  <article class="wrap page">
++    <h1>Contract drafting</h1>
++    <p>I draft the contract and review it before signature, in Arabic and English, under the regulations of the Kingdom of Saudi Arabia: the Civil Transactions Law, the Labor Law, and the Companies Law.</p>
++    <p>A contract is what the parties rely on when they disagree, not just a document to be signed. I therefore start from understanding the contractual relationship, then draft the clauses to protect the party you represent.</p>
++    <section>
++      <h2>What you receive</h2>
++      <ul>
++        <li>One complete contract drafted for your engagement, not an edited template.</li>
++        <li>Clauses that protect your rights: obligations, consideration, term, termination, dispute resolution, confidentiality.</li>
++        <li>Terminology aligned with the applicable Saudi regulations.</li>
++        <li>A review of the core clauses with you before delivery.</li>
++        <li>An editable Word file plus a PDF ready for signature.</li>
++        <li>Two free revisions of the draft.</li>
++        <li>Delivery within 24 hours.</li>
++      </ul>
++    </section>
++    <section>
++      <h2>Types of contracts</h2>
++      <p>Employment contract • Residential or commercial lease • Partnership agreement • Sale contract • Construction contract • Services contract • Marketing or influencer contract • Social media management contract • Website or app development contract • Non-disclosure and non-compete agreement • Memorandum of understanding.</p>
++    </section>
++    <section>
++      <h2>How the service runs</h2>
++      <ol>
++        <li>You send the engagement details: the parties and their capacities, the subject of the contract and each party's obligations, the term, the consideration, and any special conditions.</li>
++        <li>I send you the first draft within 24 hours.</li>
++        <li>You request two revisions.</li>
++        <li>I deliver the final version in Word and PDF.</li>
++      </ol>
++    </section>
++    <section>
++      <h2>Questions clients ask before ordering</h2>
++      <h3>Is the contract in Arabic or English?</h3>
++      <p>Both are available, and a bilingual version can be delivered.</p>
++      <h3>Do you review a contract someone else wrote?</h3>
++      <p>Yes. Send the contract and I return it with comments and edits.</p>
++      <h3>Is the contract enforceable in Saudi Arabia?</h3>
++      <p>Clauses are drafted under the applicable Saudi regulations, and enforcement depends on the facts of each engagement.</p>
++      <h3>Is my data confidential?</h3>
++      <p>Yes. Neither the contract nor your data is shared with any party.</p>
++      <h3>What does the service not include?</h3>
++      <p>Representation before courts and judicial bodies, and formal notarisation of contracts.</p>
++    </section>
++    <p>You can order the service directly from its <a href="https://khamsat.com/business/legal-documents/945426" target="_blank" rel="noopener">page on Khamsat</a>, or message me on WhatsApp to start drafting.</p>
++  </article>
++</main>
++<footer class="site-footer">
++  <div class="wrap">
++    <div class="foot-brand">Contract Lawyer</div>
++    <div class="foot-title">Services</div>
++    <ul>
++      <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
++      <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
++      <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
++      <li><a href="https://arabiccontracts.com/en/privacy.html">Privacy policy</a></li>
++        <li><a href="https://arabiccontracts.com/en/terms.html">Terms of Use</a></li>
++        <li><a href="https://arabiccontracts.com/en/disclaimer.html">Disclaimer</a></li>
++      <li><a href="https://arabiccontracts.com/" hreflang="ar" lang="ar">النسخة العربية</a></li>
++    </ul>
++    <div class="foot-bottom">Contract drafting and review, delivered remotely. This site is informational and is not legal advice for a specific case.</div>
++  </div>
++</footer>
++<a class="sticky-wa" href="https://wa.me/201094475294" rel="noopener" aria-label="Chat on WhatsApp">
++  <svg class="wa-ico" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path fill="#ffffff" d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.6 4.7-1.3A9.8 9.8 0 1 0 12 2.2zm0 1.9a7.9 7.9 0 1 1-4 14.7l-.3-.2-2.7.7.7-2.6-.2-.3A7.9 7.9 0 0 1 12 4.1z"/><path fill="#ffffff" d="M9.1 7.6c.2 0 .4 0 .5.3l.9 2c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .6.4.7 1 1.3 1.7 1.8.6.4 1.1.6 1.4.7.2.1.4 0 .5-.1l.6-.7c.2-.2.3-.2.5-.1l2 .9c.2.1.3.2.3.4 0 .6-.2 1.4-.7 1.8-.4.4-1 .7-1.7.6-1.2-.1-2.7-.8-4-2-1.3-1.2-2.2-2.6-2.4-3.7-.1-.7.1-1.4.5-1.9.2-.3.6-.5.9-.5z"/></svg><span>Chat on WhatsApp</span>
++</a>
++<script src="https://arabiccontracts.com/assets/js/main.js?v=5f20c5be" defer></script>
++</body>
++</html>
+diff --git a/en/services/contract-review.html b/en/services/contract-review.html
+index 42bf261..b1deebe 100644
+--- a/en/services/contract-review.html
++++ b/en/services/contract-review.html
+@@ -131,6 +131,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/services/cooperation-agreement.html b/en/services/cooperation-agreement.html
+index 8796704..a22fea8 100644
+--- a/en/services/cooperation-agreement.html
++++ b/en/services/cooperation-agreement.html
+@@ -131,6 +131,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/services/drafting-commercial-contracts.html b/en/services/drafting-commercial-contracts.html
+index 6184302..62c956c 100644
+--- a/en/services/drafting-commercial-contracts.html
++++ b/en/services/drafting-commercial-contracts.html
+@@ -131,6 +131,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/services/employment-contracts.html b/en/services/employment-contracts.html
+index 8b39868..44e6cd3 100644
+--- a/en/services/employment-contracts.html
++++ b/en/services/employment-contracts.html
+@@ -131,6 +131,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/services/legal-consultation.html b/en/services/legal-consultation.html
+index 38f8ebc..6c91e5e 100644
+--- a/en/services/legal-consultation.html
++++ b/en/services/legal-consultation.html
+@@ -131,6 +131,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/services/legal-correspondence.html b/en/services/legal-correspondence.html
+index a27f3b9..6a464a1 100644
+--- a/en/services/legal-correspondence.html
++++ b/en/services/legal-correspondence.html
+@@ -131,6 +131,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/services/maintenance-contracts.html b/en/services/maintenance-contracts.html
+index f35c540..fc2582b 100644
+--- a/en/services/maintenance-contracts.html
++++ b/en/services/maintenance-contracts.html
+@@ -131,6 +131,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/services/management-contracts.html b/en/services/management-contracts.html
+index e2afac4..a2e826f 100644
+--- a/en/services/management-contracts.html
++++ b/en/services/management-contracts.html
+@@ -131,6 +131,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/services/marketing-contracts.html b/en/services/marketing-contracts.html
+index 44b9bc4..1ef5759 100644
+--- a/en/services/marketing-contracts.html
++++ b/en/services/marketing-contracts.html
+@@ -131,6 +131,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/services/mou.html b/en/services/mou.html
+index b18e2b9..6f47ede 100644
+--- a/en/services/mou.html
++++ b/en/services/mou.html
+@@ -131,6 +131,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/services/nda.html b/en/services/nda.html
+index f839567..538168d 100644
+--- a/en/services/nda.html
++++ b/en/services/nda.html
+@@ -131,6 +131,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/services/services-contracts.html b/en/services/services-contracts.html
+index 451e361..4403dce 100644
+--- a/en/services/services-contracts.html
++++ b/en/services/services-contracts.html
+@@ -131,6 +131,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/services/social-media-management.html b/en/services/social-media-management.html
+index 4dbbb77..c97ab62 100644
+--- a/en/services/social-media-management.html
++++ b/en/services/social-media-management.html
+@@ -131,6 +131,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/services/supply-contracts.html b/en/services/supply-contracts.html
+index 7e80cc9..490ef99 100644
+--- a/en/services/supply-contracts.html
++++ b/en/services/supply-contracts.html
+@@ -131,6 +131,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/services/website-programming-contract.html b/en/services/website-programming-contract.html
+index 6f23f89..4855178 100644
+--- a/en/services/website-programming-contract.html
++++ b/en/services/website-programming-contract.html
+@@ -130,6 +130,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/services/websites-apps-contracts.html b/en/services/websites-apps-contracts.html
+index 89dff68..32904fe 100644
+--- a/en/services/websites-apps-contracts.html
++++ b/en/services/websites-apps-contracts.html
+@@ -131,6 +131,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/about.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/en/sitemap.xml b/en/sitemap.xml
+index de572ec..2af964c 100644
+--- a/en/sitemap.xml
++++ b/en/sitemap.xml
+@@ -25,4 +25,5 @@
+   <url><loc>https://arabiccontracts.com/en/services/legal-consultation.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+   <url><loc>https://arabiccontracts.com/en/terms.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+   <url><loc>https://arabiccontracts.com/en/disclaimer.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
++  <url><loc>https://arabiccontracts.com/en/services/contract-drafting.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+ </urlset>
+diff --git a/en/terms.html b/en/terms.html
+index 3bbb1e0..b958f12 100644
+--- a/en/terms.html
++++ b/en/terms.html
+@@ -125,6 +125,7 @@
+     <div class="foot-title">Services</div>
+     <ul>
+       <li><a href="https://arabiccontracts.com/en/services.html">All contract services</a></li>
++      <li><a href="https://arabiccontracts.com/en/services/contract-drafting.html">Contract drafting</a></li>
+       <li><a href="https://arabiccontracts.com/en/samples.html">Sample clauses</a></li>
+       <li><a href="https://arabiccontracts.com/en/terms.html">About us</a></li>
+       <li><a href="https://arabiccontracts.com/en/contact.html">Contact</a></li>
+diff --git a/giza.html b/giza.html
+index 1acbfaa..f465827 100644
+--- a/giza.html
++++ b/giza.html
+@@ -98,6 +98,7 @@
+       <p class="foot-title">روابط</p>
+       <ul>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
+         <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+diff --git a/index.html b/index.html
+index 9e192fd..aa2a8c0 100644
+--- a/index.html
++++ b/index.html
+@@ -232,6 +232,7 @@
+       <p class="foot-title">روابط</p>
+       <ul>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
+         <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+diff --git a/khadamat.html b/khadamat.html
+index ae59d3c..b7e0560 100644
+--- a/khadamat.html
++++ b/khadamat.html
+@@ -178,6 +178,7 @@
+     </aside>
+ <a class="sticky-wa" href="https://wa.me/201094475294" rel="noopener" aria-label="تواصل عبر واتساب"><svg class="wa-ico" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path fill="#ffffff" d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.6 4.7-1.3A9.8 9.8 0 1 0 12 2.2zm0 1.9a7.9 7.9 0 1 1-4 14.7l-.3-.2-2.7.7.7-2.6-.2-.3A7.9 7.9 0 0 1 12 4.1z"/><path fill="#ffffff" d="M9.1 7.6c.2 0 .4 0 .5.3l.9 2c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .6.4.7 1 1.3 1.7 1.8.6.4 1.1.6 1.4.7.2.1.4 0 .5-.1l.6-.7c.2-.2.3-.2.5-.1l2 .9c.2.1.3.2.3.4 0 .6-.2 1.4-.7 1.8-.4.4-1 .7-1.7.6-1.2-.1-2.7-.8-4-2-1.3-1.2-2.2-2.6-2.4-3.7-.1-.7.1-1.4.5-1.9.2-.3.6-.5.9-.5z"/></svg><span>تواصل واتساب</span></a>
+ <div class="wrap"><h2>خدمات مرتبطة</h2><ul>
++<li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود بالعربية والإنجليزية وفق الأنظمة السعودية</a></li>
+ <li><a href="https://arabiccontracts.com/services/construction-contracts.html">عقد مقاولات: 8 بنود تمنع نزاع النطاق والدفعات</a></li>
+ <li><a href="https://arabiccontracts.com/services/commercial-lease.html">عقد إيجار تجاري: 7 بنود تحمي المالك والمستأجر</a></li>
+ <li><a href="https://arabiccontracts.com/cairo.html">محامي عقود في القاهرة</a></li>
+@@ -195,6 +196,7 @@
+       <p class="foot-title">روابط</p>
+       <ul>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
+         <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+diff --git a/privacy.html b/privacy.html
+index e4d1f21..4405031 100644
+--- a/privacy.html
++++ b/privacy.html
+@@ -145,6 +145,7 @@
+       <p class="foot-title">روابط</p>
+       <ul>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
+         <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+diff --git a/samples.html b/samples.html
+index 5f197ec..2c568d7 100644
+--- a/samples.html
++++ b/samples.html
+@@ -153,6 +153,7 @@
+       <p class="foot-title">روابط</p>
+       <ul>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
+         <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+diff --git a/services/brokerage-contracts.html b/services/brokerage-contracts.html
+index dd87299..1c6b665 100644
+--- a/services/brokerage-contracts.html
++++ b/services/brokerage-contracts.html
+@@ -59,6 +59,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li aria-current="page">صياغة عقود الوساطة التجارية</li>
+       </ol>
+     </nav></div>
+diff --git a/services/brokerage-contracts/brokerage-confidentiality-in-business-sale.html b/services/brokerage-contracts/brokerage-confidentiality-in-business-sale.html
+index b459bcd..7d3d4fd 100644
+--- a/services/brokerage-contracts/brokerage-confidentiality-in-business-sale.html
++++ b/services/brokerage-contracts/brokerage-confidentiality-in-business-sale.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/brokerage-contracts.html">صياغة عقود الوساطة التجارية</a></li>
+         <li aria-current="page">سرية بيع الشركة</li>
+       </ol>
+diff --git a/services/brokerage-contracts/exclusive-vs-nonexclusive-brokerage.html b/services/brokerage-contracts/exclusive-vs-nonexclusive-brokerage.html
+index 3cb1678..26b3557 100644
+--- a/services/brokerage-contracts/exclusive-vs-nonexclusive-brokerage.html
++++ b/services/brokerage-contracts/exclusive-vs-nonexclusive-brokerage.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/brokerage-contracts.html">صياغة عقود الوساطة التجارية</a></li>
+         <li aria-current="page">الوساطة الحصرية</li>
+       </ol>
+diff --git a/services/brokerage-contracts/protecting-broker-commission.html b/services/brokerage-contracts/protecting-broker-commission.html
+index 1b355c4..9b1f08e 100644
+--- a/services/brokerage-contracts/protecting-broker-commission.html
++++ b/services/brokerage-contracts/protecting-broker-commission.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/brokerage-contracts.html">صياغة عقود الوساطة التجارية</a></li>
+         <li aria-current="page">حماية عمولة الوسيط</li>
+       </ol>
+diff --git a/services/commercial-lease.html b/services/commercial-lease.html
+index 189b3db..87596a0 100644
+--- a/services/commercial-lease.html
++++ b/services/commercial-lease.html
+@@ -112,6 +112,7 @@
+       <p class="foot-title">روابط</p>
+       <ul>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
+         <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+diff --git a/services/construction-contracts.html b/services/construction-contracts.html
+index 38fffd4..fcc81a8 100644
+--- a/services/construction-contracts.html
++++ b/services/construction-contracts.html
+@@ -103,6 +103,7 @@
+       <p class="foot-title">روابط</p>
+       <ul>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
+         <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+diff --git a/services/contract-drafting.html b/services/contract-drafting.html
+new file mode 100644
+index 0000000..471e8b5
+--- /dev/null
++++ b/services/contract-drafting.html
+@@ -0,0 +1,124 @@
++<!doctype html>
++<html lang="ar" dir="rtl">
++<head>
++  <meta charset="utf-8">
++  <meta name="viewport" content="width=device-width, initial-scale=1">
++  <title>صياغة العقود بالعربية والإنجليزية وفق الأنظمة السعودية | محامي عقود</title>
++  <meta name="description" content="صياغة عقد كامل لتعاملك بالعربية والإنجليزية وفق الأنظمة السعودية، ببنود تحمي حقوقك، وتعديلين مجانيين، وتسليم خلال 24 ساعة.">
++  <link rel="canonical" href="https://arabiccontracts.com/services/contract-drafting.html">
++  <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/services/contract-drafting.html">
++  <link rel="alternate" hreflang="en" href="https://arabiccontracts.com/en/services/contract-drafting.html">
++  <link rel="alternate" hreflang="x-default" href="https://arabiccontracts.com/services/contract-drafting.html">
++  <meta name="robots" content="index,follow,max-image-preview:large">
++  <meta name="theme-color" content="#12263A">
++  <meta property="og:type" content="website">
++  <meta property="og:site_name" content="محامي عقود">
++  <meta property="og:locale" content="ar_AR">
++  <meta property="og:title" content="صياغة العقود بالعربية والإنجليزية وفق الأنظمة السعودية | محامي عقود">
++  <meta property="og:description" content="صياغة عقد كامل لتعاملك بالعربية والإنجليزية وفق الأنظمة السعودية، ببنود تحمي حقوقك، وتعديلين مجانيين، وتسليم خلال 24 ساعة.">
++  <meta property="og:url" content="https://arabiccontracts.com/services/contract-drafting.html">
++  <meta property="og:image" content="https://arabiccontracts.com/assets/img/og/services-contract-drafting.jpg">
++  <meta property="og:image:width" content="1200">
++  <meta property="og:image:height" content="630">
++  <meta name="twitter:card" content="summary_large_image">
++  <link rel="icon" href="https://arabiccontracts.com/assets/img/favicon-128.png" sizes="128x128" type="image/png">
++  <link rel="icon" href="https://arabiccontracts.com/assets/img/favicon-256.png" sizes="256x256" type="image/png">
++  <link rel="icon" href="https://arabiccontracts.com/assets/img/logo-icon.svg" type="image/svg+xml">
++  <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
++  <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222d">
++  
++  
++<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
++
++<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["EG","AR"],"knowsLanguage":["ar","en"],"contactPoint":{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar","en"],"url":"https://wa.me/201094475294"}},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"Service","@id":"https://arabiccontracts.com/services/contract-drafting.html#service","name":"صياغة العقود","serviceType":"Contract drafting","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","EG","AR"],"availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":["ar","en"]},"url":"https://arabiccontracts.com/services/contract-drafting.html"},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/contract-drafting.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"صياغة العقود","item":"https://arabiccontracts.com/services/contract-drafting.html"}]}]}</script>
++<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل العقد بالعربي أم بالإنجليزي؟","acceptedAnswer":{"@type":"Answer","text":"الاثنان متاحان، ويمكن تسليم نسخة ثنائية اللغة."}},{"@type":"Question","name":"هل تراجع عقداً كتبه غيري؟","acceptedAnswer":{"@type":"Answer","text":"نعم. أرسل العقد وأعيده بملاحظات وتعديلات."}},{"@type":"Question","name":"هل العقد ملزم في السعودية؟","acceptedAnswer":{"@type":"Answer","text":"البنود تُصاغ على الأنظمة السعودية السارية، والتنفيذ يبقى بحسب وقائع كل تعامل."}},{"@type":"Question","name":"هل بياناتي سرية؟","acceptedAnswer":{"@type":"Answer","text":"نعم، لا يُشارك العقد ولا بياناتك مع أي طرف."}},{"@type":"Question","name":"ما الذي لا تشمله الخدمة؟","acceptedAnswer":{"@type":"Answer","text":"التمثيل أمام المحاكم والجهات القضائية، وتوثيق العقود رسمياً."}}]}</script>
++</head><main id="main">
++  <div class="wrap"><nav class="crumbs" aria-label="مسار التنقل">
++      <ol>
++        <li><a href="https://arabiccontracts.com/">الرئيسية</a></li>
++        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li aria-current="page">صياغة العقود</li>
++      </ol>
++    </nav></div>
++  <div class="wrap"><div class="rating-badge"><span class="rb"><strong>4.9/5</strong> من 225 تقييمًا على <a href="https://mostaql.com/u/abdelaziz2400/reviews" rel="nofollow noopener" target="_blank">مستقل</a></span><span class="rb"><strong>4.9/5</strong> من 496 تقييمًا على <a href="https://khamsat.com/user/mr-abdelaziz/reviews" rel="nofollow noopener" target="_blank">خمسات</a></span><span class="rb-note">تقييمات منشورة على المنصتين، والأرقام كما ظهرت عند التحقق.</span></div></div>
++  <div class="wrap top-cta"><a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D8%AF" rel="noopener" target="_blank">اطلب عرض سعر عبر واتساب</a></div>
++  <article class="wrap page">
++    <h1>صياغة العقود</h1>
++    <p>أصوغ العقد وأراجع العقد قبل التوقيع، بالعربية والإنجليزية، وفق أنظمة المملكة العربية السعودية: نظام المعاملات المدنية، ونظام العمل، ونظام الشركات.</p>
++    <p>العقد هو ما يُحتكم إليه حين يختلف الطرفان، وليس ورقة تُوقَّع فقط. لذلك أبدأ من فهم العلاقة التعاقدية، ثم أصوغ البنود بما يحمي الطرف الذي تمثله.</p>
++    <section>
++      <h2>ماذا تحصل عليه</h2>
++      <ul>
++        <li>عقد واحد كامل مصاغ لتعاملك، لا نموذج جاهز معدّل.</li>
++        <li>بنود تحمي حقوقك: الالتزامات، المقابل المالي، المدة، الإنهاء، فض النزاع، السرية.</li>
++        <li>مصطلحات مضبوطة على الأنظمة السعودية السارية.</li>
++        <li>مراجعة البنود الأساسية معك قبل التسليم.</li>
++        <li>ملف Word قابل للتعديل + ملف PDF جاهز للتوقيع.</li>
++        <li>تعديلان مجانيان على المسودة.</li>
++        <li>التسليم خلال 24 ساعة.</li>
++      </ul>
++    </section>
++    <section>
++      <h2>أنواع العقود</h2>
++      <p>عقد عمل • عقد إيجار سكني أو تجاري • عقد شراكة • عقد بيع • عقد مقاولة • عقد خدمات • عقد تسويق أو مؤثرين • عقد إدارة حسابات تواصل • عقد برمجة موقع أو تطبيق • اتفاقية سرية وعدم منافسة • مذكرة تفاهم.</p>
++    </section>
++    <section>
++      <h2>كيف تسير الخدمة</h2>
++      <ol>
++        <li>ترسل تفاصيل التعامل: الأطراف وصفاتهم، موضوع العقد والتزامات كل طرف، المدة والمقابل المالي وأي شروط خاصة.</li>
++        <li>أرسل لك المسودة الأولى خلال 24 ساعة.</li>
++        <li>تطلب تعديلين.</li>
++        <li>أسلّمك النسخة النهائية بصيغتي Word و PDF.</li>
++      </ol>
++    </section>
++    <section>
++      <h2>أسئلة يسألها العملاء قبل الطلب</h2>
++      <h3>هل العقد بالعربي أم بالإنجليزي؟</h3>
++      <p>الاثنان متاحان، ويمكن تسليم نسخة ثنائية اللغة.</p>
++      <h3>هل تراجع عقداً كتبه غيري؟</h3>
++      <p>نعم. أرسل العقد وأعيده بملاحظات وتعديلات.</p>
++      <h3>هل العقد ملزم في السعودية؟</h3>
++      <p>البنود تُصاغ على الأنظمة السعودية السارية، والتنفيذ يبقى بحسب وقائع كل تعامل.</p>
++      <h3>هل بياناتي سرية؟</h3>
++      <p>نعم، لا يُشارك العقد ولا بياناتك مع أي طرف.</p>
++      <h3>ما الذي لا تشمله الخدمة؟</h3>
++      <p>التمثيل أمام المحاكم والجهات القضائية، وتوثيق العقود رسمياً.</p>
++    </section>
++    <p>يمكنك طلب الخدمة مباشرة من <a href="https://khamsat.com/business/legal-documents/945426" target="_blank" rel="noopener">صفحة الخدمة على خمسات</a>، أو مراسلتي عبر واتساب لبدء الصياغة.</p>
++  </article>
++</main>
++<footer class="site-footer">
++  <div class="wrap">
++    <div class="foot-col">
++      <img class="foot-logo" src="https://arabiccontracts.com/assets/img/logo-horizontal-dark.svg" alt="محامي عقود" width="180" height="60" loading="lazy" decoding="async">
++      <p>صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.</p>
++      <p class="note">الخدمة صياغة ومراجعة واستشارة تعاقدية، ولا تشمل الترافع أمام المحاكم.</p>
++    </div>
++    <div class="foot-col">
++      <p class="foot-title">روابط</p>
++      <ul>
++        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
++        <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
++        <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
++        <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
++        <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
++      </ul>
++    </div>
++    <div class="foot-col">
++      <p class="foot-title">تواصل</p>
++      <a class="wa-btn" href="https://wa.me/201094475294" rel="noopener" aria-label="تواصل عبر واتساب">
++        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.02h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.35c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.2-8.24 8.2zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.06-.39-2.02-1.25-.75-.66-1.25-1.48-1.4-1.73-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
++        <span>واتساب</span>
++      </a>
++    </div>
++  </div>
++  <div class="wrap foot-bottom">
++    <p>© <span id="year">2026</span> محامي عقود. جميع الحقوق محفوظة.</p>
++  </div>
++</footer>
++<script src="https://arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
++</body>
++</html>
+diff --git a/services/contract-review.html b/services/contract-review.html
+index cb44dac..27e2a23 100644
+--- a/services/contract-review.html
++++ b/services/contract-review.html
+@@ -59,6 +59,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li aria-current="page">مراجعة العقود والاتفاقيات قانونياً</li>
+       </ol>
+     </nav></div>
+diff --git a/services/contract-review/arbitration-clause-review.html b/services/contract-review/arbitration-clause-review.html
+index 4d5e337..4629f99 100644
+--- a/services/contract-review/arbitration-clause-review.html
++++ b/services/contract-review/arbitration-clause-review.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/contract-review.html">مراجعة العقود والاتفاقيات قانونياً</a></li>
+         <li aria-current="page">بند التحكيم</li>
+       </ol>
+diff --git a/services/contract-review/how-to-review-a-contract.html b/services/contract-review/how-to-review-a-contract.html
+index fb81b56..93793fb 100644
+--- a/services/contract-review/how-to-review-a-contract.html
++++ b/services/contract-review/how-to-review-a-contract.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/contract-review.html">مراجعة العقود والاتفاقيات قانونياً</a></li>
+         <li aria-current="page">كيف تراجع عقدًا</li>
+       </ol>
+diff --git a/services/contract-review/pre-signature-checklist.html b/services/contract-review/pre-signature-checklist.html
+index ba1d23b..0c00f26 100644
+--- a/services/contract-review/pre-signature-checklist.html
++++ b/services/contract-review/pre-signature-checklist.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/contract-review.html">مراجعة العقود والاتفاقيات قانونياً</a></li>
+         <li aria-current="page">قائمة الفحص قبل التوقيع</li>
+       </ol>
+diff --git a/services/cooperation-agreement.html b/services/cooperation-agreement.html
+index 7facac9..3b5f1b7 100644
+--- a/services/cooperation-agreement.html
++++ b/services/cooperation-agreement.html
+@@ -59,6 +59,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li aria-current="page">صياغة اتفاقية تعاون بين شركتين</li>
+       </ol>
+     </nav></div>
+diff --git a/services/cooperation-agreement/ending-a-cooperation-agreement.html b/services/cooperation-agreement/ending-a-cooperation-agreement.html
+index d6f4ed8..759110c 100644
+--- a/services/cooperation-agreement/ending-a-cooperation-agreement.html
++++ b/services/cooperation-agreement/ending-a-cooperation-agreement.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/cooperation-agreement.html">صياغة اتفاقية تعاون بين شركتين</a></li>
+         <li aria-current="page">إنهاء التعاون</li>
+       </ol>
+diff --git a/services/cooperation-agreement/profit-sharing-in-cooperation.html b/services/cooperation-agreement/profit-sharing-in-cooperation.html
+index d3163e6..dcc2fb6 100644
+--- a/services/cooperation-agreement/profit-sharing-in-cooperation.html
++++ b/services/cooperation-agreement/profit-sharing-in-cooperation.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/cooperation-agreement.html">صياغة اتفاقية تعاون بين شركتين</a></li>
+         <li aria-current="page">توزيع الأرباح في التعاون</li>
+       </ol>
+diff --git a/services/cooperation-agreement/roles-and-contributions-in-cooperation.html b/services/cooperation-agreement/roles-and-contributions-in-cooperation.html
+index 4fd2369..e48905b 100644
+--- a/services/cooperation-agreement/roles-and-contributions-in-cooperation.html
++++ b/services/cooperation-agreement/roles-and-contributions-in-cooperation.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/cooperation-agreement.html">صياغة اتفاقية تعاون بين شركتين</a></li>
+         <li aria-current="page">أدوار الشركاء</li>
+       </ol>
+diff --git a/services/drafting-commercial-contracts.html b/services/drafting-commercial-contracts.html
+index 521ad39..729b6ad 100644
+--- a/services/drafting-commercial-contracts.html
++++ b/services/drafting-commercial-contracts.html
+@@ -58,6 +58,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li aria-current="page">صياغة العقود التجارية للشركات</li>
+       </ol>
+     </nav></div>
+diff --git a/services/drafting-commercial-contracts/clauses-that-protect-your-company.html b/services/drafting-commercial-contracts/clauses-that-protect-your-company.html
+index c1e7745..139311d 100644
+--- a/services/drafting-commercial-contracts/clauses-that-protect-your-company.html
++++ b/services/drafting-commercial-contracts/clauses-that-protect-your-company.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/drafting-commercial-contracts.html">صياغة العقود التجارية للشركات</a></li>
+         <li aria-current="page">بنود تحمي شركتك</li>
+       </ol>
+diff --git a/services/drafting-commercial-contracts/liquidated-damages-in-commercial-contracts.html b/services/drafting-commercial-contracts/liquidated-damages-in-commercial-contracts.html
+index 4bc4a51..a0a8d45 100644
+--- a/services/drafting-commercial-contracts/liquidated-damages-in-commercial-contracts.html
++++ b/services/drafting-commercial-contracts/liquidated-damages-in-commercial-contracts.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/drafting-commercial-contracts.html">صياغة العقود التجارية للشركات</a></li>
+         <li aria-current="page">الشرط الجزائي</li>
+       </ol>
+diff --git a/services/drafting-commercial-contracts/payment-terms-in-commercial-contracts.html b/services/drafting-commercial-contracts/payment-terms-in-commercial-contracts.html
+index 9b6dd12..0f4c67b 100644
+--- a/services/drafting-commercial-contracts/payment-terms-in-commercial-contracts.html
++++ b/services/drafting-commercial-contracts/payment-terms-in-commercial-contracts.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/drafting-commercial-contracts.html">صياغة العقود التجارية للشركات</a></li>
+         <li aria-current="page">شروط الدفع والتحصيل</li>
+       </ol>
+diff --git a/services/employment-contracts.html b/services/employment-contracts.html
+index ee1e92d..30e3ac8 100644
+--- a/services/employment-contracts.html
++++ b/services/employment-contracts.html
+@@ -59,6 +59,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li aria-current="page">صياغة عقود العمل</li>
+       </ol>
+     </nav></div>
+diff --git a/services/employment-contracts/employment-contract-mistakes.html b/services/employment-contracts/employment-contract-mistakes.html
+index 44cdae9..20202df 100644
+--- a/services/employment-contracts/employment-contract-mistakes.html
++++ b/services/employment-contracts/employment-contract-mistakes.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/employment-contracts.html">صياغة عقود العمل</a></li>
+         <li aria-current="page">أخطاء عقود العمل</li>
+       </ol>
+diff --git a/services/employment-contracts/terminating-an-employment-contract.html b/services/employment-contracts/terminating-an-employment-contract.html
+index 9acec65..71101cd 100644
+--- a/services/employment-contracts/terminating-an-employment-contract.html
++++ b/services/employment-contracts/terminating-an-employment-contract.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/employment-contracts.html">صياغة عقود العمل</a></li>
+         <li aria-current="page">إنهاء عقد العمل</li>
+       </ol>
+diff --git a/services/employment-contracts/what-must-be-in-an-employment-contract.html b/services/employment-contracts/what-must-be-in-an-employment-contract.html
+index 26c0e94..c81638c 100644
+--- a/services/employment-contracts/what-must-be-in-an-employment-contract.html
++++ b/services/employment-contracts/what-must-be-in-an-employment-contract.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/employment-contracts.html">صياغة عقود العمل</a></li>
+         <li aria-current="page">عناصر عقد العمل</li>
+       </ol>
+diff --git a/services/legal-consultation.html b/services/legal-consultation.html
+index 0c54f82..aa204ac 100644
+--- a/services/legal-consultation.html
++++ b/services/legal-consultation.html
+@@ -59,6 +59,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li aria-current="page">استشارات قانونية في العقود والاتفاقيات</li>
+       </ol>
+     </nav></div>
+diff --git a/services/legal-consultation/how-to-prepare-for-a-legal-consultation.html b/services/legal-consultation/how-to-prepare-for-a-legal-consultation.html
+index a484aed..ca5fa2d 100644
+--- a/services/legal-consultation/how-to-prepare-for-a-legal-consultation.html
++++ b/services/legal-consultation/how-to-prepare-for-a-legal-consultation.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/legal-consultation.html">استشارات قانونية في العقود والاتفاقيات</a></li>
+         <li aria-current="page">التحضير للاستشارة</li>
+       </ol>
+diff --git a/services/legal-consultation/remote-consultation-confidentiality.html b/services/legal-consultation/remote-consultation-confidentiality.html
+index c780669..aa70a17 100644
+--- a/services/legal-consultation/remote-consultation-confidentiality.html
++++ b/services/legal-consultation/remote-consultation-confidentiality.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/legal-consultation.html">استشارات قانونية في العقود والاتفاقيات</a></li>
+         <li aria-current="page">سرية الاستشارة عن بُعد</li>
+       </ol>
+diff --git a/services/legal-consultation/when-to-ask-a-contract-lawyer.html b/services/legal-consultation/when-to-ask-a-contract-lawyer.html
+index 94f725c..f7e9170 100644
+--- a/services/legal-consultation/when-to-ask-a-contract-lawyer.html
++++ b/services/legal-consultation/when-to-ask-a-contract-lawyer.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/legal-consultation.html">استشارات قانونية في العقود والاتفاقيات</a></li>
+         <li aria-current="page">متى تحتاج استشارة</li>
+       </ol>
+diff --git a/services/legal-correspondence.html b/services/legal-correspondence.html
+index 3e06ebe..fd373b8 100644
+--- a/services/legal-correspondence.html
++++ b/services/legal-correspondence.html
+@@ -59,6 +59,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li aria-current="page">المخاطبات القانونية</li>
+       </ol>
+     </nav></div>
+diff --git a/services/legal-correspondence/contract-notices-and-how-to-serve-them.html b/services/legal-correspondence/contract-notices-and-how-to-serve-them.html
+index bf6c230..a549767 100644
+--- a/services/legal-correspondence/contract-notices-and-how-to-serve-them.html
++++ b/services/legal-correspondence/contract-notices-and-how-to-serve-them.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/legal-correspondence.html">المخاطبات القانونية</a></li>
+         <li aria-current="page">الإخطارات التعاقدية</li>
+       </ol>
+diff --git a/services/legal-correspondence/how-to-respond-to-a-legal-notice.html b/services/legal-correspondence/how-to-respond-to-a-legal-notice.html
+index 8ebee4e..316b7ed 100644
+--- a/services/legal-correspondence/how-to-respond-to-a-legal-notice.html
++++ b/services/legal-correspondence/how-to-respond-to-a-legal-notice.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/legal-correspondence.html">المخاطبات القانونية</a></li>
+         <li aria-current="page">الرد على إنذار</li>
+       </ol>
+diff --git a/services/legal-correspondence/how-to-write-a-legal-notice.html b/services/legal-correspondence/how-to-write-a-legal-notice.html
+index c40d5fd..27df54a 100644
+--- a/services/legal-correspondence/how-to-write-a-legal-notice.html
++++ b/services/legal-correspondence/how-to-write-a-legal-notice.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/legal-correspondence.html">المخاطبات القانونية</a></li>
+         <li aria-current="page">صياغة الإنذار القانوني</li>
+       </ol>
+diff --git a/services/maintenance-contracts.html b/services/maintenance-contracts.html
+index ea6d09e..cdf4d6c 100644
+--- a/services/maintenance-contracts.html
++++ b/services/maintenance-contracts.html
+@@ -58,6 +58,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li aria-current="page">صياغة عقود الصيانة للأجهزة والمعدات</li>
+       </ol>
+     </nav></div>
+diff --git a/services/maintenance-contracts/business-continuity-in-maintenance-contracts.html b/services/maintenance-contracts/business-continuity-in-maintenance-contracts.html
+index 38cd03f..74368bc 100644
+--- a/services/maintenance-contracts/business-continuity-in-maintenance-contracts.html
++++ b/services/maintenance-contracts/business-continuity-in-maintenance-contracts.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/maintenance-contracts.html">صياغة عقود الصيانة للأجهزة والمعدات</a></li>
+         <li aria-current="page">خطة استمرارية التشغيل</li>
+       </ol>
+diff --git a/services/maintenance-contracts/preventive-maintenance-schedule-in-contracts.html b/services/maintenance-contracts/preventive-maintenance-schedule-in-contracts.html
+index 7078754..d110719 100644
+--- a/services/maintenance-contracts/preventive-maintenance-schedule-in-contracts.html
++++ b/services/maintenance-contracts/preventive-maintenance-schedule-in-contracts.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/maintenance-contracts.html">صياغة عقود الصيانة للأجهزة والمعدات</a></li>
+         <li aria-current="page">جدول الصيانة الوقائية</li>
+       </ol>
+diff --git a/services/maintenance-contracts/what-a-maintenance-contract-covers.html b/services/maintenance-contracts/what-a-maintenance-contract-covers.html
+index 6baca80..45e0fcf 100644
+--- a/services/maintenance-contracts/what-a-maintenance-contract-covers.html
++++ b/services/maintenance-contracts/what-a-maintenance-contract-covers.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/maintenance-contracts.html">صياغة عقود الصيانة للأجهزة والمعدات</a></li>
+         <li aria-current="page">تغطية عقد الصيانة</li>
+       </ol>
+diff --git a/services/management-contracts.html b/services/management-contracts.html
+index 6b42148..5b52bc1 100644
+--- a/services/management-contracts.html
++++ b/services/management-contracts.html
+@@ -58,6 +58,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li aria-current="page">صياغة عقود الإدارة</li>
+       </ol>
+     </nav></div>
+diff --git a/services/management-contracts/conflicts-of-interest-in-management-contracts.html b/services/management-contracts/conflicts-of-interest-in-management-contracts.html
+index 1b98c02..1b17589 100644
+--- a/services/management-contracts/conflicts-of-interest-in-management-contracts.html
++++ b/services/management-contracts/conflicts-of-interest-in-management-contracts.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/management-contracts.html">صياغة عقود الإدارة</a></li>
+         <li aria-current="page">تعارض المصالح</li>
+       </ol>
+diff --git a/services/management-contracts/manager-authority-and-liability.html b/services/management-contracts/manager-authority-and-liability.html
+index 218caec..2aa9c94 100644
+--- a/services/management-contracts/manager-authority-and-liability.html
++++ b/services/management-contracts/manager-authority-and-liability.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/management-contracts.html">صياغة عقود الإدارة</a></li>
+         <li aria-current="page">صلاحيات المدير</li>
+       </ol>
+diff --git a/services/management-contracts/performance-reporting-in-management-contracts.html b/services/management-contracts/performance-reporting-in-management-contracts.html
+index 0f8a916..1879ed4 100644
+--- a/services/management-contracts/performance-reporting-in-management-contracts.html
++++ b/services/management-contracts/performance-reporting-in-management-contracts.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/management-contracts.html">صياغة عقود الإدارة</a></li>
+         <li aria-current="page">تقارير الأداء</li>
+       </ol>
+diff --git a/services/marketing-contracts.html b/services/marketing-contracts.html
+index 6e673ba..27ad473 100644
+--- a/services/marketing-contracts.html
++++ b/services/marketing-contracts.html
+@@ -59,6 +59,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li aria-current="page">صياغة عقود التسويق والدعاية</li>
+       </ol>
+     </nav></div>
+diff --git a/services/marketing-contracts/ad-account-ownership-in-marketing-contracts.html b/services/marketing-contracts/ad-account-ownership-in-marketing-contracts.html
+index 594a7b4..1c35382 100644
+--- a/services/marketing-contracts/ad-account-ownership-in-marketing-contracts.html
++++ b/services/marketing-contracts/ad-account-ownership-in-marketing-contracts.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/marketing-contracts.html">صياغة عقود التسويق والدعاية</a></li>
+         <li aria-current="page">ملكية الحساب الإعلاني</li>
+       </ol>
+diff --git a/services/marketing-contracts/marketing-commission-when-deal-cancels.html b/services/marketing-contracts/marketing-commission-when-deal-cancels.html
+index 884e66e..5b1f00c 100644
+--- a/services/marketing-contracts/marketing-commission-when-deal-cancels.html
++++ b/services/marketing-contracts/marketing-commission-when-deal-cancels.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/marketing-contracts.html">صياغة عقود التسويق والدعاية</a></li>
+         <li aria-current="page">العمولة عند الإلغاء</li>
+       </ol>
+diff --git a/services/marketing-contracts/marketing-kpis-in-contracts.html b/services/marketing-contracts/marketing-kpis-in-contracts.html
+index 3376d75..ee9beab 100644
+--- a/services/marketing-contracts/marketing-kpis-in-contracts.html
++++ b/services/marketing-contracts/marketing-kpis-in-contracts.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/marketing-contracts.html">صياغة عقود التسويق والدعاية</a></li>
+         <li aria-current="page">مؤشرات الأداء في العقود</li>
+       </ol>
+diff --git a/services/mou.html b/services/mou.html
+index 01e6bff..4672951 100644
+--- a/services/mou.html
++++ b/services/mou.html
+@@ -59,6 +59,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li aria-current="page">صياغة مذكرة تفاهم بين الشركات</li>
+       </ol>
+     </nav></div>
+diff --git a/services/mou/mou-common-mistakes.html b/services/mou/mou-common-mistakes.html
+index caa0c94..9712bb0 100644
+--- a/services/mou/mou-common-mistakes.html
++++ b/services/mou/mou-common-mistakes.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/mou.html">صياغة مذكرة تفاهم بين الشركات</a></li>
+         <li aria-current="page">أخطاء مذكرة التفاهم</li>
+       </ol>
+diff --git a/services/mou/mou-vs-contract.html b/services/mou/mou-vs-contract.html
+index c3c5410..94d328c 100644
+--- a/services/mou/mou-vs-contract.html
++++ b/services/mou/mou-vs-contract.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/mou.html">صياغة مذكرة تفاهم بين الشركات</a></li>
+         <li aria-current="page">مذكرة تفاهم أم عقد</li>
+       </ol>
+diff --git a/services/mou/protecting-your-idea-before-partnership.html b/services/mou/protecting-your-idea-before-partnership.html
+index 0a0b09d..b58f1b7 100644
+--- a/services/mou/protecting-your-idea-before-partnership.html
++++ b/services/mou/protecting-your-idea-before-partnership.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/mou.html">صياغة مذكرة تفاهم بين الشركات</a></li>
+         <li aria-current="page">حماية الفكرة في التفاوض</li>
+       </ol>
+diff --git a/services/nda.html b/services/nda.html
+index cbe1fc7..c7f9f57 100644
+--- a/services/nda.html
++++ b/services/nda.html
+@@ -59,6 +59,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li aria-current="page">صياغة اتفاقية سرية وعدم إفصاح NDA</li>
+       </ol>
+     </nav></div>
+diff --git a/services/nda/nda-common-mistakes.html b/services/nda/nda-common-mistakes.html
+index b78cf03..24bc81e 100644
+--- a/services/nda/nda-common-mistakes.html
++++ b/services/nda/nda-common-mistakes.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/nda.html">صياغة اتفاقية سرية وعدم إفصاح NDA</a></li>
+         <li aria-current="page">أخطاء اتفاقيات السرية</li>
+       </ol>
+diff --git a/services/nda/when-you-need-an-nda.html b/services/nda/when-you-need-an-nda.html
+index 110832d..aac555b 100644
+--- a/services/nda/when-you-need-an-nda.html
++++ b/services/nda/when-you-need-an-nda.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/nda.html">صياغة اتفاقية سرية وعدم إفصاح NDA</a></li>
+         <li aria-current="page">متى تحتاج اتفاقية سرية</li>
+       </ol>
+diff --git a/services/services-contracts.html b/services/services-contracts.html
+index b04f6fb..0f0590a 100644
+--- a/services/services-contracts.html
++++ b/services/services-contracts.html
+@@ -59,6 +59,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li aria-current="page">صياغة عقود تقديم الخدمات</li>
+       </ol>
+     </nav></div>
+diff --git a/services/services-contracts/how-to-write-scope-of-work.html b/services/services-contracts/how-to-write-scope-of-work.html
+index b1ea5e6..c918c3c 100644
+--- a/services/services-contracts/how-to-write-scope-of-work.html
++++ b/services/services-contracts/how-to-write-scope-of-work.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/services-contracts.html">صياغة عقود تقديم الخدمات</a></li>
+         <li aria-current="page">نطاق العمل في عقد الخدمات</li>
+       </ol>
+diff --git a/services/services-contracts/preventing-scope-creep-in-services-contracts.html b/services/services-contracts/preventing-scope-creep-in-services-contracts.html
+index 5db4499..8934f6d 100644
+--- a/services/services-contracts/preventing-scope-creep-in-services-contracts.html
++++ b/services/services-contracts/preventing-scope-creep-in-services-contracts.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/services-contracts.html">صياغة عقود تقديم الخدمات</a></li>
+         <li aria-current="page">منع توسع النطاق</li>
+       </ol>
+diff --git a/services/services-contracts/service-level-in-services-contracts.html b/services/services-contracts/service-level-in-services-contracts.html
+index dca7a0b..869066a 100644
+--- a/services/services-contracts/service-level-in-services-contracts.html
++++ b/services/services-contracts/service-level-in-services-contracts.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/services-contracts.html">صياغة عقود تقديم الخدمات</a></li>
+         <li aria-current="page">مستوى الخدمة</li>
+       </ol>
+diff --git a/services/social-media-management.html b/services/social-media-management.html
+index 0bb5cc9..b56ea6a 100644
+--- a/services/social-media-management.html
++++ b/services/social-media-management.html
+@@ -58,6 +58,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li aria-current="page">صياغة عقود إدارة حسابات التواصل الاجتماعي</li>
+       </ol>
+     </nav></div>
+diff --git a/services/social-media-management/content-ownership-and-creator-rights.html b/services/social-media-management/content-ownership-and-creator-rights.html
+index df62d5b..0639b58 100644
+--- a/services/social-media-management/content-ownership-and-creator-rights.html
++++ b/services/social-media-management/content-ownership-and-creator-rights.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/social-media-management.html">صياغة عقود إدارة حسابات التواصل الاجتماعي</a></li>
+         <li aria-current="page">ملكية المحتوى</li>
+       </ol>
+diff --git a/services/social-media-management/measuring-social-media-results.html b/services/social-media-management/measuring-social-media-results.html
+index 058330b..5a8b38a 100644
+--- a/services/social-media-management/measuring-social-media-results.html
++++ b/services/social-media-management/measuring-social-media-results.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/social-media-management.html">صياغة عقود إدارة حسابات التواصل الاجتماعي</a></li>
+         <li aria-current="page">قياس نتائج التواصل</li>
+       </ol>
+diff --git a/services/social-media-management/social-media-management-clauses.html b/services/social-media-management/social-media-management-clauses.html
+index efa399e..0ed87ec 100644
+--- a/services/social-media-management/social-media-management-clauses.html
++++ b/services/social-media-management/social-media-management-clauses.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/social-media-management.html">صياغة عقود إدارة حسابات التواصل الاجتماعي</a></li>
+         <li aria-current="page">بنود إدارة الحسابات</li>
+       </ol>
+diff --git a/services/supply-contracts.html b/services/supply-contracts.html
+index b56ffe7..b6d7a07 100644
+--- a/services/supply-contracts.html
++++ b/services/supply-contracts.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li aria-current="page">صياغة عقود التوريد</li>
+       </ol>
+     </nav></div>
+diff --git a/services/supply-contracts/international-supply-terms.html b/services/supply-contracts/international-supply-terms.html
+index a199193..51884e4 100644
+--- a/services/supply-contracts/international-supply-terms.html
++++ b/services/supply-contracts/international-supply-terms.html
+@@ -55,6 +55,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/supply-contracts.html">صياغة عقود التوريد</a></li>
+         <li aria-current="page">التوريد الدولي</li>
+       </ol>
+diff --git a/services/supply-contracts/quality-and-inspection-in-supply-contracts.html b/services/supply-contracts/quality-and-inspection-in-supply-contracts.html
+index ab94770..932a41d 100644
+--- a/services/supply-contracts/quality-and-inspection-in-supply-contracts.html
++++ b/services/supply-contracts/quality-and-inspection-in-supply-contracts.html
+@@ -55,6 +55,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/supply-contracts.html">صياغة عقود التوريد</a></li>
+         <li aria-current="page">المواصفات والفحص</li>
+       </ol>
+diff --git a/services/supply-contracts/supply-contract-delivery-terms.html b/services/supply-contracts/supply-contract-delivery-terms.html
+index c6fa148..6601027 100644
+--- a/services/supply-contracts/supply-contract-delivery-terms.html
++++ b/services/supply-contracts/supply-contract-delivery-terms.html
+@@ -55,6 +55,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/supply-contracts.html">صياغة عقود التوريد</a></li>
+         <li aria-current="page">شروط التسليم والاستلام</li>
+       </ol>
+diff --git a/services/website-programming-contract.html b/services/website-programming-contract.html
+index a91dc43..b10777d 100644
+--- a/services/website-programming-contract.html
++++ b/services/website-programming-contract.html
+@@ -59,6 +59,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li aria-current="page">صياغة عقد برمجة موقع إلكتروني</li>
+       </ol>
+     </nav></div>
+diff --git a/services/website-programming-contract/handover-and-warranty-in-programming-contracts.html b/services/website-programming-contract/handover-and-warranty-in-programming-contracts.html
+index 6e774eb..13228e6 100644
+--- a/services/website-programming-contract/handover-and-warranty-in-programming-contracts.html
++++ b/services/website-programming-contract/handover-and-warranty-in-programming-contracts.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/website-programming-contract.html">صياغة عقد برمجة موقع إلكتروني</a></li>
+         <li aria-current="page">التسليم والضمان</li>
+       </ol>
+diff --git a/services/website-programming-contract/mobile-app-development-contract.html b/services/website-programming-contract/mobile-app-development-contract.html
+index 290c233..a1aec3f 100644
+--- a/services/website-programming-contract/mobile-app-development-contract.html
++++ b/services/website-programming-contract/mobile-app-development-contract.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/website-programming-contract.html">صياغة عقد برمجة موقع إلكتروني</a></li>
+         <li aria-current="page">عقد تطبيق جوال</li>
+       </ol>
+diff --git a/services/website-programming-contract/programming-contract-scope-and-delivery.html b/services/website-programming-contract/programming-contract-scope-and-delivery.html
+index c227cb5..d7cc113 100644
+--- a/services/website-programming-contract/programming-contract-scope-and-delivery.html
++++ b/services/website-programming-contract/programming-contract-scope-and-delivery.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/website-programming-contract.html">صياغة عقد برمجة موقع إلكتروني</a></li>
+         <li aria-current="page">بنود عقد البرمجة</li>
+       </ol>
+diff --git a/services/websites-apps-contracts.html b/services/websites-apps-contracts.html
+index 14a829e..7d6bf89 100644
+--- a/services/websites-apps-contracts.html
++++ b/services/websites-apps-contracts.html
+@@ -58,6 +58,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li aria-current="page">صياغة عقود المواقع والتطبيقات</li>
+       </ol>
+     </nav></div>
+diff --git a/services/websites-apps-contracts/hosting-and-cloud-services-contract.html b/services/websites-apps-contracts/hosting-and-cloud-services-contract.html
+index 419ecc9..8649478 100644
+--- a/services/websites-apps-contracts/hosting-and-cloud-services-contract.html
++++ b/services/websites-apps-contracts/hosting-and-cloud-services-contract.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/websites-apps-contracts.html">صياغة عقود المواقع والتطبيقات</a></li>
+         <li aria-current="page">الاستضافة والخدمات السحابية</li>
+       </ol>
+diff --git a/services/websites-apps-contracts/privacy-policy-what-to-include.html b/services/websites-apps-contracts/privacy-policy-what-to-include.html
+index 1717261..b2dbd4b 100644
+--- a/services/websites-apps-contracts/privacy-policy-what-to-include.html
++++ b/services/websites-apps-contracts/privacy-policy-what-to-include.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/websites-apps-contracts.html">صياغة عقود المواقع والتطبيقات</a></li>
+         <li aria-current="page">سياسة الخصوصية</li>
+       </ol>
+diff --git a/services/websites-apps-contracts/terms-of-use-for-websites.html b/services/websites-apps-contracts/terms-of-use-for-websites.html
+index 8e9d7e7..62b557f 100644
+--- a/services/websites-apps-contracts/terms-of-use-for-websites.html
++++ b/services/websites-apps-contracts/terms-of-use-for-websites.html
+@@ -57,6 +57,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li><a href="https://arabiccontracts.com/services/websites-apps-contracts.html">صياغة عقود المواقع والتطبيقات</a></li>
+         <li aria-current="page">شروط الاستخدام</li>
+       </ol>
+diff --git a/sitemap.xml b/sitemap.xml
+index bf671b3..ac810b3 100644
+--- a/sitemap.xml
++++ b/sitemap.xml
+@@ -105,4 +105,5 @@
+   <url><loc>https://arabiccontracts.com/disclaimer.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+   <url><loc>https://arabiccontracts.com/en/terms.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+   <url><loc>https://arabiccontracts.com/en/disclaimer.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
++  <url><loc>https://arabiccontracts.com/services/contract-drafting.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+ </urlset>
+diff --git a/terms.html b/terms.html
+index 4a893e6..5d5f98e 100644
+--- a/terms.html
++++ b/terms.html
+@@ -58,6 +58,7 @@
+       <ol>
+         <li aria-current="page">الرئيسية</li>
+         <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/services/contract-drafting.html">صياغة العقود</a></li>
+         <li aria-current="page">الشروط والأحكام</li>
+       </ol>
+     </nav></div>
