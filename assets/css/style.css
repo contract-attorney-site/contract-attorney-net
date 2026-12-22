@@ -189,3 +189,8 @@ html.js .reveal.in{opacity:1;transform:none}
 .photo-band figcaption{font-size:14px;color:var(--muted);margin-top:8px;text-align:center}
 
 @media(min-width:860px){.hero-grid{align-items:stretch}.hero-art img{max-width:none;width:100%;height:100%;object-fit:cover;border-radius:var(--radius);box-shadow:0 10px 26px rgba(18,38,58,.14)}}
+
+.photo-banner{margin:0;padding:0}
+.photo-banner img{display:block;width:100%;height:240px;object-fit:cover;filter:saturate(.82) contrast(1.04) brightness(.98)}
+@media(min-width:860px){.hero-grid{grid-template-columns:1fr}}
+@media(min-width:900px){.cards{display:flex;flex-wrap:wrap;justify-content:center}.cards>.card{flex:0 1 calc((100% - 32px)/3)}.cards.cards-rev>.card{flex:0 1 calc((100% - 48px)/4)}}
