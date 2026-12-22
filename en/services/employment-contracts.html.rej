@@ -1,10 +1,9 @@
 diff a/en/services/employment-contracts.html b/en/services/employment-contracts.html	(rejected hunks)
-@@ -93,7 +93,7 @@
-     </section>
-     <section>
-       <h2>Related pages</h2>
--      <ul><li><a href="samples.html">Sample clauses</a></li><li><a href="services.html">All services</a></li><li><a href="services.html">All contract services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact the team</a></li></ul>
-+      <ul><li><a href="samples.html">Sample clauses</a></li><li><a href="khadamat.html">All services</a></li><li><a href="khadamat.html">All contract services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact the team</a></li></ul>
-     </section>
-     <section>
-       <h2>Comparison: A compliant contract, and one that creates claims</h2>
+@@ -30,6 +30,7 @@
+   <script type="application/ld+json">{"@type":"WebSite","@id":"https://arabiccontracts.com/en/#website","url":"https://arabiccontracts.com/en/","name":"Contract Lawyer","inLanguage":"en","publisher":{"@id":"https://arabiccontracts.com/en/#organization"}}</script>
+   <script type="application/ld+json">{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/en/services/employment-contracts.html#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://arabiccontracts.com/en/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://arabiccontracts.com/en/services.html"},{"@type":"ListItem","position":3,"name":"Employment contracts"}]}</script>
+   <script type="application/ld+json">{"@type":"FAQPage","@id":"https://arabiccontracts.com/en/services/employment-contracts.html#faq","mainEntity":[{"@type":"Question","name":"Can we use a template from another country?","acceptedAnswer":{"@type":"Answer","text":"The structure transfers; the mandatory rules do not. Check the labour law that governs the employment."}},{"@type":"Question","name":"Should probation be extendable?","acceptedAnswer":{"@type":"Answer","text":"Only as far as the applicable law allows, and the extension should be written rather than assumed."}},{"@type":"Question","name":"Is a non-compete clause enforceable?","acceptedAnswer":{"@type":"Answer","text":"It depends on the jurisdiction and on how narrowly it is drawn. An absolute ban on working in the profession is usually unenforceable."}}]}</script>
++<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
+ </head>
+ <body>
+ <header class="site-header">

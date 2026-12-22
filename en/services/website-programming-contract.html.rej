@@ -1,10 +1,9 @@
 diff a/en/services/website-programming-contract.html b/en/services/website-programming-contract.html	(rejected hunks)
-@@ -92,7 +92,7 @@
-     </section>
-     <section>
-       <h2>Related pages</h2>
--      <ul><li><a href="samples.html">Sample clauses</a></li><li><a href="services.html">All services</a></li><li><a href="services.html">All contract services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact the team</a></li></ul>
-+      <ul><li><a href="samples.html">Sample clauses</a></li><li><a href="khadamat.html">All services</a></li><li><a href="khadamat.html">All contract services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="contact.html">Contact the team</a></li></ul>
-     </section>
-     <section>
-       <h2>Comparison: A project with controls, and one without</h2>
+@@ -30,6 +30,7 @@
+   <script type="application/ld+json">{"@type":"WebSite","@id":"https://arabiccontracts.com/en/#website","url":"https://arabiccontracts.com/en/","name":"Contract Lawyer","inLanguage":"en","publisher":{"@id":"https://arabiccontracts.com/en/#organization"}}</script>
+   <script type="application/ld+json">{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/en/services/website-programming-contract.html#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://arabiccontracts.com/en/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://arabiccontracts.com/en/services.html"},{"@type":"ListItem","position":3,"name":"Programming contracts"}]}</script>
+   <script type="application/ld+json">{"@type":"FAQPage","@id":"https://arabiccontracts.com/en/services/website-programming-contract.html#faq","mainEntity":[{"@type":"Question","name":"Who owns the source code?","acceptedAnswer":{"@type":"Answer","text":"By agreement, usually the client on full payment, with third-party components and their licences disclosed."}},{"@type":"Question","name":"What if the developer is late?","acceptedAnswer":{"@type":"Answer","text":"The contract needs a remedy: a grace period, then a reduction or termination with handover of completed work."}},{"@type":"Question","name":"Do we need a separate maintenance agreement?","acceptedAnswer":{"@type":"Answer","text":"Yes if the site needs updates; the warranty covers defects only."}}]}</script>
++<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
+ </head>
+ <body>
+ <header class="site-header">

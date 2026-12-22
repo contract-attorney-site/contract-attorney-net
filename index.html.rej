@@ -1,31 +1,9 @@
 diff a/index.html b/index.html	(rejected hunks)
-@@ -39,9 +39,9 @@
-     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">القائمة</button>
-     <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
-       <a href="https://arabiccontracts.com/">الرئيسية</a>
--      <a href="https://arabiccontracts.com/services.html">الخدمات</a>
-+      <a href="https://arabiccontracts.com/khadamat.html">الخدمات</a>
-       <a href="https://arabiccontracts.com/samples.html">النماذج</a>
--      <a href="https://arabiccontracts.com/faq.html">الأسئلة</a>
-+      <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
-       <a href="https://arabiccontracts.com/about.html">من نحن</a>
-       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
-     </nav>
-@@ -119,7 +119,7 @@
-         <a class="card" href="https://arabiccontracts.com/services/contract-review.html"><img src="https://arabiccontracts.com/assets/img/art-contract-review.svg" alt="رسم توضيحي: مراجعة العقود والاتفاقيات" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">مراجعة العقود والاتفاقيات</span><span class="card-d">ملاحظات مرتبة بحسب الخطورة</span></a>
-         <a class="card" href="https://arabiccontracts.com/services/services-contracts.html"><img src="https://arabiccontracts.com/assets/img/art-services-contracts.svg" alt="رسم توضيحي: صياغة عقود تقديم الخدمات" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقود تقديم الخدمات</span><span class="card-d">نطاق ومخرجات ودفعات</span></a>
-         <a class="card" href="https://arabiccontracts.com/services/legal-consultation.html"><img src="https://arabiccontracts.com/assets/img/art-legal-consultation.svg" alt="رسم توضيحي: استشارات قانونية في العقود" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">استشارات قانونية في العقود</span><span class="card-d">خيارات وتوصية قبل القرار</span></a></div>
--      <p>يمكنك البدء من <a href="https://arabiccontracts.com/services.html">صفحة الخدمات</a> التي تجمعها مرتبة بحسب الحاجة.</p>
-+      <p>يمكنك البدء من <a href="https://arabiccontracts.com/khadamat.html">صفحة الخدمات</a> التي تجمعها مرتبة بحسب الحاجة.</p>
-     </section>
-     <section>
-       <h2>6. التسليم والسرية</h2>
-@@ -221,7 +221,7 @@
-     <div class="foot-col">
-       <p class="foot-title">روابط</p>
-       <ul>
--        <li><a href="https://arabiccontracts.com/services.html">الخدمات</a></li>
-+        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
-         <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
-         <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
-         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+@@ -27,6 +27,7 @@
+   <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=81266298">
+   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}}]}</script>
+   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كم تستغرق صياغة العقد؟","acceptedAnswer":{"@type":"Answer","text":"المدة المعتادة 48 ساعة من استلام المعلومات الكاملة. المشاريع ذات الملاحق الفنية أو الأطراف المتعددة تحتاج وقتًا أطول يُحدد قبل البدء."}},{"@type":"Question","name":"هل تعملون مع عملاء خارج مصر؟","acceptedAnswer":{"@type":"Answer","text":"نعم، الخدمة تُقدَّم عن بُعد لعملاء في السعودية ودول الخليج وسائر الدول العربية، ونحدد القانون الواجب التطبيق في كل وثيقة."}},{"@type":"Question","name":"هل بياناتي سرية؟","acceptedAnswer":{"@type":"Answer","text":"نعم. ما ترسله يُستخدم لصياغة وثيقتك فقط، ويمكن توقيع اتفاقية سرية قبل إرسال أي تفاصيل حساسة."}},{"@type":"Question","name":"هل تقديم الخدمة يشمل الترافع أمام المحاكم؟","acceptedAnswer":{"@type":"Answer","text":"لا. الخدمة صياغة ومراجعة واستشارة تعاقدية. إذا احتاج الأمر إجراءً قضائيًا، نوضح ما يمكن أن يقدمه محامٍ مرخّص في الدولة المعنية."}},{"@type":"Question","name":"كيف أبدأ؟","acceptedAnswer":{"@type":"Answer","text":"أرسل وصف العلاقة أو نسخة العقد على واتساب، ونرسل لك قائمة المعلومات المطلوبة قبل البدء."}}]}</script>
++<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
+ </head>
+ <body>
+ <a class="skip" href="#main">انتقل إلى المحتوى</a>

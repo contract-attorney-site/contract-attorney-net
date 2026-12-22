@@ -1,10 +1,9 @@
 diff a/en/contact.html b/en/contact.html	(rejected hunks)
-@@ -84,7 +84,7 @@
-     </section>
-     <section>
-       <h2>5. Related pages</h2>
--      <ul><li><a href="services.html">All services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="about.html">About the practice</a></li></ul>
-+      <ul><li><a href="khadamat.html">All services</a></li><li><a href="samples.html">Sample clauses</a></li><li><a href="about.html">About the practice</a></li></ul>
-     </section>
- </article>
-     <section>
+@@ -30,6 +30,7 @@
+   <script type="application/ld+json">{"@type":"WebSite","@id":"https://arabiccontracts.com/en/#website","url":"https://arabiccontracts.com/en/","name":"Contract Lawyer","inLanguage":"en","publisher":{"@id":"https://arabiccontracts.com/en/#organization"}}</script>
+   <script type="application/ld+json">{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/en/contact.html#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://arabiccontracts.com/en/"},{"@type":"ListItem","position":2,"name":"Contact"}]}</script>
+   <script type="application/ld+json">{"@type":"FAQPage","@id":"https://arabiccontracts.com/en/contact.html#faq","mainEntity":[{"@type":"Question","name":"What is the fastest way to reach you?","acceptedAnswer":{"@type":"Answer","text":"WhatsApp, using the button on this page."}},{"@type":"Question","name":"Do you take urgent work?","acceptedAnswer":{"@type":"Answer","text":"Sometimes. Say it is urgent in the first message, and we will confirm whether the timeline is possible."}},{"@type":"Question","name":"Can we speak by call?","acceptedAnswer":{"@type":"Answer","text":"Yes, after the initial written description, so the call is used for decisions rather than background."}}]}</script>
++<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
+ </head>
+ <body>
+ <header class="site-header">
