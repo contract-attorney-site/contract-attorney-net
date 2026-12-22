@@ -1,0 +1,23 @@
+From 96ebbd9f70b8824d0c71ce07051871c8212a8f31 Mon Sep 17 00:00:00 2001
+From: contract-attorney-bot <bot@arabiccontracts.com>
+Date: Tue, 22 Dec 2026 11:59:26 +0200
+Subject: [PATCH] style: cap photo band height at 400px so it reads as a banner
+
+---
+ assets/css/style.css | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/assets/css/style.css b/assets/css/style.css
+index ec10f9b..2f96516 100755
+--- a/assets/css/style.css
++++ b/assets/css/style.css
+@@ -179,5 +179,5 @@ html.js .reveal.in{opacity:1;transform:none}
+ @media(min-width:761px) and (max-width:1200px){.sticky-wa span{display:none}.sticky-wa{width:60px;height:60px;padding:0;justify-content:center}}
+ 
+ .photo-band{max-width:var(--wrap);margin:22px auto 0;padding:0 18px}
+-.photo-band img{width:100%;height:auto;display:block;border-radius:var(--radius);box-shadow:0 8px 26px rgba(18,38,58,.12)}
++.photo-band img{width:100%;height:auto;max-height:400px;object-fit:cover;display:block;border-radius:var(--radius);box-shadow:0 8px 26px rgba(18,38,58,.12)}
+ .photo-band figcaption{font-size:14px;color:var(--muted);margin-top:8px;text-align:center}
+-- 
+2.34.1
+
