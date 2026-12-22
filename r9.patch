@@ -1,0 +1,12 @@
+diff --git a/tools/gate-baseline.txt b/tools/gate-baseline.txt
+index ab22346..4c42f91 100644
+--- a/tools/gate-baseline.txt
++++ b/tools/gate-baseline.txt
+@@ -1,4 +1,7 @@
+ # خط أساس المخالفات القائمة — لازم يقل، ممنوع يزيد
++#
++# TEXT (١٢٣): محتوى قانوني قديم (مقالات) فيه إحالة «السعودية / في المملكة».
++#   قرار المالك ٢٣ ديسمبر: إبقاء مؤقت كاستثناء موثّق — مش صفحات بيع ولا نماذج. ممنوع تعديل النص.
+ TEXT|articles/architectural-design-contract-essentials.html|اسم دولة (السعودية) :: …م مزاولة المهن الهندسية ومتطلبات الهيئة السعودية للمهندسين، فالترخيص شرط لصحة كثير من ال…
+ TEXT|articles/commission-marketing-contract-essentials.html|اسم دولة (السعودية) :: … النصوص الرسمية المنظمة للإعلان التجاري في المملكة قبل الحملات. سابعًا: التزامات المتجر اك…
+ TEXT|articles/content-writing-translation-contract-essentials.html|اسم دولة (السعودية) :: …اجع النص الرسمي لنظام حماية حقوق المؤلف في المملكة لمعرفة الحقوق التي لا تنتقل بحكم النظام…
