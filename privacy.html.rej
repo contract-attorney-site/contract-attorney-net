@@ -1,108 +1,31 @@
 diff a/privacy.html b/privacy.html	(rejected hunks)
-@@ -5,10 +5,10 @@
-   <meta name="viewport" content="width=device-width, initial-scale=1">
-   <title>سياسة الخصوصية: كيف نتعامل مع بياناتك ومستنداتك | محامي عقود</title>
-   <meta name="description" content="سياسة الخصوصية: ما نجمعه من بيانات عند طلب خدمة، وكيف نستخدمه، ومدة الاحتفاظ، وحقوقك في الوصول والحذف.">
--  <link rel="canonical" href="https://lawyer.arabiccontracts.com/privacy.html">
--  <link rel="alternate" hreflang="ar" href="https://lawyer.arabiccontracts.com/privacy.html">
--  <link rel="alternate" hreflang="en" href="https://lawyer.arabiccontracts.com/en/privacy.html">
--  <link rel="alternate" hreflang="x-default" href="https://lawyer.arabiccontracts.com/privacy.html">
-+  <link rel="canonical" href="https://arabiccontracts.com/privacy.html">
-+  <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/privacy.html">
-+  <link rel="alternate" hreflang="en" href="https://arabiccontracts.com/en/privacy.html">
-+  <link rel="alternate" hreflang="x-default" href="https://arabiccontracts.com/privacy.html">
-   <meta name="robots" content="index,follow,max-image-preview:large">
-   <meta name="theme-color" content="#12263A">
-   <meta property="og:type" content="website">
-@@ -16,33 +16,33 @@
-   <meta property="og:locale" content="ar_AR">
-   <meta property="og:title" content="سياسة الخصوصية: كيف نتعامل مع بياناتك ومستنداتك | محامي عقود">
-   <meta property="og:description" content="سياسة الخصوصية: ما نجمعه من بيانات عند طلب خدمة، وكيف نستخدمه، ومدة الاحتفاظ، وحقوقك في الوصول والحذف.">
--  <meta property="og:url" content="https://lawyer.arabiccontracts.com/privacy.html">
--  <meta property="og:image" content="https://lawyer.arabiccontracts.com/assets/img/og-cover.png">
-+  <meta property="og:url" content="https://arabiccontracts.com/privacy.html">
-+  <meta property="og:image" content="https://arabiccontracts.com/assets/img/og-cover.png">
-   <meta property="og:image:width" content="1200">
-   <meta property="og:image:height" content="630">
-   <meta name="twitter:card" content="summary_large_image">
--  <link rel="icon" href="https://lawyer.arabiccontracts.com/assets/img/favicon.svg" type="image/svg+xml">
--  <link rel="apple-touch-icon" href="https://lawyer.arabiccontracts.com/assets/img/apple-touch-icon.png">
--  <link rel="preload" href="https://lawyer.arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
--  <link rel="stylesheet" href="https://lawyer.arabiccontracts.com/assets/css/style.css?v=81266298">
--  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://lawyer.arabiccontracts.com/#organization","name":"محامي عقود","url":"https://lawyer.arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://lawyer.arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://lawyer.arabiccontracts.com/#website","url":"https://lawyer.arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://lawyer.arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://lawyer.arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://lawyer.arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://lawyer.arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://lawyer.arabiccontracts.com/privacy.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://lawyer.arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"سياسة الخصوصية","item":"https://lawyer.arabiccontracts.com/"}]}]}</script>
-+  <link rel="icon" href="https://arabiccontracts.com/assets/img/favicon.svg" type="image/svg+xml">
-+  <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
-+  <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
-+  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=81266298">
-+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/privacy.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"سياسة الخصوصية","item":"https://arabiccontracts.com/"}]}]}</script>
- </head>
- <body>
- <a class="skip" href="#main">انتقل إلى المحتوى</a>
- <header class="site-header">
-   <div class="wrap">
--    <a class="brand" href="https://lawyer.arabiccontracts.com/">
--      <img src="https://lawyer.arabiccontracts.com/assets/img/logo.svg" alt="شعار محامي عقود" width="40" height="40" loading="eager" decoding="async">
-+    <a class="brand" href="https://arabiccontracts.com/">
-+      <img src="https://arabiccontracts.com/assets/img/logo.svg" alt="شعار محامي عقود" width="40" height="40" loading="eager" decoding="async">
-       <span>محامي عقود</span>
-     </a>
+@@ -38,9 +38,9 @@
      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">القائمة</button>
      <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
--      <a href="https://lawyer.arabiccontracts.com/">الرئيسية</a>
--      <a href="https://lawyer.arabiccontracts.com/services.html">الخدمات</a>
--      <a href="https://lawyer.arabiccontracts.com/samples.html">النماذج</a>
--      <a href="https://lawyer.arabiccontracts.com/faq.html">الأسئلة</a>
--      <a href="https://lawyer.arabiccontracts.com/about.html">من نحن</a>
--      <a href="https://lawyer.arabiccontracts.com/contact.html">تواصل</a>
-+      <a href="https://arabiccontracts.com/">الرئيسية</a>
-+      <a href="https://arabiccontracts.com/services.html">الخدمات</a>
-+      <a href="https://arabiccontracts.com/samples.html">النماذج</a>
-+      <a href="https://arabiccontracts.com/faq.html">الأسئلة</a>
-+      <a href="https://arabiccontracts.com/about.html">من نحن</a>
-+      <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/">الرئيسية</a>
+-      <a href="https://arabiccontracts.com/services.html">الخدمات</a>
++      <a href="https://arabiccontracts.com/khadamat.html">الخدمات</a>
+       <a href="https://arabiccontracts.com/samples.html">النماذج</a>
+-      <a href="https://arabiccontracts.com/faq.html">الأسئلة</a>
++      <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
      </nav>
-   </div>
- </header>
 @@ -89,7 +89,7 @@
      </section>
      <section>
        <h2>6. أمان البيانات</h2>
--      <p>نستخدم قنوات تواصل مباشرة، ولا نطلب كلمات مرور أو رموز تحقق. إذا احتجت إرسال مستند حساس، يمكن توقيع اتفاقية سرية أولًا عبر <a href="https://lawyer.arabiccontracts.com/services/nda.html">صفحة اتفاقية السرية</a>، وقبل إرسال أي طلب يمكنك مراجعة <a href="https://lawyer.arabiccontracts.com/services.html">قائمة الخدمات</a> لتحديد ما تحتاجه بدقة.</p>
-+      <p>نستخدم قنوات تواصل مباشرة، ولا نطلب كلمات مرور أو رموز تحقق. إذا احتجت إرسال مستند حساس، يمكن توقيع اتفاقية سرية أولًا عبر <a href="https://arabiccontracts.com/services/nda.html">صفحة اتفاقية السرية</a>، وقبل إرسال أي طلب يمكنك مراجعة <a href="https://arabiccontracts.com/services.html">قائمة الخدمات</a> لتحديد ما تحتاجه بدقة.</p>
+-      <p>نستخدم قنوات تواصل مباشرة، ولا نطلب كلمات مرور أو رموز تحقق. إذا احتجت إرسال مستند حساس، يمكن توقيع اتفاقية سرية أولًا عبر <a href="https://arabiccontracts.com/services/nda.html">صفحة اتفاقية السرية</a>، وقبل إرسال أي طلب يمكنك مراجعة <a href="https://arabiccontracts.com/services.html">قائمة الخدمات</a> لتحديد ما تحتاجه بدقة.</p>
++      <p>نستخدم قنوات تواصل مباشرة، ولا نطلب كلمات مرور أو رموز تحقق. إذا احتجت إرسال مستند حساس، يمكن توقيع اتفاقية سرية أولًا عبر <a href="https://arabiccontracts.com/services/nda.html">صفحة اتفاقية السرية</a>، وقبل إرسال أي طلب يمكنك مراجعة <a href="https://arabiccontracts.com/khadamat.html">قائمة الخدمات</a> لتحديد ما تحتاجه بدقة.</p>
      </section>
      <section>
        <h2>7. الموقع والتحليلات</h2>
-@@ -97,7 +97,7 @@
-     </section>
-     <section>
-       <h2>8. الخلاصة</h2>
--      <p>بياناتك تُجمع لغرض تنفيذ طلبك فقط، ويمكنك طلب حذفها متى شئت. أي تغيير في هذه السياسة يُنشر على هذه الصفحة، ويمكنك مراجعة <a href="https://lawyer.arabiccontracts.com/contact.html">صفحة التواصل</a> لطلب أي تعديل.</p>
-+      <p>بياناتك تُجمع لغرض تنفيذ طلبك فقط، ويمكنك طلب حذفها متى شئت. أي تغيير في هذه السياسة يُنشر على هذه الصفحة، ويمكنك مراجعة <a href="https://arabiccontracts.com/contact.html">صفحة التواصل</a> لطلب أي تعديل.</p>
-     </section>
-   </article>
- <a class="sticky-wa" href="https://wa.me/201094475294" rel="noopener" aria-label="تواصل عبر واتساب"><svg class="wa-ico" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path fill="#ffffff" d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.6 4.7-1.3A9.8 9.8 0 1 0 12 2.2zm0 1.9a7.9 7.9 0 1 1-4 14.7l-.3-.2-2.7.7.7-2.6-.2-.3A7.9 7.9 0 0 1 12 4.1z"/><path fill="#ffffff" d="M9.1 7.6c.2 0 .4 0 .5.3l.9 2c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .6.4.7 1 1.3 1.7 1.8.6.4 1.1.6 1.4.7.2.1.4 0 .5-.1l.6-.7c.2-.2.3-.2.5-.1l2 .9c.2.1.3.2.3.4 0 .6-.2 1.4-.7 1.8-.4.4-1 .7-1.7.6-1.2-.1-2.7-.8-4-2-1.3-1.2-2.2-2.6-2.4-3.7-.1-.7.1-1.4.5-1.9.2-.3.6-.5.9-.5z"/></svg><span>تواصل واتساب</span></a>
-@@ -112,11 +112,11 @@
+@@ -112,7 +112,7 @@
      <div class="foot-col">
        <p class="foot-title">روابط</p>
        <ul>
--        <li><a href="https://lawyer.arabiccontracts.com/services.html">الخدمات</a></li>
--        <li><a href="https://lawyer.arabiccontracts.com/samples.html">النماذج</a></li>
--        <li><a href="https://lawyer.arabiccontracts.com/about.html">من نحن</a></li>
--        <li><a href="https://lawyer.arabiccontracts.com/contact.html">تواصل</a></li>
--        <li><a href="https://lawyer.arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
-+        <li><a href="https://arabiccontracts.com/services.html">الخدمات</a></li>
-+        <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
-+        <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
-+        <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
-+        <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
-       </ul>
-     </div>
-     <div class="foot-col">
-@@ -131,6 +131,6 @@
-     <p>© <span id="year">2026</span> محامي عقود. جميع الحقوق محفوظة.</p>
-   </div>
- </footer>
--<script src="https://lawyer.arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
-+<script src="https://arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
- </body>
- </html>
+-        <li><a href="https://arabiccontracts.com/services.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
+         <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
+         <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
