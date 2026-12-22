@@ -23,6 +23,7 @@ a:hover{border-bottom-color:#0f4c81}
 .site-nav{display:none;width:100%;flex-direction:column;padding:6px 0 12px}
 .site-nav.is-open{display:flex}
 .site-nav a{color:#e9eef4;border:0;padding:9px 4px;border-bottom:1px solid rgba(255,255,255,.08);font-size:16px}
+.lang-switch{color:#D8B95C;font-weight:700;font-size:14px;padding:9px 4px;border:0}
 .site-nav a:hover{color:#fff}
 @media(min-width:760px){
   .nav-toggle{display:none}
