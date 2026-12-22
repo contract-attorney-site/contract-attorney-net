@@ -1,0 +1,95 @@
+diff --git a/assets/css/style.css b/assets/css/style.css
+index 578dfe8..e9c431f 100755
+--- a/assets/css/style.css
++++ b/assets/css/style.css
+@@ -321,3 +321,12 @@ body.kg-lock{overflow:hidden}
+ }
+ .kg-stage{position:relative}
+ .kg-feat{position:absolute;inset-inline-start:14px;top:14px;z-index:3;background:#B08D57;color:#fff;font-size:12.5px;font-weight:800;padding:6px 12px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
++.kg-more{margin:18px 0 26px;border:1px solid rgba(18,38,58,.12);border-radius:12px;background:#fff}
++.kg-more>summary{cursor:pointer;padding:14px 16px;font-weight:800;color:#12263A;list-style:none;display:flex;justify-content:space-between;align-items:center;font-size:16px}
++.kg-more>summary::-webkit-details-marker{display:none}
++.kg-more>summary:after{content:"+";font-size:22px;color:#B08D57;line-height:1}
++.kg-more[open]>summary:after{content:"−"}
++.kg-more-n{font-size:12.5px;color:#8a7a5f;font-weight:600;margin-inline-start:auto;margin-inline-end:12px}
++.kg-more-body{padding:0 16px 16px;border-top:1px solid rgba(18,38,58,.08)}
++.kg-more-body h2{font-size:17px;margin:18px 0 8px}
++.kg-more-body p{font-size:15px;line-height:1.85}
+diff --git a/services/drafting-commercial-contracts.html b/services/drafting-commercial-contracts.html
+index eaae4dc..33d7dbb 100644
+--- a/services/drafting-commercial-contracts.html
++++ b/services/drafting-commercial-contracts.html
+@@ -26,7 +26,7 @@
+   <link rel="icon" href="https://arabiccontracts.com/assets/img/logo-icon.svg" type="image/svg+xml">
+   <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
+   <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+-  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222q">
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222r">
+   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/drafting-commercial-contracts.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"صياغة العقود التجارية للشركات","item":"https://arabiccontracts.com/services/drafting-commercial-contracts.html"}]}]}</script>
+   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كم تستغرق صياغة العقد التجاري؟","acceptedAnswer":{"@type":"Answer","text":"المدة المعتادة 48 ساعة من استلام المعلومات الكاملة. العقود ذات الملاحق الفنية أو الأطراف المتعددة قد تحتاج وقتًا أطول، ويُحدد الموعد قبل البدء."}},{"@type":"Question","name":"هل تعملون على عقود بين شركات في دول مختلفة؟","acceptedAnswer":{"@type":"Answer","text":"نعم. في هذه الحالة نحدد القانون الحاكم ولغة العقد وجهة فض النزاع بشكل صريح، لأن هذه البنود تصبح أهم من بقية العقد عند اختلاف الدول."}},{"@type":"Question","name":"هل يمكن تعديل العقد بعد التسليم؟","acceptedAnswer":{"@type":"Answer","text":"نعم، دورة التعديل الأولى مشمولة، وتُدار عبر قائمة ملاحظات مكتوبة حتى يكون واضحًا ما تغيّر وما بقي."}},{"@type":"Question","name":"هل العقد يُغني عن مراجعة محامٍ محلي؟","acceptedAnswer":{"@type":"Answer","text":"العقد يُصاغ ليكون مكتملًا وقابلًا للتنفيذ، لكن بعض الدول تشترط إجراءات شكلية مثل التصديق أو التسجيل. ننبه إلى ما يحتاج خطوة إضافية داخل الدولة المعنية."}}]}</script>
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
+@@ -64,7 +64,6 @@
+     </nav></div>
+   
+   <article class="wrap page">
+-    <figure class="kg-cover"><img src="https://arabiccontracts.com/assets/img/svc/drafting-commercial-contracts.webp" alt="صياغة عقود تجارية: مستندات عقد على مكتب عمل" width="1600" height="900" loading="eager" decoding="async" fetchpriority="high"></figure>
+     <div class="page-head"><div class="page-head-copy"><h1>صياغة العقود التجارية للشركات: 9 بنود تفصل بين عقد ينفذ وعقد يُنازع عليه</h1><div class="answer"><p class="q">ما هي خدمة صياغة العقود التجارية للشركات؟</p><p>عقود الشركات تُكتب من العلاقة نفسها لا من نموذج جاهز، لأن كل عقد يحتاج تحديد الالتزام والدفع والضمان والإنهاء. نصوغ عقود الشركات والمؤسسات: تجارية وخدمية وتوريد وشراكة، مع ملاحق تشغيلية ومذكرة بالبنود التي تحمي الشركة قبل التوقيع.</p></div></div></div>
+ <div class="kg-meta" aria-label="تفاصيل الخدمة">
+       <div class="kg-m"><span class="kg-k">المدة</span><span class="kg-v">٤٨ ساعة من استلام المعلومات الكاملة</span></div>
+@@ -84,7 +83,27 @@
+       </ul>
+     </section>
+     
+-    <section>
++    <section class="kg-samples" id="samples">
++      <h2>نماذج أعمال: نماذج عقود تجارية</h2>
++      <p class="kg-sub">صفحة أولى من نماذج منشورة على الموقع. البيانات التجارية وأسماء الأطراف محذوفة، ولا يُعرض أي ملف عميل.</p>
++      <div class="kg-stage"><span class="kg-feat">نموذج مميّز</span>
++        <button type="button" class="kg-nav kg-prev" aria-label="السابق">‹</button>
++        <button type="button" class="kg-big" aria-label="تكبير الصورة"><img id="kgBig" src="https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p2.webp" alt="إدارة حسابات التواصل الاجتماعي — صفحة ٢" width="1240" height="1752" loading="lazy" decoding="async"></button>
++        <button type="button" class="kg-nav kg-next" aria-label="التالي">›</button>
++      </div>
++      <div class="kg-thumbs" role="tablist"><button type="button" class="kg-th is-on" data-i="0" aria-label="إدارة حسابات التواصل الاجتماعي — صفحة ٢"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p2.webp" alt="إدارة حسابات التواصل الاجتماعي — صفحة ٢" width="1240" height="1752" loading="lazy" decoding="async"></button><button type="button" class="kg-th" data-i="1" aria-label="إدارة حسابات التواصل الاجتماعي — صفحة ٣"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p3.webp" alt="إدارة حسابات التواصل الاجتماعي — صفحة ٣" width="1240" height="1752" loading="lazy" decoding="async"></button><button type="button" class="kg-th" data-i="2" aria-label="إدارة حسابات التواصل الاجتماعي — صفحة ٤"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p4.webp" alt="إدارة حسابات التواصل الاجتماعي — صفحة ٤" width="1240" height="1752" loading="lazy" decoding="async"></button><button type="button" class="kg-th" data-i="3" aria-label="عقد تقديم خدمات"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/services-agreement.webp" alt="عقد تقديم خدمات" width="1240" height="1752" loading="lazy" decoding="async"></button><button type="button" class="kg-th" data-i="4" aria-label="عقد توريد"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/supply-agreement.webp" alt="عقد توريد" width="1240" height="1752" loading="lazy" decoding="async"></button><button type="button" class="kg-th" data-i="5" aria-label="عقد توزيع"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/distribution-agreement.webp" alt="عقد توزيع" width="1240" height="1752" loading="lazy" decoding="async"></button><button type="button" class="kg-th" data-i="6" aria-label="عقد إيجار تجاري"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/commercial-lease.webp" alt="عقد إيجار تجاري" width="1240" height="1752" loading="lazy" decoding="async"></button><button type="button" class="kg-th" data-i="7" aria-label="عقد امتياز تجاري"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/franchise-agreement.webp" alt="عقد امتياز تجاري" width="1240" height="1752" loading="lazy" decoding="async"></button><button type="button" class="kg-th" data-i="8" aria-label="عقد استشارات"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/consulting-agreement.webp" alt="عقد استشارات" width="1240" height="1752" loading="lazy" decoding="async"></button></div>
++      <p class="kg-cap" id="kgCap">إدارة حسابات التواصل الاجتماعي — صفحة ٢</p>
++    </section>
++    <section class="kg-steps">
++      <h2>خطوات العمل</h2>
++      <ol class="kg-step-list">
++        <li><strong>ترسل التفاصيل.</strong> الأطراف وصفاتهم، ومحل العقد، وطريقة الدفع، والمدة — على واتساب في رسالة واحدة.</li>
++        <li><strong>نراجع ونحدد الناقص.</strong> نرد بقائمة الأسئلة التي تحتاج إجابة قبل البدء، ونحدد موعد التسليم.</li>
++        <li><strong>نصوغ المسودة.</strong> تصلك المسودة بصيغتي Word وPDF، ومعها مذكرة بالبنود الحساسة وجدول الالتزامات.</li>
++        <li><strong>ملاحظاتك ثم النسخة المعدّلة.</strong> ترسل ملاحظاتك في قائمة مكتوبة، ونعيد النسخة المعدّلة في دورة التعديل المشمولة.</li>
++      </ol>
++    </section>
++    <details class="kg-more"><summary>التفاصيل الكاملة<span class="kg-more-n">15 بندًا</span></summary><div class="kg-more-body"><section>
+       <h2>1. ما هي خدمة صياغة العقود التجارية للشركات ولمن تصلح؟</h2>
+       <p>العقد التجاري هو الوثيقة التي تحوّل الاتفاق الشفهي إلى التزامات مكتوبة يمكن إثباتها. الخدمة تبدأ بسؤال عن النشاط والعلاقة بين الطرفين، ثم تُبنى بنود العقد على هذا الواقع لا على قالب عام. النتيجة عقد يمكن تنفيذه ومتابعته بندًا بندًا، لا نص طويل يُقرأ مرة ثم يُنسى.</p>
+       <p><strong>لمن تصلح:</strong> الشركات والمؤسسات التي تتعاقد مع موردين أو عملاء، وأصحاب الأنشطة الذين يوقعون عقودًا متكررة، والمديرون الذين يحتاجون عقدًا واضحًا قبل بدء التنفيذ.</p>
+@@ -205,26 +224,7 @@
+       <p>العقد التجاري الجيد لا يُقاس بطوله بل بقدرته على الإجابة عن سؤال واحد: ماذا يحدث بعد ذلك؟ إذا كانت كل جملة في العقد تُجيب عن هذا السؤال بموعد ومسؤول ونتيجة، فهو عقد جاهز للتنفيذ.</p>
+       <p>القرار قبل التوقيع: لا توقّع عقدًا لا تعرف فيه كيف تنتهي العلاقة عند الإخلال.</p>
+     </section>
+-    <section class="kg-samples" id="samples">
+-      <h2>نماذج أعمال: نماذج عقود تجارية</h2>
+-      <p class="kg-sub">صفحة أولى من نماذج منشورة على الموقع. البيانات التجارية وأسماء الأطراف محذوفة، ولا يُعرض أي ملف عميل.</p>
+-      <div class="kg-stage"><span class="kg-feat">نموذج مميّز</span>
+-        <button type="button" class="kg-nav kg-prev" aria-label="السابق">‹</button>
+-        <button type="button" class="kg-big" aria-label="تكبير الصورة"><img id="kgBig" src="https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p2.webp" alt="إدارة حسابات التواصل الاجتماعي — صفحة ٢" width="1240" height="1752" loading="lazy" decoding="async"></button>
+-        <button type="button" class="kg-nav kg-next" aria-label="التالي">›</button>
+-      </div>
+-      <div class="kg-thumbs" role="tablist"><button type="button" class="kg-th is-on" data-i="0" aria-label="إدارة حسابات التواصل الاجتماعي — صفحة ٢"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p2.webp" alt="إدارة حسابات التواصل الاجتماعي — صفحة ٢" width="1240" height="1752" loading="lazy" decoding="async"></button><button type="button" class="kg-th" data-i="1" aria-label="إدارة حسابات التواصل الاجتماعي — صفحة ٣"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p3.webp" alt="إدارة حسابات التواصل الاجتماعي — صفحة ٣" width="1240" height="1752" loading="lazy" decoding="async"></button><button type="button" class="kg-th" data-i="2" aria-label="إدارة حسابات التواصل الاجتماعي — صفحة ٤"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p4.webp" alt="إدارة حسابات التواصل الاجتماعي — صفحة ٤" width="1240" height="1752" loading="lazy" decoding="async"></button><button type="button" class="kg-th" data-i="3" aria-label="عقد تقديم خدمات"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/services-agreement.webp" alt="عقد تقديم خدمات" width="1240" height="1752" loading="lazy" decoding="async"></button><button type="button" class="kg-th" data-i="4" aria-label="عقد توريد"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/supply-agreement.webp" alt="عقد توريد" width="1240" height="1752" loading="lazy" decoding="async"></button><button type="button" class="kg-th" data-i="5" aria-label="عقد توزيع"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/distribution-agreement.webp" alt="عقد توزيع" width="1240" height="1752" loading="lazy" decoding="async"></button><button type="button" class="kg-th" data-i="6" aria-label="عقد إيجار تجاري"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/commercial-lease.webp" alt="عقد إيجار تجاري" width="1240" height="1752" loading="lazy" decoding="async"></button><button type="button" class="kg-th" data-i="7" aria-label="عقد امتياز تجاري"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/franchise-agreement.webp" alt="عقد امتياز تجاري" width="1240" height="1752" loading="lazy" decoding="async"></button><button type="button" class="kg-th" data-i="8" aria-label="عقد استشارات"><img src="https://arabiccontracts.com/assets/img/gallery/dcc/consulting-agreement.webp" alt="عقد استشارات" width="1240" height="1752" loading="lazy" decoding="async"></button></div>
+-      <p class="kg-cap" id="kgCap">إدارة حسابات التواصل الاجتماعي — صفحة ٢</p>
+-    </section>
+-    <section class="kg-steps">
+-      <h2>خطوات العمل</h2>
+-      <ol class="kg-step-list">
+-        <li><strong>ترسل التفاصيل.</strong> الأطراف وصفاتهم، ومحل العقد، وطريقة الدفع، والمدة — على واتساب في رسالة واحدة.</li>
+-        <li><strong>نراجع ونحدد الناقص.</strong> نرد بقائمة الأسئلة التي تحتاج إجابة قبل البدء، ونحدد موعد التسليم.</li>
+-        <li><strong>نصوغ المسودة.</strong> تصلك المسودة بصيغتي Word وPDF، ومعها مذكرة بالبنود الحساسة وجدول الالتزامات.</li>
+-        <li><strong>ملاحظاتك ثم النسخة المعدّلة.</strong> ترسل ملاحظاتك في قائمة مكتوبة، ونعيد النسخة المعدّلة في دورة التعديل المشمولة.</li>
+-      </ol>
+-    </section>
++    </div></details>
+     <section>
+       <h2>أسئلة شائعة عن صياغة العقود التجارية</h2>
+       <div class="faq-item">
