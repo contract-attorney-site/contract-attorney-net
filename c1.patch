@@ -1,0 +1,1025 @@
+diff --git a/assets/css/style.css b/assets/css/style.css
+index bf51cb9..c53f891 100755
+--- a/assets/css/style.css
++++ b/assets/css/style.css
+@@ -385,3 +385,23 @@ body.kg-lock{overflow:hidden}
+   .site-footer .foot-col li{font-size:12.5px;margin:0 0 6px}
+   .foot-bottom p{font-size:11.5px;margin:6px 0}
+ }
++@media(max-width:700px){
++  .page-head{margin-bottom:4px}
++  .page-head h1{font-size:17.5px;line-height:1.3;margin:0 0 6px}
++  .answer{padding:10px 12px;margin:0}
++  .answer p{font-size:13px;line-height:1.55}
++  .answer .q{font-size:13px;margin:0 0 4px}
++  .kg-samples .kg-big img{max-height:150px}
++  .kg-th{flex-basis:44px;width:44px}
++  .kg-thumbs{padding:6px 2px 2px;gap:5px}
++  .kg-samples{margin:10px 0 14px}
++  .kg-steps{margin:10px 0 14px}
++  .page>section{margin-bottom:10px}
++  .cta.wrap{display:none}
++  .kg-more{margin:8px 0 10px}
++  .kg-more>summary{padding:10px 12px;font-size:13.5px}
++  .faq-item{margin-bottom:5px}
++  .updated{margin:6px 0;font-size:11.5px}
++  .crumbs{font-size:11px;margin:6px 0}
++  .kg-trust{margin:10px 0 76px}
++}
+diff --git a/services/employment-contracts.html b/services/employment-contracts.html
+index 10cccd8..e40da5e 100644
+--- a/services/employment-contracts.html
++++ b/services/employment-contracts.html
+@@ -26,7 +26,7 @@
+   <link rel="icon" href="https://arabiccontracts.com/assets/img/logo-icon.svg" type="image/svg+xml">
+   <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
+   <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+-  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222u">
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222v">
+   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/employment-contracts.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"صياغة عقود العمل","item":"https://arabiccontracts.com/services/employment-contracts.html"}]}]}</script>
+   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل تصوغون عقودًا تتوافق مع قانون العمل المصري؟","acceptedAnswer":{"@type":"Answer","text":"نعم، نصوغ العقد بما يتوافق مع قانون العمل المصري، ونشير إلى الحدود الدنيا التي لا يجوز النزول عنها. ونعمل على عقود يكون العمل فيها داخل مصر."}},{"@type":"Question","name":"كم عقدًا أحتاج إذا كان لدي عدة وظائف؟","acceptedAnswer":{"@type":"Answer","text":"عقد أساسي واحد وملاحق لكل وظيفة، أو عقد لكل موظف إذا كانت الشروط تختلف كثيرًا. الخيار يعتمد على عدد الموظفين ودرجة اختلاف الشروط."}},{"@type":"Question","name":"هل يمكن استخدام العقد لموظف يعمل عن بُعد؟","acceptedAnswer":{"@type":"Answer","text":"نعم، مع بنود إضافية عن مكان العمل وأدواته وساعات التواصل وحماية بيانات العمل."}},{"@type":"Question","name":"ماذا لو كان العقد الحالي موقعًا بالفعل؟","acceptedAnswer":{"@type":"Answer","text":"يمكن مراجعته وتحديد البنود التي تحتاج تصحيحًا، ثم صياغة ملحق تعديل موقّع من الطرفين بدل إعادة التوقيع على عقد جديد."}}]}</script>
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
+@@ -65,7 +65,13 @@
+   
+   <article class="wrap page">
+     <div class="page-head"><div class="page-head-copy"><h1>صياغة عقود العمل</h1>
+-<div class="answer"><p class="q">ما هي خدمة صياغة عقود العمل؟</p><p>عقد العمل يُكتب قبل أول يوم عمل، ويحدد المهام والراتب والمزايا وساعات العمل والإجازات ومدة العقد وشروط الإنهاء. نصوغه لصاحب العمل والموظف، مراجَعًا على أساس قانون العمل المصري الساري، مع مسودة قابلة للتعديل ومذكرة بالبنود الحساسة، والتسليم المعتاد خلال ٤٨ ساعة.</p></div></div>
++<section class="ai-answer">
++<p class="ai-direct"><strong>عقد العمل يحدد حقوق الموظف وصاحب العمل وواجباتهما وطبيعة الوظيفة وشروط أداء العمل وانتهاء العلاقة التعاقدية.</strong></p>
++<p>عقد العمل هو اتفاق ينظم العلاقة بين صاحب العمل والعامل، ويوضح طبيعة الوظيفة والمهام المطلوبة وشروط أداء العمل والحقوق والالتزامات المتبادلة. ويتولى صاحب العمل تحديد احتياجات الوظيفة وشروطها، بينما يجب أن تكون الالتزامات المتفق عليها واضحة للطرفين. ويحتاج صاحب الشركة إلى صياغة العقد عند تعيين موظف جديد أو تنظيم علاقة عمل قائمة أو تعديل شروطها. وتشمل الصياغة تحديد طبيعة العمل والأجر وساعات العمل والإجازات والسرية وشروط انتهاء العلاقة، مع مراعاة أحكام قانون العمل المصري السارية.</p>
++<ul class="ai-do"><li><strong>افعل:</strong> حدد المسمى الوظيفي والمهام والمسؤوليات بدقة.</li><li><strong>لا تفعل:</strong> تضع شروطًا غامضة بشأن الأجر أو ساعات العمل أو الإجازات.</li><li><strong>افعل:</strong> راجع توافق بنود العقد مع أحكام قانون العمل المصري السارية.</li></ul>
++<h3>إيه البيانات اللي لازم تكون موجودة في عقد العمل؟</h3><p>يتضمن العقد بيانات الطرفين، وطبيعة الوظيفة، ومكان العمل، والأجر، وساعات العمل، والإجازات، والالتزامات المهنية، وشروط انتهاء العلاقة وفق القانون.</p>
++<h3>ينفع أعمل عقد عمل محدد المدة؟</h3><p>يمكن تنظيم عقد العمل محدد المدة وفق الضوابط القانونية المصرية المطبقة، مع ضرورة تحديد المدة وشروط التجديد والالتزامات المرتبطة بانتهاء العلاقة التعاقدية.</p>
++</section><div class="answer"><p class="q">ما هي خدمة صياغة عقود العمل؟</p><p>عقد العمل يُكتب قبل أول يوم عمل، ويحدد المهام والراتب والمزايا وساعات العمل والإجازات ومدة العقد وشروط الإنهاء. نصوغه لصاحب العمل والموظف، مراجَعًا على أساس قانون العمل المصري الساري، مع مسودة قابلة للتعديل ومذكرة بالبنود الحساسة، والتسليم المعتاد خلال ٤٨ ساعة.</p></div>
+     <div class="kg-meta" aria-label="تفاصيل الخدمة">
+       <div class="kg-m"><span class="kg-k">المدة</span><span class="kg-v">٤٨ ساعة من استلام المعلومات الكاملة</span></div>
+       <div class="kg-m"><span class="kg-k">التعديلات</span><span class="kg-v">دورة تعديل واحدة مشمولة</span></div>
+@@ -82,98 +88,8 @@
+         <li>تنبيه للخطوات الشكلية المطلوبة داخل الدولة المعنية، إن وجدت.</li>
+       </ul>
+     </section>
+-</div>
+-<section>
+-      <h2>أسئلة شائعة عن صياغة عقود العمل</h2>
+-      <details class="faq-item"><summary>هل تصوغون عقودًا تتوافق مع قانون العمل المصري؟</summary><p>نعم، نصوغ العقد بما يتوافق مع قانون العمل المصري، ونشير إلى الحدود الدنيا التي لا يجوز النزول عنها. ونعمل على عقود يكون العمل فيها داخل مصر.</p></details>
+-      <details class="faq-item"><summary>كم عقدًا أحتاج إذا كان لدي عدة وظائف؟</summary><p>عقد أساسي واحد وملاحق لكل وظيفة، أو عقد لكل موظف إذا كانت الشروط تختلف كثيرًا. الخيار يعتمد على عدد الموظفين ودرجة اختلاف الشروط.</p></details>
+-      <details class="faq-item"><summary>هل يمكن استخدام العقد لموظف يعمل عن بُعد؟</summary><p>نعم، مع بنود إضافية عن مكان العمل وأدواته وساعات التواصل وحماية بيانات العمل.</p></details>
+-      <details class="faq-item"><summary>ماذا لو كان العقد الحالي موقعًا بالفعل؟</summary><p>يمكن مراجعته وتحديد البنود التي تحتاج تصحيحًا، ثم صياغة ملحق تعديل موقّع من الطرفين بدل إعادة التوقيع على عقد جديد.</p></details>
+-    </section>
+-    <section>
+-      <h2>مقالات تفصيلية في هذه الخدمة</h2>
+-      <ul class="related">
+-      <li><a href="https://arabiccontracts.com/services/employment-contracts/what-must-be-in-an-employment-contract.html">عناصر عقد العمل</a></li>
+-<li><a href="https://arabiccontracts.com/services/employment-contracts/employment-contract-mistakes.html">أخطاء عقود العمل</a></li>
+-<li><a href="https://arabiccontracts.com/services/employment-contracts/terminating-an-employment-contract.html">إنهاء عقد العمل</a></li>
+-      </ul>
+-    </section>
+-    <section>
+-      <h2>خدمات مرتبطة</h2>
+-      <ul class="related">
+-      <li><a href="https://arabiccontracts.com/services/services-contracts.html">صياغة عقود تقديم الخدمات</a></li>
+-      <li><a href="https://arabiccontracts.com/services/nda.html">صياغة اتفاقية سرية وعدم إفصاح NDA</a></li>
+-      <li><a href="https://arabiccontracts.com/services/contract-review.html">مراجعة العقود والاتفاقيات</a></li>
+-      </ul>
+-    </section>
+-<p class="updated">آخر تحديث: <time datetime="2026-12-21">21 ديسمبر 2026</time></p>
+-  </article>
+-  <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D8%B9%D9%85%D9%84" rel="noopener" target="_blank">اطلب عرض سعر</a>
+-      </div>
+-    </aside>
+-  <section class="kg-trust wrap">
+-    <h2>لماذا تتعامل معنا</h2>
+-    <ul class="kg-trust-list">
+-      <li>الدفع بعد الاستلام والقبول</li>
+-      <li>أكثر من ٢٠ سنة خبرة</li>
+-      <li>٤٨ ساعة تسليم</li>
+-      <li>تعامل عن بُعد</li>
+-    </ul>
+-  </section>
+-  <a class="kg-wa" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20" rel="noopener" target="_blank" aria-label="اطلب الخدمة على واتساب">
+-    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.6-1.1a.6.6 0 0 0 0-.6c0-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.2 5.3 5.3 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></svg>
+-    <span>اطلب الخدمة</span>
+-  </a>
+-</main>
+-<footer class="site-footer">
+-  <div class="wrap">
+-    <div class="foot-col">
+-      <img class="foot-logo" src="https://arabiccontracts.com/assets/img/logo-horizontal-dark.svg" alt="محامي عقود" width="180" height="60" loading="lazy" decoding="async">
+-      <p>صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.</p>
+-      <p class="note">الخدمة صياغة ومراجعة واستشارة تعاقدية، ولا تشمل الترافع أمام المحاكم.</p>
+-    </div>
+-    <div class="foot-col">
+-      <p class="foot-title">روابط</p>
+-      <ul>
+-        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
+-        <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
+-        <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
+-        <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+-        <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+-        <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+-      </ul>
+-    </div>
+-  </div>
+-  <div class="wrap foot-bottom">
+-    <p>© <span id="year">2026</span> محامي عقود. جميع الحقوق محفوظة.</p>
+-  </div>
+-</footer>
+-<script src="https://arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
+-<div class="kg-lb" id="kgLb" hidden><button type="button" class="kg-lb-x" aria-label="إغلاق">×</button><button type="button" class="kg-lb-p" aria-label="السابق">‹</button><img id="kgLbImg" src="" alt=""><button type="button" class="kg-lb-n" aria-label="التالي">›</button></div>
+-<script>
+-(function(){
+-  var data=[["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p2.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٢"],["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p3.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٣"],["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p4.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٤"],["https://arabiccontracts.com/assets/img/gallery/dcc/services-agreement.webp","عقد تقديم خدمات"],["https://arabiccontracts.com/assets/img/gallery/dcc/supply-agreement.webp","عقد توريد"],["https://arabiccontracts.com/assets/img/gallery/dcc/distribution-agreement.webp","عقد توزيع"],["https://arabiccontracts.com/assets/img/gallery/dcc/commercial-lease.webp","عقد إيجار تجاري"],["https://arabiccontracts.com/assets/img/gallery/dcc/franchise-agreement.webp","عقد امتياز تجاري"],["https://arabiccontracts.com/assets/img/gallery/dcc/consulting-agreement.webp","عقد استشارات"]];
+-  var big=document.getElementById('kgBig'),cap=document.getElementById('kgCap'),lb=document.getElementById('kgLb'),lbImg=document.getElementById('kgLbImg'),i=0;
+-  if(!big)return;
+-  function show(n){i=(n+data.length)%data.length;big.src=data[i][0];big.alt=data[i][1];cap.textContent=data[i][1];
+-    var ts=document.querySelectorAll('.kg-th');for(var k=0;k<ts.length;k++){ts[k].classList.toggle('is-on',k===i);}}
+-  document.querySelectorAll('.kg-th').forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.i);});});
+-  document.querySelector('.kg-prev').addEventListener('click',function(){show(i-1);});
+-  document.querySelector('.kg-next').addEventListener('click',function(){show(i+1);});
+-  big.addEventListener('click',function(){lbImg.src=data[i][0];lbImg.alt=data[i][1];lb.hidden=false;document.body.classList.add('kg-lock');});
+-  function close(){lb.hidden=true;document.body.classList.remove('kg-lock');}
+-  lb.querySelector('.kg-lb-x').addEventListener('click',close);
+-  lb.querySelector('.kg-lb-p').addEventListener('click',function(e){e.stopPropagation();show(i-1);lbImg.src=data[i][0];});
+-  lb.querySelector('.kg-lb-n').addEventListener('click',function(e){e.stopPropagation();show(i+1);lbImg.src=data[i][0];});
+-  lb.addEventListener('click',function(e){if(e.target===lb)close();});
+-  document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft'){show(i+1);lbImg.src=data[i][0];}if(e.key==='ArrowRight'){show(i-1);lbImg.src=data[i][0];}});
+-})();
+-</script>
+-</body>
+-</html>
+-<section class="kg-samples" id="samples">
++</div></div>
++    <section class="kg-samples" id="samples">
+       <h2>نماذج أعمال</h2>
+       <p class="kg-sub">صفحة أولى من نماذج منشورة على الموقع. البيانات التجارية وأسماء الأطراف محذوفة، ولا يُعرض أي ملف عميل.</p>
+       <div class="kg-stage"><span class="kg-feat">نموذج مميّز</span>
+@@ -199,7 +115,8 @@
+ <ul class="ai-do"><li><strong>افعل:</strong> حدد المسمى الوظيفي والمهام والمسؤوليات بدقة.</li><li><strong>لا تفعل:</strong> تضع شروطًا غامضة بشأن الأجر أو ساعات العمل أو الإجازات.</li><li><strong>افعل:</strong> راجع توافق بنود العقد مع أحكام قانون العمل المصري السارية.</li></ul>
+ <h3>إيه البيانات اللي لازم تكون موجودة في عقد العمل؟</h3><p>يتضمن العقد بيانات الطرفين، وطبيعة الوظيفة، ومكان العمل، والأجر، وساعات العمل، والإجازات، والالتزامات المهنية، وشروط انتهاء العلاقة وفق القانون.</p>
+ <h3>ينفع أعمل عقد عمل محدد المدة؟</h3><p>يمكن تنظيم عقد العمل محدد المدة وفق الضوابط القانونية المصرية المطبقة، مع ضرورة تحديد المدة وشروط التجديد والالتزامات المرتبطة بانتهاء العلاقة التعاقدية.</p>
+-</section><section>
++</section>
++<section>
+       <h2>1. ما هي خدمة صياغة عقود العمل ولمن تصلح؟</h2>
+       <p>عقد العمل هو المرجع الأول عند أي خلاف على الأجر أو المهام أو نهاية العلاقة. الخدمة تحوّل شروط التوظيف المتفق عليها إلى نص يمكن الرجوع إليه، وتفصل بين ما هو حق ثابت وما هو مكافأة تقديرية، حتى لا يتحول الوعد الشفهي إلى مطالبة بلا سند.</p>
+       <p><strong>لمن تصلح:</strong> أصحاب الأعمال الذين يوظفون لأول مرة أو بسرعة، والشركات التي تحتاج عقدًا موحدًا لكل الموظفين مع ملاحق للوظائف المختلفة، والموظفون الذين يُطلب منهم التوقيع على عقد غير واضح ويحتاجون قراءة مستقلة قبل التوقيع.</p>
+@@ -320,6 +237,94 @@
+       <h2>16. الخلاصة</h2>
+       <p>عقد العمل الجيد لا يحمي طرفًا على حساب آخر، بل يجعل الحقوق معروفة قبل أن تتحول إلى مطالبة. الوضوح هنا ليس تفصيلًا إداريًا، بل هو ما يمنع الخلاف في أكثر علاقة عمل تتكرر يوميًا.</p>
+       <p>القرار: اكتب كل ما يمكن أن يُطالب به أحد الطرفين، وحدد كيف يُحسب ومتى يُستحق.</p>
++    </section><section>
++      <h2>مقالات تفصيلية في هذه الخدمة</h2>
++      <ul class="related">
++      <li><a href="https://arabiccontracts.com/services/employment-contracts/what-must-be-in-an-employment-contract.html">عناصر عقد العمل</a></li>
++<li><a href="https://arabiccontracts.com/services/employment-contracts/employment-contract-mistakes.html">أخطاء عقود العمل</a></li>
++<li><a href="https://arabiccontracts.com/services/employment-contracts/terminating-an-employment-contract.html">إنهاء عقد العمل</a></li>
++      </ul>
++    </section><section>
++      <h2>خدمات مرتبطة</h2>
++      <ul class="related">
++      <li><a href="https://arabiccontracts.com/services/services-contracts.html">صياغة عقود تقديم الخدمات</a></li>
++      <li><a href="https://arabiccontracts.com/services/nda.html">صياغة اتفاقية سرية وعدم إفصاح NDA</a></li>
++      <li><a href="https://arabiccontracts.com/services/contract-review.html">مراجعة العقود والاتفاقيات</a></li>
++      </ul>
++    </section></div></details>
++    <section>
++      <h2>أسئلة شائعة عن صياغة عقود العمل</h2>
++      <details class="faq-item"><summary>هل تصوغون عقودًا تتوافق مع قانون العمل المصري؟</summary><p>نعم، نصوغ العقد بما يتوافق مع قانون العمل المصري، ونشير إلى الحدود الدنيا التي لا يجوز النزول عنها. ونعمل على عقود يكون العمل فيها داخل مصر.</p></details>
++      <details class="faq-item"><summary>كم عقدًا أحتاج إذا كان لدي عدة وظائف؟</summary><p>عقد أساسي واحد وملاحق لكل وظيفة، أو عقد لكل موظف إذا كانت الشروط تختلف كثيرًا. الخيار يعتمد على عدد الموظفين ودرجة اختلاف الشروط.</p></details>
++      <details class="faq-item"><summary>هل يمكن استخدام العقد لموظف يعمل عن بُعد؟</summary><p>نعم، مع بنود إضافية عن مكان العمل وأدواته وساعات التواصل وحماية بيانات العمل.</p></details>
++      <details class="faq-item"><summary>ماذا لو كان العقد الحالي موقعًا بالفعل؟</summary><p>يمكن مراجعته وتحديد البنود التي تحتاج تصحيحًا، ثم صياغة ملحق تعديل موقّع من الطرفين بدل إعادة التوقيع على عقد جديد.</p></details>
+     </section>
+-    </div></details>
+-    
+\ No newline at end of file
++    
++    
++<p class="updated">آخر تحديث: <time datetime="2026-12-21">21 ديسمبر 2026</time></p>
++  </article>
++  <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
++      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D8%B9%D9%85%D9%84" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      </div>
++    </aside>
++  <section class="kg-trust wrap">
++    <h2>لماذا تتعامل معنا</h2>
++    <ul class="kg-trust-list">
++      <li>الدفع بعد الاستلام والقبول</li>
++      <li>أكثر من ٢٠ سنة خبرة</li>
++      <li>٤٨ ساعة تسليم</li>
++      <li>تعامل عن بُعد</li>
++    </ul>
++  </section>
++  <a class="kg-wa" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20" rel="noopener" target="_blank" aria-label="اطلب الخدمة على واتساب">
++    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.6-1.1a.6.6 0 0 0 0-.6c0-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.2 5.3 5.3 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></svg>
++    <span>اطلب الخدمة</span>
++  </a>
++</main>
++<footer class="site-footer">
++  <div class="wrap">
++    <div class="foot-col">
++      <img class="foot-logo" src="https://arabiccontracts.com/assets/img/logo-horizontal-dark.svg" alt="محامي عقود" width="180" height="60" loading="lazy" decoding="async">
++      <p>صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.</p>
++      <p class="note">الخدمة صياغة ومراجعة واستشارة تعاقدية، ولا تشمل الترافع أمام المحاكم.</p>
++    </div>
++    <div class="foot-col">
++      <p class="foot-title">روابط</p>
++      <ul>
++        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
++        <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
++        <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
++        <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
++        <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
++      </ul>
++    </div>
++  </div>
++  <div class="wrap foot-bottom">
++    <p>© <span id="year">2026</span> محامي عقود. جميع الحقوق محفوظة.</p>
++  </div>
++</footer>
++<script src="https://arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
++<div class="kg-lb" id="kgLb" hidden><button type="button" class="kg-lb-x" aria-label="إغلاق">×</button><button type="button" class="kg-lb-p" aria-label="السابق">‹</button><img id="kgLbImg" src="" alt=""><button type="button" class="kg-lb-n" aria-label="التالي">›</button></div>
++<script>
++(function(){
++  var data=[["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p2.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٢"],["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p3.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٣"],["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p4.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٤"],["https://arabiccontracts.com/assets/img/gallery/dcc/services-agreement.webp","عقد تقديم خدمات"],["https://arabiccontracts.com/assets/img/gallery/dcc/supply-agreement.webp","عقد توريد"],["https://arabiccontracts.com/assets/img/gallery/dcc/distribution-agreement.webp","عقد توزيع"],["https://arabiccontracts.com/assets/img/gallery/dcc/commercial-lease.webp","عقد إيجار تجاري"],["https://arabiccontracts.com/assets/img/gallery/dcc/franchise-agreement.webp","عقد امتياز تجاري"],["https://arabiccontracts.com/assets/img/gallery/dcc/consulting-agreement.webp","عقد استشارات"]];
++  var big=document.getElementById('kgBig'),cap=document.getElementById('kgCap'),lb=document.getElementById('kgLb'),lbImg=document.getElementById('kgLbImg'),i=0;
++  if(!big)return;
++  function show(n){i=(n+data.length)%data.length;big.src=data[i][0];big.alt=data[i][1];cap.textContent=data[i][1];
++    var ts=document.querySelectorAll('.kg-th');for(var k=0;k<ts.length;k++){ts[k].classList.toggle('is-on',k===i);}}
++  document.querySelectorAll('.kg-th').forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.i);});});
++  document.querySelector('.kg-prev').addEventListener('click',function(){show(i-1);});
++  document.querySelector('.kg-next').addEventListener('click',function(){show(i+1);});
++  big.addEventListener('click',function(){lbImg.src=data[i][0];lbImg.alt=data[i][1];lb.hidden=false;document.body.classList.add('kg-lock');});
++  function close(){lb.hidden=true;document.body.classList.remove('kg-lock');}
++  lb.querySelector('.kg-lb-x').addEventListener('click',close);
++  lb.querySelector('.kg-lb-p').addEventListener('click',function(e){e.stopPropagation();show(i-1);lbImg.src=data[i][0];});
++  lb.querySelector('.kg-lb-n').addEventListener('click',function(e){e.stopPropagation();show(i+1);lbImg.src=data[i][0];});
++  lb.addEventListener('click',function(e){if(e.target===lb)close();});
++  document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft'){show(i+1);lbImg.src=data[i][0];}if(e.key==='ArrowRight'){show(i-1);lbImg.src=data[i][0];}});
++})();
++</script>
++</body>
++</html>
+diff --git a/services/mou.html b/services/mou.html
+index 6850de1..9ebcd17 100644
+--- a/services/mou.html
++++ b/services/mou.html
+@@ -26,7 +26,7 @@
+   <link rel="icon" href="https://arabiccontracts.com/assets/img/logo-icon.svg" type="image/svg+xml">
+   <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
+   <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+-  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222u">
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222v">
+   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/mou.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"صياغة مذكرة تفاهم بين الشركات","item":"https://arabiccontracts.com/services/mou.html"}]}]}</script>
+   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل مذكرة التفاهم ملزمة قانونًا؟","acceptedAnswer":{"@type":"Answer","text":"تعتمد على صياغتها. غالبًا تكون غير ملزمة في مجملها، مع بنود ملزمة صراحةً مثل السرية. نحدد ذلك بوضوح في النص."}},{"@type":"Question","name":"هل يمكن تحويل المذكرة إلى عقد لاحقًا؟","acceptedAnswer":{"@type":"Answer","text":"نعم، وهذا شائع. نضع في المذكرة إشارة إلى الخطوة التالية، ونصوغ العقد النهائي بما يتوافق مع ما ورد فيها."}},{"@type":"Question","name":"كم تستغرق صياغة المذكرة؟","acceptedAnswer":{"@type":"Answer","text":"المدة المعتادة 48 ساعة من استلام نطاق التعاون وبيانات الأطراف."}},{"@type":"Question","name":"هل نحتاج مذكرة أم اتفاقية مباشرة؟","acceptedAnswer":{"@type":"Answer","text":"إذا كان التعاون جاهزًا للتنفيذ ومحددًا، فالأنسب اتفاقية أو عقد. المذكرة للمرحلة التي تسبق التحديد الكامل."}},{"@type":"Question","name":"هل يمكن تعديل المذكرة بعد التوقيع؟","acceptedAnswer":{"@type":"Answer","text":"نعم، بتعديل مكتوب وموقّع من الطرفين. التعديل بالمراسلة الإلكترونية قد لا يُعتمد إذا نصّت المذكرة على الكتابة الموقّعة."}}]}</script>
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
+@@ -65,7 +65,13 @@
+   
+   <article class="wrap page">
+     <div class="page-head"><div class="page-head-copy"><h1>صياغة مذكرة تفاهم بين الشركات</h1>
+-<div class="answer"><p class="q">ما هي خدمة صياغة مذكرة تفاهم؟</p><p>مذكرة التفاهم توثق ما اتفقتم عليه قبل العقد النهائي، وتكون غير ملزمة إلا في بنود محددة مثل السرية. نصوغ مذكرات تفاهم بين الشركات تحدد نطاق التعاون وأهدافه والالتزامات الأولية والمدة، وتفصل صراحة بين ما هو ملزم وما هو نيّة.</p></div></div>
++<section class="ai-answer">
++<p class="ai-direct"><strong>تضمن صياغة مذكرة التفاهم توثيق التفاهمات بين الأطراف وتحديد الالتزامات والحقوق وطبيعة العلاقة قبل إبرام العقد النهائي.</strong></p>
++<p>تُعد مذكرة التفاهم وثيقة قانونية تُستخدم لتسجيل المبادئ والتفاهمات التي توصل إليها طرفان أو أكثر بشأن مشروع أو تعاون تجاري أو استثماري. وتتطلب صياغتها تحديد أطراف المذكرة، وموضوع التعاون، ونطاق الالتزامات، والمسؤوليات المتبادلة، والمدة الزمنية، وآلية إنهاء التفاهم. ويجب التمييز بوضوح بين البنود الملزمة قانونًا والبنود التي تعبر عن نوايا مستقبلية غير ملزمة، وفقًا لطبيعة الاتفاق وصياغته. وتساعد المراجعة القانونية على تقليل احتمالات النزاع وحماية المصالح المشروعة لجميع الأطراف.</p>
++<ul class="ai-do"><li><strong>افعل:</strong> حدد أطراف مذكرة التفاهم وصفاتهم القانونية وموضوع التعاون بدقة.</li><li><strong>افعل:</strong> وضح البنود الملزمة وغير الملزمة والمدة وآلية إنهاء المذكرة.</li><li><strong>لا تفعل:</strong> تستخدم عبارات عامة أو غامضة قد تؤدي إلى اختلاف تفسير الالتزامات بين الأطراف.</li></ul>
++<h3>هل مذكرة التفاهم تعتبر عقدًا ملزمًا قانونًا؟</h3><p>تتحدد قوة مذكرة التفاهم وفقًا لمضمونها وصياغة بنودها وإرادة الأطراف، فقد تتضمن التزامات ملزمة أو تقتصر على تسجيل التفاهمات الأولية.</p>
++<h3>ما الفرق بين مذكرة التفاهم والعقد النهائي؟</h3><p>تسجل مذكرة التفاهم المبادئ والتفاهمات الأولية غالبًا، بينما ينظم العقد النهائي الالتزامات التعاقدية بصورة تفصيلية، وفقًا لطبيعة العلاقة واتفاق الأطراف.</p>
++</section><div class="answer"><p class="q">ما هي خدمة صياغة مذكرة تفاهم؟</p><p>مذكرة التفاهم توثق ما اتفقتم عليه قبل العقد النهائي، وتكون غير ملزمة إلا في بنود محددة مثل السرية. نصوغ مذكرات تفاهم بين الشركات تحدد نطاق التعاون وأهدافه والالتزامات الأولية والمدة، وتفصل صراحة بين ما هو ملزم وما هو نيّة.</p></div>
+     <div class="kg-meta" aria-label="تفاصيل الخدمة">
+       <div class="kg-m"><span class="kg-k">المدة</span><span class="kg-v">٤٨ ساعة من استلام المعلومات الكاملة</span></div>
+       <div class="kg-m"><span class="kg-k">التعديلات</span><span class="kg-v">دورة تعديل واحدة مشمولة</span></div>
+@@ -82,99 +88,8 @@
+         <li>تنبيه للخطوات الشكلية المطلوبة داخل الدولة المعنية، إن وجدت.</li>
+       </ul>
+     </section>
+-</div>
+-<section>
+-      <h2>أسئلة شائعة عن مذكرة تفاهم</h2>
+-      <details class="faq-item"><summary>هل مذكرة التفاهم ملزمة قانونًا؟</summary><p>تعتمد على صياغتها. غالبًا تكون غير ملزمة في مجملها، مع بنود ملزمة صراحةً مثل السرية. نحدد ذلك بوضوح في النص.</p></details>
+-      <details class="faq-item"><summary>هل يمكن تحويل المذكرة إلى عقد لاحقًا؟</summary><p>نعم، وهذا شائع. نضع في المذكرة إشارة إلى الخطوة التالية، ونصوغ العقد النهائي بما يتوافق مع ما ورد فيها.</p></details>
+-      <details class="faq-item"><summary>كم تستغرق صياغة المذكرة؟</summary><p>المدة المعتادة 48 ساعة من استلام نطاق التعاون وبيانات الأطراف.</p></details>
+-      <details class="faq-item"><summary>هل نحتاج مذكرة أم اتفاقية مباشرة؟</summary><p>إذا كان التعاون جاهزًا للتنفيذ ومحددًا، فالأنسب اتفاقية أو عقد. المذكرة للمرحلة التي تسبق التحديد الكامل.</p></details>
+-      <details class="faq-item"><summary>هل يمكن تعديل المذكرة بعد التوقيع؟</summary><p>نعم، بتعديل مكتوب وموقّع من الطرفين. التعديل بالمراسلة الإلكترونية قد لا يُعتمد إذا نصّت المذكرة على الكتابة الموقّعة.</p></details>
+-    </section>
+-    <section>
+-      <h2>مقالات تفصيلية في هذه الخدمة</h2>
+-      <ul class="related">
+-      <li><a href="https://arabiccontracts.com/services/mou/mou-vs-contract.html">مذكرة تفاهم أم عقد</a></li>
+-<li><a href="https://arabiccontracts.com/services/mou/protecting-your-idea-before-partnership.html">حماية الفكرة في التفاوض</a></li>
+-<li><a href="https://arabiccontracts.com/services/mou/mou-common-mistakes.html">أخطاء مذكرة التفاهم</a></li>
+-      </ul>
+-    </section>
+-    <section>
+-      <h2>خدمات مرتبطة</h2>
+-      <ul class="related">
+-      <li><a href="https://arabiccontracts.com/services/cooperation-agreement.html">صياغة اتفاقية تعاون بين شركتين</a></li>
+-      <li><a href="https://arabiccontracts.com/services/nda.html">صياغة اتفاقية سرية وعدم إفصاح NDA</a></li>
+-      <li><a href="https://arabiccontracts.com/services/contract-review.html">مراجعة العقود والاتفاقيات</a></li>
+-      </ul>
+-    </section>
+-<p class="updated">آخر تحديث: <time datetime="2026-12-21">21 ديسمبر 2026</time></p>
+-  </article>
+-  <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D9%85%D8%B0%D9%83%D8%B1%D8%A9%20%D8%AA%D9%81%D8%A7%D9%87%D9%85%20%D8%A8%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA" rel="noopener" target="_blank">اطلب عرض سعر</a>
+-      </div>
+-    </aside>
+-  <section class="kg-trust wrap">
+-    <h2>لماذا تتعامل معنا</h2>
+-    <ul class="kg-trust-list">
+-      <li>الدفع بعد الاستلام والقبول</li>
+-      <li>أكثر من ٢٠ سنة خبرة</li>
+-      <li>٤٨ ساعة تسليم</li>
+-      <li>تعامل عن بُعد</li>
+-    </ul>
+-  </section>
+-  <a class="kg-wa" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20" rel="noopener" target="_blank" aria-label="اطلب الخدمة على واتساب">
+-    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.6-1.1a.6.6 0 0 0 0-.6c0-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.2 5.3 5.3 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></svg>
+-    <span>اطلب الخدمة</span>
+-  </a>
+-</main>
+-<footer class="site-footer">
+-  <div class="wrap">
+-    <div class="foot-col">
+-      <img class="foot-logo" src="https://arabiccontracts.com/assets/img/logo-horizontal-dark.svg" alt="محامي عقود" width="180" height="60" loading="lazy" decoding="async">
+-      <p>صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.</p>
+-      <p class="note">الخدمة صياغة ومراجعة واستشارة تعاقدية، ولا تشمل الترافع أمام المحاكم.</p>
+-    </div>
+-    <div class="foot-col">
+-      <p class="foot-title">روابط</p>
+-      <ul>
+-        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
+-        <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
+-        <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
+-        <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+-        <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+-        <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+-      </ul>
+-    </div>
+-  </div>
+-  <div class="wrap foot-bottom">
+-    <p>© <span id="year">2026</span> محامي عقود. جميع الحقوق محفوظة.</p>
+-  </div>
+-</footer>
+-<script src="https://arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
+-<div class="kg-lb" id="kgLb" hidden><button type="button" class="kg-lb-x" aria-label="إغلاق">×</button><button type="button" class="kg-lb-p" aria-label="السابق">‹</button><img id="kgLbImg" src="" alt=""><button type="button" class="kg-lb-n" aria-label="التالي">›</button></div>
+-<script>
+-(function(){
+-  var data=[["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p2.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٢"],["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p3.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٣"],["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p4.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٤"],["https://arabiccontracts.com/assets/img/gallery/dcc/services-agreement.webp","عقد تقديم خدمات"],["https://arabiccontracts.com/assets/img/gallery/dcc/supply-agreement.webp","عقد توريد"],["https://arabiccontracts.com/assets/img/gallery/dcc/distribution-agreement.webp","عقد توزيع"],["https://arabiccontracts.com/assets/img/gallery/dcc/commercial-lease.webp","عقد إيجار تجاري"],["https://arabiccontracts.com/assets/img/gallery/dcc/franchise-agreement.webp","عقد امتياز تجاري"],["https://arabiccontracts.com/assets/img/gallery/dcc/consulting-agreement.webp","عقد استشارات"]];
+-  var big=document.getElementById('kgBig'),cap=document.getElementById('kgCap'),lb=document.getElementById('kgLb'),lbImg=document.getElementById('kgLbImg'),i=0;
+-  if(!big)return;
+-  function show(n){i=(n+data.length)%data.length;big.src=data[i][0];big.alt=data[i][1];cap.textContent=data[i][1];
+-    var ts=document.querySelectorAll('.kg-th');for(var k=0;k<ts.length;k++){ts[k].classList.toggle('is-on',k===i);}}
+-  document.querySelectorAll('.kg-th').forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.i);});});
+-  document.querySelector('.kg-prev').addEventListener('click',function(){show(i-1);});
+-  document.querySelector('.kg-next').addEventListener('click',function(){show(i+1);});
+-  big.addEventListener('click',function(){lbImg.src=data[i][0];lbImg.alt=data[i][1];lb.hidden=false;document.body.classList.add('kg-lock');});
+-  function close(){lb.hidden=true;document.body.classList.remove('kg-lock');}
+-  lb.querySelector('.kg-lb-x').addEventListener('click',close);
+-  lb.querySelector('.kg-lb-p').addEventListener('click',function(e){e.stopPropagation();show(i-1);lbImg.src=data[i][0];});
+-  lb.querySelector('.kg-lb-n').addEventListener('click',function(e){e.stopPropagation();show(i+1);lbImg.src=data[i][0];});
+-  lb.addEventListener('click',function(e){if(e.target===lb)close();});
+-  document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft'){show(i+1);lbImg.src=data[i][0];}if(e.key==='ArrowRight'){show(i-1);lbImg.src=data[i][0];}});
+-})();
+-</script>
+-</body>
+-</html>
+-<section class="kg-samples" id="samples">
++</div></div>
++    <section class="kg-samples" id="samples">
+       <h2>نماذج أعمال</h2>
+       <p class="kg-sub">صفحة أولى من نماذج منشورة على الموقع. البيانات التجارية وأسماء الأطراف محذوفة، ولا يُعرض أي ملف عميل.</p>
+       <div class="kg-stage"><span class="kg-feat">نموذج مميّز</span>
+@@ -200,7 +115,8 @@
+ <ul class="ai-do"><li><strong>افعل:</strong> حدد أطراف مذكرة التفاهم وصفاتهم القانونية وموضوع التعاون بدقة.</li><li><strong>افعل:</strong> وضح البنود الملزمة وغير الملزمة والمدة وآلية إنهاء المذكرة.</li><li><strong>لا تفعل:</strong> تستخدم عبارات عامة أو غامضة قد تؤدي إلى اختلاف تفسير الالتزامات بين الأطراف.</li></ul>
+ <h3>هل مذكرة التفاهم تعتبر عقدًا ملزمًا قانونًا؟</h3><p>تتحدد قوة مذكرة التفاهم وفقًا لمضمونها وصياغة بنودها وإرادة الأطراف، فقد تتضمن التزامات ملزمة أو تقتصر على تسجيل التفاهمات الأولية.</p>
+ <h3>ما الفرق بين مذكرة التفاهم والعقد النهائي؟</h3><p>تسجل مذكرة التفاهم المبادئ والتفاهمات الأولية غالبًا، بينما ينظم العقد النهائي الالتزامات التعاقدية بصورة تفصيلية، وفقًا لطبيعة العلاقة واتفاق الأطراف.</p>
+-</section><section>
++</section>
++<section>
+       <h2>1. ما هي خدمة صياغة مذكرة تفاهم بين الشركات ولمن تصلح؟</h2>
+       <p>مذكرة التفاهم تحمي مرحلة التفاوض: تمنع كل طرف من بناء توقعات لا أساس لها، وتوثق ما تم الاتفاق عليه قبل أن يصبح التزامًا كاملًا. أهم ما فيها ليس ما تقوله، بل ما تعلنه صراحةً أنه غير ملزم.</p>
+       <p><strong>لمن تصلح:</strong> الشركات التي تتفاوض على شراكة أو مشروع مشترك، والمنشآت التي تتعاون مع جهة حكومية أو تعليمية، وأي طرفين يريدان توثيق تفاهم قبل استكمال الدراسات والعقود التفصيلية.</p>
+@@ -330,6 +246,95 @@
+       <h2>16. الخلاصة</h2>
+       <p>مذكرة التفاهم أداة إدارة توقعات، لا وثيقة تشريفية. قيمتها في أنها تمنع الالتباس بين ما تم الاتفاق عليه وما يُتمنى.</p>
+       <p>القرار: اكتب في المذكرة ما هو ملزم وما ليس ملزمًا، قبل أن تكتب أي شيء آخر.</p>
++    </section><section>
++      <h2>مقالات تفصيلية في هذه الخدمة</h2>
++      <ul class="related">
++      <li><a href="https://arabiccontracts.com/services/mou/mou-vs-contract.html">مذكرة تفاهم أم عقد</a></li>
++<li><a href="https://arabiccontracts.com/services/mou/protecting-your-idea-before-partnership.html">حماية الفكرة في التفاوض</a></li>
++<li><a href="https://arabiccontracts.com/services/mou/mou-common-mistakes.html">أخطاء مذكرة التفاهم</a></li>
++      </ul>
++    </section><section>
++      <h2>خدمات مرتبطة</h2>
++      <ul class="related">
++      <li><a href="https://arabiccontracts.com/services/cooperation-agreement.html">صياغة اتفاقية تعاون بين شركتين</a></li>
++      <li><a href="https://arabiccontracts.com/services/nda.html">صياغة اتفاقية سرية وعدم إفصاح NDA</a></li>
++      <li><a href="https://arabiccontracts.com/services/contract-review.html">مراجعة العقود والاتفاقيات</a></li>
++      </ul>
++    </section></div></details>
++    <section>
++      <h2>أسئلة شائعة عن مذكرة تفاهم</h2>
++      <details class="faq-item"><summary>هل مذكرة التفاهم ملزمة قانونًا؟</summary><p>تعتمد على صياغتها. غالبًا تكون غير ملزمة في مجملها، مع بنود ملزمة صراحةً مثل السرية. نحدد ذلك بوضوح في النص.</p></details>
++      <details class="faq-item"><summary>هل يمكن تحويل المذكرة إلى عقد لاحقًا؟</summary><p>نعم، وهذا شائع. نضع في المذكرة إشارة إلى الخطوة التالية، ونصوغ العقد النهائي بما يتوافق مع ما ورد فيها.</p></details>
++      <details class="faq-item"><summary>كم تستغرق صياغة المذكرة؟</summary><p>المدة المعتادة 48 ساعة من استلام نطاق التعاون وبيانات الأطراف.</p></details>
++      <details class="faq-item"><summary>هل نحتاج مذكرة أم اتفاقية مباشرة؟</summary><p>إذا كان التعاون جاهزًا للتنفيذ ومحددًا، فالأنسب اتفاقية أو عقد. المذكرة للمرحلة التي تسبق التحديد الكامل.</p></details>
++      <details class="faq-item"><summary>هل يمكن تعديل المذكرة بعد التوقيع؟</summary><p>نعم، بتعديل مكتوب وموقّع من الطرفين. التعديل بالمراسلة الإلكترونية قد لا يُعتمد إذا نصّت المذكرة على الكتابة الموقّعة.</p></details>
+     </section>
+-    </div></details>
+-    
+\ No newline at end of file
++    
++    
++<p class="updated">آخر تحديث: <time datetime="2026-12-21">21 ديسمبر 2026</time></p>
++  </article>
++  <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
++      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D9%85%D8%B0%D9%83%D8%B1%D8%A9%20%D8%AA%D9%81%D8%A7%D9%87%D9%85%20%D8%A8%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      </div>
++    </aside>
++  <section class="kg-trust wrap">
++    <h2>لماذا تتعامل معنا</h2>
++    <ul class="kg-trust-list">
++      <li>الدفع بعد الاستلام والقبول</li>
++      <li>أكثر من ٢٠ سنة خبرة</li>
++      <li>٤٨ ساعة تسليم</li>
++      <li>تعامل عن بُعد</li>
++    </ul>
++  </section>
++  <a class="kg-wa" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20" rel="noopener" target="_blank" aria-label="اطلب الخدمة على واتساب">
++    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.6-1.1a.6.6 0 0 0 0-.6c0-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.2 5.3 5.3 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></svg>
++    <span>اطلب الخدمة</span>
++  </a>
++</main>
++<footer class="site-footer">
++  <div class="wrap">
++    <div class="foot-col">
++      <img class="foot-logo" src="https://arabiccontracts.com/assets/img/logo-horizontal-dark.svg" alt="محامي عقود" width="180" height="60" loading="lazy" decoding="async">
++      <p>صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.</p>
++      <p class="note">الخدمة صياغة ومراجعة واستشارة تعاقدية، ولا تشمل الترافع أمام المحاكم.</p>
++    </div>
++    <div class="foot-col">
++      <p class="foot-title">روابط</p>
++      <ul>
++        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
++        <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
++        <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
++        <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
++        <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
++      </ul>
++    </div>
++  </div>
++  <div class="wrap foot-bottom">
++    <p>© <span id="year">2026</span> محامي عقود. جميع الحقوق محفوظة.</p>
++  </div>
++</footer>
++<script src="https://arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
++<div class="kg-lb" id="kgLb" hidden><button type="button" class="kg-lb-x" aria-label="إغلاق">×</button><button type="button" class="kg-lb-p" aria-label="السابق">‹</button><img id="kgLbImg" src="" alt=""><button type="button" class="kg-lb-n" aria-label="التالي">›</button></div>
++<script>
++(function(){
++  var data=[["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p2.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٢"],["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p3.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٣"],["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p4.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٤"],["https://arabiccontracts.com/assets/img/gallery/dcc/services-agreement.webp","عقد تقديم خدمات"],["https://arabiccontracts.com/assets/img/gallery/dcc/supply-agreement.webp","عقد توريد"],["https://arabiccontracts.com/assets/img/gallery/dcc/distribution-agreement.webp","عقد توزيع"],["https://arabiccontracts.com/assets/img/gallery/dcc/commercial-lease.webp","عقد إيجار تجاري"],["https://arabiccontracts.com/assets/img/gallery/dcc/franchise-agreement.webp","عقد امتياز تجاري"],["https://arabiccontracts.com/assets/img/gallery/dcc/consulting-agreement.webp","عقد استشارات"]];
++  var big=document.getElementById('kgBig'),cap=document.getElementById('kgCap'),lb=document.getElementById('kgLb'),lbImg=document.getElementById('kgLbImg'),i=0;
++  if(!big)return;
++  function show(n){i=(n+data.length)%data.length;big.src=data[i][0];big.alt=data[i][1];cap.textContent=data[i][1];
++    var ts=document.querySelectorAll('.kg-th');for(var k=0;k<ts.length;k++){ts[k].classList.toggle('is-on',k===i);}}
++  document.querySelectorAll('.kg-th').forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.i);});});
++  document.querySelector('.kg-prev').addEventListener('click',function(){show(i-1);});
++  document.querySelector('.kg-next').addEventListener('click',function(){show(i+1);});
++  big.addEventListener('click',function(){lbImg.src=data[i][0];lbImg.alt=data[i][1];lb.hidden=false;document.body.classList.add('kg-lock');});
++  function close(){lb.hidden=true;document.body.classList.remove('kg-lock');}
++  lb.querySelector('.kg-lb-x').addEventListener('click',close);
++  lb.querySelector('.kg-lb-p').addEventListener('click',function(e){e.stopPropagation();show(i-1);lbImg.src=data[i][0];});
++  lb.querySelector('.kg-lb-n').addEventListener('click',function(e){e.stopPropagation();show(i+1);lbImg.src=data[i][0];});
++  lb.addEventListener('click',function(e){if(e.target===lb)close();});
++  document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft'){show(i+1);lbImg.src=data[i][0];}if(e.key==='ArrowRight'){show(i-1);lbImg.src=data[i][0];}});
++})();
++</script>
++</body>
++</html>
+diff --git a/services/nda.html b/services/nda.html
+index 1cbe6cf..e1b79be 100644
+--- a/services/nda.html
++++ b/services/nda.html
+@@ -26,7 +26,7 @@
+   <link rel="icon" href="https://arabiccontracts.com/assets/img/logo-icon.svg" type="image/svg+xml">
+   <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
+   <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+-  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222u">
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222v">
+   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/nda.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"صياغة اتفاقية سرية وعدم إفصاح NDA","item":"https://arabiccontracts.com/services/nda.html"}]}]}</script>
+   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل أحتاج اتفاقية قبل عرض فكرتي؟","acceptedAnswer":{"@type":"Answer","text":"نعم، إذا كانت الفكرة قابلة للتقليد. الاتفاقية تحدد ما أُفصح عنه ومدة الالتزام، وهذا يفيد حتى لو لم يحدث إخلال."}},{"@type":"Question","name":"هل الاتفاقية تحمي كل ما أذكره؟","acceptedAnswer":{"@type":"Answer","text":"تحمي ما يشمله التعريف. لذلك نضع تعريفًا واضحًا وجدولًا للمعلومات الحساسة عند الحاجة."}},{"@type":"Question","name":"ما المدة المعتادة للالتزام؟","acceptedAnswer":{"@type":"Answer","text":"تختلف بحسب نوع المعلومة. الشائع من سنتين إلى خمس سنوات بعد انتهاء العلاقة، ويمكن تقسيم المدة بحسب نوع المعلومة."}},{"@type":"Question","name":"هل تصلح للتوظيف؟","acceptedAnswer":{"@type":"Answer","text":"نعم، مع تعديلات تناسب علاقة العمل، ويمكن أن تكون جزءًا من عقد العمل أو وثيقة منفصلة."}},{"@type":"Question","name":"هل يمكن توقيع اتفاقية سرية إلكترونيًا؟","acceptedAnswer":{"@type":"Answer","text":"نعم، التوقيع الإلكتروني مقبول في كثير من الحالات، ما لم يشترط النظام أو الجهة المعنية توقيعًا أصليًا أو تصديقًا."}}]}</script>
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
+@@ -64,7 +64,32 @@
+     </nav></div>
+   
+   <article class="wrap page">
+-    <div class="page-head"><div class="page-head-copy"><h1>اتفاقية سرية وعدم إفصاح (NDA)</h1><div class="answer"><p class="q">ما هي خدمة صياغة اتفاقية سرية وعدم إفصاح؟</p><p>اتفاقية عدم الإفصاح تُوقَّع قبل تبادل المعلومات لا بعده، وتحدد ما هو سري، وما يجوز فعله به، ومدته، واستثناءاته. نصوغ اتفاقيات سرية باتجاه واحد أو اتجاهين للتفاوض والتوظيف والشراكة، ونسلّم مسودة قابلة للتوقيع مع مذكرة توضح ما يحمي كل طرف.</p></div></div>
++    <div class="page-head"><div class="page-head-copy"><h1>اتفاقية سرية وعدم إفصاح (NDA)</h1>
++<section class="ai-answer">
++<p class="ai-direct"><strong>اتفاقية عدم الإفصاح هي وثيقة قانونية تحدد المعلومات السرية وتمنع استخدامها أو كشفها دون تصريح.</strong></p>
++<p>تُستخدم اتفاقية عدم الإفصاح لتنظيم تداول المعلومات الحساسة بين الأطراف أثناء التفاوض أو تنفيذ المشروعات أو إقامة علاقات العمل والتعاون التجاري. وتتطلب صياغتها تحديد المعلومات التي يشملها الالتزام بالسرية، والغرض المسموح باستخدامها من أجله، والأشخاص المصرح لهم بالاطلاع عليها، ومدة الالتزام، والاستثناءات التي لا تخضع للسرية. كما ينبغي تنظيم التعامل مع المستندات والملفات والبيانات بعد انتهاء العلاقة، وتحديد المسؤولية عن الإفصاح غير المصرح به. وتختلف الصياغة بحسب طبيعة المعلومات والعلاقة بين الأطراف.</p>
++<ul class="ai-do"><li><strong>افعل:</strong> عرّف المعلومات السرية بطريقة واضحة ومحددة.</li><li><strong>افعل:</strong> حدد مدة السرية ونطاق الاستخدام المسموح والاستثناءات.</li><li><strong>لا تفعل:</strong> تعتمد على عبارة عامة تمنع الإفصاح دون تحديد المعلومات والالتزامات بدقة.</li></ul>
++<h3>متى أحتاج إلى اتفاقية عدم إفصاح؟</h3><p>تحتاج إليها عند مشاركة معلومات تجارية أو تقنية أو مالية أو تشغيلية غير معلنة مع طرف آخر، خصوصًا أثناء المفاوضات أو التعاون أو تنفيذ مشروع مشترك.</p>
++<h3>هل اتفاقية NDA ملزمة قانونًا في مصر؟</h3><p>يمكن أن تكون الاتفاقية ملزمة متى استوفت شروط انعقاد العقد وصحته، وكانت التزاماتها واضحة ومشروعة، مع مراعاة طبيعة العلاقة والأحكام القانونية واجبة التطبيق.</p>
++</section>
++<section class="nda-method">
++<h2>متى تحتاج اتفاقية عدم إفصاح؟</h2>
++<table>
++  <tr><th>الحالة</th><th>هل تحتاج NDA؟</th></tr>
++  <tr><td>مشاركة خطة عمل أو بيانات عملاء مع طرف خارجي</td><td>نعم</td></tr>
++  <tr><td>مفاوضات شراكة قبل التوقيع</td><td>نعم</td></tr>
++  <tr><td>معلومات معلنة بالفعل للعامة</td><td>لا، لأنها خارج نطاق السرية</td></tr>
++</table>
++<h2>ما الذي تحميه الاتفاقية وما الذي لا تحميه؟</h2>
++<table>
++  <tr><th>تحمي</th><th>لا تحمي</th></tr>
++  <tr><td>المعلومات التي يعرّفها الطرفان بأنها سرية</td><td>المعلومات المعروفة قبل التعامل أو المنشورة</td></tr>
++  <tr><td>الالتزام بالمدة المتفق عليها</td><td>الاستشارة القانونية لحالة بعينها</td></tr>
++</table>
++<h3>ما هي اتفاقية عدم الإفصاح؟</h3>
++<p>اتفاقية عدم الإفصاح عقد بين طرفين، واحد منهم بيفصح عن معلومات والثاني بيتعهد بالحفاظ عليها وعدم استعمالها لغير الغرض المتفق عليه.</p>
++</section>
++<div class="answer"><p class="q">ما هي خدمة صياغة اتفاقية سرية وعدم إفصاح؟</p><p>اتفاقية عدم الإفصاح تُوقَّع قبل تبادل المعلومات لا بعده، وتحدد ما هو سري، وما يجوز فعله به، ومدته، واستثناءاته. نصوغ اتفاقيات سرية باتجاه واحد أو اتجاهين للتفاوض والتوظيف والشراكة، ونسلّم مسودة قابلة للتوقيع مع مذكرة توضح ما يحمي كل طرف.</p></div>
+     <div class="kg-meta" aria-label="تفاصيل الخدمة">
+       <div class="kg-m"><span class="kg-k">المدة</span><span class="kg-v">٤٨ ساعة من استلام المعلومات الكاملة</span></div>
+       <div class="kg-m"><span class="kg-k">التعديلات</span><span class="kg-v">دورة تعديل واحدة مشمولة</span></div>
+@@ -81,100 +106,8 @@
+         <li>تنبيه للخطوات الشكلية المطلوبة داخل الدولة المعنية، إن وجدت.</li>
+       </ul>
+     </section>
+-</div>
+-<section>
+-      <h3>نموذج اتفاقية عدم إفصاح: إيه اللي بتاخده مجانًا وإيه اللي بيتصاغ</h3>
+-      <p>البنود الخمسة الأساسية مشروحة بالتفصيل في الأقسام اللي فوق، وتقدر تبني عليها. المسودة القابلة للتوقيع تُصاغ على حالتك: أطراف الاتفاقية، والمعلومات المشمولة، ومدتها، والاستثناءات، والقانون الذي يحكمها.</p>
+-      <h2>أسئلة شائعة عن اتفاقية سرية وعدم إفصاح</h2>
+-      <details class="faq-item"><summary>هل أحتاج اتفاقية قبل عرض فكرتي؟</summary><p>نعم، إذا كانت الفكرة قابلة للتقليد. الاتفاقية تحدد ما أُفصح عنه ومدة الالتزام، وهذا يفيد حتى لو لم يحدث إخلال.</p></details>
+-      <details class="faq-item"><summary>هل الاتفاقية تحمي كل ما أذكره؟</summary><p>تحمي ما يشمله التعريف. لذلك نضع تعريفًا واضحًا وجدولًا للمعلومات الحساسة عند الحاجة.</p></details>
+-      <details class="faq-item"><summary>ما المدة المعتادة للالتزام؟</summary><p>تختلف بحسب نوع المعلومة. الشائع من سنتين إلى خمس سنوات بعد انتهاء العلاقة، ويمكن تقسيم المدة بحسب نوع المعلومة.</p></details>
+-      <details class="faq-item"><summary>هل تصلح للتوظيف؟</summary><p>نعم، مع تعديلات تناسب علاقة العمل، ويمكن أن تكون جزءًا من عقد العمل أو وثيقة منفصلة.</p></details>
+-      <details class="faq-item"><summary>هل يمكن توقيع اتفاقية سرية إلكترونيًا؟</summary><p>نعم، التوقيع الإلكتروني مقبول في كثير من الحالات، ما لم يشترط النظام أو الجهة المعنية توقيعًا أصليًا أو تصديقًا.</p></details>
+-    </section>
+-    <section>
+-      <h2>مقالات تفصيلية في هذه الخدمة</h2>
+-      <ul class="related">
+-      <li><a href="https://arabiccontracts.com/services/nda/when-you-need-an-nda.html">متى تحتاج اتفاقية سرية</a></li>
+-<li><a href="https://arabiccontracts.com/services/nda/nda-common-mistakes.html">أخطاء اتفاقيات السرية</a></li>
+-      </ul>
+-    </section>
+-    <section>
+-      <h2>خدمات مرتبطة</h2>
+-      <ul class="related">
+-      <li><a href="https://arabiccontracts.com/services/cooperation-agreement.html">صياغة اتفاقية تعاون بين شركتين</a></li>
+-      <li><a href="https://arabiccontracts.com/services/employment-contracts.html">صياغة عقود العمل</a></li>
+-      <li><a href="https://arabiccontracts.com/services/contract-review.html">مراجعة العقود والاتفاقيات</a></li>
+-      </ul>
+-    </section>
+-<p class="updated">آخر تحديث: <time datetime="2026-12-21">21 ديسمبر 2026</time></p>
+-  </article>
+-  <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9%20%D8%B3%D8%B1%D9%8A%D8%A9%20%D9%88%D8%B9%D8%AF%D9%85%20%D8%A5%D9%81%D8%B5%D8%A7%D8%AD%20NDA" rel="noopener" target="_blank">اطلب عرض سعر</a>
+-      </div>
+-    </aside>
+-  <section class="kg-trust wrap">
+-    <h2>لماذا تتعامل معنا</h2>
+-    <ul class="kg-trust-list">
+-      <li>الدفع بعد الاستلام والقبول</li>
+-      <li>أكثر من ٢٠ سنة خبرة</li>
+-      <li>٤٨ ساعة تسليم</li>
+-      <li>تعامل عن بُعد</li>
+-    </ul>
+-  </section>
+-  <a class="kg-wa" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20" rel="noopener" target="_blank" aria-label="اطلب الخدمة على واتساب">
+-    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.6-1.1a.6.6 0 0 0 0-.6c0-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.2 5.3 5.3 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></svg>
+-    <span>اطلب الخدمة</span>
+-  </a>
+-</main>
+-<footer class="site-footer">
+-  <div class="wrap">
+-    <div class="foot-col">
+-      <img class="foot-logo" src="https://arabiccontracts.com/assets/img/logo-horizontal-dark.svg" alt="محامي عقود" width="180" height="60" loading="lazy" decoding="async">
+-      <p>صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.</p>
+-      <p class="note">الخدمة صياغة ومراجعة واستشارة تعاقدية، ولا تشمل الترافع أمام المحاكم.</p>
+-    </div>
+-    <div class="foot-col">
+-      <p class="foot-title">روابط</p>
+-      <ul>
+-        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
+-        <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
+-        <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
+-        <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+-        <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+-        <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+-      </ul>
+-    </div>
+-  </div>
+-  <div class="wrap foot-bottom">
+-    <p>© <span id="year">2026</span> محامي عقود. جميع الحقوق محفوظة.</p>
+-  </div>
+-</footer>
+-<script src="https://arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
+-<div class="kg-lb" id="kgLb" hidden><button type="button" class="kg-lb-x" aria-label="إغلاق">×</button><button type="button" class="kg-lb-p" aria-label="السابق">‹</button><img id="kgLbImg" src="" alt=""><button type="button" class="kg-lb-n" aria-label="التالي">›</button></div>
+-<script>
+-(function(){
+-  var data=[["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p2.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٢"],["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p3.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٣"],["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p4.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٤"],["https://arabiccontracts.com/assets/img/gallery/dcc/services-agreement.webp","عقد تقديم خدمات"],["https://arabiccontracts.com/assets/img/gallery/dcc/supply-agreement.webp","عقد توريد"],["https://arabiccontracts.com/assets/img/gallery/dcc/distribution-agreement.webp","عقد توزيع"],["https://arabiccontracts.com/assets/img/gallery/dcc/commercial-lease.webp","عقد إيجار تجاري"],["https://arabiccontracts.com/assets/img/gallery/dcc/franchise-agreement.webp","عقد امتياز تجاري"],["https://arabiccontracts.com/assets/img/gallery/dcc/consulting-agreement.webp","عقد استشارات"]];
+-  var big=document.getElementById('kgBig'),cap=document.getElementById('kgCap'),lb=document.getElementById('kgLb'),lbImg=document.getElementById('kgLbImg'),i=0;
+-  if(!big)return;
+-  function show(n){i=(n+data.length)%data.length;big.src=data[i][0];big.alt=data[i][1];cap.textContent=data[i][1];
+-    var ts=document.querySelectorAll('.kg-th');for(var k=0;k<ts.length;k++){ts[k].classList.toggle('is-on',k===i);}}
+-  document.querySelectorAll('.kg-th').forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.i);});});
+-  document.querySelector('.kg-prev').addEventListener('click',function(){show(i-1);});
+-  document.querySelector('.kg-next').addEventListener('click',function(){show(i+1);});
+-  big.addEventListener('click',function(){lbImg.src=data[i][0];lbImg.alt=data[i][1];lb.hidden=false;document.body.classList.add('kg-lock');});
+-  function close(){lb.hidden=true;document.body.classList.remove('kg-lock');}
+-  lb.querySelector('.kg-lb-x').addEventListener('click',close);
+-  lb.querySelector('.kg-lb-p').addEventListener('click',function(e){e.stopPropagation();show(i-1);lbImg.src=data[i][0];});
+-  lb.querySelector('.kg-lb-n').addEventListener('click',function(e){e.stopPropagation();show(i+1);lbImg.src=data[i][0];});
+-  lb.addEventListener('click',function(e){if(e.target===lb)close();});
+-  document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft'){show(i+1);lbImg.src=data[i][0];}if(e.key==='ArrowRight'){show(i-1);lbImg.src=data[i][0];}});
+-})();
+-</script>
+-</body>
+-</html>
+-<section class="kg-samples" id="samples">
++</div></div>
++    <section class="kg-samples" id="samples">
+       <h2>نماذج أعمال</h2>
+       <p class="kg-sub">صفحة أولى من نماذج منشورة على الموقع. البيانات التجارية وأسماء الأطراف محذوفة، ولا يُعرض أي ملف عميل.</p>
+       <div class="kg-stage"><span class="kg-feat">نموذج مميّز</span>
+@@ -194,8 +127,13 @@
+         <li><strong>ملاحظاتك ثم النسخة المعدّلة.</strong> ترسل ملاحظاتك في قائمة مكتوبة، ونعيد النسخة في دورة التعديل المشمولة.</li>
+       </ol>
+     </section>
+-<details class="kg-more"><summary>التفاصيل الكاملة<span class="kg-more-n">16 بندًا</span></summary><div class="kg-more-body">
+-
++<details class="kg-more"><summary>التفاصيل الكاملة<span class="kg-more-n">18 بندًا</span></summary><div class="kg-more-body"><section class="ai-answer">
++<p class="ai-direct"><strong>اتفاقية عدم الإفصاح هي وثيقة قانونية تحدد المعلومات السرية وتمنع استخدامها أو كشفها دون تصريح.</strong></p>
++<p>تُستخدم اتفاقية عدم الإفصاح لتنظيم تداول المعلومات الحساسة بين الأطراف أثناء التفاوض أو تنفيذ المشروعات أو إقامة علاقات العمل والتعاون التجاري. وتتطلب صياغتها تحديد المعلومات التي يشملها الالتزام بالسرية، والغرض المسموح باستخدامها من أجله، والأشخاص المصرح لهم بالاطلاع عليها، ومدة الالتزام، والاستثناءات التي لا تخضع للسرية. كما ينبغي تنظيم التعامل مع المستندات والملفات والبيانات بعد انتهاء العلاقة، وتحديد المسؤولية عن الإفصاح غير المصرح به. وتختلف الصياغة بحسب طبيعة المعلومات والعلاقة بين الأطراف.</p>
++<ul class="ai-do"><li><strong>افعل:</strong> عرّف المعلومات السرية بطريقة واضحة ومحددة.</li><li><strong>افعل:</strong> حدد مدة السرية ونطاق الاستخدام المسموح والاستثناءات.</li><li><strong>لا تفعل:</strong> تعتمد على عبارة عامة تمنع الإفصاح دون تحديد المعلومات والالتزامات بدقة.</li></ul>
++<h3>متى أحتاج إلى اتفاقية عدم إفصاح؟</h3><p>تحتاج إليها عند مشاركة معلومات تجارية أو تقنية أو مالية أو تشغيلية غير معلنة مع طرف آخر، خصوصًا أثناء المفاوضات أو التعاون أو تنفيذ مشروع مشترك.</p>
++<h3>هل اتفاقية NDA ملزمة قانونًا في مصر؟</h3><p>يمكن أن تكون الاتفاقية ملزمة متى استوفت شروط انعقاد العقد وصحته، وكانت التزاماتها واضحة ومشروعة، مع مراعاة طبيعة العلاقة والأحكام القانونية واجبة التطبيق.</p>
++</section>
+ <section class="nda-method">
+ <h2>متى تحتاج اتفاقية عدم إفصاح؟</h2>
+ <table>
+@@ -213,13 +151,8 @@
+ <h3>ما هي اتفاقية عدم الإفصاح؟</h3>
+ <p>اتفاقية عدم الإفصاح عقد بين طرفين، واحد منهم بيفصح عن معلومات والثاني بيتعهد بالحفاظ عليها وعدم استعمالها لغير الغرض المتفق عليه.</p>
+ </section>
+-<section class="ai-answer">
+-<p class="ai-direct"><strong>اتفاقية عدم الإفصاح هي وثيقة قانونية تحدد المعلومات السرية وتمنع استخدامها أو كشفها دون تصريح.</strong></p>
+-<p>تُستخدم اتفاقية عدم الإفصاح لتنظيم تداول المعلومات الحساسة بين الأطراف أثناء التفاوض أو تنفيذ المشروعات أو إقامة علاقات العمل والتعاون التجاري. وتتطلب صياغتها تحديد المعلومات التي يشملها الالتزام بالسرية، والغرض المسموح باستخدامها من أجله، والأشخاص المصرح لهم بالاطلاع عليها، ومدة الالتزام، والاستثناءات التي لا تخضع للسرية. كما ينبغي تنظيم التعامل مع المستندات والملفات والبيانات بعد انتهاء العلاقة، وتحديد المسؤولية عن الإفصاح غير المصرح به. وتختلف الصياغة بحسب طبيعة المعلومات والعلاقة بين الأطراف.</p>
+-<ul class="ai-do"><li><strong>افعل:</strong> عرّف المعلومات السرية بطريقة واضحة ومحددة.</li><li><strong>افعل:</strong> حدد مدة السرية ونطاق الاستخدام المسموح والاستثناءات.</li><li><strong>لا تفعل:</strong> تعتمد على عبارة عامة تمنع الإفصاح دون تحديد المعلومات والالتزامات بدقة.</li></ul>
+-<h3>متى أحتاج إلى اتفاقية عدم إفصاح؟</h3><p>تحتاج إليها عند مشاركة معلومات تجارية أو تقنية أو مالية أو تشغيلية غير معلنة مع طرف آخر، خصوصًا أثناء المفاوضات أو التعاون أو تنفيذ مشروع مشترك.</p>
+-<h3>هل اتفاقية NDA ملزمة قانونًا في مصر؟</h3><p>يمكن أن تكون الاتفاقية ملزمة متى استوفت شروط انعقاد العقد وصحته، وكانت التزاماتها واضحة ومشروعة، مع مراعاة طبيعة العلاقة والأحكام القانونية واجبة التطبيق.</p>
+-</section><section>
++
++<section>
+       <h2>1. ما هي خدمة صياغة اتفاقية سرية وعدم إفصاح NDA ولمن تصلح؟</h2>
+       <p>المعلومة التي تُكشف لا يمكن استرجاعها. الاتفاقية لا تمنع الكشف، لكنها تجعل له نتيجة، وتحدد بوضوح ما هو سر وما ليس سرًا، حتى لا يصبح كل شيء محل نزاع لاحقًا.</p>
+       <p><strong>لمن تصلح:</strong> الشركات التي تتفاوض على شراكة أو توريد، وأصحاب الأفكار والمشاريع الذين يعرضون فكرتهم على مستثمر أو مطور، والشركات التي توظف أشخاصًا يطّلعون على بيانات حساسة.</p>
+@@ -349,6 +282,96 @@
+       <h2>16. الخلاصة</h2>
+       <p>الاتفاقية السرية لا تمنع الكشف، لكنها تحدد ما هو سر، وما يترتب على إفشائه. بلا هذه الحدود، تصبح الحماية كلمة عامة.</p>
+       <p>القرار: حدد المعلومات السرية كتابةً قبل أن تعرضها على أي طرف.</p>
++    </section><section>
++      <h2>مقالات تفصيلية في هذه الخدمة</h2>
++      <ul class="related">
++      <li><a href="https://arabiccontracts.com/services/nda/when-you-need-an-nda.html">متى تحتاج اتفاقية سرية</a></li>
++<li><a href="https://arabiccontracts.com/services/nda/nda-common-mistakes.html">أخطاء اتفاقيات السرية</a></li>
++      </ul>
++    </section><section>
++      <h2>خدمات مرتبطة</h2>
++      <ul class="related">
++      <li><a href="https://arabiccontracts.com/services/cooperation-agreement.html">صياغة اتفاقية تعاون بين شركتين</a></li>
++      <li><a href="https://arabiccontracts.com/services/employment-contracts.html">صياغة عقود العمل</a></li>
++      <li><a href="https://arabiccontracts.com/services/contract-review.html">مراجعة العقود والاتفاقيات</a></li>
++      </ul>
++    </section></div></details>
++    <section>
++      <h3>نموذج اتفاقية عدم إفصاح: إيه اللي بتاخده مجانًا وإيه اللي بيتصاغ</h3>
++      <p>البنود الخمسة الأساسية مشروحة بالتفصيل في الأقسام اللي فوق، وتقدر تبني عليها. المسودة القابلة للتوقيع تُصاغ على حالتك: أطراف الاتفاقية، والمعلومات المشمولة، ومدتها، والاستثناءات، والقانون الذي يحكمها.</p>
++      <h2>أسئلة شائعة عن اتفاقية سرية وعدم إفصاح</h2>
++      <details class="faq-item"><summary>هل أحتاج اتفاقية قبل عرض فكرتي؟</summary><p>نعم، إذا كانت الفكرة قابلة للتقليد. الاتفاقية تحدد ما أُفصح عنه ومدة الالتزام، وهذا يفيد حتى لو لم يحدث إخلال.</p></details>
++      <details class="faq-item"><summary>هل الاتفاقية تحمي كل ما أذكره؟</summary><p>تحمي ما يشمله التعريف. لذلك نضع تعريفًا واضحًا وجدولًا للمعلومات الحساسة عند الحاجة.</p></details>
++      <details class="faq-item"><summary>ما المدة المعتادة للالتزام؟</summary><p>تختلف بحسب نوع المعلومة. الشائع من سنتين إلى خمس سنوات بعد انتهاء العلاقة، ويمكن تقسيم المدة بحسب نوع المعلومة.</p></details>
++      <details class="faq-item"><summary>هل تصلح للتوظيف؟</summary><p>نعم، مع تعديلات تناسب علاقة العمل، ويمكن أن تكون جزءًا من عقد العمل أو وثيقة منفصلة.</p></details>
++      <details class="faq-item"><summary>هل يمكن توقيع اتفاقية سرية إلكترونيًا؟</summary><p>نعم، التوقيع الإلكتروني مقبول في كثير من الحالات، ما لم يشترط النظام أو الجهة المعنية توقيعًا أصليًا أو تصديقًا.</p></details>
+     </section>
+-    </div></details>
+-    
+\ No newline at end of file
++    
++    
++<p class="updated">آخر تحديث: <time datetime="2026-12-21">21 ديسمبر 2026</time></p>
++  </article>
++  <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
++      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9%20%D8%B3%D8%B1%D9%8A%D8%A9%20%D9%88%D8%B9%D8%AF%D9%85%20%D8%A5%D9%81%D8%B5%D8%A7%D8%AD%20NDA" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      </div>
++    </aside>
++  <section class="kg-trust wrap">
++    <h2>لماذا تتعامل معنا</h2>
++    <ul class="kg-trust-list">
++      <li>الدفع بعد الاستلام والقبول</li>
++      <li>أكثر من ٢٠ سنة خبرة</li>
++      <li>٤٨ ساعة تسليم</li>
++      <li>تعامل عن بُعد</li>
++    </ul>
++  </section>
++  <a class="kg-wa" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20" rel="noopener" target="_blank" aria-label="اطلب الخدمة على واتساب">
++    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.6-1.1a.6.6 0 0 0 0-.6c0-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.2 5.3 5.3 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></svg>
++    <span>اطلب الخدمة</span>
++  </a>
++</main>
++<footer class="site-footer">
++  <div class="wrap">
++    <div class="foot-col">
++      <img class="foot-logo" src="https://arabiccontracts.com/assets/img/logo-horizontal-dark.svg" alt="محامي عقود" width="180" height="60" loading="lazy" decoding="async">
++      <p>صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.</p>
++      <p class="note">الخدمة صياغة ومراجعة واستشارة تعاقدية، ولا تشمل الترافع أمام المحاكم.</p>
++    </div>
++    <div class="foot-col">
++      <p class="foot-title">روابط</p>
++      <ul>
++        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
++        <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
++        <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
++        <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
++        <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
++      </ul>
++    </div>
++  </div>
++  <div class="wrap foot-bottom">
++    <p>© <span id="year">2026</span> محامي عقود. جميع الحقوق محفوظة.</p>
++  </div>
++</footer>
++<script src="https://arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
++<div class="kg-lb" id="kgLb" hidden><button type="button" class="kg-lb-x" aria-label="إغلاق">×</button><button type="button" class="kg-lb-p" aria-label="السابق">‹</button><img id="kgLbImg" src="" alt=""><button type="button" class="kg-lb-n" aria-label="التالي">›</button></div>
++<script>
++(function(){
++  var data=[["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p2.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٢"],["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p3.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٣"],["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p4.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٤"],["https://arabiccontracts.com/assets/img/gallery/dcc/services-agreement.webp","عقد تقديم خدمات"],["https://arabiccontracts.com/assets/img/gallery/dcc/supply-agreement.webp","عقد توريد"],["https://arabiccontracts.com/assets/img/gallery/dcc/distribution-agreement.webp","عقد توزيع"],["https://arabiccontracts.com/assets/img/gallery/dcc/commercial-lease.webp","عقد إيجار تجاري"],["https://arabiccontracts.com/assets/img/gallery/dcc/franchise-agreement.webp","عقد امتياز تجاري"],["https://arabiccontracts.com/assets/img/gallery/dcc/consulting-agreement.webp","عقد استشارات"]];
++  var big=document.getElementById('kgBig'),cap=document.getElementById('kgCap'),lb=document.getElementById('kgLb'),lbImg=document.getElementById('kgLbImg'),i=0;
++  if(!big)return;
++  function show(n){i=(n+data.length)%data.length;big.src=data[i][0];big.alt=data[i][1];cap.textContent=data[i][1];
++    var ts=document.querySelectorAll('.kg-th');for(var k=0;k<ts.length;k++){ts[k].classList.toggle('is-on',k===i);}}
++  document.querySelectorAll('.kg-th').forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.i);});});
++  document.querySelector('.kg-prev').addEventListener('click',function(){show(i-1);});
++  document.querySelector('.kg-next').addEventListener('click',function(){show(i+1);});
++  big.addEventListener('click',function(){lbImg.src=data[i][0];lbImg.alt=data[i][1];lb.hidden=false;document.body.classList.add('kg-lock');});
++  function close(){lb.hidden=true;document.body.classList.remove('kg-lock');}
++  lb.querySelector('.kg-lb-x').addEventListener('click',close);
++  lb.querySelector('.kg-lb-p').addEventListener('click',function(e){e.stopPropagation();show(i-1);lbImg.src=data[i][0];});
++  lb.querySelector('.kg-lb-n').addEventListener('click',function(e){e.stopPropagation();show(i+1);lbImg.src=data[i][0];});
++  lb.addEventListener('click',function(e){if(e.target===lb)close();});
++  document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft'){show(i+1);lbImg.src=data[i][0];}if(e.key==='ArrowRight'){show(i-1);lbImg.src=data[i][0];}});
++})();
++</script>
++</body>
++</html>
+diff --git a/services/services-contracts.html b/services/services-contracts.html
+index 510032c..b03ecd3 100644
+--- a/services/services-contracts.html
++++ b/services/services-contracts.html
+@@ -26,7 +26,7 @@
+   <link rel="icon" href="https://arabiccontracts.com/assets/img/logo-icon.svg" type="image/svg+xml">
+   <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
+   <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+-  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222u">
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261222v">
+   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/services-contracts.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"صياغة عقود تقديم الخدمات","item":"https://arabiccontracts.com/services/services-contracts.html"}]}]}</script>
+   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل يصلح العقد للخدمات الشهرية؟","acceptedAnswer":{"@type":"Answer","text":"نعم، مع تحديد المخرجات الشهرية والتقارير وإجراء التجديد والإنهاء."}},{"@type":"Question","name":"من يملك المخرجات؟","acceptedAnswer":{"@type":"Answer","text":"يُحدد في العقد. الشائع انتقالها للعميل بعد السداد الكامل، مع حق استخدام عام لمقدم الخدمة إن اتفق الطرفان."}},{"@type":"Question","name":"كيف تُحسب التعديلات؟","acceptedAnswer":{"@type":"Answer","text":"بموافقة مكتوبة وتقدير للوقت والمقابل قبل التنفيذ، مع حد لعدد الدورات المشمولة في المقابل الأساسي."}},{"@type":"Question","name":"هل يشمل العقد بند سرية؟","acceptedAnswer":{"@type":"Answer","text":"نعم، ويشمل بيانات العميل، مع التزام بحذفها عند انتهاء العقد إن طُلب ذلك."}},{"@type":"Question","name":"هل يمكن تعديل العقد بعد بدء التنفيذ؟","acceptedAnswer":{"@type":"Answer","text":"نعم، بملحق تعديل موقّع يحدد ما تغيّر من نطاق أو مقابل أو موعد. التعديل الشفهي يترك الطرفين بلا مرجع عند الخلاف."}}]}</script>
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
+@@ -65,7 +65,13 @@
+   
+   <article class="wrap page">
+     <div class="page-head"><div class="page-head-copy"><h1>صياغة عقود تقديم الخدمات</h1>
+-<div class="answer"><p class="q">ما هي خدمة صياغة عقود تقديم الخدمات؟</p><p>عقد الخدمات يحدد نطاق الخدمة والمخرجات والمقابل والدفعات ومعايير القبول قبل البدء، وهذا ما يمنع توسّع النطاق بلا مقابل. نصوغ عقود الخدمات الاستشارية والتسويقية والتقنية والتدريبية، مع ملحق مخرجات وجدول دفعات، والتسليم المعتاد خلال ٤٨ ساعة.</p></div></div>
++<section class="ai-answer">
++<p class="ai-direct"><strong>عقد الخدمات ينظم العلاقة بين مقدم الخدمة والعميل ويحدد الأعمال المطلوبة والتزامات الطرفين وشروط التنفيذ والاستحقاق.</strong></p>
++<p>عقد الخدمات هو اتفاق يحدد طبيعة الخدمات التي يقدمها طرف إلى طرف آخر، ويوضح نطاق العمل والنتائج المطلوبة والمواعيد والمسؤوليات المتبادلة. ويتولى مقدم الخدمة تنفيذ الأعمال المتفق عليها، بينما يلتزم العميل بالتعاون وتوفير المعلومات والمستندات المطلوبة والوفاء بالتزاماته التعاقدية. ويحتاج الطرفان إلى هذا العقد قبل بدء تقديم خدمات الاستشارات أو التصميم أو الصيانة أو الإدارة أو غيرها من الأعمال المهنية. ويجب أن تتناول الصياغة حدود الخدمة وآلية التسليم والمراجعة والسرية والمسؤولية وشروط تعديل الاتفاق أو إنهائه.</p>
++<ul class="ai-do"><li><strong>افعل:</strong> اكتب وصفًا تفصيليًا للخدمات المطلوبة وحدود تنفيذها.</li><li><strong>لا تفعل:</strong> تترك مواعيد التسليم ومعايير قبول الخدمة دون تحديد.</li><li><strong>افعل:</strong> نظم الالتزامات المالية والسرية والمسؤولية عن الإخلال بالاتفاق.</li></ul>
++<h3>إزاي أعمل عقد بيني وبين شركة بتقدم لي خدمات؟</h3><p>حدد بيانات الطرفين، ووصف الخدمات، ونطاق العمل، ومواعيد التنفيذ، والمقابل، والتزامات كل طرف، وشروط التسليم والسرية وإنهاء الاتفاق.</p>
++<h3>هل عقد الخدمات يحفظ حقي لو الشركة ما نفذتش الاتفاق؟</h3><p>يوضح عقد الخدمات الالتزامات المتفق عليها ومسؤولية كل طرف، ويساعد على إثبات شروط الاتفاق وتقييم الإخلال بها وفق المستندات والأحكام القانونية المطبقة.</p>
++</section><div class="answer"><p class="q">ما هي خدمة صياغة عقود تقديم الخدمات؟</p><p>عقد الخدمات يحدد نطاق الخدمة والمخرجات والمقابل والدفعات ومعايير القبول قبل البدء، وهذا ما يمنع توسّع النطاق بلا مقابل. نصوغ عقود الخدمات الاستشارية والتسويقية والتقنية والتدريبية، مع ملحق مخرجات وجدول دفعات، والتسليم المعتاد خلال ٤٨ ساعة.</p></div>
+     <div class="kg-meta" aria-label="تفاصيل الخدمة">
+       <div class="kg-m"><span class="kg-k">المدة</span><span class="kg-v">٤٨ ساعة من استلام المعلومات الكاملة</span></div>
+       <div class="kg-m"><span class="kg-k">التعديلات</span><span class="kg-v">دورة تعديل واحدة مشمولة</span></div>
+@@ -82,99 +88,8 @@
+         <li>تنبيه للخطوات الشكلية المطلوبة داخل الدولة المعنية، إن وجدت.</li>
+       </ul>
+     </section>
+-</div>
+-<section>
+-      <h2>أسئلة شائعة عن عقود تقديم الخدمات</h2>
+-      <details class="faq-item"><summary>هل يصلح العقد للخدمات الشهرية؟</summary><p>نعم، مع تحديد المخرجات الشهرية والتقارير وإجراء التجديد والإنهاء.</p></details>
+-      <details class="faq-item"><summary>من يملك المخرجات؟</summary><p>يُحدد في العقد. الشائع انتقالها للعميل بعد السداد الكامل، مع حق استخدام عام لمقدم الخدمة إن اتفق الطرفان.</p></details>
+-      <details class="faq-item"><summary>كيف تُحسب التعديلات؟</summary><p>بموافقة مكتوبة وتقدير للوقت والمقابل قبل التنفيذ، مع حد لعدد الدورات المشمولة في المقابل الأساسي.</p></details>
+-      <details class="faq-item"><summary>هل يشمل العقد بند سرية؟</summary><p>نعم، ويشمل بيانات العميل، مع التزام بحذفها عند انتهاء العقد إن طُلب ذلك.</p></details>
+-      <details class="faq-item"><summary>هل يمكن تعديل العقد بعد بدء التنفيذ؟</summary><p>نعم، بملحق تعديل موقّع يحدد ما تغيّر من نطاق أو مقابل أو موعد. التعديل الشفهي يترك الطرفين بلا مرجع عند الخلاف.</p></details>
+-    </section>
+-    <section>
+-      <h2>مقالات تفصيلية في هذه الخدمة</h2>
+-      <ul class="related">
+-      <li><a href="https://arabiccontracts.com/services/services-contracts/how-to-write-scope-of-work.html">نطاق العمل في عقد الخدمات</a></li>
+-<li><a href="https://arabiccontracts.com/services/services-contracts/service-level-in-services-contracts.html">مستوى الخدمة</a></li>
+-<li><a href="https://arabiccontracts.com/services/services-contracts/preventing-scope-creep-in-services-contracts.html">منع توسع النطاق</a></li>
+-      </ul>
+-    </section>
+-    <section>
+-      <h2>خدمات مرتبطة</h2>
+-      <ul class="related">
+-      <li><a href="https://arabiccontracts.com/services/drafting-commercial-contracts.html">صياغة العقود التجارية للشركات</a></li>
+-      <li><a href="https://arabiccontracts.com/services/contract-review.html">مراجعة العقود والاتفاقيات</a></li>
+-      <li><a href="https://arabiccontracts.com/services/social-media-management.html">صياغة عقود إدارة حسابات التواصل الاجتماعي</a></li>
+-      </ul>
+-    </section>
+-<p class="updated">آخر تحديث: <time datetime="2026-12-21">21 ديسمبر 2026</time></p>
+-  </article>
+-  <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%AA%D9%82%D8%AF%D9%8A%D9%85%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA" rel="noopener" target="_blank">اطلب عرض سعر</a>
+-      </div>
+-    </aside>
+-  <section class="kg-trust wrap">
+-    <h2>لماذا تتعامل معنا</h2>
+-    <ul class="kg-trust-list">
+-      <li>الدفع بعد الاستلام والقبول</li>
+-      <li>أكثر من ٢٠ سنة خبرة</li>
+-      <li>٤٨ ساعة تسليم</li>
+-      <li>تعامل عن بُعد</li>
+-    </ul>
+-  </section>
+-  <a class="kg-wa" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20" rel="noopener" target="_blank" aria-label="اطلب الخدمة على واتساب">
+-    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.6-1.1a.6.6 0 0 0 0-.6c0-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.2 5.3 5.3 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></svg>
+-    <span>اطلب الخدمة</span>
+-  </a>
+-</main>
+-<footer class="site-footer">
+-  <div class="wrap">
+-    <div class="foot-col">
+-      <img class="foot-logo" src="https://arabiccontracts.com/assets/img/logo-horizontal-dark.svg" alt="محامي عقود" width="180" height="60" loading="lazy" decoding="async">
+-      <p>صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.</p>
+-      <p class="note">الخدمة صياغة ومراجعة واستشارة تعاقدية، ولا تشمل الترافع أمام المحاكم.</p>
+-    </div>
+-    <div class="foot-col">
+-      <p class="foot-title">روابط</p>
+-      <ul>
+-        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
+-        <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
+-        <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
+-        <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
+-        <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+-        <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
+-        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
+-      </ul>
+-    </div>
+-  </div>
+-  <div class="wrap foot-bottom">
+-    <p>© <span id="year">2026</span> محامي عقود. جميع الحقوق محفوظة.</p>
+-  </div>
+-</footer>
+-<script src="https://arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
+-<div class="kg-lb" id="kgLb" hidden><button type="button" class="kg-lb-x" aria-label="إغلاق">×</button><button type="button" class="kg-lb-p" aria-label="السابق">‹</button><img id="kgLbImg" src="" alt=""><button type="button" class="kg-lb-n" aria-label="التالي">›</button></div>
+-<script>
+-(function(){
+-  var data=[["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p2.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٢"],["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p3.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٣"],["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p4.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٤"],["https://arabiccontracts.com/assets/img/gallery/dcc/services-agreement.webp","عقد تقديم خدمات"],["https://arabiccontracts.com/assets/img/gallery/dcc/supply-agreement.webp","عقد توريد"],["https://arabiccontracts.com/assets/img/gallery/dcc/distribution-agreement.webp","عقد توزيع"],["https://arabiccontracts.com/assets/img/gallery/dcc/commercial-lease.webp","عقد إيجار تجاري"],["https://arabiccontracts.com/assets/img/gallery/dcc/franchise-agreement.webp","عقد امتياز تجاري"],["https://arabiccontracts.com/assets/img/gallery/dcc/consulting-agreement.webp","عقد استشارات"]];
+-  var big=document.getElementById('kgBig'),cap=document.getElementById('kgCap'),lb=document.getElementById('kgLb'),lbImg=document.getElementById('kgLbImg'),i=0;
+-  if(!big)return;
+-  function show(n){i=(n+data.length)%data.length;big.src=data[i][0];big.alt=data[i][1];cap.textContent=data[i][1];
+-    var ts=document.querySelectorAll('.kg-th');for(var k=0;k<ts.length;k++){ts[k].classList.toggle('is-on',k===i);}}
+-  document.querySelectorAll('.kg-th').forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.i);});});
+-  document.querySelector('.kg-prev').addEventListener('click',function(){show(i-1);});
+-  document.querySelector('.kg-next').addEventListener('click',function(){show(i+1);});
+-  big.addEventListener('click',function(){lbImg.src=data[i][0];lbImg.alt=data[i][1];lb.hidden=false;document.body.classList.add('kg-lock');});
+-  function close(){lb.hidden=true;document.body.classList.remove('kg-lock');}
+-  lb.querySelector('.kg-lb-x').addEventListener('click',close);
+-  lb.querySelector('.kg-lb-p').addEventListener('click',function(e){e.stopPropagation();show(i-1);lbImg.src=data[i][0];});
+-  lb.querySelector('.kg-lb-n').addEventListener('click',function(e){e.stopPropagation();show(i+1);lbImg.src=data[i][0];});
+-  lb.addEventListener('click',function(e){if(e.target===lb)close();});
+-  document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft'){show(i+1);lbImg.src=data[i][0];}if(e.key==='ArrowRight'){show(i-1);lbImg.src=data[i][0];}});
+-})();
+-</script>
+-</body>
+-</html>
+-<section class="kg-samples" id="samples">
++</div></div>
++    <section class="kg-samples" id="samples">
+       <h2>نماذج أعمال</h2>
+       <p class="kg-sub">صفحة أولى من نماذج منشورة على الموقع. البيانات التجارية وأسماء الأطراف محذوفة، ولا يُعرض أي ملف عميل.</p>
+       <div class="kg-stage"><span class="kg-feat">نموذج مميّز</span>
+@@ -200,7 +115,8 @@
+ <ul class="ai-do"><li><strong>افعل:</strong> اكتب وصفًا تفصيليًا للخدمات المطلوبة وحدود تنفيذها.</li><li><strong>لا تفعل:</strong> تترك مواعيد التسليم ومعايير قبول الخدمة دون تحديد.</li><li><strong>افعل:</strong> نظم الالتزامات المالية والسرية والمسؤولية عن الإخلال بالاتفاق.</li></ul>
+ <h3>إزاي أعمل عقد بيني وبين شركة بتقدم لي خدمات؟</h3><p>حدد بيانات الطرفين، ووصف الخدمات، ونطاق العمل، ومواعيد التنفيذ، والمقابل، والتزامات كل طرف، وشروط التسليم والسرية وإنهاء الاتفاق.</p>
+ <h3>هل عقد الخدمات يحفظ حقي لو الشركة ما نفذتش الاتفاق؟</h3><p>يوضح عقد الخدمات الالتزامات المتفق عليها ومسؤولية كل طرف، ويساعد على إثبات شروط الاتفاق وتقييم الإخلال بها وفق المستندات والأحكام القانونية المطبقة.</p>
+-</section><section>
++</section>
++<section>
+       <h2>1. ما هي خدمة صياغة عقود تقديم الخدمات ولمن تصلح؟</h2>
+       <p>عقد الخدمات يُقاس بحدوده. عندما لا يكون النطاق مكتوبًا، يصبح كل طلب إضافي محل خلاف: العميل يراه جزءًا من الخدمة، ومقدم الخدمة يراه عملًا جديدًا. العقد يجعل هذه الحدود واضحة قبل البدء.</p>
+       <p><strong>لمن تصلح:</strong> المستشارون والوكالات ومقدمو الخدمات التقنية والتدريبية، والشركات التي تشتري خدمات وتحتاج تحديد ما تحصل عليه ومتى.</p>
+@@ -330,6 +246,95 @@
+       <h2>16. الخلاصة</h2>
+       <p>عقد الخدمات الجيد يجعل النطاق مرئيًا للطرفين. عندما يكون النطاق واضحًا، يصبح كل طلب إضافي قرارًا تجاريًا لا خلافًا على النوايا.</p>
+       <p>القرار: اكتب المخرجات قبل السعر، واكتب ما لا يشمله النطاق.</p>
++    </section><section>
++      <h2>مقالات تفصيلية في هذه الخدمة</h2>
++      <ul class="related">
++      <li><a href="https://arabiccontracts.com/services/services-contracts/how-to-write-scope-of-work.html">نطاق العمل في عقد الخدمات</a></li>
++<li><a href="https://arabiccontracts.com/services/services-contracts/service-level-in-services-contracts.html">مستوى الخدمة</a></li>
++<li><a href="https://arabiccontracts.com/services/services-contracts/preventing-scope-creep-in-services-contracts.html">منع توسع النطاق</a></li>
++      </ul>
++    </section><section>
++      <h2>خدمات مرتبطة</h2>
++      <ul class="related">
++      <li><a href="https://arabiccontracts.com/services/drafting-commercial-contracts.html">صياغة العقود التجارية للشركات</a></li>
++      <li><a href="https://arabiccontracts.com/services/contract-review.html">مراجعة العقود والاتفاقيات</a></li>
++      <li><a href="https://arabiccontracts.com/services/social-media-management.html">صياغة عقود إدارة حسابات التواصل الاجتماعي</a></li>
++      </ul>
++    </section></div></details>
++    <section>
++      <h2>أسئلة شائعة عن عقود تقديم الخدمات</h2>
++      <details class="faq-item"><summary>هل يصلح العقد للخدمات الشهرية؟</summary><p>نعم، مع تحديد المخرجات الشهرية والتقارير وإجراء التجديد والإنهاء.</p></details>
++      <details class="faq-item"><summary>من يملك المخرجات؟</summary><p>يُحدد في العقد. الشائع انتقالها للعميل بعد السداد الكامل، مع حق استخدام عام لمقدم الخدمة إن اتفق الطرفان.</p></details>
++      <details class="faq-item"><summary>كيف تُحسب التعديلات؟</summary><p>بموافقة مكتوبة وتقدير للوقت والمقابل قبل التنفيذ، مع حد لعدد الدورات المشمولة في المقابل الأساسي.</p></details>
++      <details class="faq-item"><summary>هل يشمل العقد بند سرية؟</summary><p>نعم، ويشمل بيانات العميل، مع التزام بحذفها عند انتهاء العقد إن طُلب ذلك.</p></details>
++      <details class="faq-item"><summary>هل يمكن تعديل العقد بعد بدء التنفيذ؟</summary><p>نعم، بملحق تعديل موقّع يحدد ما تغيّر من نطاق أو مقابل أو موعد. التعديل الشفهي يترك الطرفين بلا مرجع عند الخلاف.</p></details>
+     </section>
+-    </div></details>
+-    
+\ No newline at end of file
++    
++    
++<p class="updated">آخر تحديث: <time datetime="2026-12-21">21 ديسمبر 2026</time></p>
++  </article>
++  <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
++      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%AA%D9%82%D8%AF%D9%8A%D9%85%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      </div>
++    </aside>
++  <section class="kg-trust wrap">
++    <h2>لماذا تتعامل معنا</h2>
++    <ul class="kg-trust-list">
++      <li>الدفع بعد الاستلام والقبول</li>
++      <li>أكثر من ٢٠ سنة خبرة</li>
++      <li>٤٨ ساعة تسليم</li>
++      <li>تعامل عن بُعد</li>
++    </ul>
++  </section>
++  <a class="kg-wa" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20" rel="noopener" target="_blank" aria-label="اطلب الخدمة على واتساب">
++    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.6-1.1a.6.6 0 0 0 0-.6c0-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.2 5.3 5.3 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></svg>
++    <span>اطلب الخدمة</span>
++  </a>
++</main>
++<footer class="site-footer">
++  <div class="wrap">
++    <div class="foot-col">
++      <img class="foot-logo" src="https://arabiccontracts.com/assets/img/logo-horizontal-dark.svg" alt="محامي عقود" width="180" height="60" loading="lazy" decoding="async">
++      <p>صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.</p>
++      <p class="note">الخدمة صياغة ومراجعة واستشارة تعاقدية، ولا تشمل الترافع أمام المحاكم.</p>
++    </div>
++    <div class="foot-col">
++      <p class="foot-title">روابط</p>
++      <ul>
++        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
++        <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
++        <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
++        <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
++        <li><a href="https://arabiccontracts.com/terms.html">الشروط والأحكام</a></li>
++        <li><a href="https://arabiccontracts.com/disclaimer.html">إخلاء المسؤولية</a></li>
++      </ul>
++    </div>
++  </div>
++  <div class="wrap foot-bottom">
++    <p>© <span id="year">2026</span> محامي عقود. جميع الحقوق محفوظة.</p>
++  </div>
++</footer>
++<script src="https://arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
++<div class="kg-lb" id="kgLb" hidden><button type="button" class="kg-lb-x" aria-label="إغلاق">×</button><button type="button" class="kg-lb-p" aria-label="السابق">‹</button><img id="kgLbImg" src="" alt=""><button type="button" class="kg-lb-n" aria-label="التالي">›</button></div>
++<script>
++(function(){
++  var data=[["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p2.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٢"],["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p3.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٣"],["https://arabiccontracts.com/assets/img/gallery/dcc/social-media-management-p4.webp","إدارة حسابات التواصل الاجتماعي — صفحة ٤"],["https://arabiccontracts.com/assets/img/gallery/dcc/services-agreement.webp","عقد تقديم خدمات"],["https://arabiccontracts.com/assets/img/gallery/dcc/supply-agreement.webp","عقد توريد"],["https://arabiccontracts.com/assets/img/gallery/dcc/distribution-agreement.webp","عقد توزيع"],["https://arabiccontracts.com/assets/img/gallery/dcc/commercial-lease.webp","عقد إيجار تجاري"],["https://arabiccontracts.com/assets/img/gallery/dcc/franchise-agreement.webp","عقد امتياز تجاري"],["https://arabiccontracts.com/assets/img/gallery/dcc/consulting-agreement.webp","عقد استشارات"]];
++  var big=document.getElementById('kgBig'),cap=document.getElementById('kgCap'),lb=document.getElementById('kgLb'),lbImg=document.getElementById('kgLbImg'),i=0;
++  if(!big)return;
++  function show(n){i=(n+data.length)%data.length;big.src=data[i][0];big.alt=data[i][1];cap.textContent=data[i][1];
++    var ts=document.querySelectorAll('.kg-th');for(var k=0;k<ts.length;k++){ts[k].classList.toggle('is-on',k===i);}}
++  document.querySelectorAll('.kg-th').forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.i);});});
++  document.querySelector('.kg-prev').addEventListener('click',function(){show(i-1);});
++  document.querySelector('.kg-next').addEventListener('click',function(){show(i+1);});
++  big.addEventListener('click',function(){lbImg.src=data[i][0];lbImg.alt=data[i][1];lb.hidden=false;document.body.classList.add('kg-lock');});
++  function close(){lb.hidden=true;document.body.classList.remove('kg-lock');}
++  lb.querySelector('.kg-lb-x').addEventListener('click',close);
++  lb.querySelector('.kg-lb-p').addEventListener('click',function(e){e.stopPropagation();show(i-1);lbImg.src=data[i][0];});
++  lb.querySelector('.kg-lb-n').addEventListener('click',function(e){e.stopPropagation();show(i+1);lbImg.src=data[i][0];});
++  lb.addEventListener('click',function(e){if(e.target===lb)close();});
++  document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft'){show(i+1);lbImg.src=data[i][0];}if(e.key==='ArrowRight'){show(i-1);lbImg.src=data[i][0];}});
++})();
++</script>
++</body>
++</html>
