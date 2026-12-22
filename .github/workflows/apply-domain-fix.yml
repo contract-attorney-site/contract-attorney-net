@@ -25,6 +25,8 @@ jobs:
             git am --abort || true
             git apply -p1 "$p" || true
           done
+      - name: Gate
+        run: python3 tools/gate.py
       - name: Remove patch artifacts
         run: |
           find . -type f -not -path './.git/*' \( -name '*.patch' -o -name '*.rej' -o -name '*.orig' \) -print -delete
