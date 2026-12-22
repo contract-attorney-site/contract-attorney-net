@@ -177,3 +177,7 @@ html.js .reveal.in{opacity:1;transform:none}
 .top-cta .btn-quote{background:#128c4a;border-color:#128c4a}
 .top-cta .btn-quote:hover{background:#0f7a40}
 @media(min-width:761px) and (max-width:1200px){.sticky-wa span{display:none}.sticky-wa{width:60px;height:60px;padding:0;justify-content:center}}
+
+.photo-band{max-width:var(--wrap);margin:22px auto 0;padding:0 18px}
+.photo-band img{width:100%;height:auto;display:block;border-radius:var(--radius);box-shadow:0 8px 26px rgba(18,38,58,.12)}
+.photo-band figcaption{font-size:14px;color:var(--muted);margin-top:8px;text-align:center}
