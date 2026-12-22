@@ -19,11 +19,14 @@ jobs:
           set -x
           git config user.name "contract-attorney-bot"
           git config user.email "bot@arabiccontracts.com"
-          echo "BEFORE: services.html=$(test -f services.html && echo yes || echo no) khadamat.html=$(test -f khadamat.html && echo yes || echo no)"
-          for p in lawyer-repo-routes.patch lawyer-repo-fixes.patch; do
-            if [ -f "$p" ]; then
-              git am --3way "$p" || { git am --abort || true; git apply -p1 --reject "$p" || true; git commit -am "apply $p" || true; }
-            fi
+          for p in *.patch; do
+            [ -f "$p" ] || continue
+            git am --3way "$p" && continue
+            git am --abort || true
+            git apply -p1 --reject "$p" || true
+            git add -A && git commit -am "apply $p" || true
           done
-          echo "AFTER: services.html=$(test -f services.html && echo yes || echo no) khadamat.html=$(test -f khadamat.html && echo yes || echo no) faq.html=$(test -f faq.html && echo yes || echo no) asila.html=$(test -f asila.html && echo yes || echo no)"
+          echo "adsense pages: $(grep -rl 'ca-pub-7169278292124775' --include='*.html' . | wc -l)"
+          echo "ads.txt: $(test -f ads.txt && echo yes || echo no)"
+          echo "khadamat: $(test -f khadamat.html && echo yes || echo no)"
           git push origin HEAD:main
