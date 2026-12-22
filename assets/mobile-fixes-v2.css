@@ -1,0 +1,1322 @@
+/* ==========================================================================
+   arabiccontracts.com — إصلاحات واجهة الجوال (390px)
+   تدقيق 5 ديسمبر 2026 — التفاصيل في mobile-audit-2026-12-05-v2.md
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   0) الأساس: لوحة الموقع الحي + مقياس أحجام ثابت
+   الكحلي #12263A، والذهبي الوحيد #B08D57 (حدود، أزرار، زخارف).
+   الذهبي على الأبيض 3.09:1 فلا يُستخدم كنص؛ نص الروابط يبقى #826536 (5.43:1).
+   الخطوط المعتمدة: Noto Kufi Arabic + Tajawal، تُستضاف محليًا في /fonts/.
+   -------------------------------------------------------------------------- */
+
+:root{
+  --gold:#B08D57;                      /* الذهبي الوحيد */
+  --gold-l:#D4B483;                    /* درجة مشتقة، على الكحلي فقط */
+  --gold-t:#826536;                    /* نص ذهبي على خلفية فاتحة */
+  --gold-soft:rgba(176,141,87,.14);    /* تعبئة */
+  --gold-line:rgba(176,141,87,.45);    /* حدود */
+  --navy:#12263A;
+  --navy-2:#1c3a56;
+  --bg:#F7F5F0;
+  --ink:#12263A;
+  --muted:var(--muted);
+}
+
+body{
+  font-size:16px;
+}
+html:lang(ar) body{font-family:Tajawal,"Noto Kufi Arabic",system-ui,-apple-system,sans-serif}
+h3{font-size:18px}
+
+/* ===== batch 5: التايبوجرافى — h1/h2 و line-height للموبايل بس =====
+   القيم دى كانت global فكانت بتغلب ملفات التصميم من 768px وطالع:
+   h1 كان 34px ثابت مقابل clamp(1.875rem,4vw,3rem) = 30.72/40.96/48px،
+   وh2 كان 28px مقابل clamp(1.5rem,2.5vw,1.875rem) = 24/25.6/30px.
+   اتحصرت فى <=767px: المحمول زى ما هو بالحرف، ومن 768 لفوق التصميم بيسطر.
+   قياس: 390 → h1 24px قبل وبعد · 768 → 30.72px · 1280 → 48px. */
+@media (max-width:767px){
+  body{line-height:1.7}
+  h1{font-size:clamp(24px,6vw,34px);line-height:1.35}
+  h2{font-size:clamp(20px,5vw,28px);line-height:1.4}
+}
+
+/* --------------------------------------------------------------------------
+   1) هيدر الجوال: 56px + زر قائمة 44×44 + لوحة تنقل بارتفاع 48px لكل بند
+   يُطبَّق على الصفحات الثلاث (home-ds / product-blog / style)
+   -------------------------------------------------------------------------- */
+.menu-btn{
+  display:none;width:44px;height:44px;align-items:center;justify-content:center;
+  background:none;border:1px solid rgba(255,255,255,.25);border-radius:8px;
+  color:#fff;cursor:pointer;
+}
+.menu-btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+@media (max-width:860px){
+  header.top,
+  header{height:56px;padding-block:0}
+  header.top .bar,
+  header .bar{
+    height:56px;flex-direction:row;align-items:center;justify-content:space-between;
+    flex-wrap:nowrap;gap:12px;padding:0 16px;
+  }
+  .menu-btn{display:inline-flex}
+
+  header.top nav,
+  header nav{
+    position:fixed;inset-block-start:56px;inset-inline:0;z-index:39;
+    display:none;flex-direction:column;align-items:stretch;flex-wrap:nowrap;
+    gap:0;background:var(--navy);border-block-end:1px solid var(--gold-line);
+    padding:8px 16px 16px;max-height:calc(100dvh - 56px);overflow-y:auto;
+  }
+  header.top nav[data-open="true"],
+  header nav[data-open="true"]{display:flex}
+
+  header.top nav a,
+  header nav a{
+    display:flex;align-items:center;min-height:48px;margin:0;padding:0;
+    font-size:16px;font-weight:600;white-space:normal;
+    border-block-end:1px solid rgba(255,255,255,.08);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2) هيدر موحّد: حشوة جانبية 16px في كل الصفحات، وعلامة بدل الحرف §
+   -------------------------------------------------------------------------- */
+header.top .bar,
+header .bar{padding-inline:16px}
+.brand-mark{
+  flex:none;width:36px;height:36px;border:1px solid var(--gold);border-radius:50%;
+  display:grid;place-items:center;font-weight:700;font-size:15px;color:var(--gold-text);
+  background:transparent;
+}
+
+/* --------------------------------------------------------------------------
+   3) شبكة المتجر على الجوال: كارت صف أفقي مضغوط بدل عمودين بعرض 173px
+   -------------------------------------------------------------------------- */
+@media (max-width:600px){
+  #grid.lists .lg ul{grid-template-columns:1fr;gap:12px}
+
+  .card{
+    flex-direction:row;align-items:center;height:auto;
+    gap:12px;padding:12px;border-radius:12px;
+  }
+  .card .thumb{flex:0 0 88px;border:0;border-radius:8px;overflow:hidden}
+  .card .thumb img{width:88px;height:124px;aspect-ratio:auto;object-fit:cover;border-radius:8px}
+
+  .card h3{padding:0;font-size:16px;line-height:1.5}
+  .card .cd{display:none}                 /* الوصف يبقى في صفحة العقد */
+  .card .price{padding:4px 0 0;font-size:15px}
+
+  .card .row{
+    grid-template-columns:1fr auto auto;align-items:center;
+    gap:8px;padding:0;margin:0 0 0 auto;width:auto;
+  }
+  .card .btn.gold{grid-column:auto;min-height:44px;padding:0 14px;font-size:15px}
+  .card .dlink{display:none}
+
+  .save,.card .btn.lite{width:44px;height:44px;min-height:44px;padding:0;font-size:0;gap:0}
+  .save svg,.card .btn.lite svg{width:20px;height:20px}
+}
+
+/* --------------------------------------------------------------------------
+   4) الهوية اللونية: كل الذهبي يُستبدل بالمتغير --gold، وأخضر واتساب يخرج
+   الاستبدال يتم بحذف المتغيرات القديمة من home-ds.css:2
+   (--gold-l / --gold-d / --gold-t) وربطها بـ --gold أو بالشفافيات أعلاه.
+   -------------------------------------------------------------------------- */
+.wafloat{
+  width:56px;height:56px;min-height:56px;padding:0;justify-content:center;
+  border-radius:50%;background:var(--navy);border:1px solid var(--gold);color:var(--gold-text);
+  box-shadow:0 6px 18px rgba(18,38,58,.28);
+}
+.wafloat svg{width:26px;height:26px;fill:currentColor}
+.wafloat span{display:none}   /* الأيقونة فقط، بلا كلمة واتساب */
+
+/* --------------------------------------------------------------------------
+   5) الخط والمقياس: الحد الأدنى لنص الواجهة 14px على الجوال
+   -------------------------------------------------------------------------- */
+@media (max-width:600px){
+  .card .cd{font-size:14px}
+  .dlink{font-size:14px}
+  .kick,.catdesc{font-size:14px}
+  .price small{font-size:14px}
+}
+
+/* --------------------------------------------------------------------------
+   6) الأزرار العائمة: زر واحد دائري + مساحة سفلية آمنة
+   -------------------------------------------------------------------------- */
+@media (max-width:860px){body{padding-block-end:88px}}
+.totop{inset-block-end:84px;min-width:44px;min-height:44px}
+
+/* --------------------------------------------------------------------------
+   7) صفحة العقد: الشريط الثابت لا يغطي المحتوى، والزر الداخلي لا يتكرر
+   -------------------------------------------------------------------------- */
+@media (max-width:820px){
+  body{padding-block-end:84px}
+  .sticky-bar{height:64px;padding-block:8px}
+  .sticky-bar .cta{min-height:44px}
+  
+}
+
+/* --------------------------------------------------------------------------
+   8) كارت بلا غلاف: بديل كحلي بحد ذهبي بدل المساحة البيضاء
+   -------------------------------------------------------------------------- */
+.card .thumb{
+  background:linear-gradient(160deg,var(--navy),var(--navy-2));
+  border:1px solid var(--gold-line);
+}
+.card .thumb:empty{
+  display:grid;place-items:center;aspect-ratio:88/124;
+}
+.card .thumb:empty::after{
+  content:attr(data-title);color:var(--gold-text);font-size:14px;line-height:1.6;
+  padding:10px;text-align:center;
+}
+
+/* --------------------------------------------------------------------------
+   9) المعاينة: شريط أفقي بارتفاع 240px بدل صفحة A4 كاملة
+   -------------------------------------------------------------------------- */
+@media (max-width:560px){
+  .shots{
+    max-height:240px;display:flex;overflow-x:auto;overflow-y:hidden;
+    scroll-snap-type:x mandatory;gap:8px;padding-block-end:4px;
+    -webkit-overflow-scrolling:touch;
+  }
+  .shots img{scroll-snap-align:center;height:240px;width:auto;flex:none;margin:0;border-radius:8px}
+  .shots::after{display:none}
+}
+
+/* --------------------------------------------------------------------------
+   10) الفوتر: شبكة روابط عمودان، صف 44px، والبريد زر محمي
+   -------------------------------------------------------------------------- */
+@media (max-width:860px){
+  footer .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+  footer .wrap a{display:flex;align-items:center;min-height:44px}
+  footer p:nth-child(4){grid-column:1/-1;line-height:1.7;padding-block-start:16px}
+  footer{font-size:15px}
+}
+
+/* البانر الجديد للرئيسية */
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.hero-banner{padding:0!important}
+.hbanner{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 18px 40px rgba(18,38,58,.18)}
+@media (max-width:600px){.hbanner{border-radius:12px}}
+
+/* ===== مكمّلات من حزمة التصميم (دور 54) ===== */
+html.is-locked{overflow:hidden}
+@media (max-width:860px){
+  header{--hdr:64px}
+  .sticky-bar{height:72px;padding-block:10px}
+  .sticky-bar .cta{min-height:44px;display:inline-flex;align-items:center}
+  body{padding-block-end:calc(72px + env(safe-area-inset-bottom))}
+  .hero .cta-row .cta:first-child{display:none}   /* زر واحد فقط: الشريط الثابت */
+  .card .thumb{background:linear-gradient(160deg,#1c3a56,#0d1b2b);border:1px solid rgba(176,141,87,.45);display:grid;place-items:center}
+  .card .thumb img{object-fit:cover}
+  .card .thumb .cover-fallback{color:#D4B483;font:700 13px/1.5 "Noto Kufi Arabic",Tajawal,sans-serif;text-align:center;padding:8px}
+  .card{min-height:0}
+  .dlink,.card .btn.lite,.save{min-height:44px}
+}
+@media (max-width:600px){
+  .card .row{display:grid!important;grid-template-columns:1fr auto auto;gap:8px;align-items:center}
+  .card .btn.gold{min-height:44px;padding:0 16px;display:inline-flex;align-items:center;justify-content:center}
+}
+
+/* شاشات 320–359: زر الشراء بعرض السطر والأيقونتان تحته */
+@media (max-width:359px){
+  .cta-row{display:grid!important;grid-template-columns:1fr 1fr;gap:8px}
+  .cta-row .cta:first-child,.cta-row .cta.ghost{grid-column:1/-1}
+  .cta-row .save,.cta-row .wa{grid-column:auto}
+  .card .row{grid-template-columns:1fr!important}
+  .card .btn.gold{width:100%}
+  .price b{font-size:30px}
+  h1{font-size:1.55rem}
+}
+
+/* ===== منع التمرير الأفقي (قياس: scrollWidth = clientWidth) ===== */
+html{overflow-x:clip;max-width:100%}
+body{overflow-x:clip;max-width:100%}
+.skip{position:absolute!important;inset-inline-start:auto!important;left:0!important;top:0!important;
+  width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;padding:0!important}
+.skip:focus{width:auto;height:auto;clip-path:none;padding:.6rem 1rem!important;z-index:200;background:#fff;color:#000}
+img,svg,video,table{max-width:100%}
+pre,code{overflow-x:auto;max-width:100%}
+/* قائمة الجوال مغلقة افتراضيًا حتى لو .nav لها display من ملف آخر */
+@media (max-width:860px){
+  header nav,header .nav,.nav{display:none!important}
+  header nav[data-open="true"],header .nav[data-open="true"]{display:flex!important}
+  /* أهداف لمس إضافية */
+  a.logo,.logo,button.chip,.chip,.favchip,a.allpages,.allpages{min-height:44px;display:inline-flex;align-items:center}
+}
+
+
+/* ===== v2: إصلاح التمرير الأفقي المقيس (scrollWidth = clientWidth) ===== */
+@media (max-width:860px){
+  /* الرئيسية: منع min-content داخل أعمدة grid */
+  #grid, .grid{grid-template-columns:minmax(0,1fr)!important}
+  #grid.lists .lg ul, #grid .lg ul, #grid ul{grid-template-columns:minmax(0,1fr)!important}
+  .card, #grid li, .lg li{min-width:0}
+  .card *{min-width:0}
+  /* التذييل: سطر الروابط */
+  footer .wrap{grid-template-columns:minmax(0,1fr)!important}
+  footer .wrap>p, footer p{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+  /* صفحة العقد: أزرار الهيرو */
+  .hero>div{min-width:0}
+  .cta-row{display:flex!important;flex-wrap:wrap;gap:8px}
+  .cta-row .cta,.cta-row a{flex:1 1 100%;min-width:0;max-width:100%}
+  /* الشريط الثابت */
+  .sticky-bar{inset-inline:0!important;left:0!important;right:0!important;width:auto!important;max-width:100vw}
+  /* السعر لا يتقطع */
+  .price,.price b{white-space:nowrap}
+  .wrap,main,section{max-width:100%}
+}
+@media (max-width:400px){
+  .price b{font-size:28px}
+  .hero h1{font-size:1.5rem;overflow-wrap:anywhere}
+}
+@media (max-width:359px){
+  .price b{font-size:26px}
+  .hero h1{font-size:1.35rem}
+}
+
+/* ===== v3: الإصلاح المقيس بالتحديد (Main) ===== */
+@media (max-width:999px){
+  .hero{grid-template-columns:minmax(0,1fr)!important}
+  .preview-col{min-width:0}
+  .preview{max-width:100%}
+  .shots{overflow-x:auto;scroll-snap-type:x mandatory;max-width:100%}
+  .shots img{flex:0 1 auto!important;min-width:0;max-width:100%}
+}
+@media (max-width:860px){
+  #grid.lists .lg ul{grid-template-columns:minmax(0,1fr)!important}
+  #grid.lists .lg ul>li,#grid ul>li,#grid .card{min-width:0}
+  footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  footer .wrap>*{min-width:0;overflow-wrap:anywhere}
+  header .nav,header nav,.nav{display:none!important}
+  header .nav[data-open="true"],header nav[data-open="true"]{display:flex!important}
+  .menu-btn svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+}
+/* التصنيفات: أظهر الأزرار (home-ds.css كان بيخفيها بـ.hx) */
+.chip.hx{display:inline-flex!important}
+.chip.hx.emptychip{display:inline-flex!important;opacity:.45;cursor:not-allowed}
+/* التصنيفات: إخفاء الصفر نهائيًا + الأيقونة أول العنصر (يمين) */
+.chip.emptychip{display:none!important}
+.chip svg{order:-1}
+.chip.hx.emptychip{display:none!important}
+.chip.hx{flex-direction:row-reverse}
+.chip.hx{flex-direction:row!important}
+.chip svg{order:0!important}
+
+/* narrow phones (<=400px): keep the burger inside the 56px header, logo truncates instead of pushing it out */
+@media (max-width:400px){
+  header.top,header{height:56px!important;min-height:56px!important;overflow:visible}
+  header.top .bar,header .bar{height:56px!important;max-height:56px!important;flex-wrap:nowrap!important;
+    align-items:center!important;justify-content:space-between!important;gap:8px!important;padding:0 10px!important;overflow:hidden}
+  header.top .logo,header .logo{min-width:0!important;flex:1 1 auto!important;max-width:calc(100% - 56px)!important;
+    overflow:hidden!important;display:flex!important;align-items:center!important;gap:6px!important}
+  header.top .logo span,header .logo span{display:block!important;white-space:nowrap!important;overflow:hidden!important;
+    text-overflow:ellipsis!important;font-size:.82rem!important;line-height:1.15!important;min-width:0!important}
+  header.top .logo i,header .logo i{flex:0 0 auto!important}
+  header.top .menu-btn,header .menu-btn{flex:0 0 44px!important;width:44px!important;height:44px!important;
+    min-width:44px!important;min-height:44px!important;margin:0!important;align-self:center!important}
+}
+
+/* keep the floating WhatsApp button off the last lines of the page (small screens) */
+@media (max-width:600px){
+  body{padding-bottom:84px!important}
+  footer{padding-bottom:84px!important}
+}
+/* refund line: readable on the cream background */
+.refund-line{color:#3a4557!important;font-weight:600!important}
+.refund-line::before{content:"\2713";color:#1f7a4d;font-weight:700;margin-inline-end:6px}
+/* one-line trust note under the price on product pages */
+.trust-line{display:flex;align-items:center;gap:6px;font-size:14px;color:#3a4557;margin:8px 0 14px}
+.trust-line svg{flex:none;width:16px;height:16px;fill:#a08030}
+/* floating WhatsApp button yields to the buy area */
+.wafloat{transition:opacity .18s ease,transform .18s ease}
+.wafloat.wa-hide{opacity:0!important;pointer-events:none!important;transform:translateY(10px)}
+
+/* mobile footer: compact wrapped links instead of one pill per line, and the views line stays with the footer */
+@media (max-width:600px){
+  footer{padding:22px 0 16px!important}
+  body{padding-bottom:56px!important}
+  footer .wrap>p{margin:7px 0!important;font-size:13px!important;line-height:1.8!important;text-align:center!important}
+  footer .wrap>p:first-child{font-size:12px!important;opacity:.8}
+  footer .wrap>p:last-child{display:block!important;font-size:0!important;margin-top:8px!important;text-align:center!important}
+  footer .wrap>p:last-child a{display:inline!important;font-size:13px!important;min-height:0!important;line-height:2.1!important;
+    padding:1px 4px!important;border:0!important;background:none!important;border-radius:0!important;
+    text-decoration:underline!important;text-underline-offset:3px;color:#f1e3bd!important}
+  footer .wrap>p:last-child a+a::before{content:"\00b7";text-decoration:none;margin-inline-end:8px;color:rgba(241,227,189,.45)}
+  footer a{min-height:34px!important;line-height:1.8!important}
+  body>p:last-of-type{font-size:12px!important;color:#6b7280!important;text-align:center!important;margin:10px 0 0!important;padding:0 12px;line-height:1.6}
+  .totop{bottom:66px!important}
+}
+
+/* mobile footer links: two clean columns instead of an inline run */
+@media (max-width:600px){
+  footer .wrap>p:last-child{display:grid!important;grid-template-columns:1fr 1fr;gap:2px 10px!important;
+    font-size:0!important;margin-top:10px!important;text-align:center!important}
+  footer .wrap>p:last-child a{display:block!important;font-size:12.5px!important;line-height:1.9!important;
+    padding:1px 2px!important;border:0!important;background:none!important;text-decoration:underline!important;
+    text-underline-offset:3px;color:#f1e3bd!important;overflow-wrap:anywhere}
+  footer .wrap>p:last-child a+a::before{content:none!important}
+  footer .wrap>p{padding:0 10px}
+  footer{padding-bottom:22px!important}
+}
+
+@media (max-width:600px){
+  footer .wrap>p:last-child{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;
+    align-items:center!important;gap:4px 14px!important;font-size:0!important;margin-top:12px!important}
+  footer .wrap>p:last-child a{display:inline-block!important;font-size:12.5px!important;line-height:1.9!important;
+    padding:0!important;border:0!important;background:none!important;text-decoration:underline!important;
+    text-underline-offset:3px;color:#f1e3bd!important}
+  footer .wrap>p:last-child a+a::before{content:none!important}
+  body>p:last-of-type{background:#07162f!important;color:#cfd8ea!important;margin:0!important;
+    padding:10px 64px 14px!important;font-size:12px!important;text-align:center!important;line-height:1.6!important}
+  .totop{bottom:10px!important;inset-inline-start:10px!important;inset-inline-end:auto!important;
+    background:rgba(7,22,47,.9)!important;color:#f1e3bd!important;border:1px solid rgba(216,182,106,.45)!important;
+    border-radius:8px!important;padding:4px 10px!important;font-size:12px!important}
+}
+
+@media (max-width:600px){
+  footer a[href^="https://x.com/"],footer a[href^="mailto:"]{white-space:nowrap!important;display:inline-block!important;
+    overflow-wrap:normal!important;word-break:normal!important;max-width:100%}
+  footer .wrap>p:nth-child(2) a,footer .wrap>p:nth-child(3) a{font-size:12px!important}
+}
+
+/* preview link on its own row under the images, never on top of them */
+.shots{flex-wrap:wrap!important}
+.shots .allpages{flex:0 0 100%!important;order:99!important;justify-content:center!important;text-align:center;
+  margin-top:8px;text-decoration:none}
+@media (max-width:600px){ .shots img{height:210px!important} }
+
+/* preview link pinned in its own strip below the images */
+.shots{position:relative!important;padding-bottom:50px!important}
+.shots .allpages{position:absolute!important;bottom:0!important;inset-inline-start:0!important;inset-inline-end:0!important;
+  width:100%!important;justify-content:center!important;text-align:center!important;text-decoration:none;
+  background:transparent!important;border:0!important}
+
+/* contrast pass (measured on rendered pixels): lang switch, nav links, footer rights, preview zoom */
+.langsw-cur{color:#F3E3B0!important}
+.muted{color:var(--muted)}
+.rights{color:#6B5228!important}
+.shots .allpages{background:#F6F2EA!important;color:#0B1526!important;border-top:1px solid #D8B95C!important}
+
+/* v24: قائمة الجوال مقفولة افتراضيًا على كل الصفحات.
+   قاعدة style.css سطر 1026 (html body :not(#z):not(#z):is(header nav)) بمُعرِّفين كانت بتغلب قاعدة الإخفاء هنا،
+   فالقائمة كانت تظهر مفتوحة فوق الهيرو عند 390. نفس الخصوصية (مُعرِّفان) بتحسم الترتيب لصالح الإخفاء. */
+@media (max-width:820px){
+  html body :not(#z):not(#z):is(header nav:not(.open)){display:none!important}
+  /* روابط القائمة المفتوحة: اللوحة المنزلقة خلفيتها كحلية في القالبين، فالنص يفضل فاتح */
+  html body :not(#z):not(#z):is(header nav.open a){color:#D1D5DB!important}
+}
+
+/* colours that used to be inline (same values) */
+.cta2{display:inline-block;line-height:22px;padding:12px 22px;border-radius:8px;background:#D8B95C;color:#12203A;font-weight:700;text-decoration:none}
+#review-proof{margin:26px 0;padding:16px 18px;border:1px solid #D8B95C;border-radius:10px;background:#FBF8F1}
+
+/* ===== قواعد المالك ٧ ديسمبر ٨:٢٦ م ===== */
+.logo .bn,.logo span{line-height:1.55!important;overflow:visible!important;padding-block:2px!important}
+@media(max-width:1023px){#grid,#grid.lists .lg ul{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}}
+@media(min-width:1024px){#grid,#grid.lists .lg ul{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important}}
+@media(min-width:1280px){#grid,#grid.lists .lg ul{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px!important}}
+@media(max-width:1023px){html body #grid,html body #grid.lists .lg ul,html body #grid ul{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}}
+@media(min-width:1024px) and (max-width:1279px){html body #grid,html body #grid.lists .lg ul,html body #grid ul{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important}}
+@media(min-width:1280px){html body #grid,html body #grid.lists .lg ul,html body #grid ul{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px!important}}
+/* فوتر: منع قص الإيميل/السكرول الأفقي على ٣٩٠ */
+footer,footer p,footer .wrap{min-width:0!important;max-width:100%!important}
+footer a[href^="mailto:"],footer a[href*="email-protection"],footer span.__cf_email__{white-space:normal!important;overflow-wrap:anywhere!important;word-break:break-word!important;display:inline!important;max-width:100%!important}
+/* شارة الكارت: بلا أوفر فلو */
+.card .tag{position:static!important;max-width:100%!important;box-sizing:border-box;white-space:normal!important}
+
+/* ===== الطباعة: العقد يتطبع كامل على ورق ===== */
+@media print{
+  header,.sticky-bar,#lb,.lightbox,.share,.ad-slot,footer,
+  .dlwrap,.note,.cta-row,.preview,.shots,.chips,.filters,.search,
+  .menu-btn,#mnav,.trust-line,.steps,.wafloat,.totop,.revs,.offer,
+  .sortbar,.related,.recent,.fav,.favonly,.skip,.fulltext-h,
+  .share,.seo-more,.preview-col,.paynote,.ft-hint,.steps,.card,details,
+  #review-proof,.note,h1,.lead,.intro,.hero,.crumbs,
+  section:not(:has(#contract-fulltext)){display:none!important}
+  html,body{background:#fff!important;background-image:none!important;color:#000!important;display:block!important}
+  body{display:block!important;padding:0!important;margin:0!important}
+  main.wrap,main{max-width:none!important;margin:0!important;padding:0!important;width:auto!important}
+  #contract-fulltext{background:#fff!important;border:0!important;border-radius:0!important;
+    padding:0!important;margin:0!important;max-width:none!important;
+    font-size:10.5pt!important;line-height:1.62!important;color:#000!important;
+    -webkit-user-select:auto!important;user-select:auto!important}
+  #contract-fulltext h2{font-size:17pt;margin:0 0 8pt}
+  #contract-fulltext h3{font-size:12.5pt;margin:10pt 0 4pt;break-after:avoid;page-break-after:avoid}
+  #contract-fulltext p,#contract-fulltext li{orphans:3;widows:3}
+  #contract-fulltext table{width:100%!important;border-collapse:collapse!important;
+    page-break-inside:auto;break-inside:auto;font-size:9.5pt!important}
+  #contract-fulltext thead{display:table-header-group}
+  #contract-fulltext tr{page-break-inside:avoid;break-inside:avoid}
+  #contract-fulltext th,#contract-fulltext td{border:1px solid #999!important;padding:3pt 4pt!important;background:#fff!important}
+  #contract-fulltext th{background:#f2f2f2!important}
+  a{color:#000!important;text-decoration:none!important}
+  a[href]:after{content:""!important}
+  img{max-width:100%!important;page-break-inside:avoid}
+  @page{margin:16mm 12mm}
+}
+
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+/* 137: خط الجدول في العقود مش أقل من 14px على الموبايل */
+@media(max-width:640px){html body #contract-fulltext td,html body #contract-fulltext th,html body #contract-fulltext td *:not(h2):not(h3){font-size:14px!important;line-height:1.7!important}}
+/* 138: رأس الجدول يفضل ظاهر وانت بتنزل في الجدول على الديسكتوب */
+@media(min-width:900px){#contract-fulltext thead th{position:sticky;top:0;z-index:2;background:#f6f2ea!important;box-shadow:inset 0 -1px 0 #d9d2bd}}
+
+/* مهمة ١: زر واتساب العائم كان مدفونًا تحت شريط التحميل الثابت على الموبايل (٣٩٠ و٧٦٨).
+   الشريط فيه زر واتساب خاص به، فالعائم يتشال على الشاشات الصغيرة في صفحات النماذج. */
+@media (max-width:820px){
+  body:has(.dlsticky) .wafloat{display:none!important}
+}
+/* مهمة ١ (تكملة) — أمر المالك ٨ ديسمبر: شريط الكوكيز كان بيغطى الزر العائم على ٣٩٠ و١٢٨٠.
+   من ١١ ديسمبر ٢٠٢٦ الشريط بقى بطاقة فى التدفق جوه #grid على الرئيسية بس (سكربت cc-inflow
+   بيحط كلاس ccbar-inflow)، وباقى الصفحات لسه عليها شريط ثابت. فالإخفاء بقى محدود:
+   .ccbar:not(.ccbar-inflow) + @media(max-width:820px). فوق ٨٢٠px الزر بيظهر دايماً،
+   وعلى الرئيسية بيظهر على كل العروض لأن البطاقة مش فوقه. */
+@media (max-width:820px){
+  body:has(.ccbar:not(.ccbar-inflow)) .wafloat{display:none!important}
+}
+
+/* فقرة «مجانًا — بدون حساب ولا بريد»: ستايل إنلاين color:#b9c8de (فاتح) في ٧٥٧ صفحة،
+   وبرّه بلوك الهيرو الكحلي بتبقى فاتح على كريمي = ١.٥٦:١. غامق هنا. الحالة الفاتحة جوّه بلوك العنوان
+   محصورة في product-blog.css (صفحات الهيرو الكحلي بس) — مش هنا، عشان صفحات style.css هيروها فاتح. */
+.b7-free{color:#93a4bb!important}
+@supports not selector(:has(*)){
+  @media (max-width:820px){
+    .wafloat{bottom:calc(124px + env(safe-area-inset-bottom))!important}
+  }
+}
+
+/* مهمة ١ب: شريط سفلي فاضي ثابت كان بيغطي آخر المحتوى في ٣٥٣ صفحة. */
+.sticky-bar:not(:has(*)){display:none!important}
+
+/* ===== وحدات أدسنس ===== */
+.ad-slot{display:block;margin:24px 0;text-align:center;min-width:0}
+.ad-slot:empty{display:none}
+.ad-slot ins.adsbygoogle{display:block;width:100%;min-width:0}
+.ad-slot .ad-label{display:block;font-size:11px;line-height:1.6;color:#8b929a;margin:0 0 6px}
+@media (max-width:640px){.ad-slot{margin:20px 0}.ad-slot ins.adsbygoogle{width:100%!important}}
+
+/* مكان الإعلان يظهر بس لما يتحمّل إعلان فعلي، عشان مفيش فراغ في التصميم قبل موافقة أدسنس */
+.ad-slot:has(ins[data-ad-status="unfilled"]){display:none!important}
+.ad-slot:not(:has(ins[data-ad-status])){min-height:0!important;height:0!important;overflow:hidden!important}
+@supports not selector(:has(*)){.ad-slot{display:block!important}}
+
+/* رابط التخطي كان بيوسّع الصفحة 9999px لبره، فبيسمح بسكرول أفقي وفراغ على الموبايل */
+.skip:not(:focus){left:auto!important;right:auto!important;inset-inline-start:0!important;top:0!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important}
+
+/* شارة عقد / نموذج */
+.kind{display:inline-block;font-size:12px;font-weight:700;padding:2px 10px;border-radius:999px;line-height:1.8;vertical-align:middle}
+.k-contract{background:var(--surface-2);color:var(--gold-text)}
+.k-form{background:#e8eef7;color:#0a234c;border:1px solid #cfd9e6}
+.card .kind{margin:0 0 6px;font-size:11px;padding:1px 8px}
+h1 + .kind{margin:6px 0 0}
+
+/* محورا العقود والنماذج */
+.hubs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin:22px 0}
+.hubsec{border:1px solid #e3e6ea;border-radius:12px;padding:14px 16px;background:#fff}
+.hubsec h2{font-size:1.05rem;margin:0 0 8px}
+.hubn{font-size:.85rem;color:#6b7280;font-weight:400}
+.hublist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.hublist a{display:block;padding:4px 0;line-height:1.7}
+.hubcount{margin:10px 0 0;color:#4b5563}
+.hubback{margin:26px 0 0}
+@media (max-width:640px){.hubs{grid-template-columns:1fr;gap:16px}.hublist a{padding:8px 0}}
+
+/* شارة النموذج باهتة + شرائح أفقية على الموبايل */
+.k-form{background:#f3f4f6;color:#6b7280;border:1px solid #e5e7eb}
+
+footer .disc{margin:2px 0 0;font-size:12.5px;color:#8b929a}
+.ccbar{position:fixed;inset-inline:0;bottom:0;z-index:1200;background:#0a234c;color:#fff;padding:12px 14px;display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;font-size:14px;line-height:1.7;box-shadow:0 -4px 18px rgba(0,0,0,.18)}
+.ccbar a{color:#f0d9a8;text-decoration:underline}
+.ccbar button{background:#B08D57;color:#0a234c;border:0;border-radius:999px;padding:10px 22px;font-weight:700;font-size:14px;cursor:pointer;min-height:44px}
+@media (max-width:640px){.ccbar{font-size:12.5px;padding:5px 9px;gap:6px}}
+/* mob: الجداول العريضة تتظبط على الشاشة بدل ما تعمل تمرير أفقي */
+@media (max-width:640px){.ft-scroll table.ft-table.ft-wide{min-width:0;width:100%}.ft-scroll table.ft-table.ft-wide th,.ft-scroll table.ft-table.ft-wide td{min-width:0;word-break:break-word;overflow-wrap:anywhere}}
+
+
+/* ===== ac-buttons v1: نظام أزرار موحد ===== */
+.ac-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:12px;border:1px solid transparent;font:inherit;font-weight:700;font-size:15px;line-height:1.2;text-decoration:none;cursor:pointer;box-sizing:border-box;transition:background .18s ease,color .18s ease,border-color .18s ease,box-shadow .18s ease,filter .18s ease}
+.ac-btn--primary{background:linear-gradient(135deg,#d4b483,#b08d57);color:#12263A;border-color:#b08d57}
+.ac-btn--primary:hover{filter:brightness(1.07)}
+.ac-btn--secondary{background:transparent;color:#12263A;border-color:#12263A}
+.ac-btn--secondary:hover{background:#12263A;color:#f1e3bd}
+.ac-btn--ghost{background:transparent;color:#12263A;border-color:transparent;padding:10px 12px;text-decoration:underline;text-underline-offset:3px}
+.ac-btn--ghost:hover{color:#b08d57}
+.ac-btn--lg{min-height:52px;padding:14px 26px;font-size:17px;border-radius:14px}
+.ac-btn--sm{min-height:44px;padding:8px 14px;font-size:13.5px;border-radius:10px}
+.ac-btn:focus-visible{outline:3px solid #b08d57;outline-offset:2px}
+.ac-btn[disabled],.ac-btn[aria-disabled="true"]{opacity:.45;cursor:not-allowed;filter:none}
+.ac-btn.is-on{background:#12263A;color:#f1e3bd;border-color:#12263A}
+.ac-actions{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 4px}
+.card .row{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch}
+.card .row .dlink,.card .row .fav-btn{flex:1 1 0;min-width:0;min-height:44px;display:inline-flex;align-items:center;justify-content:center;text-align:center;padding:8px 10px;box-sizing:border-box}
+@media(max-width:480px){.ac-actions .ac-btn{flex:1 1 100%}}
+.fav-count{display:inline-block;min-width:20px;margin-inline-start:6px;padding:1px 6px;border-radius:999px;background:#b08d57;color:#12263A;font-size:12px;font-weight:800;text-align:center}
+@media print{header,footer,.ac-actions,.wafloat,.ccbar,.crumbs{display:none!important}}
+
+/* ac-buttons v1.1: تساوي عرض الزرين في الكارت + سطر واحد */
+.card .row{display:flex!important;gap:8px!important;flex-wrap:nowrap!important}
+.card .row>*{flex:1 1 0!important;min-width:0!important;width:auto!important}
+.card .row .fav-btn{flex-direction:row!important;white-space:nowrap!important;gap:6px!important;padding:8px 6px!important}
+.card .row .dlink{white-space:nowrap!important;padding:8px 6px!important}
+
+/* ac-buttons v1.2: شبكة عمودين متساويين لزرّي الكارت */
+.card .row{display:grid!important;grid-template-columns:1fr 1fr;gap:8px;align-items:stretch}
+.card .row>*{width:100%!important;min-width:0!important;justify-content:center;text-align:center;white-space:nowrap}
+
+/* ac-buttons v1.3: أزرار شريط النموذج على خلفية الهيرو الداكنة */
+.ac-actions .ac-btn--secondary{color:#f1e3bd;border-color:#d4b483}
+.ac-actions .ac-btn--secondary:hover{background:#d4b483;color:#12263A}
+.ac-actions .ac-btn--ghost{color:#e9d9b4}
+.ac-actions .ac-btn{min-height:46px}
+
+/* ac-text v1: تباين متن العقد — خلفية فاتحة ونص غامق */
+#contract-fulltext{background:#ffffff!important;color:#12263A!important;border-radius:14px;padding:18px 14px;border:1px solid #e3e9f2}
+#contract-fulltext h2{color:#12263A!important}
+#contract-fulltext p,#contract-fulltext li,#contract-fulltext td,#contract-fulltext th{color:#12263A!important}
+#contract-fulltext .ft-table th{background:#f1e3bd!important}
+
+/* كارت إثبات المراجعة: خلفية فاتحة داخل الهيرو الكحلي، فالنص لازم يبقى غامق */
+#review-proof,#review-proof h2,#review-proof p,#review-proof a{color:#12203A!important}
+#review-proof a{text-decoration:underline}
+
+/* تباين بلوك الملاحظة داخل الهيرو الكحلي — أمر المالك ٨ ديسمبر: ٤.٥:١ على الأقل */
+.hero .note, .hero .note p, .hero .note span, .hero .note a, .hero .note strong {color:#F3E6C8!important;-webkit-text-fill-color:#F3E6C8!important;background:none!important}
+.hero .note a{text-decoration:underline!important;text-underline-offset:3px}
+
+/* جداول العقود على الموبايل (<=640px): الجداول 3 أعمدة أو أكتر تتحول بلوكات بأسماء الأعمدة فوق كل قيمة */
+@media (max-width:640px){
+  main [data-stack]{
+    display:block!important;width:100%!important;min-width:0!important;max-width:100%!important;
+    border:0!important;border-collapse:collapse!important;
+  }
+  main [data-stack] thead{display:none!important}
+  main [data-stack] tbody{display:block!important;width:100%!important}
+  #contract-fulltext table[data-stack] tr,main table[data-stack] tr{
+    display:block!important;width:100%!important;box-sizing:border-box;
+    margin:0 0 14px!important;padding:0 0 12px!important;
+    border:0!important;border-bottom:1px solid #e6e2d8!important;
+  }
+  #contract-fulltext table[data-stack] tr td,main table[data-stack] tr td{
+    display:block!important;width:100%!important;box-sizing:border-box;
+    border:0!important;text-align:right!important;padding:4px 0!important;
+    white-space:normal!important;word-break:normal!important;overflow-wrap:break-word!important;
+  }
+  #contract-fulltext table[data-stack] tr td::before,main table[data-stack] tr td::before{
+    content:attr(data-label);display:block;
+    font-size:12px;line-height:1.5;font-weight:400;color:#6b7a8d;margin:0 0 2px;
+  }
+  #contract-fulltext table[data-stack] tr td[data-empty],main table[data-stack] tr td[data-empty]{display:none!important}
+  #contract-fulltext table[data-stack] tr td,main table[data-stack] tr td{min-height:0!important;padding:2px 0!important;line-height:1.75!important}
+  #contract-fulltext table[data-stack] tr td:empty,main table[data-stack] tr td:empty{display:none!important}
+  #contract-fulltext table[data-stack] tr .dots,main table[data-stack] tr .dots{overflow-wrap:anywhere!important}
+  main table:not([data-stack]){
+    width:100%!important;min-width:0!important;max-width:100%!important;
+    table-layout:fixed!important;
+  }
+  main table:not([data-stack]) td,
+  main table:not([data-stack]) th{
+    white-space:normal!important;word-break:normal!important;overflow-wrap:break-word!important;
+  }
+  main .ft-scroll,
+  main [style*="overflow-x:auto"]{overflow:visible!important}
+}
+
+@media (max-width:640px){ .ft-hint{display:none!important} }
+
+/* أمر المالك ٩ ديسمبر: زر واتساب العائم بيغطي نص على الموبايل (مقيس على ٣٩٠: «صيغ قانونية جاهز»،
+   «المفضلة»، «استكشف التفاصيل»). على ٦٤٠ وأقل الزر العائم يختفي وتظهر أيقونة في الهيدر جنب الشعار
+   — أيقونة بس، بدون أي رقم مكتوب في أي مكان. فوق ٦٤٠ زي ما هو بالظبط. */
+.wa-head{display:none}
+@media(max-width:640px){
+  .wafloat{display:none!important}
+  .wa-head{display:inline-flex!important;align-items:center;justify-content:center;width:44px;height:44px;
+    min-width:44px;border-radius:50%;background:#25D366;color:#fff;margin-inline-start:8px;flex:none;
+    text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.18);-webkit-tap-highlight-color:transparent}
+  .wa-head svg{width:24px;height:24px;fill:#fff;display:block}
+}
+/* أمر المالك ٩ ديسمبر: على ٦٤٠ وأقل الأيقونة خدت ٤٤px فسطر الشعار التاني «محامي عقود» بقى متزاحم
+   مع العنوان (اتقاطع رأسيًا معاه في ٥٦px). السطر التاني يتشال والعنوان يصغر درجة، والأيقونة تاخد مكانها. */
+@media(max-width:640px){
+  header .logo .bn small,header.top .logo .bn small{display:none!important}
+  header .logo .bn b,header.top .logo .bn b{font-size:14px!important;line-height:1.2!important}
+  header .logo .bn,header.top .logo .bn{line-height:1.2!important}
+}
+.wa-head:focus-visible{outline:3px solid #B08D57;outline-offset:2px}
+
+/* أمر المالك ٩ ديسمبر (أ): سطر حقوق مكرر في الفوتر (p.rights «© ٢٠٢٦ …») تحت السطر الأصلي،
+   ولونه #6B5228 على الكحلي = 2.10:1. اتأكدت إن .rights مش مستخدم في الفوتر على أي عنصر تاني:
+   ١٠٩٨ صفحة، كلها نفس السطر المكرر جوه <footer>. السلكتور محصور في الفوتر. */
+footer .rights{display:none!important}
+/* أمر المالك ٩ ديسمبر: شارة «نموذج» (.k-form) كانت #6b7280 على #f3f4f6 = 4.39:1 وحجمها 11px.
+   بقت #3d4a5c = 8.18:1، والحد الأدنى 12px. (k-contract فضلت زي ما هي: أبيض على كحلي.) */
+.k-form{background:#f3f4f6!important;color:#3d4a5c!important;border-color:#e5e7eb!important}
+.card .kind{font-size:12px!important}
+
+/* أمر المالك ٩ ديسمبر (ب): أيقونة الواتساب في الهيدر كانت 44×44 وزر القائمة 42 — الأيقونة كانت
+   أتقل بصريًا من الزر اللي جنبها. بقت 34×34 (الأيقونة الداخلية 18) ومساحة اللمس فضلت 44 عن طريق
+   ::after شفاف، فمفيش خسارة في سهولة الضغط. */
+@media(max-width:640px){
+  header .wa-head,header.top .wa-head{width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;position:relative}
+  header .wa-head svg,header.top .wa-head svg{width:18px!important;height:18px!important}
+  header .wa-head::after,header.top .wa-head::after{content:""!important;position:absolute!important;top:-5px!important;right:-5px!important;bottom:-5px!important;left:-5px!important;border-radius:50%}
+}
+
+/* first-paint rule: without this the actions row renders as a 270px flex column and then
+   collapses to a 36px inline-flex row after the page-level <style> parses (CLS 0.17-0.20
+   on contract pages). Same declaration as the inline rule, but present before first paint. */
+@media (max-width:820px){.ac-actions{display:inline-flex!important}}
+
+/* ===== AC fix 2026-12-09 (batch 2) =====
+   A) footer links: min-height 0 -> 24px so they clear the 24x24 target-size criterion at <=860px.
+      min-height has no effect on an inline box, hence display:inline-flex + align-items:center.
+      measured 390px: shortest link 14px -> 25px, links under 24px 9 -> 0, footer height 467 -> 467 (no inflation).
+      measured 1280px: 14px -> 25px, links under 24px 10 -> 0, footer height 255 -> 257.
+   B) hero CTA row: it flipped between one row (40px) and two rows (90px) twice during load
+      (.ac-actions: flex/wrap in this file vs inline-flex/nowrap!important in ac-blocks.css vs 23 page-level
+      inline styles), costing CLS 0.18 + 0.15 on every contract page. One deterministic geometry: 3 + 2,
+      equal widths, min-height reserves the final 90px so any residual flip cannot move the page.
+      measured 1280: 2 rows (3+2), row 90px, each button 206x40, labels single line, no clipping.
+   C) hero grid leak: product-blog.css sets .hero{display:grid;grid-template-columns:1.3fr .7fr} for its
+      article layout, but contract pages load that file too and have no .preview-col, leaving a 369px empty
+      column on ~37% of contract pages (12 of 32 sampled). Version B matches the pages that do not load
+      product-blog.css: content 860px centred at x=210, identical to car-lease. Version A
+      (grid-template-columns:minmax(0,860px)) was rejected: 860 at x=332, asymmetric.
+      The <link> to product-blog.css cannot be removed: it is the only file styling .lede and .clauses.
+      :has() is ignored by browsers older than Chrome 105 / Safari 15.4 / Firefox 121; those keep the empty
+      column and lose nothing else. */
+footer a{display:inline-flex;align-items:center;min-height:34px!important;line-height:1.8!important}
+@media (min-width:821px){
+  .hero .ac-actions{display:flex!important;flex-wrap:wrap!important;gap:10px!important;min-height:90px!important}
+  .hero .ac-actions .ac-btn{flex:0 0 calc(33.333% - 7px)!important;min-width:0!important}
+}
+.hero:not(:has(.preview-col)){display:block!important}
+.hero:not(:has(.preview-col))>div{max-width:860px!important;margin:0 auto!important}
+/* D) mobile footer layout (<=860px). Three defects, one block.
+      1. footer .wrap is a 2-column grid at this width, so every bare text node - the description line
+         and each «·» separator - becomes its own grid item: the description lands beside «المتجر»
+         and the separators are stranded one per row in the opposite column. Bare text nodes cannot be
+         targeted by CSS, so: block flow + font-size:0 on the wrapper hides them, and the description is
+         restored through .fdesc, which the publisher must wrap around that line of text:
+             <span class="fdesc">عقود ونماذج إدارية، نماذج وصياغة العقود</span>
+         Until that span exists the description is simply hidden on phones; nothing else changes.
+      2. The article template's link paragraph (footer .wrap > p:last-child) is styled by style.css with
+         font-size:0 + display:flex, and mobile-fixes-v2 already carried three contradictory rules for the
+         same selector (block, then grid, then flex, all !important) - the last one won, so the separators
+         stayed visible and landed at line ends. One geometry now: block flow, separators at font-size:0,
+         links restored at 13px / 26px tall.
+      3. «الموقع للبيع» is a direct child of <footer> and footer had padding:22px 0 (no inline padding), so
+         it sat flush against the screen edge and looked clipped. Now a centred block; footer gets 16px
+         inline padding. measured: link right edge 390 -> 374.
+      Why the doubled :not(#z): style.css sets
+         html body :not(#z):not(#z):is(p,li,span,a,small,label,...){font-size:17px!important}
+      which outranks every ordinary selector on the site, and the :not() chain has to sit on the target
+      element itself - put on an ancestor it does not match at all (footer is a direct child of body).
+      measured 390: builder 331 -> 216px, contract 467 -> 402px, article 1103 -> 504px, home 543 -> 587px;
+      links under 24px 0 on all four; description visible at 13px wherever the .fdesc span exists. */
+@media (max-width:860px){
+  footer{padding-inline:16px!important}
+  html body footer .wrap:not(#z):not(#z){display:block!important;text-align:center;font-size:0!important}
+  html body footer .wrap > .fdesc:not(#z):not(#z){display:block!important;font-size:13px!important;margin-bottom:6px}
+  html body footer .wrap > a:not(#z):not(#z){display:inline-block!important;font-size:14px!important;min-height:34px!important;line-height:34px!important;margin:2px 6px}
+  html body footer .wrap > p:last-child:not(#z):not(#z){display:block!important;font-size:0!important;text-align:center;gap:0!important}
+  html body footer .wrap > p:last-child:not(#z):not(#z) a{display:inline-block!important;font-size:13px!important;min-height:34px!important;line-height:34px!important;margin:2px 4px}
+  /* sitemap paragraph: an unclassed <p> that is a direct child of <footer> (not inside .wrap).
+     Its «·» separators are bare text nodes at 15px, so the last one on every line dangles at the
+     line end. Same cure as the nav above: zero the paragraph, restore the links. Excludes
+     .legal-note (real disclaimer text) and .rights (already display:none).
+     measured 390: line-end dots favorites 3->0, contract 4->0, home 2->0; disclaimer height unchanged;
+     links under 24px still 0.
+     WARNING: this hides EVERY unclassed <p> that is a direct child of <footer> at <=860px. Any new
+     footer paragraph added later (copyright line, registration number, anything) must either get a
+     class and be added to the :not() chain above, or be placed inside .legal-note - otherwise it
+     disappears on phones with no error and nobody notices.
+     */
+  html body footer > p:not(.legal-note):not(.rights):not(#z):not(#z){font-size:0!important;text-align:center}
+  html body footer > p:not(.legal-note):not(.rights):not(#z):not(#z) > a{display:inline-block!important;font-size:15px!important;min-height:34px!important;line-height:34px!important;margin:2px 6px}
+}
+/* F) the cookie bar is a <div>, so style.css's html body :not(#z):not(#z):is(...,div,...){font-size:17px!important}
+   wins over the 13.5px the bar's own script sets (not !important) - the bar grows to 108px on the pages that
+   load style.css and wraps. Two :not(#z) on the element itself gives (2,1,2) against style.css's (2,0,2).
+   measured 390: /en/about/ and /en/contact/ 108px -> 60px; padding, env(safe-area-inset-bottom) and the
+   bar's own layout untouched. The text lives in a <span class="cct">, and span is in style.css's list too,
+   so the span needs the same weight, and the button is a <button> in that list too. Without the span and
+   button the bar stays 65px; with them it lands on 60px (2 lines of 18.75 + 16 padding + 44px button). */
+html body .ccbar:not(#z):not(#z),
+html body .ccbar:not(#z):not(#z) .cct,
+html body .ccbar:not(#z):not(#z) .ccb,
+html body .ccbar:not(#z):not(#z) .cct a{font-size:13.5px!important;line-height:1.5!important}
+@media(max-width:520px){
+ html body .ccbar:not(#z):not(#z),
+ html body .ccbar:not(#z):not(#z) .cct,
+ html body .ccbar:not(#z):not(#z) .ccb,
+ html body .ccbar:not(#z):not(#z) .cct a{font-size:12.5px!important}}
+/* G) footer sitemap paragraph: at <=860px it is one inline line of links of different widths, so it wraps
+   into ragged lines of 3, 2, 2 and 1 items - measured on the home footer. One link per line, 8px apart,
+   aligned to the start edge. The same paragraph exists on contract pages (10 links) and is left alone
+   on article pages, which carry their links inside .wrap instead.
+   measured 390: home 120 -> 264px (4 -> 8 rows), contract 150 -> 332px (5 -> 10 rows), no link wraps
+   to a second line, article footer unchanged. At >=861px the paragraph gets 24px inline padding and a
+   1240px max width: right edge 1280 -> 1236, left edge 134 -> 90, footer height unchanged. */
+@media (max-width:860px){
+  html body footer > p:not(.legal-note):not(.rights):not(#z):not(#z){display:block!important;text-align:start!important}
+  html body footer > p:not(.legal-note):not(.rights):not(#z):not(#z) > a{display:block!important;width:auto!important;margin:0 0 8px!important;text-align:start!important}
+  html body footer > p:not(.legal-note):not(.rights):not(#z):not(#z) > a:last-of-type{margin-bottom:0!important}
+}
+@media (min-width:861px){
+  html body footer > p:not(.legal-note):not(.rights){padding-inline:24px!important;max-width:1240px!important;margin-inline:auto!important}
+}
+/* ===== end AC fix ===== */
+
+/* ===== زر واتساب: كبير، أخضر رسمي، ثابت وظاهر دائمًا على الموبايل والديسكتوب (طلب المالك ١٠:٢٥) ===== */
+html body .wafloat.wafloat{
+  --wab:16px;
+  display:flex!important;
+  position:fixed!important;
+  left:18px!important;
+  right:auto!important;
+  bottom:calc(var(--wab) + env(safe-area-inset-bottom,0px))!important;
+  width:60px!important;height:60px!important;
+  min-width:60px!important;min-height:60px!important;max-width:none!important;
+  padding:0!important;margin:0!important;gap:0!important;
+  border:0!important;border-radius:50%!important;
+  background:#25D366!important;
+  color:#fff!important;
+  box-shadow:0 0 0 3px #fff,0 10px 24px rgba(5,15,40,.35)!important;
+  z-index:9998!important;
+  align-items:center!important;justify-content:center!important;
+  font-size:0!important;line-height:0!important;
+  box-sizing:border-box!important;
+  transition:transform .18s ease,background .18s ease,bottom .2s ease!important;
+}
+/* ظاهر دائمًا: تحييد إخفاء wa-float.js (wa-idle / wa-nohead / floats-scrolling) وwa-hide */
+html body .wafloat.wafloat,
+html body .wafloat.wafloat.wa-idle,
+html body .wafloat.wafloat.wa-nohead,
+html body .wafloat.wafloat.wa-hide,
+html.floats-scrolling .wafloat.wafloat{
+  opacity:1!important;visibility:visible!important;pointer-events:auto!important;transform:none!important;
+}
+/* مبيغطيش عنوان: wa-float.js بيحط .wa-cover لما صندوق الزر يتقاطع مع أى h1/h2 ظاهر.
+   لازم تخصيص (٠،٣،٢) وبعد بلوك «ظاهر دائمًا» فوق عشان تكسبه.
+   (١١ ديسمبر ٢٠٢٦) كان فيه display:none هنا — وده كان بيعمل قفل دائم: coverCheck بتبدأ
+   بـ getBoundingClientRect وبترجع بدرى لو الصندوق ٠×٠، فبمجرد ما الكلاس يتزبط الصندوق
+   بيختفى من الـlayout والكلاس عمره ما بيتشال تانى لحد الـreload. الحل: نسيب الصندوق
+   مقيس (visibility:hidden بيحفظ الـlayout) ونخفيه بصرياً + نمنع اللمس. */
+html body .wafloat.wafloat.wa-cover:not(#zz):not(#zy):not(#zx){
+  opacity:0!important;visibility:hidden!important;pointer-events:none!important;
+}
+html body .wafloat.wafloat:hover,html body .wafloat.wafloat:focus-visible{background:#1EBE5D!important;transform:scale(1.06)!important}
+html body .wafloat.wafloat::before{content:none!important;display:none!important}
+html body .wafloat.wafloat svg{width:32px!important;height:32px!important;fill:#fff!important;stroke:none!important;display:block!important}
+html body .wafloat.wafloat span{display:none!important}
+/* يفضل فوق أي شريط سفلي ظاهر */
+html body:has(.ccbar:not(.ccbar-inflow)) .wafloat.wafloat{--wab:66px}
+/* (١١ ديسمبر ٢٠٢٦) الزر العائم على الصفحات اللى فيها شريط كوكيز ثابت: بيتخفى تحت ٨٢٠px بس،
+   ولما الشريط يتحوّل بطاقة جوه الشبكة (الرئيسية — كلاس ccbar-inflow) مبيتخفىش خالص.
+   السطر اللى كان برّه الميديا كويرى (0,3,2) اتشال: كان بيخفى الزر على الديسكتوب كله.
+   متخفّضش تخصيص سطر قاعدة الموبايل: الزرار محتاج display:flex لما مفيش شريط كوكيز. */
+@media (max-width:820px){
+  html body .wafloat.wafloat{display:flex!important}
+  html body:has(.ccbar:not(.ccbar-inflow)) .wafloat.wafloat{display:none!important}
+  html body:has(#ac-dlbar:not(.ac-hide)) .wafloat.wafloat{--wab:90px}
+  html body:has(#ac-dlbar:not(.ac-hide)):has(.ccbar) .wafloat.wafloat{--wab:140px}
+}
+@media (min-width:821px){
+  html body .wafloat.wafloat{width:64px!important;height:64px!important;min-width:64px!important;min-height:64px!important}
+  html body .wafloat.wafloat svg{width:34px!important;height:34px!important}
+}
+
+
+/* cookie accept button: hit area 38 */
+html body .ccbar .ccb{min-height:44px!important;height:44px!important;padding-block:0!important;box-sizing:border-box!important}
+/* touch-targets 24x24 (WCAG 2.2 AA) — cookie close, favorites checkbox, sort select */
+html body .ccbar .ccx{width:44px!important;min-width:44px!important;height:44px!important;min-height:44px!important;padding:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;font-size:20px!important;line-height:1!important;box-sizing:border-box!important}
+label.favonly{display:inline-flex!important;align-items:center!important;gap:4px!important;position:relative!important;padding:6px 2px!important;margin:-6px -2px!important;cursor:pointer!important}
+label.favonly input[type="checkbox"]{width:20px!important;height:20px!important;margin:0!important;flex:0 0 auto!important}
+#sort{min-height:38px!important;height:38px!important;box-sizing:border-box!important;padding-block:4px!important}
+
+
+
+
+/* h1 category badge must not be copied as part of the contract title */
+h1 .kind{user-select:none!important;-webkit-user-select:none!important;-moz-user-select:none!important}
+
+/* keep the bottom of the page clear of the floating WhatsApp button and the cookie bar */
+html body footer{padding-bottom:112px!important}
+html body:has(.ccbar) footer{padding-bottom:162px!important}
+html{scroll-padding-bottom:120px!important}
+html body:has(.ccbar){scroll-padding-bottom:170px!important}
+@media(min-width:821px){html body footer{padding-bottom:96px!important}html body:has(.ccbar) footer{padding-bottom:146px!important}}
+
+/* legal line under the catalog */
+.cat-legal{margin:18px 0 6px;padding:12px 14px;border:1px solid #E6E1D6;border-radius:10px;background:#FBF8F1;color:#5A5A5A;font-size:12.5px;line-height:1.7;text-align:center}
+.eb-clear{margin:0 0 10px}
+
+/* readable link colour for the clauses index (the inline contrast-pass rule painted them gold on cream) */
+html body ul.clauses a{color:#12263A!important;text-decoration:underline!important;text-decoration-color:#8A6D3B!important}
+html body ul.clauses a::after{color:#8A6D3B!important}
+/* clause-count chip in the h1 must not be copied with the title */
+h1 .ac-count{user-select:none!important;-webkit-user-select:none!important}
+
+/* F6 — صفحات الكتالوج: إخفاء زر واتساب العائم على الشاشات الصغيرة (أيقونة الهيدر موجودة) */
+@media (max-width:480px){
+  html body[data-catalog-page] .wafloat.wafloat,
+  html body[data-catalog-page] .wafloat.wafloat.wa-idle,
+  html body[data-catalog-page] .wafloat.wafloat.wa-nohead,
+  html body[data-catalog-page] .wafloat.wafloat.wa-hide,
+  html.floats-scrolling body[data-catalog-page] .wafloat.wafloat{
+    display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important;transform:none!important;
+  }
+}
+
+/* ==========================================================================
+   مراجعة بصرية ٢ — ٩ ديسمبر ٢٠٢٦
+   (١) معاينة الكارت بنسبة 620×876 + غلاف كحلي للكروت بلا معاينة
+   (٢) مسافة حقيقية حول رقم الصفحة في الترقيم
+   (٣) زرار واتساب يترفع فوق شريط التحميل الظاهر
+   ========================================================================== */
+
+/* (١) الكروت */
+html body[data-catalog-page] #grid .card .thumb{display:block!important;height:auto!important;max-height:none!important;aspect-ratio:620/876!important;overflow:hidden!important;margin:0 0 10px!important;border-radius:10px!important}
+html body[data-catalog-page] #grid .card .thumb img{width:100%!important;height:100%!important;max-height:none!important;aspect-ratio:620/876!important;object-fit:cover!important;object-position:top center!important}
+html body[data-catalog-page] #grid .card:not(:has(.thumb))::before{
+  grid-area:thumb;content:attr(data-syn);
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  width:100%;aspect-ratio:620/876;margin:0 0 10px;padding:14px 14px;box-sizing:border-box;
+  overflow:hidden;white-space:normal;border-radius:10px;
+  background:linear-gradient(160deg,#1c3a56,#0d1b2b);
+  border:1px solid rgba(176,141,87,.45);
+  color:#D4B483;font:700 15px/1.7 "Noto Kufi Arabic",Tajawal,sans-serif}
+@media (max-width:599px){
+  html body[data-catalog-page] #grid .card .thumb{display:none!important}
+  html body[data-catalog-page] #grid .card:not(:has(.thumb))::before{display:none!important}
+}
+
+/* (٢) الترقيم */
+html body .ac-pager-pos b{margin-inline:5px!important;unicode-bidi:isolate!important}
+
+/* (٣) الأشرطة */
+@media (max-width:820px){
+  body:has(#ac-dlbar:not(.ac-hide)) .wafloat{bottom:calc(50px + 96px)!important}
+}
+
+/* ===== دفعة ٩ ديسمبر: (أ) فاصل ١٦px بين شريط التحميل وشريط الكوكيز على الموبايل ===== */
+@media (max-width:900px){
+  body:has(.ccbar) #ac-dlbar{ bottom:66px !important; }
+  body:has(.ccbar):has(#ac-dlbar:not(.ac-hide)) .wafloat{ bottom:calc(66px + 96px) !important; }
+}
+/* ===== دفعة ٩ ديسمبر: (ب) جداول «بيانات العقد» تدخل جوّه الكارت عند ١٠٢٤ وفوق،
+   والسكرول الأفقي يفضل للموبايل بس ===== */
+@media (min-width:1024px){
+  #contract-fulltext .ft-scroll{ overflow-x:visible !important; }
+  #contract-fulltext .ft-scroll table.ft-table.ft-wide{
+    min-width:0 !important; width:100% !important; max-width:100% !important; table-layout:fixed !important;
+  }
+  #contract-fulltext .ft-scroll table.ft-table.ft-wide th,
+  #contract-fulltext .ft-scroll table.ft-table.ft-wide td{
+    min-width:0 !important; word-break:break-word !important; overflow-wrap:anywhere !important;
+  }
+}
+
+
+/* ===== تخطيط صفحات العقود — ٩ ديسمبر ===== */
+/* ==========================================================================
+   contract-layout.PATCH.css — 9 ديسمبر
+   (أ) ديسكتوب: الصفحة 1240 كحد أقصى، الشريط الجانبي 300px، الكارت بياخد الباقي.
+       مفيش أي قاعدة جديدة للتدرّج الغامق: هو خلفية الهيرو الأصلية زي ما هي،
+       واللي اتغيّر إن الكارت بقى بيغطي الباقي، فالغامق الظاهر بقى
+       = شريط الهيرو اللي فوق + عمود 300px + الـ32px فاصل. مفيش إعادة تلوين
+       لأي نص (الليد/النوت فضلوا على الغامق بنفس حبرهم)، والـh1 فضل بالجراديانت الذهبي.
+   (ب) موبايل: وهو شريط الكوكيز ظاهر، شريط التحميل يختفي وزر واتساب يتزحزح فوقه.
+   كل القواعد مقيّدة بـ html body:has(#contract-fulltext) — مفيش أي تسريب
+   لصفحات تانية (الرئيسية، المقالات، /en). الهيدر والناف مش ملموسين.
+   ========================================================================== */
+
+/* ---------- (أ) الديسكتوب ---------- */
+@media (min-width: 980px){
+
+  /* الصفحة أعرض، بس مش أكتر من 1240 */
+  html body:has(#contract-fulltext) main.wrap:not(#z):not(#z){
+    max-width: 1240px !important;
+  }
+
+  /* الشريط الجانبي 300px ثابت، والكارت بياخد الباقي */
+  /* :not(#z):not(#z) عشان القاعدة تكسب contract-design.css اللي بيتحمّل بعد mfv3 */
+  html body:has(#contract-fulltext) .hero > div:not(#z):not(#z){
+    grid-template-columns: minmax(0, 1fr) 300px !important;
+    column-gap: 32px !important;
+  }
+
+}
+
+@media (min-width: 1280px){
+  html body:has(#contract-fulltext) main.wrap:not(#z):not(#z){
+    max-width: 1240px !important;
+  }
+}
+
+/* ---------- (ب) الموبايل ---------- */
+@media (max-width: 640px){
+  /* شريط الكوكيز ظاهر؟ يبقى شريط التحميل يختفي — مش الاتنين فوق بعض */
+  html body:has(#contract-fulltext):has(.ccbar) #ac-dlbar:not(#z):not(#z){
+    display: none !important;
+  }
+  /* وزر واتساب: كان بيقف فوق شريط الكوكيز. اتغيّر ١٠ ديسمبر بقرار المالك — يتخفى على كل العروض
+     طول ما الشريط ظاهر. القاعدة اللى تحت هى اللى بترجّعه لما مفيش شريط كوكيز، فمتشيلهاش. */
+  html body:has(#contract-fulltext):has(.ccbar) .wafloat:not(#z):not(#z){
+    display: flex !important;
+    bottom: calc(58px + env(safe-area-inset-bottom)) !important;
+  }
+
+  /* إخفاء على ≤٦٤٠ كمان. التخصيص (3,3,2) بيغلب القاعدة اللى فوق (3,2,2) مهما كان الترتيب،
+     والـid جوه :has(#contract-fulltext) هو اللى بيدّى التلات ids. القاعدة اللى فوق ما اتلمستش
+     لأنها هى اللى بترجّع الزرار فى حالة مفيش شريط كوكيز. */
+  html body:has(#contract-fulltext):has(.ccbar) .wafloat.wafloat:not(#z):not(#z){
+    display: none !important;
+  }
+}
+
+/* الهيدر: نفس عرض الصفحة الجديد (بموافقة المالك) */
+@media (min-width: 980px){
+  html body:has(#contract-fulltext) header.top .wrap:not(#z):not(#z){
+    max-width: 1240px !important;
+  }
+}
+
+
+/* ==========================================================================
+   ad-marker.PATCH.css — ٩ ديسمبر — ماركر الإعلان الأوسط (نسخة ٣، بدون حجز مساحة)
+   يتدمج في آخر mobile-fixes-v2 (مش ستايلشيط جديد).
+   (١) الإعلان ما يعدّيش عرض الشاشة ولا 728.
+   (٢) مسافات 28/36 ديسكتوب و24/28 موبايل + 64px تحت السلوت (زر واتساب).
+   (٣) تسمية «إعلان» من غير تعديل HTML.
+   (٤) مفيش حجز مساحة: الإعلان اللي مش مليان = صفر مسافة (بما فيها الهوامش).
+   (٥) «التفاصيل» في شريط الكوكيز هدف لمس 44px من غير ما الشريط يعلا.
+   ========================================================================== */
+
+/* (١) العرض */
+.ad-slot{
+  max-width: min(100%, 728px) !important;
+  box-sizing: border-box !important;
+  margin-inline: auto;
+}
+.ad-slot ins.adsbygoogle{
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* (٢) سقف الارتفاع */
+.ad-slot{ max-height: 330px; }
+@media (max-width: 640px){ .ad-slot{ max-height: 500px; } }
+
+/* (٣) المسافات + مساحة تحت السلوت تمنع تغطية زر واتساب — على السلوت المليان بس */
+.ad-slot:has(ins[data-ad-status="filled"]){
+  margin-block: 28px 36px !important;
+}
+@media (max-width: 640px){
+  .ad-slot:has(ins[data-ad-status="filled"]){
+    margin-block: 24px 28px !important;
+    padding-bottom: 64px;
+  }
+}
+
+/* (٤) تسمية «إعلان» (عنصر .ad-label مش موجود في الصفحات) */
+.ad-slot:has(ins[data-ad-status="filled"])::before{
+  content: "إعلان";
+  display: block;
+  font-size: 11px;
+  line-height: 1.6;
+  color: #7A8794;
+  text-align: right;
+  margin: 0 0 6px;
+}
+
+/* (٥) مفيش حجز: أي سلوت مش مليان = صفر مسافة (الارتفاع من mfv3 والهوامش هنا) */
+.ad-slot:not(:has(ins[data-ad-status="filled"])){ margin-block: 0 !important; }
+.ad-slot:empty,
+.ad-slot:has(ins[data-ad-status="unfilled"]){ display: none !important; }
+
+/* (٦) «التفاصيل» في شريط الكوكيز: 47×14 → 45×49 بهوامش سالبة عشان الشريط ما يعلا */
+@media (max-width: 640px){
+  .ccbar a{
+    display: inline-block;
+    padding-block: 15px;
+    margin-block: -15px;
+    line-height: 14px;
+  }
+}
+
+/* زر واتساب على الموبايل: ٤٠×٤٠ بدل ٦٠، ومرتفع شوية فوق حرف الصفحة (طلب المالك ١٠ ديسمبر).
+   لازم أخصية (0,3,2) عشان نغلب القاعدة الأساسية html body .wafloat.wafloat (0,2,2) فوق؛
+   و--wab (اللى بيتظبط من قواعد شريط الكوكيز/التحميل) هو اللى بيرفع الزر، فمش بنلمسه هنا.
+   صفحات العقود ليها قاعدة مختلفة (display:none) فى contract-design.css. */
+@media (max-width:600px){
+  html body .wafloat.wafloat.wafloat{
+    width:40px!important;height:40px!important;min-width:40px!important;min-height:40px!important;
+    left:14px!important;
+  }
+  html body .wafloat.wafloat.wafloat svg{width:20px!important;height:20px!important}
+}
+
+/* ===== sticky header on phones (measured: header.top{position:sticky} never engaged at <=640px) =====
+   Cause: style.css sets html,body{overflow-x:hidden!important} inside @media(max-width:640px), which makes
+   body a scroll container, so the sticky header scrolled away with the page. Above 640px the same
+   html/body already resolve to overflow-x:clip and the header does stick (measured at 641/700/820/821/1280).
+   This block brings <=640px in line with the widths that already work. overflow:clip keeps the horizontal
+   containment without creating a scroll container; browsers without clip support keep the hidden fallback. */
+@supports (overflow: clip){
+  @media (max-width:640px){
+    html,body{overflow-x:clip!important}
+  }
+}
+@media (min-width:821px){
+html body .logo .bn b{line-height:19.2px!important}
+html body .logo .bn small{line-height:18px!important}
+}
+/* ==========================================================================
+   شريط الكوكيز — إصلاح «التفاصيل» (نسخة B: اللينك سطر لوحده بارتفاع كافى)
+   Cookie bar fix — variant B: keep the Details link on its own line and give
+   the bar the height that line needs. Measured 2026-12-10 08:32-08:34 EET.
+
+   الهدف: يُضاف على /assets/mobile-fixes-v2.css (ستايلشيت الصفحتين العربية
+   والإنجليزية بيحملوه أصلًا) ثم re-key للـ?v=. مفيش أى تغيير فى HTML أو JS.
+
+   الحكاية (اقرأها قبل أى تعديل على الشريط — دى مش عيب فى الشريط، دى تعارض):
+   1) حيلة قديمة فى نفس الملف، عند @media (max-width:640px):
+        .ccbar a{display:inline-block;padding-block:15px;margin-block:-15px;line-height:14px}
+      الـpadding بيدّى مساحة لمس 44px والـmargin السالب بيرجّع التخطيط زى ما هو.
+      (القاعدة دى موجودة فى mobile-fixes-v2.css وبتخدم أى .ccbar.)
+   2) وفى cookie-consent.js (السكربت اللى بيبنى الشريط ويحقن ستايله inline
+      فى <head>) القاعدة:
+        @media (max-width:420px){ .ccbar .cct{display:-webkit-box;-webkit-line-clamp:2;
+                                 -webkit-box-orient:vertical} }
+      ومعاها .ccbar .cct{overflow:hidden} على كل العروض — يعنى سقف سطرين
+      وارتفاع مقفول على سطرين (37.5px) وقص لأى زيادة.
+   3) النتيجة قبل الإصلاح: صندوق اللينك 48.8px بيتقصّ لـ33.8px (مساحة اللمس
+      الفعلية 34px مش 44)، و«التفاصيل» بتقع سطر لوحده ملزوق فى حد الشريط.
+      وفوق 640px مفيش أى توسيع أصلًا فاللينك 16px عند 1280.
+   أى حد هيعدّل الشريط بعد كده: لو رجّعت السقف (line-clamp/overflow:hidden)
+   من غير ما تشيل حيلة الـpadding السالب، العيب بيرجع تانى. ولو شلت الحيلة
+   لازم تدّى اللينك مساحة لمس 44px بطريقة تانية (padding هنا بالظبط).
+
+   المقاسات بعد الإصلاح (headless, 4 حالات مقيسة):
+     390px: الشريط 70px · اللينك 45x44.8 · مساحة اللمس 45px · مفيش قص
+     414px: نفس الأرقام
+     320px: نفس الأرقام (وكان بيقطع نص اللينك قبل الإصلاح)
+     1280px: الشريط 60px · مساحة اللمس 50px (كانت 17px)
+   والـpadding-bottom بتاع body بيتحدّث تلقائيًا من ResizeObserver فى السكربت.
+   ========================================================================== */
+
+/* السقف والقَص بيتشالوا عشان الـ15px بتوع حيلة الـpadding تبقى ظاهرة وتشتغل */
+html body .ccbar .cct{overflow:visible!important;-webkit-line-clamp:none!important;height:auto!important}
+
+/* نفس حيلة الـpadding القديمة بس بـline-height:inherit عشان اللينك يقعد على سطر النص */
+html body .ccbar .cct a{display:inline-block!important;line-height:inherit!important;
+  padding-block:13px!important;margin-block:-13px!important}
+
+/* على الموبايل: 20px تحت اللينك عشان مساحة اللمس تقعد جوه الشريط ومفيش underline بره الحد */
+@media (max-width:640px){
+  html body .ccbar{padding-bottom:calc(20px + env(safe-area-inset-bottom))!important}
+}
+
+/* فوق 640px النص سطر واحد؛ 14px حشو = 44px مساحة لمس */
+@media (min-width:641px){
+  html body .ccbar .cct a{padding-block:14px!important;margin-block:-14px!important}
+}
+/* ==========================================================================
+   أيقونات «ماذا تحتاج؟» — a.pk-opt  (صفحات /legal/ — ٥٣ صفحة × ٢ لينك)
+   Package-option icons: size, layout, label stack, colour, one marker, underline.
+   Measured 2026-12-10 08:47-08:57 EET · headless · 320/390/414/1280.
+
+   الهدف: يُضاف على /assets/mobile-fixes-v2.css (ستايلشيت الصفحات كلها) ثم re-key.
+
+   العيب اللى بيعالجه:
+   <ul class="pk-list"><li><a class="pk-opt" href="wa.me/…">
+     <svg viewBox="0 0 64 64" aria-hidden="true">…</svg>
+     <span>أريد صياغة عقد<small>عقد جديد حسب حالتك</small></span></a></li></ul>
+
+   الـ<svg> من غير width/height ومن غير كلاس ومفيش أى قاعدة بتحدد مقاسه
+   (الموجود بس img,svg,video,table{max-width:100%})، فبياخد عرض الحاوية:
+   240px عند 320 · 310px عند 390 · 334px عند 414 · 960px عند 1280.
+   واللينك نفسه ارتفاعه ٥٠–٦٣px، فالأيقونة كانت بتطلع ٧× ارتفاع اللينك.
+
+   الضرر المقيس (مش تغطية نص — اتقاس بالـrects ومفيش نص مغطى):
+   ١) مربع أسود ٣١٠/٩٦٠px لأنه مفيش fill.
+   ٢) مساحة فاضية ارتفاعها ٣١٠–٩٦٠px فوق كل لينك، وكلها كانت بتفتح واتساب
+      (عنصر قابل للضغط بره صندوق اللينك).
+   ٣) طول الصفحة: 3,900→3,307 عند 390 · 4,463→2,570 عند 1280.
+
+   اللون: #25D366 = rgb(37,211,102) — نفس لون زرار واتساب فى الهيدر
+   (header .wa-head خلفيته rgb(37,211,102) والأيقونة جواه بيضاء). مفيش لون جديد.
+   شرط الإزالة: اللون ده مربوط بزرار واتساب فى الهيدر — لو لونه اتغيّر،
+   غيّر الرقم هنا معاه أو شيل السطر. ممنوع يفضل !important على لون من غير
+   سبب مكتوب جنبه ومتى يتشال.
+
+   علامة واحدة لكل بند (اتأكد ١٠/١٢): النقطة • مش &bull; مكتوبة فى الـHTML —
+   الـHTML فيه صفر حرف • وصفر &bull;. دى ::marker حقيقية من list-style:disc
+   على <li> جوه <ul class="pk-list">. يعنى الإصلاح CSS على الـ٥٣ صفحة،
+   مش تعديل HTML. اتأكد على الـ٥٣: كلهم <ul class="pk-list"><li><a class="pk-opt">،
+   و٢ لينك بالظبط فى كل صفحة، والعناوين اثنين بس: «أريد صياغة عقد» و«أريد مراجعة عقد».
+
+   الوصف مش مسطّر (اتقاس): text-decoration:none على <small> مش بينفع — الزخرفة
+   بتتوارث من <a> للعناصر اللى جواه ومينفعش تتلغى من عنصر ابن (computed بيقول
+   none والخط لسه بيتـرسم). الحل: نشيل الunderline من <a> ونحطه على ::first-line
+   بتاع السبان، فالوصف (سطر تانى) ميلوش علاقة بيه.
+   و::first-line مابيشتغلش على flex container — عشان كده السبان display:block
+   مش flex column. والـinline-block/atomic مش حل هنا: جوه flex item بيتحول block
+   فبيرجع يتوارث الزخرفة.
+
+   ملاحظة: الحاوية inline-flex عشان اللينك يفضل بحجم محتواه — لو بقى flex
+   بلوكى هيمد على عرض الصفحة والمساحة الفاضية حواليه هتبقى قابلة للضغط.
+   ========================================================================== */
+
+html body a.pk-opt{display:inline-flex!important;align-items:flex-start!important;gap:8px!important;
+  text-decoration:none!important}
+
+/* الأيقونة على مقاس سطر العنوان، مش على مقاس الكتلة.
+   margin-top:4px = تمركز بصرى مضبوط (أيقونة ٢٠px جنب سطر عنوان ١٩px). */
+html body a.pk-opt > svg{width:20px!important;height:20px!important;flex:0 0 20px!important;
+  margin-top:4px!important;fill:#25D366!important;stroke:none!important;color:#25D366!important}
+
+/* العنوان فوق والوصف تحته، والعنوان بس هو المسطّر.
+   شرط خفى: الـunderline على أول سطر بس. طول ما العنوان سطر واحد ده = العنوان
+   بالظبط (اتقاس titleLines=1 عند 280/300/320/390/414/1280، والعناوين اثنين
+   ثابتين على الموقع: «أريد صياغة عقد» و«أريد مراجعة عقد»).
+   لو العنوان لفّ على أكتر من سطر — عرض أضيق من ٢٨٠ أو خط أكبر (زووم أو إعداد
+   خط كبير فى النظام) — السطر التانى مش هيتسطّر والعنوان هيبان مقطوع من نصه.
+   ساعتها الحل هو لف العنوان فى عنصر ويبقى الـunderline عليه، مش تعديل
+   الـ::first-line. */
+html body a.pk-opt > span{display:block!important;min-width:0!important}
+html body a.pk-opt > span::first-line{text-decoration:underline!important}
+html body a.pk-opt > span > small{display:block!important;text-decoration:none!important}
+
+/* العلامة الوحيدة = الأيقونة: نشيل نقطة <li> (marker حقيقى، مش &bull; فى الـHTML) */
+html body ul.pk-list > li{list-style:none!important}
+/* ac-bottom-stack: single source of truth for the page bottom.
+   --ccbar-h : owned by cookie-consent.js (cookie bar height, 0 when dismissed)
+   --dlbar-h : owned by dl-track.js (#ac-dlbar height, 0 when hidden)
+   --wab     : floating WhatsApp button offset
+   Both max() floors are real, not leftovers:
+     18px = the float resting offset when no bar is on screen
+     96px = the float is 40-56px tall, so the last content line must clear it
+   The 12px is the only free value: breathing room, not an element measurement. */
+:root{--ccbar-h:0px;--dlbar-h:0px}
+body{padding-bottom:max(96px, calc(var(--ccbar-h) + var(--dlbar-h) + 12px))!important}
+@media (max-width:820px){
+  html body:has(.ccbar) .wafloat.wafloat{--wab:max(18px, calc(var(--ccbar-h) + 6px))!important}
+}
+
+/* الخط الإنجليزى للـ45 صفحة — مقصوص على lang=en، ما بيلمسش العربية.
+   تحط فى آخر /assets/mobile-fixes-v2.css. مقيس على 45/45 صفحة، عرض 1280. */
+html:lang(en) body{font-family:"Inter","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif!important}
+html:lang(en) h1,html:lang(en) h2,html:lang(en) h3,html:lang(en) h4,html:lang(en) .price b,html:lang(en) .sticky-bar b{font-family:"Source Serif 4",Georgia,"Times New Roman",serif!important}
+
+/* إصلاحات الرئيسية العربية — مقيسة على اللايف 2026-12-10، عرض 390 و1280.
+   تحط فى آخر /assets/mobile-fixes-v2.css (الملف اللى الصفحة بتحمّله أصلًا). */
+
+/* 1) اتشال 10 ديسمبر 13:50 — السطر ده كان بيكسر الأزرار:
+      html[lang="ar"] .ac-dl .ac-btn span{white-space:nowrap!important}
+      السطر بيجبر العنوان الفرعى على سطر واحد 133px جوّه أزرار 129–154px، فالنص
+      يطلع بره الصندوق: over = 5/10px فى زر PDF بالهيرو و13/18px فى كتلة آخر
+      الصفحة، عند 390 و1280. رجعنا للحالة اللى قبلها (الأزرار 82/112/136px،
+      over = 0). الإصلاح الصح يتبنى من جديد جوه contract-design.css. */
+
+/* 2) لينك "أي عقد أحتاج؟ دليل يربط حالتك…" فى الهيرو: مساحة اللمس كانت 15px بس.
+      بقت 40px، وصفر سكرول أفقى. */
+html[lang="ar"] a[href="/which-contract.html"]{display:inline-block;padding-block:.6rem;padding-inline:.25rem;line-height:1.4}
+
+/* شريط شرائح التصنيفات: السحب بالإصبع شغال، وشريط التمرير الأفقى مش باين (طلب المالك ١٠ ديسمبر). */
+.chips{scrollbar-width:none;-ms-overflow-style:none}
+.chips::-webkit-scrollbar{display:none;height:0;width:0}
+.chips::-webkit-scrollbar-thumb{background:transparent}
+
+/* شريط الكوكيز مش بيغطى المحتوى: الصفحة بتحجز مساحة بقدر ارتفاع الشريط طول ما هو ظاهر.
+   --ccbar-h بيتحط من cookie-consent.js وبيرجع 0px بعد الموافقة، فالمساحة بتتشال فورًا.
+   الأزرار فضلت 44px (حد اللمس) — الحل مساحة مش تصغير. */
+html body:has(.ccbar) footer{margin-bottom:0}
+
+/* v15 (١١ ديسمبر) — زرار «موافق» كحلى على كل الصفحات (كان دهبى #B08D57 / #d8b85c).
+   :not(#z):not(#z) عشان يغلب قواعد cc-buttons.css اللى وزنها ٢ ID + !important */
+html body .ccbar .ccb:not(#z):not(#z){background:#12263A!important;color:#fff!important}
+
+/* --- v18: فوتر الموبايل — عمودين لصف اللينكات + تشذيب المساحة السفلية ---
+   العمودين على p.lh-links بس (div.wrap زى ما هو). المساحة السفلية كانت 162px
+   (112px + 50px لشريط الكوكيز) — نزلت لـ76px اللى بيسيب مساحة الزرار العائم
+   من غير ما يغطى أى لينك زيادة. */
+@media (max-width:700px){
+  footer p.lh-links{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:0 8px!important;align-items:center!important}
+  footer p.lh-links>*{width:auto!important;min-width:0!important;flex:0 1 auto!important}
+  footer p.lh-links>*:not(:last-child)::after{content:none!important}
+  html body footer{padding-bottom:76px!important}
+  html body:has(.ccbar) footer{padding-bottom:76px!important}
+}
+
+/* nm-touch-44: أهداف لمس ٤٤px على الموبايل — padding بس، بدون تغيير display ولا min-height على <a> */
+@media (max-width:700px){
+  footer .lh-links a{padding-block:11px}
+  .share.wrap>button{padding-block:10px}
+}
+
+/* ١١ ديسمبر: سطر الحقوق .rights كان مخفى بـdisplay:none!important، والنتيجة إن
+   ٢٣٨١ صفحة مفيهاش سطر حقوق ظاهر خالص (لأن .rights هو النسخة الوحيدة فيها). بيرجع يبان
+   بنفس لون نص الفوتر #D7E0EE: 11.57:1 على #12263A و10.54:1 على #0C2A5B، بدل 2.10:1 بلونه القديم. */
+footer .rights{display:block!important;color:#D7E0EE!important}
+
+/* أمر المالك ١١ ديسمبر: أهداف اللمس. رفع اللينكات block لـ٤٤×٤٤.
+   الأزرار (.ac-btn/.ac-pager-btn والشرائح) مش هنا: cc-buttons.css بيوسّع منطقة اللمس لـ٤٤
+   بـ::after من غير ما يكبّر الشكل (36–40 بصريًا / 44 لمس)، ورفع min-height كان هيحرّك الكروت.
+   لينكات الجمل جوه الفقرات مستثناة (WCAG 2.5.8).
+   الخصوصية بـ٣×:not(#z) لأن الملف فيه قاعدة فوتر بـ:not(#z):not(#z) بتغلب أى حاجة أقل. */
+@media (max-width:820px){
+html body li>a[href]:not(#z):not(#z):not(#z){display:flex!important;align-items:center!important;min-height:44px!important}
+html body footer a:not(#z):not(#z):not(#z),html body p.en-switch a:not(#z):not(#z):not(#z),html body p.siteindex a:not(#z):not(#z):not(#z){
+ display:inline-block!important;min-height:44px!important;line-height:44px!important}
+html body .share a:not(#z):not(#z):not(#z),html body .nx-calc a:not(#z):not(#z):not(#z),html body .nmx-rest a:not(#z):not(#z):not(#z),html body .nmx-map a:not(#z):not(#z):not(#z),
+html body a.all:not(#z):not(#z):not(#z),html body p.alt2 a:not(#z):not(#z):not(#z){
+ min-height:44px!important;min-width:44px!important;display:inline-flex!important;
+ align-items:center!important;justify-content:center!important}
+html body .ac-tmap-hd button:not(#z):not(#z):not(#z),html body summary.nmx-more:not(#z):not(#z):not(#z){
+ min-height:44px!important;min-width:44px!important;display:inline-flex!important;align-items:center!important}
+}
+
+/* ===== ١٣ ديسمبر ١١:١٥ — إصلاح الفوتر المشترك (أمر المالك) =====
+   ١) بين ٦٠١ و٨٦٠ كانت لينكات الفوتر بـfont-size:0: القاعدة العامة بتصفّر .wrap
+      والقواعد اللى بترجّع المقاس مقيّدة بـp:last-child و<a> المباشر بس، فسطر
+      «الدعم والتواصل / راسلنا على واتساب / تابعنا على X» كان بيختفى تمامًا.
+   ٢) تراكب النص: قاعدة ٤٤px كانت بتحطّ line-height:44px على <a> جوّه <p> ارتفاع سطره ٢٤.٥px،
+      فالسطر يتكبّر ٥٠px ويغطى السطر اللى بعده. الحل: نفس هدف اللمس ٤٤px بـmin-height
+      بدون تغيير line-height. */
+@media (max-width:860px){
+  html body footer .wrap > p > a:not(#z):not(#z):not(#z){display:inline-flex!important;align-items:center!important;font-size:14px!important;line-height:1.5!important;min-height:34px!important;margin:2px 6px}
+  html body footer a:not(#z):not(#z):not(#z):not(#z){line-height:1.5!important}
+  html body footer .wrap > p:not(:last-child):not(#z):not(#z):not(#z){font-size:14px!important;line-height:1.5!important}
+}
+@media (max-width:820px){
+  html body footer a:not(#z):not(#z):not(#z):not(#z){display:inline-flex!important;align-items:center!important;min-height:44px!important;line-height:1.5!important}
+}
+/* ٣) سطر «نماذج مرتبطة»: #6b7280 على الكحلى #12263A = 3.18:1. بقى #D7E0EE = 11.57:1.
+      الدهبى #D4B483 نفسه على نفس الكحلى = 7.81:1 (سليم) فما اتغيّرش. */
+body > p[style*="max-width:56rem"]{color:#D7E0EE!important}
+
+/* ١٣ ديسمبر ١١:٢٤ — «كلمتين ملزوقين»: كان الفاصل «·» مخفى بـfont-size:0 فالكلمات التزقت
+   (قانونيةمصرية / الموقعالرئيسى). الحل: مسافة حقيقية بين لينكات الفوتر + إرجاع نص الفقرات
+   اللى كان بيتصفّر (سطر خريطة الموقع وفقرة /packs/) بدل ما يختفى خالص. */
+@media (max-width:860px){
+  html body footer a:not(#z):not(#z):not(#z):not(#z){margin-inline:5px!important}
+  html body footer > p:not(.rights):not(#z):not(#z):not(#z){font-size:14px!important;line-height:1.6!important}
+}
+
+/* ===== ١٣ ديسمبر ٣:٢٧م — جولة التصميم: ٣ بنود ===== */
+/* ١) سطر الكوكيز على /en/ كان مقطوع: النص nowrap جوّه بار بعرض ٢٣٣px (scrollWidth 392).
+      الحل: يلتفّ على سطرين، والبار يطول بدل ما يقص. */
+html body .ccbar:not(#z):not(#z) .cct{white-space:normal!important;overflow-wrap:anywhere!important;line-height:1.45!important}
+html body .ccbar:not(#z):not(#z){max-height:none!important;height:auto!important;align-items:center!important}
+/* ٢) زرار واتساب فى الهيدر ٣٦×٣٦ ← ٤٤×٤٤ على كل الصفحات */
+.wa-head{width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important}
+.wa-head svg{width:24px!important;height:24px!important}
+/* ٣) الشيبس ٤٤px كهدف لمس (كان ٤٠ على الرئيسية و٣٢ فى مواضع) */
+html body .chip:not(#z):not(#z){min-height:44px!important}
