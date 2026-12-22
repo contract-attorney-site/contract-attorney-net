@@ -1,0 +1,34 @@
+From 31049178c78aaea668967e2c5854ded93e12847b Mon Sep 17 00:00:00 2001
+From: contract-attorney-bot <bot@arabiccontracts.com>
+Date: Tue, 22 Dec 2026 12:08:59 +0200
+Subject: [PATCH] design: hero photo fills its column, photo figure capped at
+ 240px and centered
+
+---
+ assets/css/style.css | 10 ++++++----
+ 1 file changed, 6 insertions(+), 4 deletions(-)
+
+diff --git a/assets/css/style.css b/assets/css/style.css
+index 6294d0a..8f2b3dd 100755
+--- a/assets/css/style.css
++++ b/assets/css/style.css
+@@ -178,10 +178,12 @@ html.js .reveal.in{opacity:1;transform:none}
+ .top-cta .btn-quote:hover{background:#0f7a40}
+ @media(min-width:761px) and (max-width:1200px){.sticky-wa span{display:none}.sticky-wa{width:60px;height:60px;padding:0;justify-content:center}}
+ 
+-.photo-band{max-width:var(--wrap);margin:22px auto 0;padding:0 18px}
+-.photo-band{max-width:none;margin:6px 0 18px;padding:0;position:relative}
++.photo-band{max-width:560px;margin:10px auto 22px;padding:0;position:relative}
++.photo-band{max-width:560px;margin:10px auto 22px;padding:0;position:relative}
+ .photo-band img{width:100%;height:auto;max-height:240px;object-fit:cover;display:block;border-radius:var(--radius);box-shadow:0 6px 20px rgba(18,38,58,.10);filter:saturate(.82) contrast(1.04) brightness(.98)}
+ .photo-band::after{content:"";position:absolute;inset:0;border-radius:var(--radius);background:linear-gradient(160deg,rgba(18,38,58,.18),rgba(176,141,87,.08));pointer-events:none}
+-@media(min-width:860px){.photo-band{float:left;width:38%;margin:6px 0 16px 24px}.photo-band img{max-height:none;aspect-ratio:4/3}}
+-.hero-photo{width:100%;max-width:420px;max-height:300px;object-fit:cover;border-radius:var(--radius);box-shadow:0 10px 26px rgba(18,38,58,.14);filter:saturate(.85) contrast(1.03)}
++}
++.hero-art{align-self:stretch;display:flex}
++.hero-photo{width:100%;height:100%;max-width:none;object-fit:cover;border-radius:var(--radius);box-shadow:0 10px 26px rgba(18,38,58,.14);filter:saturate(.85) contrast(1.03)}
++@media(max-width:859px){.hero-photo{max-height:240px}}
+ .photo-band figcaption{font-size:14px;color:var(--muted);margin-top:8px;text-align:center}
+-- 
+2.34.1
+
