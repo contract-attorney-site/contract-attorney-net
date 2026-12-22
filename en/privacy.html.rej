@@ -1,10 +1,10 @@
 diff a/en/privacy.html b/en/privacy.html	(rejected hunks)
-@@ -94,7 +94,7 @@
+@@ -93,7 +93,7 @@
      </section>
      <section>
        <h2>7. Related pages</h2>
--      <ul><li><a href="khadamat.html">All services</a></li><li><a href="about.html">About the practice</a></li><li><a href="contact.html">Contact</a></li></ul>
-+      <ul><li><a href="services.html">All services</a></li><li><a href="../about.html">About the practice</a></li><li><a href="../contact.html">Contact</a></li></ul>
+-      <ul><li><a href="services.html">All services</a></li><li><a href="about.html">About the practice</a></li><li><a href="contact.html">Contact</a></li></ul>
++      <ul><li><a href="khadamat.html">All services</a></li><li><a href="about.html">About the practice</a></li><li><a href="contact.html">Contact</a></li></ul>
      </section>
  </article>
      <section>

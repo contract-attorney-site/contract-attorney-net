@@ -1,121 +1,40 @@
 diff a/services/contract-review/arbitration-clause-review.html b/services/contract-review/arbitration-clause-review.html	(rejected hunks)
-@@ -5,8 +5,8 @@
-   <meta name="viewport" content="width=device-width, initial-scale=1">
-   <title>كيف تراجع بند التحكيم قبل التوقيع | محامي عقود</title>
-   <meta name="description" content="مراجعة بند التحكيم: تحديد المركز والقواعد، وعدد المحكمين، ولغة التحكيم ومكانه، ونطاق النزاعات، وتكلفة الإجراء، وأثر البطلان.">
--  <link rel="canonical" href="https://lawyer.arabiccontracts.com/services/contract-review/arbitration-clause-review.html">
--  <link rel="alternate" hreflang="ar" href="https://lawyer.arabiccontracts.com/services/contract-review/arbitration-clause-review.html">
-+  <link rel="canonical" href="https://arabiccontracts.com/services/contract-review/arbitration-clause-review.html">
-+  <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/services/contract-review/arbitration-clause-review.html">
-   <meta name="robots" content="index,follow,max-image-preview:large">
-   <meta name="theme-color" content="#12263A">
-   <meta property="og:type" content="article">
-@@ -14,34 +14,34 @@
-   <meta property="og:locale" content="ar_AR">
-   <meta property="og:title" content="كيف تراجع بند التحكيم قبل التوقيع | محامي عقود">
-   <meta property="og:description" content="مراجعة بند التحكيم: تحديد المركز والقواعد، وعدد المحكمين، ولغة التحكيم ومكانه، ونطاق النزاعات، وتكلفة الإجراء، وأثر البطلان.">
--  <meta property="og:url" content="https://lawyer.arabiccontracts.com/services/contract-review/arbitration-clause-review.html">
--  <meta property="og:image" content="https://lawyer.arabiccontracts.com/assets/img/og-cover.png">
-+  <meta property="og:url" content="https://arabiccontracts.com/services/contract-review/arbitration-clause-review.html">
-+  <meta property="og:image" content="https://arabiccontracts.com/assets/img/og-cover.png">
-   <meta property="og:image:width" content="1200">
-   <meta property="og:image:height" content="630">
-   <meta name="twitter:card" content="summary_large_image">
--  <link rel="icon" href="https://lawyer.arabiccontracts.com/assets/img/favicon.svg" type="image/svg+xml">
--  <link rel="apple-touch-icon" href="https://lawyer.arabiccontracts.com/assets/img/apple-touch-icon.png">
--  <link rel="preload" href="https://lawyer.arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
--  <link rel="stylesheet" href="https://lawyer.arabiccontracts.com/assets/css/style.css?v=81266298">
--  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://lawyer.arabiccontracts.com/#organization","name":"محامي عقود","url":"https://lawyer.arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://lawyer.arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://lawyer.arabiccontracts.com/#website","url":"https://lawyer.arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://lawyer.arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://lawyer.arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://lawyer.arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://lawyer.arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://lawyer.arabiccontracts.com/services/contract-review/arbitration-clause-review.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://lawyer.arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://lawyer.arabiccontracts.com/services.html"},{"@type":"ListItem","position":3,"name":"مراجعة العقود والاتفاقيات قانونياً","item":"https://lawyer.arabiccontracts.com/services/contract-review.html"},{"@type":"ListItem","position":4,"name":"بند التحكيم","item":"https://lawyer.arabiccontracts.com/"}]}]}</script>
-+  <link rel="icon" href="https://arabiccontracts.com/assets/img/favicon.svg" type="image/svg+xml">
-+  <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
-+  <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
-+  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=81266298">
-+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/contract-review/arbitration-clause-review.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/services.html"},{"@type":"ListItem","position":3,"name":"مراجعة العقود والاتفاقيات قانونياً","item":"https://arabiccontracts.com/services/contract-review.html"},{"@type":"ListItem","position":4,"name":"بند التحكيم","item":"https://arabiccontracts.com/"}]}]}</script>
+@@ -23,7 +23,7 @@
+   <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
+   <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+   <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=81266298">
+-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/contract-review/arbitration-clause-review.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/services.html"},{"@type":"ListItem","position":3,"name":"مراجعة العقود والاتفاقيات قانونياً","item":"https://arabiccontracts.com/services/contract-review.html"},{"@type":"ListItem","position":4,"name":"بند التحكيم","item":"https://arabiccontracts.com/"}]}]}</script>
++  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/services/contract-review/arbitration-clause-review.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"الخدمات","item":"https://arabiccontracts.com/khadamat.html"},{"@type":"ListItem","position":3,"name":"مراجعة العقود والاتفاقيات قانونياً","item":"https://arabiccontracts.com/services/contract-review.html"},{"@type":"ListItem","position":4,"name":"بند التحكيم","item":"https://arabiccontracts.com/"}]}]}</script>
    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل التحكيم أفضل من المحكمة؟","acceptedAnswer":{"@type":"Answer","text":"يعتمد على نوع النزاع وحجمه. التحكيم أنسب للنزاعات التقنية والكبيرة، والمحكمة أنسب للنزاعات الصغيرة والمستعجلة."}},{"@type":"Question","name":"هل يمكن التحكيم في نزاع صغير؟","acceptedAnswer":{"@type":"Answer","text":"ممكن، لكن التكلفة قد تتجاوز قيمة النزاع، ولذلك يُفضّل آلية أبسط للنزاعات الصغيرة."}},{"@type":"Question","name":"ما أثر مكان التحكيم؟","acceptedAnswer":{"@type":"Answer","text":"يحدد قانون الإجراءات وأثر الحكم عند التنفيذ، ولذلك يُختار بوعي لا بالعادة."}},{"@type":"Question","name":"ماذا لو رفض الطرف الآخر التحكيم؟","acceptedAnswer":{"@type":"Answer","text":"البند الملزم هو الأساس، ويُطلب من الجهة المختصة إحالة النزاع للتحكيم وفق البند."}}]}</script>
  </head>
  <body>
- <a class="skip" href="#main">انتقل إلى المحتوى</a>
- <header class="site-header">
-   <div class="wrap">
--    <a class="brand" href="https://lawyer.arabiccontracts.com/">
--      <img src="https://lawyer.arabiccontracts.com/assets/img/logo.svg" alt="شعار محامي عقود" width="40" height="40" loading="eager" decoding="async">
-+    <a class="brand" href="https://arabiccontracts.com/">
-+      <img src="https://arabiccontracts.com/assets/img/logo.svg" alt="شعار محامي عقود" width="40" height="40" loading="eager" decoding="async">
-       <span>محامي عقود</span>
-     </a>
+@@ -37,9 +37,9 @@
      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">القائمة</button>
      <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
--      <a href="https://lawyer.arabiccontracts.com/">الرئيسية</a>
--      <a href="https://lawyer.arabiccontracts.com/services.html">الخدمات</a>
--      <a href="https://lawyer.arabiccontracts.com/samples.html">النماذج</a>
--      <a href="https://lawyer.arabiccontracts.com/faq.html">الأسئلة</a>
--      <a href="https://lawyer.arabiccontracts.com/about.html">من نحن</a>
--      <a href="https://lawyer.arabiccontracts.com/contact.html">تواصل</a>
-+      <a href="https://arabiccontracts.com/">الرئيسية</a>
-+      <a href="https://arabiccontracts.com/services.html">الخدمات</a>
-+      <a href="https://arabiccontracts.com/samples.html">النماذج</a>
-+      <a href="https://arabiccontracts.com/faq.html">الأسئلة</a>
-+      <a href="https://arabiccontracts.com/about.html">من نحن</a>
-+      <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/">الرئيسية</a>
+-      <a href="https://arabiccontracts.com/services.html">الخدمات</a>
++      <a href="https://arabiccontracts.com/khadamat.html">الخدمات</a>
+       <a href="https://arabiccontracts.com/samples.html">النماذج</a>
+-      <a href="https://arabiccontracts.com/faq.html">الأسئلة</a>
++      <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
      </nav>
-   </div>
- </header>
-@@ -49,14 +49,14 @@
+@@ -49,7 +49,7 @@
    <div class="wrap"><nav class="crumbs" aria-label="مسار التنقل">
        <ol>
          <li aria-current="page">الرئيسية</li>
--        <li><a href="https://lawyer.arabiccontracts.com/services.html">الخدمات</a></li>
--        <li><a href="https://lawyer.arabiccontracts.com/services/contract-review.html">مراجعة العقود والاتفاقيات قانونياً</a></li>
-+        <li><a href="https://arabiccontracts.com/services.html">الخدمات</a></li>
-+        <li><a href="https://arabiccontracts.com/services/contract-review.html">مراجعة العقود والاتفاقيات قانونياً</a></li>
+-        <li><a href="https://arabiccontracts.com/services.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
+         <li><a href="https://arabiccontracts.com/services/contract-review.html">مراجعة العقود والاتفاقيات قانونياً</a></li>
          <li aria-current="page">بند التحكيم</li>
        </ol>
-     </nav></div>
-   <article class="wrap page">
--    <div class="page-head"><div class="page-head-copy"><h1>بند التحكيم: 7 أسئلة تكشف مشكلته قبل أن توقّع</h1><div class="answer"><p class="q">كيف أراجع بند التحكيم قبل التوقيع؟</p><p>بسبعة أسئلة: أي مركز تحكيم وأي قواعد، وكم محكمًا وكيف يُختارون، وأين يُعقد التحكيم وبأي لغة، وما النزاعات المشمولة، ومن يتحمل التكلفة، وما يحدث إذا بطل البند، وما يجب حسمه قبل التوقيع. البند الناقص يجعل النزاع يبدأ بخلاف على مكان النظر قبل أن يبدأ في موضوعه.</p></div></div><img class="page-art" src="https://lawyer.arabiccontracts.com/assets/img/art-contract-review.svg" alt="رسم توضيحي: عقد مفتوح بجانبه قائمة ملاحظات" width="200" height="150" loading="lazy" decoding="async"></div>
--    <p class="parent-link">هذا المقال جزء من صفحة <a href="https://lawyer.arabiccontracts.com/services/contract-review.html">مراجعة العقود والاتفاقيات</a>.</p>
-+    <div class="page-head"><div class="page-head-copy"><h1>بند التحكيم: 7 أسئلة تكشف مشكلته قبل أن توقّع</h1><div class="answer"><p class="q">كيف أراجع بند التحكيم قبل التوقيع؟</p><p>بسبعة أسئلة: أي مركز تحكيم وأي قواعد، وكم محكمًا وكيف يُختارون، وأين يُعقد التحكيم وبأي لغة، وما النزاعات المشمولة، ومن يتحمل التكلفة، وما يحدث إذا بطل البند، وما يجب حسمه قبل التوقيع. البند الناقص يجعل النزاع يبدأ بخلاف على مكان النظر قبل أن يبدأ في موضوعه.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-contract-review.svg" alt="رسم توضيحي: عقد مفتوح بجانبه قائمة ملاحظات" width="200" height="150" loading="lazy" decoding="async"></div>
-+    <p class="parent-link">هذا المقال جزء من صفحة <a href="https://arabiccontracts.com/services/contract-review.html">مراجعة العقود والاتفاقيات</a>.</p>
-     <section>
-       <h2>1. المركز والقواعد</h2>
-       <p>اكتب اسم مركز التحكيم بدقة، لأنه هو الذي يحدد القواعد والإجراءات والرسوم. الاسم العام مثل «التحكيم وفق القواعد المعمول بها» لا يحدد شيئًا.</p>
-@@ -168,10 +168,10 @@
-     <section>
-       <h2>اقرأ أيضًا</h2>
-       <ul class="related">
--      <li><a href="https://lawyer.arabiccontracts.com/services/contract-review.html">مراجعة العقود</a></li>
--      <li><a href="https://lawyer.arabiccontracts.com/services/contract-review/pre-signature-checklist.html">قائمة الفحص قبل التوقيع</a></li>
--      <li><a href="https://lawyer.arabiccontracts.com/services/drafting-commercial-contracts.html">صياغة العقود التجارية للشركات</a></li>
--      <li><a href="https://lawyer.arabiccontracts.com/services/contract-review/how-to-review-a-contract.html">كيف تراجع عقدًا</a></li>
-+      <li><a href="https://arabiccontracts.com/services/contract-review.html">مراجعة العقود</a></li>
-+      <li><a href="https://arabiccontracts.com/services/contract-review/pre-signature-checklist.html">قائمة الفحص قبل التوقيع</a></li>
-+      <li><a href="https://arabiccontracts.com/services/drafting-commercial-contracts.html">صياغة العقود التجارية للشركات</a></li>
-+      <li><a href="https://arabiccontracts.com/services/contract-review/how-to-review-a-contract.html">كيف تراجع عقدًا</a></li>
-       </ul>
-     </section>
- <p class="updated">آخر تحديث: <time datetime="2026-12-21">21 ديسمبر 2026</time></p>
-@@ -195,11 +195,11 @@
+@@ -195,7 +195,7 @@
      <div class="foot-col">
        <p class="foot-title">روابط</p>
        <ul>
--        <li><a href="https://lawyer.arabiccontracts.com/services.html">الخدمات</a></li>
--        <li><a href="https://lawyer.arabiccontracts.com/samples.html">النماذج</a></li>
--        <li><a href="https://lawyer.arabiccontracts.com/about.html">من نحن</a></li>
--        <li><a href="https://lawyer.arabiccontracts.com/contact.html">تواصل</a></li>
--        <li><a href="https://lawyer.arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
-+        <li><a href="https://arabiccontracts.com/services.html">الخدمات</a></li>
-+        <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
-+        <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
-+        <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
-+        <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
-       </ul>
-     </div>
-     <div class="foot-col">
-@@ -214,6 +214,6 @@
-     <p>© <span id="year">2026</span> محامي عقود. جميع الحقوق محفوظة.</p>
-   </div>
- </footer>
--<script src="https://lawyer.arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
-+<script src="https://arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
- </body>
- </html>
+-        <li><a href="https://arabiccontracts.com/services.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
+         <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
+         <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>

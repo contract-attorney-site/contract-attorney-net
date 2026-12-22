@@ -1,167 +1,31 @@
 diff a/index.html b/index.html	(rejected hunks)
-@@ -5,10 +5,10 @@
-   <meta name="viewport" content="width=device-width, initial-scale=1">
-   <title>صياغة ومراجعة العقود والاتفاقيات | محامي عقود</title>
-   <meta name="description" content="فريق يصوغ ويراجع العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد، بتسليم معتاد خلال 48 ساعة ومسودة قابلة للتعديل.">
--  <link rel="canonical" href="https://lawyer.arabiccontracts.com/">
--  <link rel="alternate" hreflang="ar" href="https://lawyer.arabiccontracts.com/">
--  <link rel="alternate" hreflang="en" href="https://lawyer.arabiccontracts.com/en/">
--  <link rel="alternate" hreflang="x-default" href="https://lawyer.arabiccontracts.com/">
-+  <link rel="canonical" href="https://arabiccontracts.com/">
-+  <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/">
-+  <link rel="alternate" hreflang="en" href="https://arabiccontracts.com/en/">
-+  <link rel="alternate" hreflang="x-default" href="https://arabiccontracts.com/">
-   <meta name="robots" content="index,follow,max-image-preview:large">
-   <meta name="theme-color" content="#12263A">
-   <meta property="og:type" content="website">
-@@ -16,34 +16,34 @@
-   <meta property="og:locale" content="ar_AR">
-   <meta property="og:title" content="صياغة ومراجعة العقود والاتفاقيات | محامي عقود">
-   <meta property="og:description" content="فريق يصوغ ويراجع العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد، بتسليم معتاد خلال 48 ساعة ومسودة قابلة للتعديل.">
--  <meta property="og:url" content="https://lawyer.arabiccontracts.com/">
--  <meta property="og:image" content="https://lawyer.arabiccontracts.com/assets/img/og-cover.png">
-+  <meta property="og:url" content="https://arabiccontracts.com/">
-+  <meta property="og:image" content="https://arabiccontracts.com/assets/img/og-cover.png">
-   <meta property="og:image:width" content="1200">
-   <meta property="og:image:height" content="630">
-   <meta name="twitter:card" content="summary_large_image">
--  <link rel="icon" href="https://lawyer.arabiccontracts.com/assets/img/favicon.svg" type="image/svg+xml">
--  <link rel="apple-touch-icon" href="https://lawyer.arabiccontracts.com/assets/img/apple-touch-icon.png">
--  <link rel="preload" href="https://lawyer.arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
--  <link rel="stylesheet" href="https://lawyer.arabiccontracts.com/assets/css/style.css?v=81266298">
--  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://lawyer.arabiccontracts.com/#organization","name":"محامي عقود","url":"https://lawyer.arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://lawyer.arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://lawyer.arabiccontracts.com/#website","url":"https://lawyer.arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://lawyer.arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://lawyer.arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://lawyer.arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://lawyer.arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}}]}</script>
-+  <link rel="icon" href="https://arabiccontracts.com/assets/img/favicon.svg" type="image/svg+xml">
-+  <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
-+  <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
-+  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=81266298">
-+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}}]}</script>
-   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كم تستغرق صياغة العقد؟","acceptedAnswer":{"@type":"Answer","text":"المدة المعتادة 48 ساعة من استلام المعلومات الكاملة. المشاريع ذات الملاحق الفنية أو الأطراف المتعددة تحتاج وقتًا أطول يُحدد قبل البدء."}},{"@type":"Question","name":"هل تعملون مع عملاء خارج مصر؟","acceptedAnswer":{"@type":"Answer","text":"نعم، الخدمة تُقدَّم عن بُعد لعملاء في السعودية ودول الخليج وسائر الدول العربية، ونحدد القانون الواجب التطبيق في كل وثيقة."}},{"@type":"Question","name":"هل بياناتي سرية؟","acceptedAnswer":{"@type":"Answer","text":"نعم. ما ترسله يُستخدم لصياغة وثيقتك فقط، ويمكن توقيع اتفاقية سرية قبل إرسال أي تفاصيل حساسة."}},{"@type":"Question","name":"هل تقديم الخدمة يشمل الترافع أمام المحاكم؟","acceptedAnswer":{"@type":"Answer","text":"لا. الخدمة صياغة ومراجعة واستشارة تعاقدية. إذا احتاج الأمر إجراءً قضائيًا، نوضح ما يمكن أن يقدمه محامٍ مرخّص في الدولة المعنية."}},{"@type":"Question","name":"كيف أبدأ؟","acceptedAnswer":{"@type":"Answer","text":"أرسل وصف العلاقة أو نسخة العقد على واتساب، ونرسل لك قائمة المعلومات المطلوبة قبل البدء."}}]}</script>
- </head>
- <body>
- <a class="skip" href="#main">انتقل إلى المحتوى</a>
- <header class="site-header">
-   <div class="wrap">
--    <a class="brand" href="https://lawyer.arabiccontracts.com/">
--      <img src="https://lawyer.arabiccontracts.com/assets/img/logo.svg" alt="شعار محامي عقود" width="40" height="40" loading="eager" decoding="async">
-+    <a class="brand" href="https://arabiccontracts.com/">
-+      <img src="https://arabiccontracts.com/assets/img/logo.svg" alt="شعار محامي عقود" width="40" height="40" loading="eager" decoding="async">
-       <span>محامي عقود</span>
-     </a>
+@@ -39,9 +39,9 @@
      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">القائمة</button>
      <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
--      <a href="https://lawyer.arabiccontracts.com/">الرئيسية</a>
--      <a href="https://lawyer.arabiccontracts.com/services.html">الخدمات</a>
--      <a href="https://lawyer.arabiccontracts.com/samples.html">النماذج</a>
--      <a href="https://lawyer.arabiccontracts.com/faq.html">الأسئلة</a>
--      <a href="https://lawyer.arabiccontracts.com/about.html">من نحن</a>
--      <a href="https://lawyer.arabiccontracts.com/contact.html">تواصل</a>
-+      <a href="https://arabiccontracts.com/">الرئيسية</a>
-+      <a href="https://arabiccontracts.com/services.html">الخدمات</a>
-+      <a href="https://arabiccontracts.com/samples.html">النماذج</a>
-+      <a href="https://arabiccontracts.com/faq.html">الأسئلة</a>
-+      <a href="https://arabiccontracts.com/about.html">من نحن</a>
-+      <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+       <a href="https://arabiccontracts.com/">الرئيسية</a>
+-      <a href="https://arabiccontracts.com/services.html">الخدمات</a>
++      <a href="https://arabiccontracts.com/khadamat.html">الخدمات</a>
+       <a href="https://arabiccontracts.com/samples.html">النماذج</a>
+-      <a href="https://arabiccontracts.com/faq.html">الأسئلة</a>
++      <a href="https://arabiccontracts.com/asila.html">الأسئلة</a>
+       <a href="https://arabiccontracts.com/about.html">من نحن</a>
+       <a href="https://arabiccontracts.com/contact.html">تواصل</a>
      </nav>
-   </div>
- </header>
-@@ -56,7 +56,7 @@
-       <p>نصوغ ونراجع العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد. تبدأ الخدمة بفهم العلاقة والالتزامات، وتنتهي بمسودة قابلة للتوقيع مع مذكرة توضح البنود الحساسة. التسليم المعتاد خلال 48 ساعة من استلام المعلومات الكاملة، ودورة تعديل واحدة مشمولة في كل طلب. والملف يُسلَّم بصيغتين: Word للتعديل وPDF للتوقيع.</p></div>
-       <div class="hero-btns"><a class="btn btn-lg btn-wa" href="https://wa.me/201094475294" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path fill="#ffffff" d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.6 4.7-1.3A9.8 9.8 0 1 0 12 2.2zm0 1.9a7.9 7.9 0 1 1-4 14.7l-.3-.2-2.7.7.7-2.6-.2-.3A7.9 7.9 0 0 1 12 4.1z"/><path fill="#ffffff" d="M9.1 7.6c.2 0 .4 0 .5.3l.9 2c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .6.4.7 1 1.3 1.7 1.8.6.4 1.1.6 1.4.7.2.1.4 0 .5-.1l.6-.7c.2-.2.3-.2.5-.1l2 .9c.2.1.3.2.3.4 0 .6-.2 1.4-.7 1.8-.4.4-1 .7-1.7.6-1.2-.1-2.7-.8-4-2-1.3-1.2-2.2-2.6-2.4-3.7-.1-.7.1-1.4.5-1.9.2-.3.6-.5.9-.5z"/></svg><span>اطلب الخدمة عبر واتساب</span></a><a class="btn btn-lg btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%B9%D9%82%D8%AF" rel="noopener" target="_blank">اطلب عرض سعر</a></div>
-     </div>
--    <div class="hero-art"><img src="https://lawyer.arabiccontracts.com/assets/img/art-hero.svg" alt="ميزان العدالة بجانب وثيقة عقد وختم ذهبي" width="200" height="150" fetchpriority="high" decoding="async"></div>
-+    <div class="hero-art"><img src="https://arabiccontracts.com/assets/img/art-hero.svg" alt="ميزان العدالة بجانب وثيقة عقد وختم ذهبي" width="200" height="150" fetchpriority="high" decoding="async"></div>
-   </div>
-   <div class="wrap"><ul class="trust"><li><strong>+20</strong> سنة خبرة</li><li><strong>48</strong> ساعة تسليم</li><li>تعامل عن بُعد</li><li><strong>17</strong> خدمة تعاقدية</li></ul></div>
- </section>
-@@ -96,30 +96,30 @@
-         <article class="card"><p class="card-d">«شكراً لكم»</p><p class="note">مستقل — استشارة ومراجعة عقود عمل</p></article>
-       </div>
-       <div class="note">
--        <p>مستقل: 226 تقييمًا، بمتوسط 4.9 في الاحترافية بالتعامل، و5.0 في التواصل والمتابعة، و4.8 في جودة العمل المسلّم. المصدر: <a href="https://mostaql.com/u/abdelaziz2400/reviews" rel="nofollow noopener" target="_blank">صفحة تقييمات مستقل</a>.</p>
-+        <p>مستقل: 225 تقييمًا، بمتوسط 4.9 في الاحترافية بالتعامل، و5.0 في التواصل والمتابعة، و4.8 في جودة العمل المسلّم. المصدر: <a href="https://mostaql.com/u/abdelaziz2400/reviews" rel="nofollow noopener" target="_blank">صفحة تقييمات مستقل</a>.</p>
-         <p>خمسات: 496 تقييمًا، بمتوسط 4.9 في جودة الخدمة، و5.0 في التواصل والمتابعة، و4.9 في التسليم بالموعد. المصدر: <a href="https://khamsat.com/user/mr-abdelaziz/reviews" rel="nofollow noopener" target="_blank">صفحة تقييمات خمسات</a>.</p>
-         <p>الأرقام والنصوص كما ظهرت في الصفحتين عند التحقق، وتُحدَّث عند تغيّرها.</p>
-       </div>
-       <h2>5. الخدمات السبع عشرة</h2>
-       <p>كل خدمة لها صفحة مستقلة تشرح ما هي، ولمن تصلح، وما يستلمه العميل، وما الفرق بينها وبين الخدمة المشابهة لها:</p>
--      <div class="cards"><a class="card" href="https://lawyer.arabiccontracts.com/services/drafting-commercial-contracts.html"><img src="https://lawyer.arabiccontracts.com/assets/img/art-drafting-commercial-contracts.svg" alt="رسم توضيحي: صياغة العقود التجارية للشركات" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة العقود التجارية للشركات</span><span class="card-d">عقود بين شركات وموردين وعملاء</span></a>
--        <a class="card" href="https://lawyer.arabiccontracts.com/services/employment-contracts.html"><img src="https://lawyer.arabiccontracts.com/assets/img/art-employment-contracts.svg" alt="رسم توضيحي: صياغة عقود العمل" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقود العمل</span><span class="card-d">عقود بين صاحب العمل والموظف</span></a>
--        <a class="card" href="https://lawyer.arabiccontracts.com/services/websites-apps-contracts.html"><img src="https://lawyer.arabiccontracts.com/assets/img/art-websites-apps-contracts.svg" alt="رسم توضيحي: صياغة عقود المواقع والتطبيقات" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقود المواقع والتطبيقات</span><span class="card-d">شروط استخدام وسياسة خصوصية وعقد مطور</span></a>
--        <a class="card" href="https://lawyer.arabiccontracts.com/services/website-programming-contract.html"><img src="https://lawyer.arabiccontracts.com/assets/img/art-website-programming-contract.svg" alt="رسم توضيحي: صياغة عقد برمجة موقع" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقد برمجة موقع</span><span class="card-d">نطاق عمل ومراحل ومعايير قبول</span></a>
--        <a class="card" href="https://lawyer.arabiccontracts.com/services/legal-correspondence.html"><img src="https://lawyer.arabiccontracts.com/assets/img/art-legal-correspondence.svg" alt="رسم توضيحي: المخاطبات القانونية" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">المخاطبات القانونية</span><span class="card-d">إنذارات وردود ومخالصات</span></a>
--        <a class="card" href="https://lawyer.arabiccontracts.com/services/mou.html"><img src="https://lawyer.arabiccontracts.com/assets/img/art-mou.svg" alt="رسم توضيحي: صياغة مذكرة تفاهم" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة مذكرة تفاهم</span><span class="card-d">توثيق تفاهم قبل العقد النهائي</span></a>
--        <a class="card" href="https://lawyer.arabiccontracts.com/services/marketing-contracts.html"><img src="https://lawyer.arabiccontracts.com/assets/img/art-marketing-contracts.svg" alt="رسم توضيحي: صياغة عقود التسويق والدعاية" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقود التسويق والدعاية</span><span class="card-d">خدمات وميزانية ومؤشرات أداء</span></a>
--        <a class="card" href="https://lawyer.arabiccontracts.com/services/supply-contracts.html"><img src="https://lawyer.arabiccontracts.com/assets/img/art-supply-contracts.svg" alt="رسم توضيحي: صياغة عقود التوريد" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقود التوريد</span><span class="card-d">أصناف وكميات وتسليم وضمان</span></a>
--        <a class="card" href="https://lawyer.arabiccontracts.com/services/management-contracts.html"><img src="https://lawyer.arabiccontracts.com/assets/img/art-management-contracts.svg" alt="رسم توضيحي: صياغة عقود الإدارة" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقود الإدارة</span><span class="card-d">صلاحيات المدير وحدودها</span></a>
--        <a class="card" href="https://lawyer.arabiccontracts.com/services/maintenance-contracts.html"><img src="https://lawyer.arabiccontracts.com/assets/img/art-maintenance-contracts.svg" alt="رسم توضيحي: صياغة عقود الصيانة" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقود الصيانة</span><span class="card-d">نطاق وزمن استجابة وقطع غيار</span></a>
--        <a class="card" href="https://lawyer.arabiccontracts.com/services/social-media-management.html"><img src="https://lawyer.arabiccontracts.com/assets/img/art-social-media-management.svg" alt="رسم توضيحي: صياغة عقود إدارة حسابات التواصل" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقود إدارة حسابات التواصل</span><span class="card-d">محتوى وملكية الحساب</span></a>
--        <a class="card" href="https://lawyer.arabiccontracts.com/services/nda.html"><img src="https://lawyer.arabiccontracts.com/assets/img/art-nda.svg" alt="رسم توضيحي: صياغة اتفاقية سرية وعدم إفصاح" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة اتفاقية سرية وعدم إفصاح</span><span class="card-d">حماية المعلومات قبل التعاون</span></a>
--        <a class="card" href="https://lawyer.arabiccontracts.com/services/brokerage-contracts.html"><img src="https://lawyer.arabiccontracts.com/assets/img/art-brokerage-contracts.svg" alt="رسم توضيحي: صياغة عقود الوساطة التجارية" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقود الوساطة التجارية</span><span class="card-d">العمولة واستحقاقها</span></a>
--        <a class="card" href="https://lawyer.arabiccontracts.com/services/cooperation-agreement.html"><img src="https://lawyer.arabiccontracts.com/assets/img/art-cooperation-agreement.svg" alt="رسم توضيحي: صياغة اتفاقية تعاون بين شركتين" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة اتفاقية تعاون بين شركتين</span><span class="card-d">حصص وتوزيع وقرارات</span></a>
--        <a class="card" href="https://lawyer.arabiccontracts.com/services/contract-review.html"><img src="https://lawyer.arabiccontracts.com/assets/img/art-contract-review.svg" alt="رسم توضيحي: مراجعة العقود والاتفاقيات" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">مراجعة العقود والاتفاقيات</span><span class="card-d">ملاحظات مرتبة بحسب الخطورة</span></a>
--        <a class="card" href="https://lawyer.arabiccontracts.com/services/services-contracts.html"><img src="https://lawyer.arabiccontracts.com/assets/img/art-services-contracts.svg" alt="رسم توضيحي: صياغة عقود تقديم الخدمات" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقود تقديم الخدمات</span><span class="card-d">نطاق ومخرجات ودفعات</span></a>
--        <a class="card" href="https://lawyer.arabiccontracts.com/services/legal-consultation.html"><img src="https://lawyer.arabiccontracts.com/assets/img/art-legal-consultation.svg" alt="رسم توضيحي: استشارات قانونية في العقود" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">استشارات قانونية في العقود</span><span class="card-d">خيارات وتوصية قبل القرار</span></a></div>
--      <p>يمكنك البدء من <a href="https://lawyer.arabiccontracts.com/services.html">صفحة الخدمات</a> التي تجمعها مرتبة بحسب الحاجة.</p>
-+      <div class="cards"><a class="card" href="https://arabiccontracts.com/services/drafting-commercial-contracts.html"><img src="https://arabiccontracts.com/assets/img/art-drafting-commercial-contracts.svg" alt="رسم توضيحي: صياغة العقود التجارية للشركات" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة العقود التجارية للشركات</span><span class="card-d">عقود بين شركات وموردين وعملاء</span></a>
-+        <a class="card" href="https://arabiccontracts.com/services/employment-contracts.html"><img src="https://arabiccontracts.com/assets/img/art-employment-contracts.svg" alt="رسم توضيحي: صياغة عقود العمل" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقود العمل</span><span class="card-d">عقود بين صاحب العمل والموظف</span></a>
-+        <a class="card" href="https://arabiccontracts.com/services/websites-apps-contracts.html"><img src="https://arabiccontracts.com/assets/img/art-websites-apps-contracts.svg" alt="رسم توضيحي: صياغة عقود المواقع والتطبيقات" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقود المواقع والتطبيقات</span><span class="card-d">شروط استخدام وسياسة خصوصية وعقد مطور</span></a>
-+        <a class="card" href="https://arabiccontracts.com/services/website-programming-contract.html"><img src="https://arabiccontracts.com/assets/img/art-website-programming-contract.svg" alt="رسم توضيحي: صياغة عقد برمجة موقع" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقد برمجة موقع</span><span class="card-d">نطاق عمل ومراحل ومعايير قبول</span></a>
-+        <a class="card" href="https://arabiccontracts.com/services/legal-correspondence.html"><img src="https://arabiccontracts.com/assets/img/art-legal-correspondence.svg" alt="رسم توضيحي: المخاطبات القانونية" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">المخاطبات القانونية</span><span class="card-d">إنذارات وردود ومخالصات</span></a>
-+        <a class="card" href="https://arabiccontracts.com/services/mou.html"><img src="https://arabiccontracts.com/assets/img/art-mou.svg" alt="رسم توضيحي: صياغة مذكرة تفاهم" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة مذكرة تفاهم</span><span class="card-d">توثيق تفاهم قبل العقد النهائي</span></a>
-+        <a class="card" href="https://arabiccontracts.com/services/marketing-contracts.html"><img src="https://arabiccontracts.com/assets/img/art-marketing-contracts.svg" alt="رسم توضيحي: صياغة عقود التسويق والدعاية" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقود التسويق والدعاية</span><span class="card-d">خدمات وميزانية ومؤشرات أداء</span></a>
-+        <a class="card" href="https://arabiccontracts.com/services/supply-contracts.html"><img src="https://arabiccontracts.com/assets/img/art-supply-contracts.svg" alt="رسم توضيحي: صياغة عقود التوريد" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقود التوريد</span><span class="card-d">أصناف وكميات وتسليم وضمان</span></a>
-+        <a class="card" href="https://arabiccontracts.com/services/management-contracts.html"><img src="https://arabiccontracts.com/assets/img/art-management-contracts.svg" alt="رسم توضيحي: صياغة عقود الإدارة" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقود الإدارة</span><span class="card-d">صلاحيات المدير وحدودها</span></a>
-+        <a class="card" href="https://arabiccontracts.com/services/maintenance-contracts.html"><img src="https://arabiccontracts.com/assets/img/art-maintenance-contracts.svg" alt="رسم توضيحي: صياغة عقود الصيانة" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقود الصيانة</span><span class="card-d">نطاق وزمن استجابة وقطع غيار</span></a>
-+        <a class="card" href="https://arabiccontracts.com/services/social-media-management.html"><img src="https://arabiccontracts.com/assets/img/art-social-media-management.svg" alt="رسم توضيحي: صياغة عقود إدارة حسابات التواصل" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقود إدارة حسابات التواصل</span><span class="card-d">محتوى وملكية الحساب</span></a>
-+        <a class="card" href="https://arabiccontracts.com/services/nda.html"><img src="https://arabiccontracts.com/assets/img/art-nda.svg" alt="رسم توضيحي: صياغة اتفاقية سرية وعدم إفصاح" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة اتفاقية سرية وعدم إفصاح</span><span class="card-d">حماية المعلومات قبل التعاون</span></a>
-+        <a class="card" href="https://arabiccontracts.com/services/brokerage-contracts.html"><img src="https://arabiccontracts.com/assets/img/art-brokerage-contracts.svg" alt="رسم توضيحي: صياغة عقود الوساطة التجارية" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقود الوساطة التجارية</span><span class="card-d">العمولة واستحقاقها</span></a>
-+        <a class="card" href="https://arabiccontracts.com/services/cooperation-agreement.html"><img src="https://arabiccontracts.com/assets/img/art-cooperation-agreement.svg" alt="رسم توضيحي: صياغة اتفاقية تعاون بين شركتين" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة اتفاقية تعاون بين شركتين</span><span class="card-d">حصص وتوزيع وقرارات</span></a>
-+        <a class="card" href="https://arabiccontracts.com/services/contract-review.html"><img src="https://arabiccontracts.com/assets/img/art-contract-review.svg" alt="رسم توضيحي: مراجعة العقود والاتفاقيات" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">مراجعة العقود والاتفاقيات</span><span class="card-d">ملاحظات مرتبة بحسب الخطورة</span></a>
-+        <a class="card" href="https://arabiccontracts.com/services/services-contracts.html"><img src="https://arabiccontracts.com/assets/img/art-services-contracts.svg" alt="رسم توضيحي: صياغة عقود تقديم الخدمات" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقود تقديم الخدمات</span><span class="card-d">نطاق ومخرجات ودفعات</span></a>
-+        <a class="card" href="https://arabiccontracts.com/services/legal-consultation.html"><img src="https://arabiccontracts.com/assets/img/art-legal-consultation.svg" alt="رسم توضيحي: استشارات قانونية في العقود" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">استشارات قانونية في العقود</span><span class="card-d">خيارات وتوصية قبل القرار</span></a></div>
-+      <p>يمكنك البدء من <a href="https://arabiccontracts.com/services.html">صفحة الخدمات</a> التي تجمعها مرتبة بحسب الحاجة.</p>
+@@ -119,7 +119,7 @@
+         <a class="card" href="https://arabiccontracts.com/services/contract-review.html"><img src="https://arabiccontracts.com/assets/img/art-contract-review.svg" alt="رسم توضيحي: مراجعة العقود والاتفاقيات" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">مراجعة العقود والاتفاقيات</span><span class="card-d">ملاحظات مرتبة بحسب الخطورة</span></a>
+         <a class="card" href="https://arabiccontracts.com/services/services-contracts.html"><img src="https://arabiccontracts.com/assets/img/art-services-contracts.svg" alt="رسم توضيحي: صياغة عقود تقديم الخدمات" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقود تقديم الخدمات</span><span class="card-d">نطاق ومخرجات ودفعات</span></a>
+         <a class="card" href="https://arabiccontracts.com/services/legal-consultation.html"><img src="https://arabiccontracts.com/assets/img/art-legal-consultation.svg" alt="رسم توضيحي: استشارات قانونية في العقود" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">استشارات قانونية في العقود</span><span class="card-d">خيارات وتوصية قبل القرار</span></a></div>
+-      <p>يمكنك البدء من <a href="https://arabiccontracts.com/services.html">صفحة الخدمات</a> التي تجمعها مرتبة بحسب الحاجة.</p>
++      <p>يمكنك البدء من <a href="https://arabiccontracts.com/khadamat.html">صفحة الخدمات</a> التي تجمعها مرتبة بحسب الحاجة.</p>
      </section>
      <section>
        <h2>6. التسليم والسرية</h2>
-@@ -134,11 +134,11 @@
-     <section>
-       <h2>8. كيف تختار الخدمة المناسبة؟</h2>
-       <ul>
--        <li>لديك اتفاق جديد بلا وثيقة؟ ابدأ بـ<a href="https://lawyer.arabiccontracts.com/services/drafting-commercial-contracts.html">صياغة العقود التجارية</a> أو <a href="https://lawyer.arabiccontracts.com/services/services-contracts.html">عقود تقديم الخدمات</a>.</li>
--        <li>لديك عقد مكتوب بالفعل؟ ابدأ بـ<a href="https://lawyer.arabiccontracts.com/services/contract-review.html">مراجعة العقود</a>.</li>
--        <li>السؤال «أوقّع أم أتفاوض أم أرفض؟» ابدأ بـ<a href="https://lawyer.arabiccontracts.com/services/legal-consultation.html">الاستشارة القانونية</a>.</li>
--        <li>تحتاج خطابًا رسميًا؟ ابدأ بـ<a href="https://lawyer.arabiccontracts.com/services/legal-correspondence.html">المخاطبات القانونية</a>.</li>
--        <li>تتفاوض على شراكة قبل عقد نهائي؟ ابدأ بـ<a href="https://lawyer.arabiccontracts.com/services/mou.html">مذكرة تفاهم</a>.</li>
-+        <li>لديك اتفاق جديد بلا وثيقة؟ ابدأ بـ<a href="https://arabiccontracts.com/services/drafting-commercial-contracts.html">صياغة العقود التجارية</a> أو <a href="https://arabiccontracts.com/services/services-contracts.html">عقود تقديم الخدمات</a>.</li>
-+        <li>لديك عقد مكتوب بالفعل؟ ابدأ بـ<a href="https://arabiccontracts.com/services/contract-review.html">مراجعة العقود</a>.</li>
-+        <li>السؤال «أوقّع أم أتفاوض أم أرفض؟» ابدأ بـ<a href="https://arabiccontracts.com/services/legal-consultation.html">الاستشارة القانونية</a>.</li>
-+        <li>تحتاج خطابًا رسميًا؟ ابدأ بـ<a href="https://arabiccontracts.com/services/legal-correspondence.html">المخاطبات القانونية</a>.</li>
-+        <li>تتفاوض على شراكة قبل عقد نهائي؟ ابدأ بـ<a href="https://arabiccontracts.com/services/mou.html">مذكرة تفاهم</a>.</li>
-       </ul>
-     </section>
-     <section>
-@@ -221,11 +221,11 @@
+@@ -221,7 +221,7 @@
      <div class="foot-col">
        <p class="foot-title">روابط</p>
        <ul>
--        <li><a href="https://lawyer.arabiccontracts.com/services.html">الخدمات</a></li>
--        <li><a href="https://lawyer.arabiccontracts.com/samples.html">النماذج</a></li>
--        <li><a href="https://lawyer.arabiccontracts.com/about.html">من نحن</a></li>
--        <li><a href="https://lawyer.arabiccontracts.com/contact.html">تواصل</a></li>
--        <li><a href="https://lawyer.arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
-+        <li><a href="https://arabiccontracts.com/services.html">الخدمات</a></li>
-+        <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
-+        <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
-+        <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
-+        <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
-       </ul>
-     </div>
-     <div class="foot-col">
-@@ -240,6 +240,6 @@
-     <p>© <span id="year">2026</span> محامي عقود. جميع الحقوق محفوظة.</p>
-   </div>
- </footer>
--<script src="https://lawyer.arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
-+<script src="https://arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
- </body>
- </html>
+-        <li><a href="https://arabiccontracts.com/services.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/khadamat.html">الخدمات</a></li>
+         <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
+         <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
+         <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
