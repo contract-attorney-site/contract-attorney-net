@@ -99,6 +99,11 @@ REDIRECTED_PREFIXES = ("en/", "legal/terms")
 # محتوى قانوني قديم مستثنى صراحةً (قرار المالك ٢٣ ديسمبر) — مش صفحات بيع ولا نماذج
 TEXT_EXEMPT_PREFIXES = ("articles/", "explained/", "clauses/", "legal/a-")
 
+# استثناءات صريحة بالجملة (مش بالكلمة) — معتمدة من المالك بمصدرها في claims.json
+EXACT_ALLOW = {
+    "index.html": ["خبرة ٢٠ عام"],
+}
+
 
 def check_text(rep):
     for p in pages():
@@ -108,6 +113,9 @@ def check_text(rep):
             if exempt and label == "اسم دولة (السعودية)":
                 continue
             for m in re.finditer(pat, txt, re.I):
+                window = txt[max(0, m.start() - 20):m.end() + 20]
+                if any(a in window for a in EXACT_ALLOW.get(p, [])):
+                    continue
                 s = max(0, m.start() - 40)
                 rep.add("TEXT", p, "%s :: …%s…" % (label, txt[s:m.end() + 40]))
 
