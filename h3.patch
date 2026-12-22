@@ -1,0 +1,38 @@
+diff --git a/services/contract-drafting.html b/services/contract-drafting.html
+index b76a664..cd209ab 100644
+--- a/services/contract-drafting.html
++++ b/services/contract-drafting.html
+@@ -132,15 +132,7 @@
+     </section>
+     <section>
+       <h2>أسئلة يسألها العملاء قبل الطلب</h2>
+-      </div></details><details class="faq-item"><summary>هل العقد بالعربي أم بالإنجليزي؟</summary><p>الاثنان متاحان، ويمكن تسليم نسخة ثنائية اللغة.</p></details>
+-      <details class="faq-item"><summary>هل تراجع عقداً كتبه غيري؟</summary><p>نعم. أرسل العقد وأعيده بملاحظات وتعديلات.</p></details>
+-      <details class="faq-item"><summary>هل العقد ملزم في السعودية؟</summary><p>البنود تُصاغ على الأنظمة السعودية السارية، والتنفيذ يبقى بحسب وقائع كل تعامل.</p></details>
+-      <details class="faq-item"><summary>هل بياناتي سرية؟</summary><p>نعم، لا يُشارك العقد ولا بياناتك مع أي طرف.</p></details>
+-      <details class="faq-item"><summary>ما الذي لا تشمله الخدمة؟</summary><p>التمثيل أمام المحاكم والجهات القضائية، وتوثيق العقود رسمياً.</p></details>
+-    </section>
+-    <p>يمكنك طلب الخدمة مباشرة من <a href="https://khamsat.com/business/legal-documents/945426" target="_blank" rel="noopener">صفحة الخدمة على خمسات</a>، أو مراسلتي عبر واتساب لبدء الصياغة.</p>
+-  </article>
+-  <section class="kg-trust wrap">
++      <section class="kg-trust wrap">
+     <h2>لماذا تتعامل معنا</h2>
+     <ul class="kg-trust-list">
+       <li>الدفع بعد الاستلام والقبول</li>
+@@ -148,7 +140,15 @@
+       <li>٤٨ ساعة تسليم</li>
+       <li>تعامل عن بُعد</li>
+     </ul>
+-  </section>
++  </section></div></details><details class="faq-item"><summary>هل العقد بالعربي أم بالإنجليزي؟</summary><p>الاثنان متاحان، ويمكن تسليم نسخة ثنائية اللغة.</p></details>
++      <details class="faq-item"><summary>هل تراجع عقداً كتبه غيري؟</summary><p>نعم. أرسل العقد وأعيده بملاحظات وتعديلات.</p></details>
++      <details class="faq-item"><summary>هل العقد ملزم في السعودية؟</summary><p>البنود تُصاغ على الأنظمة السعودية السارية، والتنفيذ يبقى بحسب وقائع كل تعامل.</p></details>
++      <details class="faq-item"><summary>هل بياناتي سرية؟</summary><p>نعم، لا يُشارك العقد ولا بياناتك مع أي طرف.</p></details>
++      <details class="faq-item"><summary>ما الذي لا تشمله الخدمة؟</summary><p>التمثيل أمام المحاكم والجهات القضائية، وتوثيق العقود رسمياً.</p></details>
++    </section>
++    <p>يمكنك طلب الخدمة مباشرة من <a href="https://khamsat.com/business/legal-documents/945426" target="_blank" rel="noopener">صفحة الخدمة على خمسات</a>، أو مراسلتي عبر واتساب لبدء الصياغة.</p>
++  </article>
++  
+   <a class="kg-wa" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20" rel="noopener" target="_blank" aria-label="اطلب الخدمة على واتساب">
+     <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.6-1.1a.6.6 0 0 0 0-.6c0-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.2 5.3 5.3 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></svg>
+     <span>اطلب الخدمة</span>
