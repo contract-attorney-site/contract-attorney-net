@@ -385,3 +385,23 @@ body.kg-lock{overflow:hidden}
   .site-footer .foot-col li{font-size:12.5px;margin:0 0 6px}
   .foot-bottom p{font-size:11.5px;margin:6px 0}
 }
+@media(max-width:700px){
+  .page-head{margin-bottom:4px}
+  .page-head h1{font-size:17.5px;line-height:1.3;margin:0 0 6px}
+  .answer{padding:10px 12px;margin:0}
+  .answer p{font-size:13px;line-height:1.55}
+  .answer .q{font-size:13px;margin:0 0 4px}
+  .kg-samples .kg-big img{max-height:150px}
+  .kg-th{flex-basis:44px;width:44px}
+  .kg-thumbs{padding:6px 2px 2px;gap:5px}
+  .kg-samples{margin:10px 0 14px}
+  .kg-steps{margin:10px 0 14px}
+  .page>section{margin-bottom:10px}
+  .cta.wrap{display:none}
+  .kg-more{margin:8px 0 10px}
+  .kg-more>summary{padding:10px 12px;font-size:13.5px}
+  .faq-item{margin-bottom:5px}
+  .updated{margin:6px 0;font-size:11.5px}
+  .crumbs{font-size:11px;margin:6px 0}
+  .kg-trust{margin:10px 0 76px}
+}
