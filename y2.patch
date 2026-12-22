@@ -1,0 +1,58 @@
+diff --git a/index.html b/index.html
+index 57d1e35..35fde39 100644
+--- a/index.html
++++ b/index.html
+@@ -62,6 +62,26 @@
+   </div>
+ </section>
+ <article class="wrap page">
++    <section>
++      <h2>مميزات الخدمة</h2>
++      <ul>
++        <li><strong>سند لكل بند</strong> — كل التزام مربوط بنصه ومصطلحه، فلا بند بلا أساس.</li>
++        <li><strong>إغلاق الثغرات قبل التوقيع</strong> — نحدد المدة والمقابل والإنهاء وآثار الإخلال، ولا نتركها للاجتهاد بعد النزاع.</li>
++        <li><strong>بنود تُقرأ على وجه واحد</strong> — كل التزام في جملة واضحة، بلا عبارات تحتمل معنيين.</li>
++        <li><strong>مصطلح واحد للعقد كله</strong> — فلا يختلف معنى المصطلح بين بند وآخر.</li>
++      </ul>
++    </section>
++    <section>
++      <h2>كيف نعمل</h2>
++      <ul>
++        <li><strong>الوقائع أولًا</strong> — نقرأ الأطراف ومحل العقد والمدة والمقابل، ونسأل أسئلة مكتوبة قبل أول سطر.</li>
++        <li><strong>مسودة تُناقش لا تُفرض</strong> — تصلك Word للتعديل وPDF للتوقيع، وملاحظاتك تُطبَّق في جولة واحدة مشمولة.</li>
++        <li><strong>سرية مكتوبة</strong> — ما ترسله يُستخدم لصياغة وثيقتك فقط.</li>
++        <li><strong>مذكرة بالبنود الحساسة</strong> — تنبيه بما يحتاج انتباهك قبل التوقيع.</li>
++      </ul>
++    </section>
++  </article>
++  <article class="wrap page">
+     <section>
+       <h2>الخدمات</h2>
+       <p>كل خدمة لها صفحة مستقلة تشرح ما هي، ولمن تصلح، وما يستلمه العميل.</p>
+@@ -86,25 +106,7 @@
+     </section>
+   </article>
+   <figure class="photo-banner photo-banner-hero"><img src="https://arabiccontracts.com/assets/img/hero-desk-light.webp" alt="مكتب خشبي عليه حافظة مستندات جلدية ونظارة وأقلام" width="1600" height="900" fetchpriority="high" decoding="async"></figure>
+-  <section>
+-      <h2>مميزات الخدمة</h2>
+-      <ul>
+-        <li><strong>سند لكل بند</strong> — كل التزام مربوط بنصه ومصطلحه، فلا بند بلا أساس.</li>
+-        <li><strong>إغلاق الثغرات قبل التوقيع</strong> — نحدد المدة والمقابل والإنهاء وآثار الإخلال، ولا نتركها للاجتهاد بعد النزاع.</li>
+-        <li><strong>بنود تُقرأ على وجه واحد</strong> — كل التزام في جملة واضحة، بلا عبارات تحتمل معنيين.</li>
+-        <li><strong>مصطلح واحد للعقد كله</strong> — فلا يختلف معنى المصطلح بين بند وآخر.</li>
+-      </ul>
+-    </section>
+-    <section>
+-      <h2>كيف نعمل</h2>
+-      <ul>
+-        <li><strong>الوقائع أولًا</strong> — نقرأ الأطراف ومحل العقد والمدة والمقابل، ونسأل أسئلة مكتوبة قبل أول سطر.</li>
+-        <li><strong>مسودة تُناقش لا تُفرض</strong> — تصلك Word للتعديل وPDF للتوقيع، وملاحظاتك تُطبَّق في جولة واحدة مشمولة.</li>
+-        <li><strong>سرية مكتوبة</strong> — ما ترسله يُستخدم لصياغة وثيقتك فقط.</li>
+-        <li><strong>مذكرة بالبنود الحساسة</strong> — تنبيه بما يحتاج انتباهك قبل التوقيع.</li>
+-      </ul>
+-    </section>
+-<article class="wrap page">
++  <article class="wrap page">
+     <section id="faq">
+       <details class="ref">
+       <summary><h2>أسئلة شائعة عن صياغة ومراجعة العقود</h2></summary>
