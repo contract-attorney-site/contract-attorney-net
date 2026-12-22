@@ -3,7 +3,7 @@ on:
   push:
     paths:
       - '.github/workflows/apply-domain-fix.yml'
-      - 'lawyer-repo-fixes.patch'
+      - '*.patch'
   workflow_dispatch:
 permissions:
   contents: write
@@ -14,15 +14,16 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Apply patch
+      - name: Apply patches
         run: |
           set -x
           git config user.name "contract-attorney-bot"
           git config user.email "bot@arabiccontracts.com"
-          echo "BEFORE lawyer refs: $(grep -rho 'lawyer\.arabiccontracts\.com' --include='*.html' . | wc -l)"
-          echo "BEFORE 226: $(grep -rho '226 تقييمًا' --include='*.html' . | wc -l)"
-          if [ "$(grep -rho 'lawyer\.arabiccontracts\.com' --include='*.html' . | wc -l)" -eq 0 ]; then echo "already applied"; exit 0; fi
-          git am --3way lawyer-repo-fixes.patch || { git am --abort || true; git apply -p1 --reject lawyer-repo-fixes.patch || true; git commit -am "fix: canonical/og/sitemap/robots -> arabiccontracts.com + reviews 226->225" || true; }
-          echo "AFTER lawyer refs: $(grep -rho 'lawyer\.arabiccontracts\.com' --include='*.html' . | wc -l)"
-          echo "AFTER 226: $(grep -rho '226 تقييمًا' --include='*.html' . | wc -l)"
+          echo "BEFORE: services.html=$(test -f services.html && echo yes || echo no) khadamat.html=$(test -f khadamat.html && echo yes || echo no)"
+          for p in lawyer-repo-routes.patch lawyer-repo-fixes.patch; do
+            if [ -f "$p" ]; then
+              git am --3way "$p" || { git am --abort || true; git apply -p1 --reject "$p" || true; git commit -am "apply $p" || true; }
+            fi
+          done
+          echo "AFTER: services.html=$(test -f services.html && echo yes || echo no) khadamat.html=$(test -f khadamat.html && echo yes || echo no) faq.html=$(test -f faq.html && echo yes || echo no) asila.html=$(test -f asila.html && echo yes || echo no)"
           git push origin HEAD:main
