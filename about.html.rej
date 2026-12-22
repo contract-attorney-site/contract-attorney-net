@@ -1,9 +1,125 @@
 diff a/about.html b/about.html	(rejected hunks)
-@@ -27,6 +27,7 @@
-   <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=81266298">
-   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/about.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"من نحن","item":"https://arabiccontracts.com/"}]}]}</script>
+@@ -5,10 +5,10 @@
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>من نحن: فريق محامي عقود | صياغة ومراجعة العقود</title>
+   <meta name="description" content="من نحن: فريق متخصص في صياغة ومراجعة العقود والاتفاقيات بخبرة تزيد على 20 عامًا، يخدم الشركات والأفراد عن بُعد بسرية تامة.">
+-  <link rel="canonical" href="https://lawyer.arabiccontracts.com/about.html">
+-  <link rel="alternate" hreflang="ar" href="https://lawyer.arabiccontracts.com/about.html">
+-  <link rel="alternate" hreflang="en" href="https://lawyer.arabiccontracts.com/en/about.html">
+-  <link rel="alternate" hreflang="x-default" href="https://lawyer.arabiccontracts.com/about.html">
++  <link rel="canonical" href="https://arabiccontracts.com/about.html">
++  <link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/about.html">
++  <link rel="alternate" hreflang="en" href="https://arabiccontracts.com/en/about.html">
++  <link rel="alternate" hreflang="x-default" href="https://arabiccontracts.com/about.html">
+   <meta name="robots" content="index,follow,max-image-preview:large">
+   <meta name="theme-color" content="#12263A">
+   <meta property="og:type" content="website">
+@@ -16,34 +16,34 @@
+   <meta property="og:locale" content="ar_AR">
+   <meta property="og:title" content="من نحن: فريق محامي عقود | صياغة ومراجعة العقود">
+   <meta property="og:description" content="من نحن: فريق متخصص في صياغة ومراجعة العقود والاتفاقيات بخبرة تزيد على 20 عامًا، يخدم الشركات والأفراد عن بُعد بسرية تامة.">
+-  <meta property="og:url" content="https://lawyer.arabiccontracts.com/about.html">
+-  <meta property="og:image" content="https://lawyer.arabiccontracts.com/assets/img/og-cover.png">
++  <meta property="og:url" content="https://arabiccontracts.com/about.html">
++  <meta property="og:image" content="https://arabiccontracts.com/assets/img/og-cover.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta name="twitter:card" content="summary_large_image">
+-  <link rel="icon" href="https://lawyer.arabiccontracts.com/assets/img/favicon.svg" type="image/svg+xml">
+-  <link rel="apple-touch-icon" href="https://lawyer.arabiccontracts.com/assets/img/apple-touch-icon.png">
+-  <link rel="preload" href="https://lawyer.arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
+-  <link rel="stylesheet" href="https://lawyer.arabiccontracts.com/assets/css/style.css?v=81266298">
+-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://lawyer.arabiccontracts.com/#organization","name":"محامي عقود","url":"https://lawyer.arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://lawyer.arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://lawyer.arabiccontracts.com/#website","url":"https://lawyer.arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://lawyer.arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://lawyer.arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://lawyer.arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://lawyer.arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://lawyer.arabiccontracts.com/about.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://lawyer.arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"من نحن","item":"https://lawyer.arabiccontracts.com/"}]}]}</script>
++  <link rel="icon" href="https://arabiccontracts.com/assets/img/favicon.svg" type="image/svg+xml">
++  <link rel="apple-touch-icon" href="https://arabiccontracts.com/assets/img/apple-touch-icon.png">
++  <link rel="preload" href="https://arabiccontracts.com/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
++  <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=81266298">
++  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arabiccontracts.com/#organization","name":"محامي عقود","url":"https://arabiccontracts.com/","logo":{"@type":"ImageObject","url":"https://arabiccontracts.com/assets/img/logo.svg"},"description":"فريق متخصص في صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد عن بُعد.","areaServed":["SA","AE","KW","QA","EG","AR"],"knowsLanguage":["ar"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","availableLanguage":["ar"],"url":"https://wa.me/201094475294"}]},{"@type":"WebSite","@id":"https://arabiccontracts.com/#website","url":"https://arabiccontracts.com/","name":"محامي عقود","inLanguage":"ar","publisher":{"@id":"https://arabiccontracts.com/#organization"}},{"@type":"LegalService","@id":"https://arabiccontracts.com/#legalservice","name":"محامي عقود","url":"https://arabiccontracts.com/","description":"صياغة ومراجعة العقود والاتفاقيات والمخاطبات القانونية للشركات والأفراد عن بُعد.","provider":{"@id":"https://arabiccontracts.com/#organization"},"areaServed":["SA","AE","KW","QA","EG","AR"],"serviceType":"Contract drafting and review","availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://wa.me/201094475294","availableLanguage":"ar"}},{"@type":"BreadcrumbList","@id":"https://arabiccontracts.com/about.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"من نحن","item":"https://arabiccontracts.com/"}]}]}</script>
    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل تعملون مع أفراد أم شركات فقط؟","acceptedAnswer":{"@type":"Answer","text":"مع الاثنين. الأكثر شيوعًا عقود الشركات، لكن الأفراد يحتاجون مراجعة عقود ومخاطبات بشكل متكرر."}},{"@type":"Question","name":"هل تظهر أسماء العملاء؟","acceptedAnswer":{"@type":"Answer","text":"لا. لا ننشر أسماء عملاء أو تفاصيل أعمالهم."}},{"@type":"Question","name":"هل يمكن التعامل بالبريد بدل واتساب؟","acceptedAnswer":{"@type":"Answer","text":"يمكن الاتفاق على قناة التواصل المناسبة بعد أول طلب."}},{"@type":"Question","name":"ما الذي يميز الفريق؟","acceptedAnswer":{"@type":"Answer","text":"العمل على وثيقة محددة بمدة محددة، مع مذكرة توضح البنود الحساسة، بدل استشارة عامة بلا مخرج ملموس."}}]}</script>
-+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
  </head>
  <body>
  <a class="skip" href="#main">انتقل إلى المحتوى</a>
+ <header class="site-header">
+   <div class="wrap">
+-    <a class="brand" href="https://lawyer.arabiccontracts.com/">
+-      <img src="https://lawyer.arabiccontracts.com/assets/img/logo.svg" alt="شعار محامي عقود" width="40" height="40" loading="eager" decoding="async">
++    <a class="brand" href="https://arabiccontracts.com/">
++      <img src="https://arabiccontracts.com/assets/img/logo.svg" alt="شعار محامي عقود" width="40" height="40" loading="eager" decoding="async">
+       <span>محامي عقود</span>
+     </a>
+     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">القائمة</button>
+     <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
+-      <a href="https://lawyer.arabiccontracts.com/">الرئيسية</a>
+-      <a href="https://lawyer.arabiccontracts.com/services.html">الخدمات</a>
+-      <a href="https://lawyer.arabiccontracts.com/samples.html">النماذج</a>
+-      <a href="https://lawyer.arabiccontracts.com/faq.html">الأسئلة</a>
+-      <a href="https://lawyer.arabiccontracts.com/about.html">من نحن</a>
+-      <a href="https://lawyer.arabiccontracts.com/contact.html">تواصل</a>
++      <a href="https://arabiccontracts.com/">الرئيسية</a>
++      <a href="https://arabiccontracts.com/services.html">الخدمات</a>
++      <a href="https://arabiccontracts.com/samples.html">النماذج</a>
++      <a href="https://arabiccontracts.com/faq.html">الأسئلة</a>
++      <a href="https://arabiccontracts.com/about.html">من نحن</a>
++      <a href="https://arabiccontracts.com/contact.html">تواصل</a>
+     </nav>
+   </div>
+ </header>
+@@ -56,7 +56,7 @@
+     </nav></div>
+   <article class="wrap page">
+     <div class="page-head"><div class="page-head-copy"><h1>من نحن: فريق محامي عقود بخبرة تزيد على 20 عامًا في صياغة العقود</h1><div class="answer"><p class="q">من هو محامي عقود وأين يعمل؟</p>
+-      <p>فريق متخصص في صياغة ومراجعة العقود التجارية والمدنية والاتفاقيات والمخاطبات القانونية، بخبرة تزيد على 20 عامًا. يخدم الشركات والأفراد في السعودية ودول الخليج وسائر الدول العربية عن بُعد، من مصر، بسرية تامة وتسليم معتاد خلال 48 ساعة. والعمل يجري عن بُعد بمستندات رقمية موقّعة.</p></div></div><img class="page-art" src="https://lawyer.arabiccontracts.com/assets/img/art-about.svg" alt="رسم توضيحي: من نحن: فريق محامي عقود بخبرة تزيد على 20 عامًا في صياغة العقود" width="200" height="150" loading="lazy" decoding="async"></div>
++      <p>فريق متخصص في صياغة ومراجعة العقود التجارية والمدنية والاتفاقيات والمخاطبات القانونية، بخبرة تزيد على 20 عامًا. يخدم الشركات والأفراد في السعودية ودول الخليج وسائر الدول العربية عن بُعد، من مصر، بسرية تامة وتسليم معتاد خلال 48 ساعة. والعمل يجري عن بُعد بمستندات رقمية موقّعة.</p></div></div><img class="page-art" src="https://arabiccontracts.com/assets/img/art-about.svg" alt="رسم توضيحي: من نحن: فريق محامي عقود بخبرة تزيد على 20 عامًا في صياغة العقود" width="200" height="150" loading="lazy" decoding="async"></div>
+     <section>
+       <h2>1. ما نفعله بالضبط</h2>
+       <p>نعمل على الوثائق التعاقدية: نصوغ عقودًا جديدة، ونراجع عقودًا مكتوبة، ونقدم استشارات تعاقدية، ونكتب مخاطبات قانونية. كل خدمة تُقدَّم لوثيقة محددة، لا كاستشارة عامة.</p>
+@@ -91,7 +91,7 @@
+     </section>
+     <section>
+       <h2>6. السرية</h2>
+-      <p>ما ترسله يُستخدم لصياغة وثيقتك فقط، ولا يُشارك مع طرف آخر. إذا كان المستند حساسًا، نوقّع اتفاقية سرية قبل الاطلاع عليه. ويمكن أن تُطلب الوثيقة نفسها كاتفاقية سرية منفصلة عبر <a href="https://lawyer.arabiccontracts.com/services/nda.html">صفحة اتفاقية السرية</a>.</p>
++      <p>ما ترسله يُستخدم لصياغة وثيقتك فقط، ولا يُشارك مع طرف آخر. إذا كان المستند حساسًا، نوقّع اتفاقية سرية قبل الاطلاع عليه. ويمكن أن تُطلب الوثيقة نفسها كاتفاقية سرية منفصلة عبر <a href="https://arabiccontracts.com/services/nda.html">صفحة اتفاقية السرية</a>.</p>
+     </section>
+     <section>
+       <h2>7. اللغة والتسليم</h2>
+@@ -118,13 +118,13 @@
+     <section>
+       <h2>10. الخلاصة</h2>
+       <p>نحن فريق يعمل على وثائق، لا على وعود. مقياس نجاحنا أن تكون وثيقتك واضحة بما يكفي لتنفيذها بلا تفسير إضافي.</p>
+-      <p>القرار: إذا كان ما تحتاجه وثيقة تعاقدية، فابدأ من <a href="https://lawyer.arabiccontracts.com/services.html">صفحة الخدمات</a>.</p>
++      <p>القرار: إذا كان ما تحتاجه وثيقة تعاقدية، فابدأ من <a href="https://arabiccontracts.com/services.html">صفحة الخدمات</a>.</p>
+     </section>
+     <section>
+       <h2>أسئلة شائعة عن الفريق</h2>
+       <div class="faq-item"><h3>هل تعملون مع أفراد أم شركات فقط؟</h3><p>مع الاثنين. الأكثر شيوعًا عقود الشركات، لكن الأفراد يحتاجون مراجعة عقود و مخاطبات بشكل متكرر.</p></div>
+       <div class="faq-item"><h3>هل تظهر أسماء العملاء؟</h3><p>لا. لا ننشر أسماء عملاء أو تفاصيل أعمالهم.</p></div>
+-      <div class="faq-item"><h3>هل يمكن التعامل بالبريد بدل واتساب؟</h3><p>يمكن الاتفاق على قناة التواصل المناسبة بعد أول طلب. البدء يكون عبر <a href="https://lawyer.arabiccontracts.com/contact.html">صفحة التواصل</a>.</p></div>
++      <div class="faq-item"><h3>هل يمكن التعامل بالبريد بدل واتساب؟</h3><p>يمكن الاتفاق على قناة التواصل المناسبة بعد أول طلب. البدء يكون عبر <a href="https://arabiccontracts.com/contact.html">صفحة التواصل</a>.</p></div>
+       <div class="faq-item"><h3>ما الذي يميز الفريق؟</h3><p>العمل على وثيقة محددة بمدة محددة، مع مذكرة توضح البنود الحساسة، بدل استشارة عامة بلا مخرج ملموس.</p></div>
+     </section>
+   </article>
+@@ -147,11 +147,11 @@
+     <div class="foot-col">
+       <p class="foot-title">روابط</p>
+       <ul>
+-        <li><a href="https://lawyer.arabiccontracts.com/services.html">الخدمات</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/samples.html">النماذج</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/about.html">من نحن</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/contact.html">تواصل</a></li>
+-        <li><a href="https://lawyer.arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
++        <li><a href="https://arabiccontracts.com/services.html">الخدمات</a></li>
++        <li><a href="https://arabiccontracts.com/samples.html">النماذج</a></li>
++        <li><a href="https://arabiccontracts.com/about.html">من نحن</a></li>
++        <li><a href="https://arabiccontracts.com/contact.html">تواصل</a></li>
++        <li><a href="https://arabiccontracts.com/privacy.html">سياسة الخصوصية</a></li>
+       </ul>
+     </div>
+     <div class="foot-col">
+@@ -166,6 +166,6 @@
+     <p>© <span id="year">2026</span> محامي عقود. جميع الحقوق محفوظة.</p>
+   </div>
+ </footer>
+-<script src="https://lawyer.arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
++<script src="https://arabiccontracts.com/assets/js/main.js?v=3169b30d" defer></script>
+ </body>
+ </html>
