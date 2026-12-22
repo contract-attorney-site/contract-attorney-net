@@ -209,3 +209,41 @@ html.js .reveal.in{opacity:1;transform:none}
   .trust{gap:5px 12px;margin:8px 0 0}
   .trust li{font-size:13.6px}
 }
+
+/* ---------- homepage: samples, reference accordions, mobile grid ---------- */
+.samples-sec{margin-top:20px}
+.samples{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:14px 0 6px}
+@media(min-width:760px){.samples{grid-template-columns:repeat(4,1fr);gap:16px}}
+.sample{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line);border-bottom-width:1px;border-radius:12px;padding:8px;box-shadow:0 2px 10px rgba(18,38,58,.05)}
+.sample:hover{box-shadow:0 8px 20px rgba(18,38,58,.1)}
+.sample img{width:100%;height:auto;border-radius:8px;margin-bottom:8px}
+.sample-t{font-weight:700;color:var(--navy);font-size:.92rem;text-align:center;line-height:1.4}
+.samples-more{margin:8px 0 0;font-weight:700}
+.page>section,.page>details{margin-top:24px}
+.ref{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:0}
+.ref>summary{cursor:pointer;padding:12px 14px;list-style:none;display:flex;align-items:center;gap:8px}
+.ref>summary::-webkit-details-marker{display:none}
+.ref>summary::after{content:"+";margin-inline-start:auto;color:var(--gold);font-weight:700;font-size:1.35rem;line-height:1}
+.ref[open]>summary::after{content:"–"}
+.ref>summary h2{margin:0;font-size:1.02rem;line-height:1.5;border:0;padding:0}
+.ref>div{padding:0 14px 12px}
+.ref>div>p:first-child{margin-top:0}
+@media(min-width:900px){
+  .page>section>p,.page>details>div>p,.page>section>ul,.page>details>div>ul,.page>section>.note{max-width:64ch}
+}
+@media(max-width:560px){
+  .page>section,.page>details{margin-top:16px}
+  .samples{gap:8px}
+  .sample{padding:6px}
+  .sample-t{font-size:.8rem}
+  .ref>summary{padding:10px 12px}
+  .ref>summary h2{font-size:.95rem}
+  .ref>div{padding:0 12px 10px}
+  .cards{grid-template-columns:repeat(2,1fr);gap:10px}
+  .cards>.card{padding:9px}
+  .cards .card img{max-height:96px;object-fit:contain}
+  .card-t{font-size:.86rem;line-height:1.4}
+  .card-d{font-size:.75rem;line-height:1.5}
+  .cards .card-center{grid-column:auto;justify-self:auto;width:auto}
+  .cards-row>.card{max-width:none}
+}
