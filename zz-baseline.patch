@@ -1,0 +1,90 @@
+diff --git a/tools/gate-baseline.txt b/tools/gate-baseline.txt
+index 5b845003..c6a194a1 100644
+--- a/tools/gate-baseline.txt
++++ b/tools/gate-baseline.txt
+@@ -3648,17 +3648,8 @@ LINK|en/farm-management.html|رابط لصفحة محوّلة: /en/cookies/
+ LINK|en/farm-management.html|رابط لصفحة محوّلة: /en/disclaimer/
+ LINK|en/farm-management.html|رابط لصفحة محوّلة: /en/privacy/
+ LINK|en/farm-management.html|رابط لصفحة محوّلة: /en/terms/
+-LINK|en/fixed-term-employment-contract-egypt.html|رابط داخلي ٤٠٤: https://arabiccontracts.com/fixed-term-employment-contract-egypt.html
+ LINK|en/fixed-term-employment-contract-egypt.html|رابط لصفحة محوّلة: /en/
+-LINK|en/fixed-term-employment-contract-egypt.html|رابط لصفحة محوّلة: /en/#how
+-LINK|en/fixed-term-employment-contract-egypt.html|رابط لصفحة محوّلة: /en/about/
+-LINK|en/fixed-term-employment-contract-egypt.html|رابط لصفحة محوّلة: /en/all-templates.html
+ LINK|en/fixed-term-employment-contract-egypt.html|رابط لصفحة محوّلة: /en/catalog.html
+-LINK|en/fixed-term-employment-contract-egypt.html|رابط لصفحة محوّلة: /en/contact/
+-LINK|en/fixed-term-employment-contract-egypt.html|رابط لصفحة محوّلة: /en/cookies/
+-LINK|en/fixed-term-employment-contract-egypt.html|رابط لصفحة محوّلة: /en/disclaimer/
+-LINK|en/fixed-term-employment-contract-egypt.html|رابط لصفحة محوّلة: /en/privacy/
+-LINK|en/fixed-term-employment-contract-egypt.html|رابط لصفحة محوّلة: /en/terms/
+ LINK|en/fixed-term-employment.html|رابط لصفحة محوّلة: /en/
+ LINK|en/fixed-term-employment.html|رابط لصفحة محوّلة: /en/#how
+ LINK|en/fixed-term-employment.html|رابط لصفحة محوّلة: /en/about/
+@@ -5216,47 +5207,20 @@ LINK|en/sale-of-founders-shares.html|رابط لصفحة محوّلة: /en/sale-
+ LINK|en/sale-of-founders-shares.html|رابط لصفحة محوّلة: /en/shareholders-agreement.html
+ LINK|en/sale-of-founders-shares.html|رابط لصفحة محوّلة: /en/terms/
+ LINK|en/sale-of-founders-shares.html|رابط لصفحة محوّلة: /en/used-car-sale.html
+-LINK|en/sale-of-fungible-goods.html|رابط داخلي ٤٠٤: https://arabiccontracts.com/sale-of-fungible-goods.html
+ LINK|en/sale-of-fungible-goods.html|رابط لصفحة محوّلة: /en/
+-LINK|en/sale-of-fungible-goods.html|رابط لصفحة محوّلة: /en/#how
+-LINK|en/sale-of-fungible-goods.html|رابط لصفحة محوّلة: /en/about/
+-LINK|en/sale-of-fungible-goods.html|رابط لصفحة محوّلة: /en/all-templates.html
+ LINK|en/sale-of-fungible-goods.html|رابط لصفحة محوّلة: /en/catalog.html
+-LINK|en/sale-of-fungible-goods.html|رابط لصفحة محوّلة: /en/contact/
+-LINK|en/sale-of-fungible-goods.html|رابط لصفحة محوّلة: /en/cookies/
+-LINK|en/sale-of-fungible-goods.html|رابط لصفحة محوّلة: /en/disclaimer/
+-LINK|en/sale-of-fungible-goods.html|رابط لصفحة محوّلة: /en/privacy/
+ LINK|en/sale-of-fungible-goods.html|رابط لصفحة محوّلة: /en/sale-of-car.html
+ LINK|en/sale-of-fungible-goods.html|رابط لصفحة محوّلة: /en/sale-of-specific-movable.html
+-LINK|en/sale-of-fungible-goods.html|رابط لصفحة محوّلة: /en/terms/
+ LINK|en/sale-of-fungible-goods.html|رابط لصفحة محوّلة: /en/used-car-sale.html
+-LINK|en/sale-of-future-thing.html|رابط داخلي ٤٠٤: https://arabiccontracts.com/sale-of-future-thing.html
+ LINK|en/sale-of-future-thing.html|رابط لصفحة محوّلة: /en/
+-LINK|en/sale-of-future-thing.html|رابط لصفحة محوّلة: /en/#how
+-LINK|en/sale-of-future-thing.html|رابط لصفحة محوّلة: /en/about/
+-LINK|en/sale-of-future-thing.html|رابط لصفحة محوّلة: /en/all-templates.html
+ LINK|en/sale-of-future-thing.html|رابط لصفحة محوّلة: /en/catalog.html
+-LINK|en/sale-of-future-thing.html|رابط لصفحة محوّلة: /en/contact/
+-LINK|en/sale-of-future-thing.html|رابط لصفحة محوّلة: /en/cookies/
+-LINK|en/sale-of-future-thing.html|رابط لصفحة محوّلة: /en/disclaimer/
+-LINK|en/sale-of-future-thing.html|رابط لصفحة محوّلة: /en/privacy/
+ LINK|en/sale-of-future-thing.html|رابط لصفحة محوّلة: /en/sale-of-car.html
+ LINK|en/sale-of-future-thing.html|رابط لصفحة محوّلة: /en/sale-of-specific-movable.html
+-LINK|en/sale-of-future-thing.html|رابط لصفحة محوّلة: /en/terms/
+ LINK|en/sale-of-future-thing.html|رابط لصفحة محوّلة: /en/used-car-sale.html
+-LINK|en/sale-of-goods-by-endorsing-documents.html|رابط داخلي ٤٠٤: https://arabiccontracts.com/sale-of-goods-by-endorsing-documents.html
+ LINK|en/sale-of-goods-by-endorsing-documents.html|رابط لصفحة محوّلة: /en/
+-LINK|en/sale-of-goods-by-endorsing-documents.html|رابط لصفحة محوّلة: /en/#how
+-LINK|en/sale-of-goods-by-endorsing-documents.html|رابط لصفحة محوّلة: /en/about/
+-LINK|en/sale-of-goods-by-endorsing-documents.html|رابط لصفحة محوّلة: /en/all-templates.html
+ LINK|en/sale-of-goods-by-endorsing-documents.html|رابط لصفحة محوّلة: /en/catalog.html
+-LINK|en/sale-of-goods-by-endorsing-documents.html|رابط لصفحة محوّلة: /en/contact/
+-LINK|en/sale-of-goods-by-endorsing-documents.html|رابط لصفحة محوّلة: /en/cookies/
+-LINK|en/sale-of-goods-by-endorsing-documents.html|رابط لصفحة محوّلة: /en/disclaimer/
+-LINK|en/sale-of-goods-by-endorsing-documents.html|رابط لصفحة محوّلة: /en/privacy/
+ LINK|en/sale-of-goods-by-endorsing-documents.html|رابط لصفحة محوّلة: /en/sale-of-car.html
+ LINK|en/sale-of-goods-by-endorsing-documents.html|رابط لصفحة محوّلة: /en/sale-of-specific-movable.html
+-LINK|en/sale-of-goods-by-endorsing-documents.html|رابط لصفحة محوّلة: /en/terms/
+ LINK|en/sale-of-goods-by-endorsing-documents.html|رابط لصفحة محوّلة: /en/used-car-sale.html
+ LINK|en/sale-of-goods-by-kind.html|رابط لصفحة محوّلة: /en/
+ LINK|en/sale-of-goods-by-kind.html|رابط لصفحة محوّلة: /en/#how
+@@ -5298,19 +5262,10 @@ LINK|en/sale-of-office.html|رابط لصفحة محوّلة: /en/sale-of-car.ht
+ LINK|en/sale-of-office.html|رابط لصفحة محوّلة: /en/sale-of-specific-movable.html
+ LINK|en/sale-of-office.html|رابط لصفحة محوّلة: /en/terms/
+ LINK|en/sale-of-office.html|رابط لصفحة محوّلة: /en/used-car-sale.html
+-LINK|en/sale-of-patent.html|رابط داخلي ٤٠٤: https://arabiccontracts.com/sale-of-patent.html
+ LINK|en/sale-of-patent.html|رابط لصفحة محوّلة: /en/
+-LINK|en/sale-of-patent.html|رابط لصفحة محوّلة: /en/#how
+-LINK|en/sale-of-patent.html|رابط لصفحة محوّلة: /en/about/
+-LINK|en/sale-of-patent.html|رابط لصفحة محوّلة: /en/all-templates.html
+ LINK|en/sale-of-patent.html|رابط لصفحة محوّلة: /en/catalog.html
+-LINK|en/sale-of-patent.html|رابط لصفحة محوّلة: /en/contact/
+-LINK|en/sale-of-patent.html|رابط لصفحة محوّلة: /en/cookies/
+-LINK|en/sale-of-patent.html|رابط لصفحة محوّلة: /en/disclaimer/
+-LINK|en/sale-of-patent.html|رابط لصفحة محوّلة: /en/privacy/
+ LINK|en/sale-of-patent.html|رابط لصفحة محوّلة: /en/sale-of-car.html
+ LINK|en/sale-of-patent.html|رابط لصفحة محوّلة: /en/sale-of-specific-movable.html
+-LINK|en/sale-of-patent.html|رابط لصفحة محوّلة: /en/terms/
+ LINK|en/sale-of-patent.html|رابط لصفحة محوّلة: /en/used-car-sale.html
+ LINK|en/sale-of-pharmacy.html|رابط لصفحة محوّلة: /en/
+ LINK|en/sale-of-pharmacy.html|رابط لصفحة محوّلة: /en/#how
