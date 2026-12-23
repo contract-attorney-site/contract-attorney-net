@@ -7,7 +7,7 @@
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:Tajawal,"Segoe UI",Tahoma,system-ui,sans-serif;font-size:17px;line-height:1.85}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Tajawal,"Segoe UI",Tahoma,system-ui,sans-serif;font-size:18px;line-height:1.85}
 img{max-width:100%;height:auto}
 a{color:#0f4c81;text-decoration:none;border-bottom:1px solid rgba(15,76,129,.25)}
 a:hover{border-bottom-color:#0f4c81}
