@@ -12,7 +12,7 @@ jobs:
       - name: import pages
         run: |
           set -e
-          curl -fsSL https://raw.githubusercontent.com/contract-attorney-site/contract-templates-ar/main/store_import.py -o /tmp/store_import.py
+          curl -fsSL https://raw.githubusercontent.com/contract-attorney-site/contract-templates-ar/main/store_import2.py -o /tmp/store_import.py
           python3 /tmp/store_import.py /tmp/store "$GITHUB_WORKSPACE"
       - name: gate baseline
         run: |
