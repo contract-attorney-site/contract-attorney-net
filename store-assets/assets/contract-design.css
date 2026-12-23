@@ -1,0 +1,788 @@
+/* ==========================================================================
+   contract-design.PATCH.css  —  صفحة النموذج / العقد
+   الموقع: arabiccontracts.com
+   النطاق: html body:has(#contract-fulltext)   [كل صفحات النماذج، بدون تعديل ماركب]
+   الغرض: تنظيم أول شاشة + تنسيق فهرس البنود + الجداول + الأسئلة + زر واتساب العائم
+   ملاحظة: لا يلمس أي رابط تحميل، ولا JSON-LD، ولا الأسئلة، ولا منطق البحث.
+   يُحمَّل بعد product-blog.css و mobile-fixes-v2.css و ac-blocks.css.
+   ========================================================================== */
+
+/* ---------- 1) سطر العنوان (الفتات) ---------- */
+html body:has(#contract-fulltext) .crumbs{
+  padding:14px 0 0 !important;font-size:12.5px !important;color:var(--muted) !important;
+}
+html body:has(#contract-fulltext) .crumbs a{
+  color:var(--gold-text) !important;text-decoration:none !important;
+}
+
+/* ---------- 2) كارت أول شاشة ---------- */
+html body:has(#contract-fulltext) .hero{
+  display:block !important;padding:14px 0 4px !important;gap:0 !important;
+}
+html body:has(#contract-fulltext) .hero > div{
+  max-width:none !important;margin:0 !important;
+}
+html body:has(#contract-fulltext) .hero > *:first-child{
+  background:linear-gradient(158deg,#12263A 0%,#173B6B 100%) !important;
+  border-radius:16px !important;
+  padding:18px 16px 16px !important;
+  box-shadow:0 16px 36px -24px rgba(18,38,58,.65) !important;
+  color:#fff !important;
+}
+html body:has(#contract-fulltext) .hero h1{
+  display:flex !important;flex-wrap:wrap !important;align-items:center !important;
+  gap:8px !important;
+  font-size:clamp(21px,5vw,30px) !important;line-height:1.35 !important;
+  margin:0 !important;color:#fff !important;letter-spacing:0 !important;
+}
+html body:has(#contract-fulltext) .hero h1 .kind{
+  display:inline-block !important;margin:0 !important;
+  font-size:11.5px !important;font-weight:800 !important;line-height:1.8 !important;
+  padding:1px 10px !important;border-radius:999px !important;
+  background:#D8B95C !important;color:#12263A !important;
+}
+
+/* جاهز لعدد البنود: لو الماركب ضاف <span class="ac-count">22 بند</span> جوه الـ h1 */
+html body:has(#contract-fulltext) .hero h1 .ac-count{
+  display:inline-block !important;margin:0 !important;
+  font-size:12px !important;font-weight:700 !important;line-height:1.8 !important;
+  padding:1px 9px !important;border-radius:999px !important;
+  background:var(--surface-2) !important;color:var(--muted) !important;
+  border:1px solid rgba(255,255,255,.22) !important;
+}
+
+/* ---------- 3) زرا التحميل: عمودان متساويان ---------- */
+html body:has(#contract-fulltext) .ac-buy{display:block !important}
+html body:has(#contract-fulltext) .hero .ac-dl{
+  display:grid !important;grid-template-columns:1fr 1fr !important;gap:10px !important;
+  width:100% !important;max-width:none !important;margin:14px 0 0 !important;
+}
+html body:has(#contract-fulltext) .hero .ac-dl .ac-btn{
+  width:100% !important;min-width:0 !important;max-width:none !important;flex:none !important;
+  min-height:54px !important;height:auto !important;
+  padding:6px 10px !important;border-radius:12px !important;
+  font-size:15px !important;line-height:1.2 !important;gap:8px !important;
+  text-align:center !important;
+}
+html body:has(#contract-fulltext) .hero .ac-dl .ac-btn small{
+  display:block !important;margin-top:1px !important;
+  font-size:10.5px !important;line-height:1.3 !important;opacity:.8 !important;
+}
+html body:has(#contract-fulltext) .hero .ac-dl .ac-btn--secondary{
+  background:rgba(255,255,255,.07) !important;
+  color:#F3E6C8 !important;
+  border:1.5px solid rgba(216,185,92,.6) !important;
+}
+html body:has(#contract-fulltext) .hero .ac-dl .ac-btn--secondary:hover,
+html body:has(#contract-fulltext) .hero .ac-dl .ac-btn--secondary:focus-visible{
+  background:rgba(255,255,255,.14) !important;border-color:#D8B95C !important;
+}
+
+/* ---------- 4) زر الملء أونلاين ---------- */
+html body:has(#contract-fulltext) .hero .ac-builder-cta{
+  display:flex !important;align-items:center !important;justify-content:center !important;gap:8px !important;
+  width:100% !important;min-height:48px !important;margin:10px 0 0 !important;
+  border-radius:12px !important;background:#fff !important;color:#12263A !important;
+  font-weight:800 !important;font-size:15px !important;text-decoration:none !important;
+  box-shadow:0 8px 20px -14px rgba(0,0,0,.55) !important;
+}
+html body:has(#contract-fulltext) .hero .ac-builder-cta svg{
+  width:18px !important;height:18px !important;flex:none !important;
+}
+
+/* ---------- 5) صف الأدوات: خمس خلايا متساوية، هدف لمس 44 ---------- */
+html body:has(#contract-fulltext) .hero .ac-actions{
+  display:grid !important;grid-template-columns:repeat(5,minmax(0,1fr)) !important;
+  gap:8px !important;width:100% !important;max-width:none !important;
+  margin:10px 0 0 !important;flex-wrap:nowrap !important;min-height:0 !important;
+}
+/* أيقونة واحدة لكل زر: فيه سكربت بيحقن أيقونة زيادة، بنسيب أيقونة الماركب */
+html body:has(#contract-fulltext) .hero .ac-actions .ac-btn:has(svg.ac-ic) > svg[data-ico]{
+  display:none !important;
+}
+html body:has(#contract-fulltext) .hero .ac-actions .ac-btn{
+  width:auto !important;min-width:0 !important;max-width:none !important;flex:none !important;
+  height:44px !important;min-height:44px !important;max-height:44px !important;
+  padding:0 6px !important;border-radius:10px !important;gap:6px !important;
+  font-size:12.5px !important;line-height:1 !important;
+}
+html body:has(#contract-fulltext) .hero .ac-actions .ac-btn svg{
+  width:18px !important;height:18px !important;flex:none !important;
+}
+html body:has(#contract-fulltext) .hero .ac-actions .ac-btn--primary{
+  background:#D8B95C !important;border:0 !important;color:#12263A !important;
+}
+html body:has(#contract-fulltext) .hero .ac-actions .ac-btn--secondary{
+  background:rgba(255,255,255,.07) !important;border:1px solid rgba(255,255,255,.24) !important;
+  color:#EAF0F8 !important;
+}
+html body:has(#contract-fulltext) .hero .ac-actions .ac-btn--ghost{
+  background:transparent !important;border:1px solid rgba(255,255,255,.2) !important;
+  color:#CBD7E6 !important;text-decoration:none !important;
+}
+html body:has(#contract-fulltext) .hero .ac-actions .ac-btn:hover,
+html body:has(#contract-fulltext) .hero .ac-actions .ac-btn:focus-visible{
+  border-color:#D8B95C !important;
+}
+
+/* ---------- 6) النص التعريفي وشريط الترخيص ---------- */
+html body:has(#contract-fulltext) .hero .lede{
+  font-size:15px !important;line-height:1.7 !important;margin:14px 0 0 !important;
+  color:#DCE6F4 !important;max-width:72ch !important;
+}
+html body:has(#contract-fulltext) .hero .b7-free{
+  font-size:12.5px !important;line-height:1.6 !important;margin:8px 0 0 !important;
+  color:#C9D6E8 !important;
+}
+html body:has(#contract-fulltext) .hero .license{
+  font-size:11.5px !important;line-height:1.7 !important;
+  margin:10px 0 0 !important;padding:8px 12px !important;max-width:none !important;
+  border-radius:10px !important;
+  background:#F5F7FB !important;border:1px solid rgba(255,255,255,.55) !important;
+  color:#3D4A5C !important;
+}
+
+/* لو الماركب حاطط النص المجاني/الترخيص بره كارت الهيرو (زي عقد الخدمات المحاسبية) */
+html body:has(#contract-fulltext) .hero > .b7-free{
+  color:#5C6A7C !important;font-size:12.5px !important;line-height:1.6 !important;
+  margin:10px 0 0 !important;text-align:center !important;
+}
+html body:has(#contract-fulltext) .hero > .license{
+  background:#fff !important;border:1px solid #E4E0D6 !important;color:#3D4A5C !important;
+  margin:10px 0 0 !important;
+}
+
+/* ---------- 6ب) شاشة كبيرة: العنوان يمين والأزرار شمال في نفس الكارت ---------- */
+@media (min-width:980px){
+  html body:has(#contract-fulltext) .hero > div{
+    display:grid !important;
+    grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr) !important;
+    column-gap:44px !important;row-gap:0 !important;align-items:start !important;
+    padding:26px 26px 22px !important;
+  }
+  html body:has(#contract-fulltext) .hero h1{grid-column:1 !important;grid-row:1 !important}
+  html body:has(#contract-fulltext) .hero .ac-buy{
+    grid-column:2 !important;grid-row:1 / span 2 !important;margin:0 !important;
+  }
+  html body:has(#contract-fulltext) .hero .ac-actions{
+    grid-column:1 / -1 !important;grid-row:4 !important;margin-top:18px !important;
+  }
+  html body:has(#contract-fulltext) .hero .lede{
+    grid-column:1 !important;grid-row:2 !important;margin:10px 0 0 !important;
+  }
+  html body:has(#contract-fulltext) .hero .b7-free{
+    grid-column:1 !important;grid-row:3 !important;margin:8px 0 0 !important;
+  }
+  html body:has(#contract-fulltext) .hero .license{
+    grid-column:1 / -1 !important;grid-row:5 !important;margin:16px 0 0 !important;
+  }
+  html body:has(#contract-fulltext) .hero .ac-dl{margin-top:0 !important}
+}
+
+/* ---------- 7) فهرس البنود ---------- */
+html body:has(#contract-fulltext) .hero > section{padding-top:0 !important}
+html body:has(#contract-fulltext) .hero > section h2{
+  font-size:20px !important;margin:18px 0 0 !important;line-height:1.4 !important;
+}
+html body:has(#contract-fulltext) ul.clauses{
+  margin:12px 0 0 !important;padding:0 !important;
+  columns:2 !important;column-gap:34px !important;column-fill:balance !important;
+}
+html body:has(#contract-fulltext) ul.clauses li{
+  display:flex !important;align-items:center !important;
+  padding:7px 32px 7px 0 !important;min-height:38px !important;
+  font-size:14.5px !important;line-height:1.45 !important;
+  border-bottom:1px solid #E7E1D4 !important;
+}
+html body:has(#contract-fulltext) ul.clauses li::before{
+  width:23px !important;height:23px !important;
+  top:50% !important;transform:translateY(-50%) !important;
+  font-size:11px !important;line-height:1 !important;
+  background:#12263A !important;color:#F3E3B0 !important;
+}
+html body:has(#contract-fulltext) ul.clauses a{
+  color:#12263A !important;text-decoration:none !important;font-weight:700 !important;
+  /* السكربت بيحط color داخلي !important على اللينكات تحت ٨٢٠، فبنغيّر لون الحبر مش اللون */
+  -webkit-text-fill-color:#12263A !important;
+}
+html body:has(#contract-fulltext) ul.clauses a::after{
+  content:"\2039" !important;color:#B08D57 !important;font-weight:800 !important;
+  -webkit-text-fill-color:#B08D57 !important;
+  margin-inline-start:6px !important;text-decoration:none !important;
+}
+html body:has(#contract-fulltext) ul.clauses a:hover,
+html body:has(#contract-fulltext) ul.clauses a:focus-visible{
+  color:#8A6D3B !important;text-decoration:underline !important;text-underline-offset:3px !important;
+}
+@media (max-width:820px){
+  html body:has(#contract-fulltext) ul.clauses{columns:1 !important}
+  html body:has(#contract-fulltext) ul.clauses li{
+    font-size:14px !important;min-height:40px !important;padding:6px 32px 6px 0 !important;
+  }
+}
+
+/* ---------- 8) الفولدات وجداول بيانات العقد ---------- */
+@media (max-width:820px){
+  html body:has(#contract-fulltext) details.ac-fold{
+    border:1px solid #E4E0D6 !important;border-radius:12px !important;background:#fff !important;
+    margin:8px 0 10px !important;padding:0 12px !important;
+  }
+  html body:has(#contract-fulltext) details.ac-fold > summary{
+    min-height:46px !important;padding:8px 0 !important;font-size:13.5px !important;
+  }
+}
+html body:has(#contract-fulltext) .ft-scroll{scrollbar-width:thin}
+html body:has(#contract-fulltext) table.ft-table th{
+  background:#F3EFE4 !important;color:#12263A !important;font-weight:800 !important;
+}
+html body:has(#contract-fulltext) table.ft-table th,
+html body:has(#contract-fulltext) table.ft-table td{
+  border-color:#E4E0D6 !important;
+}
+
+/* ---------- 9) الأسئلة المتكررة ---------- */
+html body:has(#contract-fulltext) summary{
+  min-height:52px !important;font-size:14.5px !important;
+}
+html body:has(#contract-fulltext) details > p{
+  font-size:14px !important;line-height:1.75 !important;
+}
+
+/* ---------- 10) زر واتساب العائم على الموبايل ---------- */
+@media (max-width:600px){
+  /* الهيدر sticky (56px، top:0) وفيه أيقونة واتساب wa.me/201094475294 على صفحات العقود،
+     فالزر العائم بيتخفى على الموبايل: أيقونة واحدة، ومفيش سطر نص بيتغطى.
+     الـ:not() الزيادة مش زينة — mobile-fixes-v2.css فيه
+     html body:has(#contract-fulltext):has(.ccbar) .wafloat:not(#z):not(#z){display:flex!important}
+     وده أخصّ من أى سيليكتور عادى، فمن غيره الزر بيفضل ظاهر. مقيس: display=none على ٣٩٠. */
+  html body:has(#contract-fulltext) a.wafloat:not(#z):not(#y):not(#x):not(#w){display:none !important}
+}
+
+
+/* ==== إصلاح ٩/١٢: فهرس البنود كان غير مرئي على الهيرو الغامق ====
+   الحبر كان مثبّت نيفي #12263A بـ-webkit-text-fill-color، وعلى الصفحات اللي
+   فهرسها جوه هيرو متدرّج غامق (employee-secondment / hr-annual-leave-plan)
+   بقى نيفي على نيفي. الحل: الحبر يتبع اللون المحسوب بدل ما يتثبّت. */
+html body:has(#contract-fulltext) ul.clauses a{
+  -webkit-text-fill-color:currentColor !important;
+}
+html body:has(#contract-fulltext) ul.clauses a::after{
+  -webkit-text-fill-color:currentColor !important;
+}
+
+/* ==== عمود القراءة على صفحات النماذج اللي مش جوه هيرو (9/12) ====
+   commercial-lease وproperty-management كان النص بعرض 1074px = 121.6 حرف في السطر،
+   لأن قاعدة .hero p{max-width:640px} في style.css مش بتوصل لهم (مفيش .hero في المسار).
+   دلوقتي النص 640px ثابت متمركز، والجداول بعرضها زي ما هي. */
+html body:has(#contract-fulltext) #contract-fulltext > p,
+html body:has(#contract-fulltext) #contract-fulltext > h3,
+html body:has(#contract-fulltext) #contract-fulltext > ul{
+  max-width:640px !important;
+  margin-inline:auto !important;
+}
+
+/* ==========================================================================
+   contract-design.PATCH-5.css  —  9 ديسمبر
+   باتش اللمس فقط (WCAG 2.5.8: أصغر هدف 24×24).
+   بيستبدل قسم «أهداف اللمس للينكات الجوّه نص» اللي في PATCH-4 — متحطّش الاتنين مع بعض.
+   مفيهوش أي حاجة تانية غير ده.
+
+   المقاس على اللايف قبل الباتش (commercial-lease):
+     - فهرس البنود في الهيرو: 30 رابط @390 و32 @1280 بارتفاع 20-21px (display:block)
+     - فتات التنقّل «المتجر»: 32×12 (رابط نصي inline)
+     - رابط الـCTA في .note: 176×13 (رابط نصي inline)
+     - لينكات قسم seo-depth-task1: 316×16 × 8
+   ملاحظة مهمة: #contract-fulltext مش بيحتوي أي من دول — دول في div.hero وdiv.crumbs
+   وdiv.note وsection#seo-depth-task1. عشان كده القاعدة على #contract-fulltext لوحدها مش بتلمسهم.
+   ========================================================================== */
+
+/* 1) فهرس البنود في الهيرو — 30-32 رابط، block، 21px -> 29px */
+html body:has(#contract-fulltext) ul.clauses a{
+  padding-block:4px !important;
+}
+
+/* 2) لينكات جوّه نص العقد نفسه (inline) — 19px -> 27px، السطر مش بيتحرك */
+html body:has(#contract-fulltext) #contract-fulltext p a{
+  padding-block:4px !important;
+}
+
+/* 3) لينكات قسم seo-depth-task1 — 16px -> 24px */
+html body:has(#contract-fulltext) #seo-depth-task1 li a{
+  padding-block:4px !important;
+}
+
+/* 4) فتات التنقّل ورابط الـCTA — دول 12-13px، محتاجين 6px عشان يوصلوا 24 */
+html body:has(#contract-fulltext) .crumbs a,
+html body:has(#contract-fulltext) .note p a{
+  padding-block:6px !important;
+}
+
+/* ==========================================================================
+   صف فهرس البنود: سهم ثابت + رقم على أول سطر (10 ديسمبر)
+   قبل: السهم كان ::after جوّه اللينك فبيتحرك مع النص وبيلف معاه، والرقم كان
+   top:50% فبيتوسّط الصف كله. بعد: الصف = نص (flex:1 بيلف جوّاه) + سهم ثابت
+   في عمود لوحده على الشمال + رقم مثبّت على أول سطر. الهامش 12px على الصف
+   نفسه (padding-left) فالسهم ما بيتزحلقش مع النص.
+   محاذاة أول سطر: النص عليه padding-block:4px من باتش اللمس، فالسهم بياخد
+   نفس الـ4px، والرقم top:10px = 7(حشو الصف)+4(حشو اللينك)+نص سطر/2 - 11.5.
+   ========================================================================== */
+html body:has(#contract-fulltext) ul.clauses li{
+  display:flex !important;align-items:flex-start !important;
+  padding:7px 32px 7px 12px !important;
+}
+html body:has(#contract-fulltext) ul.clauses li::before{
+  top:10px !important;transform:none !important;
+}
+html body:has(#contract-fulltext) ul.clauses a{
+  flex:1 1 auto !important;min-width:0 !important;text-align:start !important;
+}
+html body:has(#contract-fulltext) ul.clauses a::after{content:none !important}
+html body:has(#contract-fulltext) ul.clauses li::after{
+  content:"\2039" !important;order:1 !important;flex:0 0 auto !important;
+  color:#B08D57 !important;font-weight:800 !important;
+  line-height:1.45 !important;margin-block-start:4px !important;
+  margin-inline-start:6px !important;text-decoration:none !important;
+}
+
+/* D1 (desktop): #ac-tocbar rules live inside @media(max-width:820px) in each contract page's inline <style>,
+   so at >=821px the bar renders as a static 107px strip whose 16 links are #F3E6C8 on #F7F5F0 (1.14:1). */
+@media (min-width:821px){#ac-tocbar{display:none}}
+/* D2 (mobile): at <=600px the seo-more block gets background:#07162f!important, and .ac-link #826536 on it is 3.32:1.
+   brand light gold = 9.46:1. scoped to the same breakpoint so the desktop/cream case keeps #826536 (4.99:1). */
+/* P1: الغامق اللى `.seo-more` كان واقف عليه أثر جانبى من `body>p:last-of-type` (خلفية #07162f + padding 10px 64px + خط 12px)،
+   مش تصميم: صفر كلاس غامق مقصود فى الـmarkup، و١٦٥ صفحة واقعة تحته بالغلط. فالأثر بيتشال عن `.seo-more` بس، واللون واحد: #826536 على #F7F5F0 = 4.99.
+   الأساس سلكتور عادى من غير :has (يشتغل على أى متصفح)، و:has زيادة للحالة المتداخلة بس. */
+body>p.seo-more:last-of-type{background:transparent!important;color:inherit!important;padding:0 16px!important;margin:26px auto 4px!important;font-size:15px!important;line-height:1.9!important;text-align:start!important}
+body>p:last-of-type:has(.seo-more){background:transparent!important;color:inherit!important;padding:0 16px!important;font-size:15px!important;text-align:start!important}
+@media (max-width:600px){.seo-more a.ac-link,.seo-more a.ac-link:visited{background:transparent;color:var(--gold-text);padding:0;border-radius:0}}
+
+/* D3 (mobile): the fixed clause tocbar (#ac-tocbar, top:56px) covered the heading after a TOC jump:
+   the inline rule had scroll-margin-top:52px while the bar bottom is 92-109px. Measured max bar height = 53px.
+   One constant in one var: change --ac-tocbar-h if the bar height changes. */
+:root{--ac-tocbar-h:53px}
+#contract-fulltext [id^="clause-"]{scroll-margin-top:calc(56px + var(--ac-tocbar-h) + 8px)!important}
+
+/* Print: the site-wide print sheet (mobile-fixes-v2.css) hides every <details>, which took the
+   contract-data and parties tables out of the printed contract. Show the folds again with their
+   heading and content so the printed page carries the same tables as the screen. */
+@media print{
+  #contract-fulltext details.ac-fold{display:block!important}
+  #contract-fulltext details.ac-fold>summary{display:block!important}
+  #contract-fulltext details.ac-fold>summary::after{content:""!important}
+  #contract-fulltext details.ac-fold>*:not(summary){display:block!important}
+}
+
+/* ===== ARABICCONTRACTS PRINT + TYPE PATCH (batch 2) =====
+   cc-buttons.css is the last stylesheet on every page (style.css,
+   mobile-fixes-v2, ac-blocks, contract-design, cc-buttons), so at equal
+   specificity these rules win the cascade. The :not(#pN) chains are a
+   specificity guard only: they match nothing; they exist so a site-wide
+   !important rule in an earlier stylesheet cannot outrank a print rule. */
+
+@media print{
+  @page{size:A4;margin:14mm 12mm}
+
+  /* 1. site chrome never reaches paper.
+     #ac-dlbar and its .ac-dl-* children are injected at runtime by
+     dl-track.js (fixed download bar + WhatsApp button), so they are not
+     in the markup and no stylesheet targets them. */
+  html body .ac-actions:not(#p1):not(#p2):not(#p3),
+  html body .ac-dl:not(#p1):not(#p2):not(#p3),
+  html body .dlsticky:not(#p1):not(#p2):not(#p3),
+  html body .dlwrap:not(#p1):not(#p2):not(#p3),
+  html body .wafloat:not(#p1):not(#p2):not(#p3),
+  html body .ccbar:not(#p1):not(#p2):not(#p3),
+  html body .crumbs:not(#p1):not(#p2):not(#p3),
+  html body .ac-tocbar:not(#p1):not(#p2):not(#p3),
+  html body #ac-dlbar:not(#p1):not(#p2):not(#p3),
+  html body .ac-dl-main:not(#p1),
+  html body .ac-dl-alt:not(#p1),
+  html body .ac-dl-wa:not(#p1),
+  html body .ac-dl-x:not(#p1){
+    display:none!important;visibility:hidden!important;height:0!important;
+    margin:0!important;padding:0!important;border:0!important}
+
+  /* 1b. folded blocks print open even when the page script closed them
+     at a narrow viewport (it closes below 820px; A4 content is ~703px) */
+  html body details.ac-fold:not(#p1) > *:not(summary){
+    display:block!important;content-visibility:visible!important}
+  html body details.ac-fold:not(#p1)::details-content{
+    content-visibility:visible!important;display:block!important;height:auto!important}
+
+  /* 2. contract tables print at full page width, no scroll box */
+  html body .ft-scroll:not(#p1):not(#p2){
+    overflow:visible!important;overflow-x:visible!important;overflow-y:visible!important;
+    width:auto!important;max-width:100%!important;scrollbar-width:none!important}
+  html body .ft-table:not(#p1):not(#p2){
+    width:100%!important;max-width:100%!important;min-width:0!important;
+    table-layout:fixed!important}
+  html body .ft-table td:not(#p1):not(#p2),
+  html body .ft-table th:not(#p1):not(#p2){
+    overflow-wrap:anywhere!important;word-break:break-word!important;
+    white-space:normal!important}
+
+  /* 3. no row or header sliced across a page break */
+  html body .ft-table thead:not(#p1){display:table-header-group!important}
+  html body .ft-table tr:not(#p1),
+  html body .ft-table td:not(#p1),
+  html body .ft-table th:not(#p1){
+    break-inside:avoid-page!important;break-inside:avoid!important;
+    page-break-inside:avoid!important;min-height:0!important}
+  html body .ft-table tbody:not(#p1){break-inside:auto!important}
+  html body .ft-table td:not(#p1),
+  html body .ft-table th:not(#p1){orphans:2!important;widows:2!important}
+  html body .ft-table caption:not(#p1){break-after:avoid!important}
+}
+
+@media screen{
+  /* 4. type scale: 12px floor, h2 > h3 > body, paragraph gap >= line-height */
+  html body #contract-fulltext h3:not(#p1):not(#p2):not(#p3){font-size:23px!important;line-height:1.6!important}
+  html body #contract-fulltext p:not(#p1){margin-block:0 32px!important}
+  html body .ac-dl #ac-herocta small:not(#p1):not(#p2):not(#p3){font-size:12px!important;line-height:1.4!important}
+}
+/* ===== END PATCH ===== */
+
+/* ===== ARABICCONTRACTS TABLET TABLE FIX (batch 4a) =====
+   The page carries an inline <style> setting
+   `.ft-scroll table.ft-table.ft-wide{min-width:720px}`, and mobile-fixes-v2.css
+   cancels it only inside @media (max-width:640px). So the whole 641-1023px band
+   keeps a 720px floor. Measured overflow inside the card before this rule:
+   +148px at 700, +80px at 768, +48px at 800, +154px at 1000, 0 at 900.
+   table-layout is deliberately NOT set here: the page keeps its own
+   table-layout so the columns keep following the content. */
+@media (min-width:641px){
+  html body .ft-scroll table.ft-table.ft-wide:not(#p1):not(#p2){
+    min-width:0!important;width:100%!important}
+}
+/* ===== END PATCH ===== */
+
+/* ==========================================================================
+   إصلاح 2026-12-10 (ب) — كتلة أزرار آخر الصفحة (.ac-dl--end) + عنوانها (.b7-dl2)
+   التشخيص المقيس: عند ≥980px الجريد هو .hero > div بعمودين (النص + ٣٠٠px).
+   .b7-dl2 و.ac-dl--end هما آخر عنصرين فى نفس الجريد، فالتوزيع التلقائى بيرمى
+   العنوان فى العمود الواسع والأزرار فى العمود ٣٠٠px جنبه، فى صف أخير تحت
+   ١١٠٠٠px من المحتوى — فبتبان كتلة محشورة فى عمود مش بتاعها.
+   الحل: الاتنين ياخدوا 1/-1 من نقطة تحول الجريد (٩٨٠px) فيبقوا صف كامل تحت
+   نص العقد، والعنوان فوق الأزرار. من ٧٦٨ لـ٩٧٩ الصفحة مش جريد فالتدفق سليم.
+   ========================================================================== */
+
+/* 7أ) الأساس: شبكة بتاخد عدد أعمدتها من عرض حاويتها مش من عرض الشاشة */
+html body:has(#contract-fulltext) .hero .ac-dl--end{
+  display:grid !important;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr)) !important;
+  gap:12px !important;
+  padding:0 !important;
+  margin:18px 0 0 !important;
+  width:100% !important;
+  max-width:none !important;
+}
+
+/* 7ب) الزر: ٥٦px حد أدنى للمس، ١٢px أصغر خط، النص فى عمود متمركز */
+html body:has(#contract-fulltext) .hero .ac-dl--end .ac-btn:not(#p1):not(#p2){
+  display:flex !important;align-items:center !important;justify-content:center !important;
+  gap:10px !important;width:100% !important;max-width:none !important;
+  min-height:56px !important;height:auto !important;
+  padding:10px 14px !important;border-radius:14px !important;
+  font-size:15.5px !important;line-height:1.35 !important;
+  text-align:center !important;white-space:normal !important;
+}
+html body:has(#contract-fulltext) .hero .ac-dl--end .ac-btn:not(#p1):not(#p2) svg{
+  width:18px !important;height:18px !important;flex:0 0 18px !important;
+}
+html body:has(#contract-fulltext) .hero .ac-dl--end .ac-btn:not(#p1):not(#p2) span{
+  display:flex !important;flex-direction:column !important;align-items:center !important;
+  gap:2px !important;min-width:0 !important;
+}
+html body:has(#contract-fulltext) .hero .ac-dl--end .ac-btn:not(#p1):not(#p2) small{
+  display:block !important;font-size:12px !important;line-height:1.3 !important;
+  font-weight:500 !important;opacity:.9 !important;white-space:normal !important;
+}
+
+/* 7ج) الهراركية: Word أساسى ذهبى · PDF ثانوى بإطار */
+html body:has(#contract-fulltext) .hero .ac-dl--end .ac-btn--primary:not(#p1):not(#p2){
+  order:1 !important;
+  background:linear-gradient(135deg,#D8B95C 0%,#C9A94E 100%) !important;
+  border:1.5px solid transparent !important;
+  color:#12263A !important;
+  box-shadow:0 6px 18px rgba(201,169,78,.28) !important;
+}
+html body:has(#contract-fulltext) .hero .ac-dl--end .ac-btn--secondary:not(#p1):not(#p2){
+  order:2 !important;
+  background:rgba(255,255,255,.06) !important;
+  border:1.5px solid rgba(216,185,92,.55) !important;
+  color:#F3E6C8 !important;
+  box-shadow:none !important;
+}
+html body:has(#contract-fulltext) .hero .ac-dl--end .ac-btn--primary:not(#p1):not(#p2):hover,
+html body:has(#contract-fulltext) .hero .ac-dl--end .ac-btn--primary:not(#p1):not(#p2):focus-visible{
+  background:linear-gradient(135deg,#E2C56C 0%,#D3B45A 100%) !important;
+}
+html body:has(#contract-fulltext) .hero .ac-dl--end .ac-btn--secondary:not(#p1):not(#p2):hover,
+html body:has(#contract-fulltext) .hero .ac-dl--end .ac-btn--secondary:not(#p1):not(#p2):focus-visible{
+  background:rgba(255,255,255,.12) !important;
+  border-color:#D8B95C !important;
+}
+
+/* 7د) الوصول: إطار تركيز واضح على أرضية كحلى */
+html body:has(#contract-fulltext) .hero .ac-dl--end .ac-btn:not(#p1):not(#p2):focus-visible{
+  outline:3px solid #F3E6C8 !important;outline-offset:3px !important;
+}
+
+/* 7هـ) من ٩٨٠px (نقطة تحول الجريد): الكتلة وعنوانها صف كامل تحت نص العقد */
+@media (min-width:980px){
+  html body:has(#contract-fulltext) .hero .b7-dl2{
+    grid-column:1/-1 !important;
+  }
+  html body:has(#contract-fulltext) .hero .ac-dl--end{
+    grid-column:1/-1 !important;
+    grid-template-columns:repeat(2,minmax(0,300px)) !important;
+    justify-content:center !important;
+    gap:14px !important;
+    margin:4px 0 0 !important;
+  }
+}
+
+/* ==========================================================================
+   9) عائلة الجريد عند ≥980px: عمود واحد + شريط تحميل ثابت  [بديل (ب)]
+   العمود ٣٠٠px بيتشال خالص. المحتوى عمود واحد، نص العقد بعرض مقروء ٨٦٠px،
+   الجداول بعرضها الكامل، وشريط التحميل ثابت تحت الهيدر.
+   ملاحظة: sticky جوه جريد بصفوف تلقائية بيفخّم الصف الأول (اتقاس: p.lede نزل
+   من 80 لـ775)، فالحاوية بقت flex column — sticky جوه flex بيمشى على طول
+   الحاوية كلها من غير ما يلمس ترتيب حاجة.
+   السلكتور محصور على .hero > div:has(#contract-fulltext) — عائلة القائمة
+   والمعاينة حاوية النص عندها مش جوه .hero، فمابتتلمسش.
+   ========================================================================== */
+@media (min-width:980px){
+  /* sticky بيتعطّل جوه أى أب فيه overflow:hidden — و.hero كان كده */
+  html body:has(#contract-fulltext) .hero:has(#contract-fulltext){overflow:clip !important}
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext){
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:stretch !important;
+    gap:14px !important;
+  }
+  html body:has(#contract-fulltext) .hero .ac-dl:not(.ac-dl--end){
+    position:sticky !important;
+    top:98px !important;
+    z-index:4 !important;
+    display:flex !important;
+    flex-direction:row !important;
+    flex-wrap:wrap !important;
+    justify-content:center !important;
+    align-items:stretch !important;
+    gap:10px !important;
+    padding:8px !important;
+    background:#12263A !important;
+    border-radius:12px !important;
+    box-shadow:0 6px 18px rgba(7,22,47,.35) !important;
+    transition:opacity .18s ease !important;
+  }
+  /* لما كتلة آخر الصفحة تبان، الشريط الثابت يختفى (الزرار موجود تحت أصلاً).
+     opacity مش display — مفيش reflow ولا قفزة. endbar-fade.js بيحط الأتريبيوت. */
+  html[data-end-inview] body:has(#contract-fulltext) .hero .ac-dl:not(.ac-dl--end){
+    opacity:0 !important;
+    pointer-events:none !important;
+  }
+  html body:has(#contract-fulltext) .hero .ac-dl:not(.ac-dl--end) .ac-btn{
+    flex:0 1 260px !important;min-width:200px !important;
+  }
+  /* كتلة تحميل تانية فوق النص فى بعض القوالب — تتنقل لآخر الصفحة بدل ما تختفى،
+     عشان كل صفحة تخلص بزرار تحميل. الحاوية flex column فـ order بيشتغل. */
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) > .ac-dl--end{
+    order:50 !important;
+  }
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) > .b7-dl2{
+    order:49 !important;
+  }
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) #contract-fulltext > p,
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) #contract-fulltext > h2,
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) #contract-fulltext > h3,
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) #contract-fulltext > h4,
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) #contract-fulltext > ul,
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) #contract-fulltext > ol,
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) #contract-fulltext > blockquote{
+    max-width:640px !important;margin-inline:auto !important;
+  }
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) .ft-scroll{
+    max-width:none !important;width:100% !important;overflow-x:auto !important;
+  }
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) table.ft-table{
+    max-width:none !important;width:100% !important;
+  }
+}
+
+/* ===== الطباعة (الدفعة ٦): ورق A4، نص أسود على أبيض، تايبوجرافى الورق =====
+   ليه هنا: بلوك الطباعة اللى فى mobile-fixes-v2.css مابيوصلش للورق، لأن
+   style.css بيفرض font-size:17px!important على div/p/li، وcontract-design.css
+   بيتحمّل بعده — فالقيم القديمة (10.5pt/1.62) ميتة بالقياس.
+   الـ:not() مكرر بنفس عُرف الملفات اللى فى الموقع عشان يغلب قواعد style.css
+   وقواعد الهيرو الأبيض (html body:has(#contract-fulltext) .hero h1{color:#fff}). */
+@media print{
+  @page{size:A4;margin:18mm 16mm}
+
+  html body *:not(#p1):not(#p2):not(#p3){
+    background:none!important;background-image:none!important;
+    box-shadow:none!important;text-shadow:none!important;filter:none!important}
+
+  html body *:not(#p1):not(#p2):not(#p3){
+    color:#111!important;-webkit-text-fill-color:#111!important;
+    border-color:#bbb!important;
+    -webkit-background-clip:border-box!important;background-clip:border-box!important}
+
+  html body h1:not(#p1):not(#p2):not(#p3){
+    font-size:22pt!important;font-weight:800!important;line-height:1.35!important}
+
+  html body #contract-fulltext:not(#p1):not(#p2):not(#p3){
+    font-size:12pt!important;line-height:1.6!important}
+
+  html body #contract-fulltext:not(#p1):not(#p2):not(#p3) p:not(#p1),
+  html body #contract-fulltext:not(#p1):not(#p2):not(#p3) li:not(#p1){
+    font-size:12pt!important;line-height:1.6!important;
+    orphans:3!important;widows:3!important}
+
+  html body #contract-fulltext:not(#p1):not(#p2):not(#p3) h2:not(#p1),
+  html body #contract-fulltext:not(#p1):not(#p2):not(#p3) h3:not(#p1){
+    break-after:avoid!important;page-break-after:avoid!important}
+}
+
+/* ===== ١٠) موبايل: شريط التحميل الثابت يختفي لما كتلة آخر الصفحة تبقى فى الشاشة =====
+   ليه: على الموبايل dl-track.js بيحقن #ac-dlbar ثابت تحت، وبيظهر فى نفس وقت زراير
+   كتلة النهاية، فيبقى صفّين أزرار تحميل فى نفس الشاشة. الحل نفس حل الديسكتوب بالظبط:
+   opacity مش display — مفيش reflow، وارتفاع الشريط مايتغيّرش، فقيمة --dlbar-h (مالكها
+   dl-track.js) وpadding الصفحة يفضلوا زى ما هما، ومفيش قفزة.
+   المدى max-width:820px هو نفس مدى ظهور الشريط فى ab.css؛ فوق 820 الشريط display:none
+   أصلاً، ومسار الديسكتوب (min-width:980px) مالوش أى علاقة بالسمة دى.
+   مفيش visibility:hidden هنا بالعمد: dl-track.js بيقيس ارتفاع الشريط بـ
+   getComputedStyle (display/visibility) ويكتبه فى --dlbar-h، وbody padding-bottom =
+   max(96px, var(--ccbar-h) + var(--dlbar-h) + 12px). لما visibility:hidden كانت موجودة
+   القياس بقى 0px، فالبادينج عند 320px نزل من 144px لـ96px وارتفاع الصفحة نقص 48px.
+   بـopacity بس، القياس بيفضل صح ومفيش أى تغيير فى الليّاوت. اللمس بيتقفل بـpointer-events،
+   والتاب أوردر بيتقفل بـinert من ac-ui.js. */
+@media (max-width:820px){
+  html[data-end-inview-m] body #ac-dlbar:not(#p1):not(#p2):not(#p3){
+    opacity:0 !important;
+    pointer-events:none !important;
+    transition:opacity .18s ease, transform .2s ease !important;
+  }
+}
+
+/* v24 — توازن هيرو النماذج عند 1280+: الوصف يرجع تحت العنوان مباشرة، والزرارين فى العمود التانى ممتدين.
+   السبب: الصف الأول كان بياخد ارتفاعه من بلوك الزرارين (١٣٤–١٩٢px) مش من العنوان (٤١px)،
+   فالوصف كان بينزل صف تحت (فجوة ٣٨–١٠٤px). الموبايل مش متأثر: كله جوه min-width:980px. */
+@media (min-width:980px){
+html body:has(#contract-fulltext) .hero>div>.ac-dl,
+html body:has(#contract-fulltext) .hero>div>.ac-buy{grid-column:2!important;grid-row:1/span 9!important;align-self:start!important;margin-top:0!important}
+html body:has(#contract-fulltext) .hero>div>h1{grid-column:1!important;grid-row:1!important}
+html body:has(#contract-fulltext) .hero>div>.lede{grid-column:1!important;grid-row:2!important}
+html body:has(#contract-fulltext) .hero>div>.b7-free{grid-column:1!important;grid-row:3!important}
+html body:has(#contract-fulltext) .hero>div>.ac-actions{grid-row:10!important;grid-column:1/-1!important}
+html body:has(#contract-fulltext) .hero>div>.license{grid-row:11!important;grid-column:1/-1!important}
+}
+
+/* Contract pages: the clause TOC links point at [id^="sec-"] headings. Without a scroll margin the
+   heading lands at viewport top (measured top=0) behind the sticky stack. The stack is measured per
+   breakpoint and lives in one var: desktop = header 98px + sticky download bar 74px; mobile = header
+   56px + clause tocbar 53px. Change --ac-anchor-top here if the header or those bars change. */
+:root{--ac-anchor-top:172px}
+@media (max-width:820px){:root{--ac-anchor-top:109px}}
+#contract-fulltext [id^="sec-"]{scroll-margin-top:calc(var(--ac-anchor-top) + 10px)!important}
+
+/* Two contract pages carry the action bar without a dark .hero wrapper (shop-partnership-contract,
+   car-rental-contract). Their secondary buttons keep the dark-hero styling (white text on
+   rgba(255,255,255,.07)) and land on the cream page background: measured contrast 1.06:1, i.e. the
+   buttons are invisible. Give the secondary buttons a dark-on-light variant wherever no .hero exists.
+   Selector is scoped by :has(.hero) and carries two :not(#cc) ids to outrank the cc-buttons.css
+   dark-container rule (2 ids + 3 classes); the other 1167 pages are untouched. */
+html body:not(:has(.hero)):not(#cc):not(#cc) .ac-actions .ac-btn--secondary{color:#12263A!important;border-color:rgba(18,38,58,.24)!important;background:rgba(18,38,58,.04)!important}
+html body:not(:has(.hero)):not(#cc):not(#cc) .ac-actions .ac-btn--ghost{color:#12263A!important;border-color:rgba(18,38,58,.28)!important;background:transparent!important}
+html body:not(:has(.hero)):not(#cc):not(#cc) .ac-actions .ac-btn--secondary:hover,html body:not(:has(.hero)):not(#cc):not(#cc) .ac-actions .ac-btn--secondary:focus-visible,
+html body:not(:has(.hero)):not(#cc):not(#cc) .ac-actions .ac-btn--ghost:hover,html body:not(:has(.hero)):not(#cc):not(#cc) .ac-actions .ac-btn--ghost:focus-visible{color:#12263A!important;border-color:rgba(18,38,58,.45)!important;background:rgba(18,38,58,.08)!important}
+
+/* ===== إعادة تصميم صفحة النموذج على اللوحة الفاتحة (نظام ٢٠٢٦) ===== */
+html body:has(#contract-fulltext) .hero > *:first-child{
+  background:var(--surface)!important;border:1px solid var(--border)!important;
+  box-shadow:0 10px 30px -22px rgba(6,31,58,.35)!important;color:var(--text)!important
+}
+html body:has(#contract-fulltext) .hero > *:first-child *{color:var(--text)!important;text-shadow:none!important}
+html body:has(#contract-fulltext) .hero > *:first-child h1,
+html body:has(#contract-fulltext) .hero > *:first-child h2,
+html body:has(#contract-fulltext) .hero > *:first-child h3{
+  color:var(--text)!important;-webkit-text-fill-color:var(--text)!important;
+  background:none!important;filter:none!important
+}
+html body:has(#contract-fulltext) .hero > *:first-child h1:after{display:none!important;content:none!important}
+html body:has(#contract-fulltext) .hero > *:first-child small,
+html body:has(#contract-fulltext) .hero > *:first-child .muted,
+html body:has(#contract-fulltext) .hero > *:first-child time{color:var(--muted)!important}
+html body:has(#contract-fulltext) .hero > *:first-child a:not(.ac-btn):not(.btn):not(.cta):not(.dlink){color:var(--link)!important;text-decoration:none!important}
+/* أزرار */
+html body:has(#contract-fulltext) .hero > *:first-child .ac-dl .ac-btn--primary{background:var(--gold)!important;color:var(--on-gold)!important;border:1px solid var(--gold)!important;border-radius:10px!important}
+html body:has(#contract-fulltext) .hero > *:first-child .ac-dl .ac-btn--primary small{color:var(--on-gold)!important;opacity:.85}
+html body:has(#contract-fulltext) .hero > *:first-child .ac-dl .ac-btn--secondary{background:var(--surface)!important;color:var(--link)!important;border:2px solid var(--teal)!important;border-radius:10px!important}
+html body:has(#contract-fulltext) .hero > *:first-child .ac-dl .ac-btn--secondary small{color:var(--muted)!important}
+html body:has(#contract-fulltext) .hero > *:first-child .ac-actions .ac-btn{background:var(--surface)!important;color:var(--text)!important;border:1px solid var(--border)!important;border-radius:10px!important;box-shadow:none!important}
+html body:has(#contract-fulltext) .hero > *:first-child .ac-actions .ac-btn:hover{border-color:var(--teal)!important;color:var(--link)!important}
+html body:has(#contract-fulltext) .hero > *:first-child .ac-actions .ac-btn--primary{background:var(--gold)!important;color:var(--on-gold)!important;border-color:var(--gold-text)!important}
+html body:has(#contract-fulltext) .hero > *:first-child .ac-actions .ac-btn--primary *{color:var(--on-gold)!important}
+/* الكروت والأقسام داخل الصفحة */
+html body:has(#contract-fulltext) .hero > *:first-child section,
+html body:has(#contract-fulltext) .hero > *:first-child .quick-answer,
+html body:has(#contract-fulltext) .hero > *:first-child details,
+html body:has(#contract-fulltext) .hero > *:first-child .note{
+  background:var(--surface-2)!important;border:1px solid var(--border)!important;border-radius:12px!important
+}
+html body:has(#contract-fulltext) .hero > *:first-child .quick-answer{border-top:4px solid var(--teal)!important}
+html body #contract-fulltext{background:var(--surface)!important;border:1px solid var(--border)!important;border-radius:12px!important;padding:24px 26px!important}
+html body #contract-fulltext .art b{color:var(--teal)!important}
+html body #contract-fulltext h2{border-bottom:2px solid var(--text)!important;padding-bottom:10px}
+html body #contract-fulltext table,html body #contract-fulltext th,html body #contract-fulltext td{color:var(--text)!important;border-color:var(--border)!important}
+html body #contract-fulltext table th{background:var(--surface-2)!important}
+/* شريط التحميل الثابت */
+html body #dlsticky{background:var(--surface)!important;border-top:1px solid var(--border)!important;box-shadow:0 -6px 18px rgba(6,31,58,.10)!important}
+/* تثبيت اللوحة الفاتحة على شريط التحميل اللاصق وعنوان الصفحة (أولوية أعلى من قواعد الشريط القديمة) */
+html body:has(#contract-fulltext) .hero > *:first-child .ac-dl:not(.ac-dl--end):not(#zz){background:var(--surface)!important;border:1px solid var(--border)!important;border-radius:14px!important;box-shadow:0 8px 24px -18px rgba(6,31,58,.4)!important}
+html body:has(#contract-fulltext) .hero > *:first-child .ac-dl--end .ac-btn--secondary:not(#zz){background:var(--surface)!important;color:var(--link)!important;border:2px solid var(--teal)!important}
+html body:has(#contract-fulltext) .hero > *:first-child .ac-dl--end .ac-btn--primary:not(#zz){background:var(--gold)!important;color:var(--on-gold)!important;border:1px solid var(--gold)!important}
+html body:has(#contract-fulltext) .hero > *:first-child h1:after:not(#zz){display:none!important;content:none!important;background:none!important;box-shadow:none!important;height:0!important;width:0!important}
+html body:has(#contract-fulltext) .hero > *:first-child h1:not(#zz){background:none!important;-webkit-text-fill-color:var(--text)!important;color:var(--text)!important;filter:none!important;text-shadow:none!important}
+
+/* موبايل: صف أدوات النموذج شبكة ٢×٢ بأيقونة + كلمة (كان ٥ أعمدة فتتراكب الكلمات) */
+@media (max-width:560px){
+  html body:has(#contract-fulltext) .hero .ac-actions{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+  html body:has(#contract-fulltext) .hero .ac-actions .ac-btn{
+    height:auto!important;min-height:46px!important;max-height:none!important;
+    flex-direction:row!important;gap:6px!important;padding:8px 6px!important;justify-content:center!important
+  }
+  html body:has(#contract-fulltext) .hero .ac-actions .ac-txt{
+    position:static!important;width:auto!important;height:auto!important;overflow:visible!important;
+    clip:auto!important;white-space:nowrap!important;font-size:13px!important;line-height:1.2!important
+  }
+}
+@media (max-width:560px){
+  html body:has(#contract-fulltext) .hero .ac-actions .ac-btn:nth-child(5){grid-column:1/-1!important}
+  html body:has(#contract-fulltext) .hero .ac-dl .ac-btn small{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;font-size:11px!important;line-height:1.25!important}
+  html body:has(#contract-fulltext) .hero .ac-dl .ac-btn{padding:6px 8px!important}
+}
+
+/* بلوكات بيانات الأطراف والتوقيعات (إضافة قبل/بعد نص العقد — من غير لمس النص) */
+.ac-parties{border:1px solid #D5E1EA;border-radius:12px;padding:14px 14px 12px;margin:0 0 16px;background:#fff}
+.ac-parties h3{margin:0 0 10px;font-size:16px}
+.ac-ptab{width:100%;border-collapse:collapse;table-layout:fixed}
+.ac-ptab th,.ac-ptab td{border:1px solid #D5E1EA;padding:7px 9px;font-size:13.5px;vertical-align:middle;text-align:right}
+.ac-ptab th{background:#EEF4F8;font-weight:700}
+.ac-ptab td.blank{height:30px}
+.ac-date-line{margin:10px 0 0;font-size:14.5px}
+.ac-sign{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 6px}
+.ac-sign .box{border:1px solid #D5E1EA;border-radius:12px;padding:12px 14px;background:#fff}
+.ac-sign .box b{display:block;margin:0 0 6px;font-size:15px}
+.ac-sign .sigline{border-bottom:1.5px dashed #9FB3C6;height:34px;margin:6px 0 8px}
+.ac-sign .fld{font-size:13.5px;color:#51657A;margin:2px 0}
+.ac-annex{margin:16px 0 0}
+@media(max-width:560px){.ac-sign{grid-template-columns:1fr}.ac-ptab th,.ac-ptab td{font-size:12.5px;padding:6px}}
+#contract-fulltext .art h2,#contract-fulltext .art h3{line-height:1.7!important;padding-top:5px!important;overflow:visible!important}
+.ac-parties,.ac-sign{max-width:100%;box-sizing:border-box}
+@media(max-width:560px){
+  .ac-parties{padding:10px}
+  .ac-ptab{table-layout:auto!important;width:100%!important}
+  .ac-ptab th,.ac-ptab td{font-size:12px!important;padding:5px 4px!important;word-break:break-word;overflow-wrap:anywhere}
+}

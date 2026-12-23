@@ -1,0 +1,377 @@
+/* English store (/en) — Latin typography on the same design system.
+   Colours, spacing and components come from the shared stylesheets; nothing in
+   this file changes an Arabic page. Loaded last so it wins on direction and type. */
+
+:root{
+  --en-body:"Inter","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --en-head:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+
+html[lang="en"] body{font-family:var(--en-body);font-size:16.5px;line-height:1.72;direction:ltr;text-align:left}
+html[lang="en"] h1,html[lang="en"] h2,html[lang="en"] h3,html[lang="en"] h4,
+html[lang="en"] .price b,html[lang="en"] .sticky-bar b{font-family:var(--en-head);font-weight:600;letter-spacing:-.005em}
+
+/* header / nav */
+html[lang="en"] .bar{gap:24px}
+html[lang="en"] .logo .bn b{font-family:var(--en-head);letter-spacing:0}
+html[lang="en"] .logo .bn small{font-family:var(--en-body);letter-spacing:.02em}
+html[lang="en"] .nav a{letter-spacing:0}
+html[lang="en"] .langsw{font-family:"Tajawal","Noto Kufi Arabic",sans-serif;font-weight:700}
+
+/* home hero */
+html[lang="en"] .hero2 h1{font-size:clamp(2rem,4.2vw,3.1rem);line-height:1.14;letter-spacing:-.015em;max-width:22ch}
+html[lang="en"] .hero2 .lead2{font-size:1.09rem;line-height:1.7;max-width:56ch}
+html[lang="en"] .kick2{letter-spacing:.14em}
+html[lang="en"] .hchips span{letter-spacing:.02em}
+
+/* cards */
+html[lang="en"] .card h3{font-size:1.06rem;line-height:1.35}
+html[lang="en"] .card .cd{line-height:1.62}
+html[lang="en"] .tag,html[lang="en"] .kind{letter-spacing:.01em}
+
+/* product page */
+html[lang="en"] .crumbs{text-align:left}
+html[lang="en"] .hero{text-align:left}
+html[lang="en"] .hero h1{font-size:clamp(1.85rem,3.4vw,2.6rem);line-height:1.18;letter-spacing:-.012em}
+html[lang="en"] .hero p.lede{font-size:1.04rem;line-height:1.7;max-width:62ch}
+html[lang="en"] .hero .ac-actions{justify-content:flex-start}
+html[lang="en"] .hero ul.clauses{padding-left:20px;text-align:left}
+html[lang="en"] .hero ul.clauses li{text-align:left;line-height:1.5}
+html[lang="en"] .hero section h2{font-size:1.05rem;letter-spacing:.01em}
+html[lang="en"] .b7-free,html[lang="en"] .license{text-align:left;margin-left:0!important;margin-right:0!important;max-width:74ch!important}
+html[lang="en"] .license{border-radius:10px}
+html[lang="en"] #contract-fulltext{direction:ltr;text-align:left;max-width:74ch;margin-left:auto;margin-right:auto}
+html[lang="en"] #contract-fulltext > h2{font-size:1.7rem;line-height:1.25;margin:0 0 18px}
+html[lang="en"] #contract-fulltext p{margin:0 0 13px;line-height:1.78}
+html[lang="en"] #contract-fulltext .art h3{font-size:1.12rem;margin:26px 0 10px;line-height:1.35}
+html[lang="en"] #contract-fulltext table.ft-table th,
+html[lang="en"] #contract-fulltext table.ft-table td{text-align:left}
+html[lang="en"] .ft-hint{font-size:12.5px;color:var(--muted);margin:6px 0 18px}
+html[lang="en"] .note,html[lang="en"] .copy-note,html[lang="en"] #review-proof{text-align:left}
+html[lang="en"] #seo-depth h2{font-size:1.35rem;margin:30px 0 10px}
+html[lang="en"] #seo-depth p{line-height:1.75;max-width:74ch}
+html[lang="en"] #seo-depth ul{padding-left:20px}
+html[lang="en"] .share{justify-content:flex-start}
+html[lang="en"] details{margin:0 0 10px;border:1px solid var(--ac-border,#e5e7eb);border-radius:10px;padding:10px 14px;background:var(--surface)}
+html[lang="en"] details summary{cursor:pointer;font-weight:600;font-family:var(--en-head);font-size:1.02rem}
+html[lang="en"] details p{margin:8px 0 2px;line-height:1.7}
+
+/* catalogue + home lists */
+html[lang="en"] .catsub{max-width:70ch}
+html[lang="en"] .popular h2,html[lang="en"] .popular li{text-align:left}
+html[lang="en"] .popular ul{padding-left:20px}
+html[lang="en"] .nextlist{padding-left:20px;columns:2;column-gap:32px;line-height:1.9;color:#3d4a5c}
+html[lang="en"] .nextlist li{break-inside:avoid}
+@media(max-width:700px){html[lang="en"] .nextlist{columns:1}}
+html[lang="en"] .azlist{padding-left:20px;columns:3;column-gap:32px;line-height:1.9}
+@media(max-width:900px){html[lang="en"] .azlist{columns:2}}
+@media(max-width:560px){html[lang="en"] .azlist{columns:1}}
+html[lang="en"] .azlist li{break-inside:avoid}
+html[lang="en"] .morenote{color:var(--muted);font-size:14px}
+html[lang="en"] .steps2 li p,html[lang="en"] .cc li{text-align:left}
+html[lang="en"] .cust2 .cgrid{text-align:left}
+html[lang="en"] .freebanner{max-width:64ch}
+
+/* clause list numbers sit at the start of the line in LTR */
+html[lang="en"] ul.clauses li{padding:12px 0 12px 40px}
+html[lang="en"] ul.clauses li:before{right:auto;left:0}
+html[lang="en"] ul.clauses{column-fill:balance}
+
+/* kind badges: the Arabic stylesheet only carries .k-contract */
+html[lang="en"] .k-agreement{background:#1c3a56;color:#fff}
+html[lang="en"] .k-form{background:#F1EDE3;color:#12263A;border:1px solid #E0D8C6}
+html[lang="en"] .k-letter,html[lang="en"] .k-request,html[lang="en"] .k-minutes,html[lang="en"] .k-declaration{background:#F1EDE3;color:#12263A;border:1px solid #E0D8C6}
+
+/* the product hero is cream, so the outline buttons keep dark text */
+html[lang="en"] .hero .ac-btn--secondary{color:#12263A;border-color:#12263A;background:var(--surface)}
+html[lang="en"] .hero .ac-btn--secondary:hover{background:#12263A;color:#f1e3bd}
+html[lang="en"] .hero .ac-btn--ghost{color:#12263A}
+
+/* the hero carries a long clause list on the right, so both columns start at the top */
+html[lang="en"] .hero{align-items:start;padding-top:28px}
+html[lang="en"] .hero > section{margin-top:4px}
+html[lang="en"] header .nav a{color:#E9D9B4}
+html[lang="en"] header .nav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+html[lang="en"] #grid .card .tag{display:inline-block!important}
+
+/* the shared design system hard-codes RTL on cards; the English copy reads left to right */
+html[lang="en"] .card{direction:ltr}
+html[lang="en"] .card h3,html[lang="en"] .card .cd,html[lang="en"] .card .tag{text-align:start!important}
+html[lang="en"] .allmodels{padding-inline-start:16px}
+
+/* the kind badge sits under the title as a small pill, not a stretched flex item */
+html[lang="en"] .card .kind{align-self:flex-start;margin:0 24px 4px}
+html[lang="en"] .card h3{margin:0 24px 6px;font-size:1.05rem}
+html[lang="en"] .card .cd{padding:0 24px 12px}
+
+/* the product-page stylesheet paints header text dark; keep it legible on the navy bar */
+html[lang="en"] header.top .logo,html[lang="en"] header.top .logo b,html[lang="en"] header.top .logo small,
+html[lang="en"] header.top .nav a{color:#E9D9B4!important}
+html[lang="en"] header.top .nav a:hover{color:#fff!important}
+/* English clause titles run longer than the Arabic ones, so the list gets more room and a tighter rhythm */
+html[lang="en"] .hero{grid-template-columns:1.15fr .85fr;gap:36px}
+html[lang="en"] .clauses li a{font-size:12.5px;line-height:1.6}
+html[lang="en"] .clauses{gap:6px 18px}
+
+/* the shared sheets hide the menu button on the store pages; the English header needs it on mobile */
+@media (max-width:820px){
+  html[lang="en"] header.top .menu-btn{display:inline-flex!important;color:#E9D9B4!important}
+  html[lang="en"] header.top .bar{justify-content:flex-start;gap:10px}
+}
+
+@media (max-width:820px){
+  html[lang="en"] header.top .bar .menu-btn{display:inline-flex!important;order:0!important;
+    margin-inline-start:0!important;visibility:visible!important;position:static!important;top:auto!important;transform:none!important}
+}
+
+@media (max-width:820px){
+  html[lang="en"] header.top .bar{justify-content:normal!important;gap:normal!important}
+  html[lang="en"] header.top .bar .logo{order:1!important;display:inline-flex!important;visibility:visible!important}
+  html[lang="en"] header.top .bar .menu-btn{order:2!important;margin-inline-start:auto!important;margin-inline-end:0!important}
+}
+
+@media (max-width:820px){
+  html[lang="en"] header.top .bar .logo{flex:0 1 auto!important;min-width:0!important}
+  html[lang="en"] header.top .bar .menu-btn{flex:0 0 auto!important}
+}
+
+@media (max-width:820px){
+  html[lang="en"] header.top .bar{flex-wrap:nowrap!important;overflow:visible!important}
+  html[lang="en"] header.top .bar .logo{margin:0!important;max-width:none!important}
+  html[lang="en"] header.top .bar .menu-btn{margin:0 0 0 auto!important}
+}
+
+/* one left edge on the store home: the ways-in block sits flush with the filters and cards */
+html[lang="en"] #collections.egy-forms{text-align:left}
+html[lang="en"] #collections.egy-forms h2,html[lang="en"] #collections.egy-forms p{text-align:left;margin-left:0}
+
+/* the clause list runs beside the document as a sticky sidebar */
+html[lang="en"] .hero .doc-main{min-width:0}
+html[lang="en"] .doc-toc{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto}
+html[lang="en"] .doc-toc h2{margin-top:0}
+
+@media (max-width:820px){
+  html[lang="en"] header.top .bar{height:auto!important;min-height:56px!important;align-items:center!important}
+  html[lang="en"] .doc-toc{position:static;max-height:none;overflow:visible}
+}
+
+/* one left edge for the whole home page: everything below the hero uses the hero's own inset */
+html[lang="en"] #collections.egy-forms,
+html[lang="en"] .chips,
+html[lang="en"] #homecount,
+html[lang="en"] #grid{
+  padding-inline:max(24px,calc((100% - var(--max))/2 + 24px));
+  text-align:left
+}
+html[lang="en"] #collections.egy-forms h2,
+html[lang="en"] #collections.egy-forms p{margin-inline:0;text-align:left}
+html[lang="en"] #grid .card .cd{-webkit-line-clamp:3!important}
+
+html[lang="en"] .hero{grid-template-columns:minmax(0,1.55fr) minmax(260px,.85fr)!important}
+html[lang="en"] .note,html[lang="en"] .note p{color:#4A463F!important}
+
+@media (max-width:820px){
+  html[lang="en"] header.top{position:relative}
+  html[lang="en"] header.top .menu-btn{position:absolute!important;top:50%!important;transform:translateY(-50%)!important;
+    right:12px!important;left:auto!important;display:inline-flex!important;order:0!important;margin:0!important;z-index:5}
+  html[lang="en"] main .note p{color:#4A463F!important;opacity:1!important}
+}
+
+html[lang="en"] main .note,html[lang="en"] main .note p,html[lang="en"] main .note a{color:#3F3B35!important;opacity:1!important}
+
+/* document page: intro and body in one column, the clause list beside them as a sticky sidebar */
+html[lang="en"] .hero.doc-grid{grid-template-columns:minmax(0,1.55fr) minmax(270px,.85fr)!important;align-items:start!important}
+html[lang="en"] .doc-intro{grid-column:1;grid-row:1;min-width:0}
+html[lang="en"] .doc-body{grid-column:1;grid-row:2;min-width:0}
+html[lang="en"] .doc-toc{grid-column:2;grid-row:1 / span 2;position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto}
+@media (max-width:820px){
+  html[lang="en"] .hero.doc-grid{grid-template-columns:1fr!important}
+  html[lang="en"] .doc-intro,html[lang="en"] .doc-body{grid-column:1;grid-row:auto}
+  html[lang="en"] .doc-toc{grid-column:1;grid-row:auto;position:static;max-height:none;overflow:visible}
+}
+
+@media (max-width:820px){
+  html[lang="en"] .doc-intro{grid-row:1!important}
+  html[lang="en"] .doc-toc{grid-row:2!important}
+  html[lang="en"] .doc-body{grid-row:3!important}
+}
+
+@media (max-width:820px){
+  html[lang="en"] .ac-actions{display:flex!important;flex-direction:column!important;gap:10px!important;align-items:stretch!important}
+  html[lang="en"] .ac-actions .ac-btn{width:100%!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;min-height:44px!important}
+  html[lang="en"] .ac-actions .ac-btn--ghost{border:1px solid #D8D2C4!important;border-radius:10px!important;background:var(--surface)!important;color:#12263A!important}
+}
+
+/* one table style across every English contract page, whatever the Arabic page carried */
+html[lang="en"] #contract-fulltext table{border-collapse:collapse!important;width:100%!important;margin:12px 0!important}
+html[lang="en"] #contract-fulltext table td,
+html[lang="en"] #contract-fulltext table th{border:1px solid #DED7C4!important;padding:9px 11px!important;vertical-align:top!important;text-align:left!important}
+
+/* keep the run from the intro into the document as tight as the Arabic page */
+html[lang="en"] .hero.doc-grid{row-gap:0!important}
+html[lang="en"] .doc-intro > p:last-child{margin-bottom:4px!important}
+html[lang="en"] .doc-body > .copy-note:first-child{margin-top:10px!important;padding-top:8px!important}
+
+/* ---- pages whose Arabic original carries the storefront dark hero ----
+   The English page keeps that dark hero. The Arabic page puts the band behind
+   the title block only, and insets its content inside a .wrap; here the band is
+   painted on the intro block and inset with logical properties so it follows
+   the page direction instead of a fixed side. */
+html[lang="en"] .hero-dark{background:none!important;padding-top:0!important}
+html[lang="en"] .hero-dark:before{content:none!important;display:none!important}
+html[lang="en"] .hero-dark .doc-intro{
+  background:var(--surface)!important;
+  border:1px solid var(--border)!important;
+  color:var(--text)!important;
+  margin-inline:calc(50% - 50vw)!important;
+  padding-block:48px 44px!important;
+  padding-inline:calc(50vw - 50% + 20px)!important;
+  box-sizing:border-box;
+}
+html[lang="en"] .hero-dark .doc-intro h1{color:var(--text)!important;text-shadow:none!important}
+html[lang="en"] .hero-dark .doc-intro h1:after{display:none!important}
+html[lang="en"] .hero-dark .doc-intro p{color:var(--text)!important}
+html[lang="en"] .hero-dark .doc-intro .license{color:var(--muted)!important}
+html[lang="en"] .hero-dark .doc-intro .ac-btn--ghost{color:#fff!important;border-color:rgba(255,255,255,.55)!important;background:transparent!important}
+html[lang="en"] .hero-dark .doc-intro .ac-btn--ghost:hover{background:var(--surface)!important;color:#12263A!important;border-color:#fff!important}
+html[lang="en"] .hero-dark .doc-intro .kind.k-contract{background:#B08D57!important;color:#12263A!important}
+html[lang="en"] .hero-dark{overflow:visible!important}
+html[lang="en"] .hero-dark .doc-body p,html[lang="en"] .hero-dark .doc-body li,html[lang="en"] .hero-dark .doc-body td,html[lang="en"] .hero-dark .doc-body th,html[lang="en"] .hero-dark .doc-toc a,html[lang="en"] .hero-dark .doc-toc li{color:inherit}
+html[lang="en"] .hero-dark .copy-note{color:var(--muted)!important}
+html[lang="en"] main.wrap > div.hero-dark,html[lang="en"] body div.hero-dark.hero{background:none!important;background-image:none!important;border:0!important;box-shadow:none!important}
+html[lang="en"] .hero-dark{outline:0!important}
+
+/* narrow screens: keep table labels readable, let the table scroll sideways instead of crushing columns */
+@media (max-width:620px){
+  html[lang="en"] #contract-fulltext table{display:block!important;overflow-x:auto!important;max-width:100%!important}
+  html[lang="en"] #contract-fulltext table td,
+  html[lang="en"] #contract-fulltext table th{min-width:118px!important}
+  html[lang="en"] #contract-fulltext table td:first-child,
+  html[lang="en"] #contract-fulltext table th:first-child{min-width:132px!important}
+}
+
+/* the two files, quiet under the card call to action */
+.cardfiles{margin:0 14px 14px;display:flex;gap:8px;align-items:center;justify-content:center;font-size:13px;line-height:1.4}
+.cardfiles a{color:#12263A;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(18,38,58,.28);padding-bottom:1px}
+.cardfiles a:hover{border-bottom-color:#B08D57}
+.cardfiles span{color:#B0A99A}
+
+/* keep the card description inside its box and the file links on the card */
+.card{height:auto!important;overflow:visible!important}
+.card .cd{display:-webkit-box!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:3!important;overflow:hidden!important;max-height:5.2em}
+.cardfiles{margin-top:auto!important;padding-top:8px}
+
+/* English cards read better one per row on phones: the Arabic two-up grid
+   squeezes English titles and the "Includes:" line into ellipses */
+@media(max-width:560px){
+  html[lang="en"] #grid{grid-template-columns:1fr!important}
+  html[lang="en"] #grid .card h3{white-space:normal}
+}
+@media(max-width:560px){
+  html[lang="en"] #grid .card{text-align:left}
+  html[lang="en"] #grid .card .tag{margin-left:0}
+  html[lang="en"] #grid .card .cd{text-align:left}
+}
+@media(max-width:560px){
+  html[lang="en"] #grid{justify-items:stretch}
+  html[lang="en"] #grid .card{text-align:left!important;align-items:flex-start!important}
+  html[lang="en"] #grid .card>*{text-align:left}
+  html[lang="en"] #grid .card .tag{align-self:flex-start}
+  html[lang="en"] #grid .card .row{width:100%}
+}
+
+/* ===== وحدات أدسنس — نفس قواعد mobile-fixes-v2 ===== */
+.ad-slot{display:block;margin:24px 0;text-align:center;min-width:0}
+.ad-slot:empty{display:none}
+.ad-slot ins.adsbygoogle{display:block;width:100%;min-width:0}
+.ad-slot:has(ins[data-ad-status="unfilled"]){display:none!important}
+.ad-slot:not(:has(ins[data-ad-status])){min-height:0!important;height:0!important;overflow:hidden!important}
+@supports not selector(:has(*)){.ad-slot{display:block!important}}
+
+/* ---- 2026-12-10 hero-dark layout fix (batch-1 EN pages) ----
+   .hero-dark .doc-intro carries padding tuned for a full-bleed 1200 hero while
+   mobile-fixes-v2.css caps .hero > div at 860px, leaving 100px of content.
+   Nothing in this family set display:grid on .hero.doc-grid, so the declared
+   grid-template-columns never engaged. Scoped to the dark hero above 980px so
+   the 82 plain pages and the Arabic pages are untouched. */
+@media (min-width:980px){
+  html[lang="en"] body .hero.hero-dark.doc-grid{display:grid!important;grid-template-columns:minmax(0,1.55fr) minmax(270px,.85fr)!important;column-gap:32px!important;align-items:start!important}
+  html[lang="en"] body .hero.hero-dark.doc-grid > div{max-width:none!important;margin:0!important;min-width:0!important}
+  html[lang="en"] .hero.hero-dark .doc-intro{padding-left:clamp(16px,4vw,56px)!important;padding-right:clamp(16px,4vw,56px)!important}
+  html[lang="en"] body .hero.hero-dark.doc-grid > .doc-toc{grid-column:2!important;grid-row:1!important}
+}
+
+/* EN footer disclaimer. Families that do not load style.css inherit the dark body colour and
+   paint the note rgb(18,38,58) on rgb(18,38,58): contrast 1.0, the sentence is invisible.
+   Measured 2026-12-10: /en/accounting-services-contract 1.0 (broken); /en/agency-contract 14.66,
+   / (ar) 11.57, /company-management (ar) 15.79, /about/ (ar) 15.79 - all fine. Arabic untouched. */
+html[lang="en"] footer p.legal-note{color:rgb(209,213,219)!important}
+
+/* EN contrast fix. Line 240 of this file sets
+     html[lang="en"] .hero-dark .doc-body p, .doc-body li, .doc-body td, .doc-body th,
+     .doc-toc a, .doc-toc li {color:inherit}
+   and .hero-dark sets color:#fff, so all of that text painted white on the cream page
+   (#f7f5f0) - contrast 1.09:1, unreadable. Measured 2026-12-10 on the live site:
+   /en/agency-contract 1.09, /en/angel-investor 1.09; the Arabic twin
+   /partnership-capital-contribution-schedule is 7.56 (its sections sit outside the hero).
+   Fixing the container, not each element type, so p, li, td, th all inherit the dark
+   colour from .doc-body and .doc-toc. The hero heading keeps color:#fff on the dark
+   card (17.06:1, measured from pixels) and is not touched. Arabic untouched. */
+html[lang="en"] .hero-dark .doc-body{color:#12263A!important}
+html[lang="en"] .hero-dark .doc-toc{color:#12263A!important}
+
+/* ===== EN reading column (batch 7): 640px measure centred, tables full width, TOC sticky ===== */
+@media (min-width:980px){
+  html[lang="en"] body .hero.hero-dark.doc-grid{grid-template-columns:minmax(0,1fr) 300px!important}
+  html[lang="en"] body .hero.doc-grid{grid-template-columns:minmax(0,1fr) 300px!important}
+  html[lang="en"] #contract-fulltext{max-width:868px!important;margin-left:auto!important;margin-right:auto!important}
+  html[lang="en"] #contract-fulltext p,
+  html[lang="en"] #contract-fulltext li,
+  html[lang="en"] #contract-fulltext h2,
+  html[lang="en"] #contract-fulltext h3,
+  html[lang="en"] #contract-fulltext h4{max-width:640px!important;margin-left:auto!important;margin-right:auto!important}
+  html[lang="en"] #contract-fulltext .ft-scroll{width:100%!important;max-width:100%!important}
+  html[lang="en"] #contract-fulltext table.ft-table{width:100%!important;min-width:0!important}
+  html[lang="en"],html[lang="en"] body{overflow-x:clip!important}
+}
+
+/* ---- v20: عمود السايدبار الفاضى فى صفحات النماذج الإنجليزية ----
+   الـpatch بتاع 2026-12-10 فعّل display:grid على .hero.hero-dark.doc-grid
+   بـgrid-template-columns فيها عمود تانى 300px لـ`.doc-toc` — والعنصر ده
+   مش موجود فى أى صفحة (٠ فى HTML و٠ فى JS). النتيجة: ٣٠٠px فضاء أبيض دايم
+   = ٢٥٪ من عرض الشبكة. الإصلاح: نرجع block ونمركز المحتوى بعرضه المقروء ٨٦٨px. */
+@media (min-width:980px){
+  html[lang="en"] body .hero.hero-dark.doc-grid{display:block!important;max-width:868px!important;margin-inline:auto!important}
+}
+
+/* AC-EN-ACTIONS: أدوات النموذج على الموبايل — الصفحات الإنجليزية نصّية (من غير أيقونات)،
+   وقاعدة contract-design.css بتحوّل الشريط لـ٥ أعمدة ~٥٧px فالنص بيتقطع ويركب على بعضه.
+   السلكتور هنا بيغلبها بـ:not(#z) من غير ما نلمس أى ملف مشترك. */
+@media (max-width:820px){
+  html[lang="en"] body:has(#contract-fulltext) .hero .ac-actions:not(#z){
+    display:flex!important;flex-direction:column!important;align-items:stretch!important;
+    gap:10px!important;width:100%!important;grid-template-columns:none!important;margin-top:14px!important}
+  html[lang="en"] body:has(#contract-fulltext) .hero .ac-actions:not(#z) .ac-btn:not(#z){
+    width:100%!important;min-width:0!important;max-width:none!important;flex:0 0 auto!important;
+    height:auto!important;min-height:44px!important;padding:10px 14px!important;
+    overflow:visible!important;white-space:normal!important;line-height:1.3!important;
+    display:inline-flex!important;align-items:center!important;justify-content:center!important}
+}
+
+/* AC-EN-KIND: شارة التصنيف (Contract) لازم تبقى تحت العنوان على الموبايل، قبل أدوات التحميل —
+   مش بعد الأزرار ملزوقة فى أول سطر من الفقرة. ترتيب مرن: العنوان -2، الشارة -1، والباقى بترتيبه. */
+@media (max-width:820px){
+  html[lang="en"] body:has(#contract-fulltext) .hero .doc-intro:not(#z){
+    display:flex!important;flex-direction:column!important}
+  html[lang="en"] body:has(#contract-fulltext) .hero .doc-intro:not(#z) > h1:not(#z){order:-2}
+  html[lang="en"] body:has(#contract-fulltext) .hero .doc-intro:not(#z) > .kind:not(#z){
+    order:-1!important;align-self:flex-start!important;margin:0 0 12px!important}
+}
+/* AC-EN-KIND-RETOKEN 2026-12-12: توكن جديد بعد ما مفتاح en.css?v=49bee528 اتخزن فى حافة Cloudflare قبل ما البناء يخلص — نفس المحتوى، مفتاح نضيف. */
+
+/* 1280: آخر عنصر في القائمة كان بيخرج بره الشاشة (nav.right = 1332) */
+@media (max-width:1400px){
+  html[lang="en"] header .nav{gap:14px!important}
+  html[lang="en"] header .nav a{font-size:14.5px!important;padding-left:8px!important;padding-right:8px!important;white-space:nowrap}
+  html[lang="en"] header .bar .brand small{font-size:11.5px!important}
+}
