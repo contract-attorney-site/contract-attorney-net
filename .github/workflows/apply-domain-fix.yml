@@ -22,7 +22,9 @@ jobs:
           failed=0
           for p in *.patch; do
             echo "applying $p"
-            if git apply -p1 --3way "$p"; then
+            if git apply -p1 --check --reverse "$p" 2>/dev/null; then
+              echo "already applied, skipping $p"
+            elif git apply -p1 --3way "$p"; then
               echo "applied $p"
             elif git apply -p1 "$p"; then
               echo "applied $p (plain)"
