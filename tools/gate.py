@@ -97,7 +97,7 @@ REDIRECTED_PREFIXES = ("en/", "legal/terms")
 
 
 # محتوى قانوني قديم مستثنى صراحةً (قرار المالك ٢٣ ديسمبر) — مش صفحات بيع ولا نماذج
-TEXT_EXEMPT_PREFIXES = ("articles/", "explained/", "clauses/", "legal/a-")
+TEXT_EXEMPT_PREFIXES = ()  # أُلغيت الاستثناءات ٢٣ ديسمبر: صفر إحالة دولة في الموقع كله
 
 # استثناءات صريحة بالجملة (مش بالكلمة) — معتمدة من المالك بمصدرها في claims.json
 EXACT_ALLOW = {
