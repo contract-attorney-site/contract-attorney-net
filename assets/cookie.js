@@ -10,7 +10,7 @@
     '.ac-c a{color:#D8B95C;text-decoration:underline}',
     '.ac-row{display:flex;gap:8px;flex-wrap:wrap}',
     '.ac-b{font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:9px 18px;cursor:pointer;border:1px solid #B08D57}',
-    '.ac-ok{background:#B08D57;color:#fff}',
+    '.ac-ok{background:#B08D57;color:#12263A}',
     '.ac-set{background:transparent;color:#F6F2EA}',
     '.ac-panel{display:none;margin-top:12px;border-top:1px solid rgba(246,242,234,.25);padding-top:12px}',
     '.ac-panel.on{display:block}',
