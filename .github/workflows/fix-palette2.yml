@@ -1,0 +1,24 @@
+name: fix-palette2
+on:
+  push:
+    paths:
+      - '.github/workflows/fix-palette2.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Restore approved palette files
+        run: |
+          git config user.name "contract-attorney-bot"
+          git config user.email "bot@arabiccontracts.com"
+          git checkout 3b2d385 -- assets/css/style.css style.css index.html
+          git rm -f --ignore-unmatch revert-home-v1.patch revertB.patch
+          git add -A
+          git commit -m "fix: restore approved blue-gold palette and homepage"
+          git push origin HEAD:main
