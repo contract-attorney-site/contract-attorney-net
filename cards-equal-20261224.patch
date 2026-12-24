@@ -1,0 +1,13 @@
+diff --git a/index.html b/index.html
+index 361c290..429c580 100644
+--- a/index.html
++++ b/index.html
+@@ -39,7 +39,7 @@
+ </script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+-</head>
++<style>.cards{grid-auto-rows:1fr}.cards .card{height:100%;display:flex;flex-direction:column}.cards .card-d{margin-top:auto}</style></head>
+ <body>
+ <a class="skip" href="#main">انتقل إلى المحتوى</a>
+ <header class="site-header">
