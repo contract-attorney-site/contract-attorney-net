@@ -1,0 +1,31 @@
+name: fix-palette
+on:
+  push:
+    paths:
+      - '.github/workflows/fix-palette.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Restore palette and clean stale artifacts
+        run: |
+          git config user.name "contract-attorney-bot"
+          git config user.email "bot@arabiccontracts.com"
+          git checkout 936c67a^ -- assets/css/style.css style.css index.html
+          python3 - <<'PY'
+import glob,re
+for f in glob.glob('**/*.html', recursive=True):
+    t=open(f,encoding='utf-8').read(); o=t
+    t=re.sub(r'style\.css\?v=[a-z0-9]+','style.css?v=20261225d',t)
+    if t!=o: open(f,'w',encoding='utf-8').write(t)
+PY
+          rm -f revert-home-v1.patch revertB.patch "assets/css/style (2).css" "assets/css/style (3).css" "index (2).html"
+          git add -A
+          git commit -m "fix: restore approved blue-gold palette and homepage, remove stale artifacts" || echo "nothing to commit"
+          git push origin HEAD:main
