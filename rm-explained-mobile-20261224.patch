@@ -1,0 +1,2925 @@
+diff --git a/explained/accounting.html b/explained/accounting.html
+index 206f739..0afda31 100644
+--- a/explained/accounting.html
++++ b/explained/accounting.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/agency.html b/explained/agency.html
+index d7e3b52..cb85cca 100644
+--- a/explained/agency.html
++++ b/explained/agency.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/agricultural-land-lease.html b/explained/agricultural-land-lease.html
+index d07a6c8..f3c4208 100644
+--- a/explained/agricultural-land-lease.html
++++ b/explained/agricultural-land-lease.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/angel-investor.html b/explained/angel-investor.html
+index 270a890..8320c26 100644
+--- a/explained/angel-investor.html
++++ b/explained/angel-investor.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/arbitration-agreement.html b/explained/arbitration-agreement.html
+index 30ab1db..896c35a 100644
+--- a/explained/arbitration-agreement.html
++++ b/explained/arbitration-agreement.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/architectural-design.html b/explained/architectural-design.html
+index 717c23c..646428c 100644
+--- a/explained/architectural-design.html
++++ b/explained/architectural-design.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/asset-sale.html b/explained/asset-sale.html
+index ac655c2..60109ae 100644
+--- a/explained/asset-sale.html
++++ b/explained/asset-sale.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/bid-opening-minutes.html b/explained/bid-opening-minutes.html
+index 50bcdcd..971154a 100644
+--- a/explained/bid-opening-minutes.html
++++ b/explained/bid-opening-minutes.html
+@@ -208,7 +208,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/billboard-roof-lease.html b/explained/billboard-roof-lease.html
+index 95c1324..e3c49bd 100644
+--- a/explained/billboard-roof-lease.html
++++ b/explained/billboard-roof-lease.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/brokerage-with-promise-to-buy.html b/explained/brokerage-with-promise-to-buy.html
+index 16733a7..7865bf2 100644
+--- a/explained/brokerage-with-promise-to-buy.html
++++ b/explained/brokerage-with-promise-to-buy.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/building-management.html b/explained/building-management.html
+index 6999e4c..9e61957 100644
+--- a/explained/building-management.html
++++ b/explained/building-management.html
+@@ -119,7 +119,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/building-renovation.html b/explained/building-renovation.html
+index 026fdee..3c1fb06 100644
+--- a/explained/building-renovation.html
++++ b/explained/building-renovation.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/building-safety.html b/explained/building-safety.html
+index c8b9b66..804300e 100644
+--- a/explained/building-safety.html
++++ b/explained/building-safety.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/business-sale.html b/explained/business-sale.html
+index cb9848d..218e350 100644
+--- a/explained/business-sale.html
++++ b/explained/business-sale.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/cafe-management.html b/explained/cafe-management.html
+index 7fd6272..317ee11 100644
+--- a/explained/cafe-management.html
++++ b/explained/cafe-management.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/car-lease.html b/explained/car-lease.html
+index 708e974..9e2f0de 100644
+--- a/explained/car-lease.html
++++ b/explained/car-lease.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/car-rental.html b/explained/car-rental.html
+index 9156575..e3ff1cc 100644
+--- a/explained/car-rental.html
++++ b/explained/car-rental.html
+@@ -84,7 +84,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/car-workshop.html b/explained/car-workshop.html
+index 1dc8938..898d723 100644
+--- a/explained/car-workshop.html
++++ b/explained/car-workshop.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/catering-supply.html b/explained/catering-supply.html
+index 7d34507..0418ac6 100644
+--- a/explained/catering-supply.html
++++ b/explained/catering-supply.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/chalet-lease.html b/explained/chalet-lease.html
+index 7d70e9d..708872c 100644
+--- a/explained/chalet-lease.html
++++ b/explained/chalet-lease.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/cleaning.html b/explained/cleaning.html
+index b083cd6..e17d163 100644
+--- a/explained/cleaning.html
++++ b/explained/cleaning.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/cloud-hosting.html b/explained/cloud-hosting.html
+index 28e97a3..a030770 100644
+--- a/explained/cloud-hosting.html
++++ b/explained/cloud-hosting.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/commercial-agency.html b/explained/commercial-agency.html
+index 63d6f13..f34771f 100644
+--- a/explained/commercial-agency.html
++++ b/explained/commercial-agency.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/commercial-complex-management.html b/explained/commercial-complex-management.html
+index f46b2ba..6d57213 100644
+--- a/explained/commercial-complex-management.html
++++ b/explained/commercial-complex-management.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/commercial-lease.html b/explained/commercial-lease.html
+index 92be0f1..644dcb1 100644
+--- a/explained/commercial-lease.html
++++ b/explained/commercial-lease.html
+@@ -115,7 +115,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/commercial-register-annotation.html b/explained/commercial-register-annotation.html
+index 27d2d2d..b73909d 100644
+--- a/explained/commercial-register-annotation.html
++++ b/explained/commercial-register-annotation.html
+@@ -188,7 +188,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/company-incorporation.html b/explained/company-incorporation.html
+index 7da81a4..85149cf 100644
+--- a/explained/company-incorporation.html
++++ b/explained/company-incorporation.html
+@@ -119,7 +119,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/company-management.html b/explained/company-management.html
+index 517036c..00cad46 100644
+--- a/explained/company-management.html
++++ b/explained/company-management.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/construction-supervision.html b/explained/construction-supervision.html
+index cf915c6..89f307a 100644
+--- a/explained/construction-supervision.html
++++ b/explained/construction-supervision.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/construction-works.html b/explained/construction-works.html
+index e22c9ca..2c967a2 100644
+--- a/explained/construction-works.html
++++ b/explained/construction-works.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/consulting.html b/explained/consulting.html
+index 7911da0..fc8a8ce 100644
+--- a/explained/consulting.html
++++ b/explained/consulting.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/content-licence.html b/explained/content-licence.html
+index e369aff..b6b3eec 100644
+--- a/explained/content-licence.html
++++ b/explained/content-licence.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/contracting.html b/explained/contracting.html
+index e338566..1f90465 100644
+--- a/explained/contracting.html
++++ b/explained/contracting.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/customs-clearance.html b/explained/customs-clearance.html
+index e28b1f1..3f45746 100644
+--- a/explained/customs-clearance.html
++++ b/explained/customs-clearance.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/cybersecurity.html b/explained/cybersecurity.html
+index fccd784..5fb3ba8 100644
+--- a/explained/cybersecurity.html
++++ b/explained/cybersecurity.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/data-accuracy-acknowledgment.html b/explained/data-accuracy-acknowledgment.html
+index 6b87e22..a6f7bf5 100644
+--- a/explained/data-accuracy-acknowledgment.html
++++ b/explained/data-accuracy-acknowledgment.html
+@@ -188,7 +188,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/data-processing.html b/explained/data-processing.html
+index 5262c06..63fc9f2 100644
+--- a/explained/data-processing.html
++++ b/explained/data-processing.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/data-protection.html b/explained/data-protection.html
+index 08275fb..b456ada 100644
+--- a/explained/data-protection.html
++++ b/explained/data-protection.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/delay-compensation.html b/explained/delay-compensation.html
+index d72dbd9..57a585f 100644
+--- a/explained/delay-compensation.html
++++ b/explained/delay-compensation.html
+@@ -119,7 +119,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/delivery-rider.html b/explained/delivery-rider.html
+index 15f2692..a773b41 100644
+--- a/explained/delivery-rider.html
++++ b/explained/delivery-rider.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/digital-campaigns.html b/explained/digital-campaigns.html
+index 1378f2d..376ed70 100644
+--- a/explained/digital-campaigns.html
++++ b/explained/digital-campaigns.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/direct-marketing.html b/explained/direct-marketing.html
+index 21a646a..2c0ef08 100644
+--- a/explained/direct-marketing.html
++++ b/explained/direct-marketing.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/distribution.html b/explained/distribution.html
+index e08698e..4743e82 100644
+--- a/explained/distribution.html
++++ b/explained/distribution.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/document-file-cover.html b/explained/document-file-cover.html
+index 0e04a1a..09352e3 100644
+--- a/explained/document-file-cover.html
++++ b/explained/document-file-cover.html
+@@ -202,7 +202,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/document-receipt-acknowledgment.html b/explained/document-receipt-acknowledgment.html
+index 3064942..bce593b 100644
+--- a/explained/document-receipt-acknowledgment.html
++++ b/explained/document-receipt-acknowledgment.html
+@@ -189,7 +189,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/domestic-recruitment.html b/explained/domestic-recruitment.html
+index c3d9431..2f47824 100644
+--- a/explained/domestic-recruitment.html
++++ b/explained/domestic-recruitment.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/e-store-management.html b/explained/e-store-management.html
+index b32736b..fab1e12 100644
+--- a/explained/e-store-management.html
++++ b/explained/e-store-management.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/elevator-maintenance.html b/explained/elevator-maintenance.html
+index 18bd99c..9662649 100644
+--- a/explained/elevator-maintenance.html
++++ b/explained/elevator-maintenance.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/employee-secondment.html b/explained/employee-secondment.html
+index 25d5f79..c05a49a 100644
+--- a/explained/employee-secondment.html
++++ b/explained/employee-secondment.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/engineering-consultancy.html b/explained/engineering-consultancy.html
+index a15cf15..2fb7d2e 100644
+--- a/explained/engineering-consultancy.html
++++ b/explained/engineering-consultancy.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/equipment-downtime-report.html b/explained/equipment-downtime-report.html
+index 29e5344..84cb0c2 100644
+--- a/explained/equipment-downtime-report.html
++++ b/explained/equipment-downtime-report.html
+@@ -202,7 +202,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/equipment-rental.html b/explained/equipment-rental.html
+index 9a781f5..ec3be96 100644
+--- a/explained/equipment-rental.html
++++ b/explained/equipment-rental.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/event-supplies.html b/explained/event-supplies.html
+index d8b91e7..56c2529 100644
+--- a/explained/event-supplies.html
++++ b/explained/event-supplies.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/fitout-contract.html b/explained/fitout-contract.html
+index 2f6ef19..7c4e492 100644
+--- a/explained/fitout-contract.html
++++ b/explained/fitout-contract.html
+@@ -119,7 +119,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/fixed-term-egypt.html b/explained/fixed-term-egypt.html
+index 075e423..9635d0c 100644
+--- a/explained/fixed-term-egypt.html
++++ b/explained/fixed-term-egypt.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/fixed-term-employment.html b/explained/fixed-term-employment.html
+index bb5953c..a5b28d4 100644
+--- a/explained/fixed-term-employment.html
++++ b/explained/fixed-term-employment.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/food-supply.html b/explained/food-supply.html
+index 3127830..d88c7b6 100644
+--- a/explained/food-supply.html
++++ b/explained/food-supply.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/food-truck-sale.html b/explained/food-truck-sale.html
+index d2ef62d..59386c9 100644
+--- a/explained/food-truck-sale.html
++++ b/explained/food-truck-sale.html
+@@ -119,7 +119,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/food-truck.html b/explained/food-truck.html
+index bd13ef7..6e8d4a4 100644
+--- a/explained/food-truck.html
++++ b/explained/food-truck.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/founders-agreement.html b/explained/founders-agreement.html
+index 2edcf3f..49a84e6 100644
+--- a/explained/founders-agreement.html
++++ b/explained/founders-agreement.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/franchise-agreement.html b/explained/franchise-agreement.html
+index e1c6757..f7ee604 100644
+--- a/explained/franchise-agreement.html
++++ b/explained/franchise-agreement.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/freelance.html b/explained/freelance.html
+index 1f49231..8558741 100644
+--- a/explained/freelance.html
++++ b/explained/freelance.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/freight-logistics.html b/explained/freight-logistics.html
+index db9fd13..9768760 100644
+--- a/explained/freight-logistics.html
++++ b/explained/freight-logistics.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/full-time.html b/explained/full-time.html
+index 7ea2563..72ebf86 100644
+--- a/explained/full-time.html
++++ b/explained/full-time.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/furnished-lease.html b/explained/furnished-lease.html
+index 32b6623..d7e7817 100644
+--- a/explained/furnished-lease.html
++++ b/explained/furnished-lease.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/furniture-lease.html b/explained/furniture-lease.html
+index caecb24..0db2845 100644
+--- a/explained/furniture-lease.html
++++ b/explained/furniture-lease.html
+@@ -119,7 +119,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/general-poa.html b/explained/general-poa.html
+index 171f348..2ad030b 100644
+--- a/explained/general-poa.html
++++ b/explained/general-poa.html
+@@ -206,7 +206,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/goods-receipt-note.html b/explained/goods-receipt-note.html
+index 183006d..4de7617 100644
+--- a/explained/goods-receipt-note.html
++++ b/explained/goods-receipt-note.html
+@@ -189,7 +189,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/goods-supply.html b/explained/goods-supply.html
+index ef45f69..10f949c 100644
+--- a/explained/goods-supply.html
++++ b/explained/goods-supply.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/gov-financial-claim.html b/explained/gov-financial-claim.html
+index 704f48d..20f7155 100644
+--- a/explained/gov-financial-claim.html
++++ b/explained/gov-financial-claim.html
+@@ -147,7 +147,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/government-financial-claim-letter.html b/explained/government-financial-claim-letter.html
+index 9639245..93433b5 100644
+--- a/explained/government-financial-claim-letter.html
++++ b/explained/government-financial-claim-letter.html
+@@ -203,7 +203,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/government-transactions.html b/explained/government-transactions.html
+index 981d518..c40c6f1 100644
+--- a/explained/government-transactions.html
++++ b/explained/government-transactions.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/graphic-design-branding.html b/explained/graphic-design-branding.html
+index 71ea508..59bc311 100644
+--- a/explained/graphic-design-branding.html
++++ b/explained/graphic-design-branding.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/heavy-equipment-supply.html b/explained/heavy-equipment-supply.html
+index 0e40dbb..6a0a377 100644
+--- a/explained/heavy-equipment-supply.html
++++ b/explained/heavy-equipment-supply.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/home-care.html b/explained/home-care.html
+index 7cae984..167fe48 100644
+--- a/explained/home-care.html
++++ b/explained/home-care.html
+@@ -119,7 +119,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/hosting-maintenance.html b/explained/hosting-maintenance.html
+index 05c562c..d60cb23 100644
+--- a/explained/hosting-maintenance.html
++++ b/explained/hosting-maintenance.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/hotel-management.html b/explained/hotel-management.html
+index 31d53fa..8b9ddf3 100644
+--- a/explained/hotel-management.html
++++ b/explained/hotel-management.html
+@@ -119,7 +119,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/incorporation-of-limited-liability-company.html b/explained/incorporation-of-limited-liability-company.html
+index 16b732e..c903a7a 100644
+--- a/explained/incorporation-of-limited-liability-company.html
++++ b/explained/incorporation-of-limited-liability-company.html
+@@ -75,7 +75,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/individual-employment.html b/explained/individual-employment.html
+index 9632f50..9339ed0 100644
+--- a/explained/individual-employment.html
++++ b/explained/individual-employment.html
+@@ -119,7 +119,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/influencer-marketing.html b/explained/influencer-marketing.html
+index 3339ea7..b5852e0 100644
+--- a/explained/influencer-marketing.html
++++ b/explained/influencer-marketing.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/installment-sale.html b/explained/installment-sale.html
+index 44d2513..bf69128 100644
+--- a/explained/installment-sale.html
++++ b/explained/installment-sale.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/interest-free-loan.html b/explained/interest-free-loan.html
+index 4c4cee5..3a71d85 100644
+--- a/explained/interest-free-loan.html
++++ b/explained/interest-free-loan.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/interior-design.html b/explained/interior-design.html
+index 5006053..0272c36 100644
+--- a/explained/interior-design.html
++++ b/explained/interior-design.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/internal-audit-services.html b/explained/internal-audit-services.html
+index e7fbe06..66a11ae 100644
+--- a/explained/internal-audit-services.html
++++ b/explained/internal-audit-services.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/investment.html b/explained/investment.html
+index f521391..f73dcb9 100644
+--- a/explained/investment.html
++++ b/explained/investment.html
+@@ -119,7 +119,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/it-services.html b/explained/it-services.html
+index 6423c71..87d5d0f 100644
+--- a/explained/it-services.html
++++ b/explained/it-services.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/joint-venture.html b/explained/joint-venture.html
+index 7093da4..88dbc3a 100644
+--- a/explained/joint-venture.html
++++ b/explained/joint-venture.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/labor-only-contract.html b/explained/labor-only-contract.html
+index fad4289..4ca8a14 100644
+--- a/explained/labor-only-contract.html
++++ b/explained/labor-only-contract.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/land-lease.html b/explained/land-lease.html
+index 4ca13d5..ca1d653 100644
+--- a/explained/land-lease.html
++++ b/explained/land-lease.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/lease-termination-mutual.html b/explained/lease-termination-mutual.html
+index 17cb695..42a4e20 100644
+--- a/explained/lease-termination-mutual.html
++++ b/explained/lease-termination-mutual.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/lease-termination-nonpayment.html b/explained/lease-termination-nonpayment.html
+index be9fbe9..06ee06f 100644
+--- a/explained/lease-termination-nonpayment.html
++++ b/explained/lease-termination-nonpayment.html
+@@ -194,7 +194,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/lease-to-own.html b/explained/lease-to-own.html
+index ad1620b..d82c10a 100644
+--- a/explained/lease-to-own.html
++++ b/explained/lease-to-own.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/legal-fees.html b/explained/legal-fees.html
+index 10de2d6..bdbaa7f 100644
+--- a/explained/legal-fees.html
++++ b/explained/legal-fees.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/limited-partnership-company.html b/explained/limited-partnership-company.html
+index 0bb7f5e..1372c46 100644
+--- a/explained/limited-partnership-company.html
++++ b/explained/limited-partnership-company.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/limited-partnership.html b/explained/limited-partnership.html
+index 5cda3d8..41c8f44 100644
+--- a/explained/limited-partnership.html
++++ b/explained/limited-partnership.html
+@@ -203,7 +203,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/lump-sum-contract.html b/explained/lump-sum-contract.html
+index 2a4072e..7160b51 100644
+--- a/explained/lump-sum-contract.html
++++ b/explained/lump-sum-contract.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/maintenance.html b/explained/maintenance.html
+index fa85223..e7a66d9 100644
+--- a/explained/maintenance.html
++++ b/explained/maintenance.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/manpower-recruitment.html b/explained/manpower-recruitment.html
+index 0214360..9717fcc 100644
+--- a/explained/manpower-recruitment.html
++++ b/explained/manpower-recruitment.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/manpower-supply.html b/explained/manpower-supply.html
+index 68df0ba..0eaa411 100644
+--- a/explained/manpower-supply.html
++++ b/explained/manpower-supply.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/marketing-services.html b/explained/marketing-services.html
+index b9385cd..1609c64 100644
+--- a/explained/marketing-services.html
++++ b/explained/marketing-services.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/materials-supply.html b/explained/materials-supply.html
+index 3af855f..19a0459 100644
+--- a/explained/materials-supply.html
++++ b/explained/materials-supply.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/medical-referral-hospital.html b/explained/medical-referral-hospital.html
+index ae375bd..d55ecf5 100644
+--- a/explained/medical-referral-hospital.html
++++ b/explained/medical-referral-hospital.html
+@@ -203,7 +203,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/mep-supervision.html b/explained/mep-supervision.html
+index af6d65e..673d789 100644
+--- a/explained/mep-supervision.html
++++ b/explained/mep-supervision.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/mobile-app-development.html b/explained/mobile-app-development.html
+index e2a7141..e1f40bf 100644
+--- a/explained/mobile-app-development.html
++++ b/explained/mobile-app-development.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/mortgage-debt.html b/explained/mortgage-debt.html
+index bc9a5d8..d4f7e05 100644
+--- a/explained/mortgage-debt.html
++++ b/explained/mortgage-debt.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/mortgage-movable.html b/explained/mortgage-movable.html
+index 84a11f5..e4846c6 100644
+--- a/explained/mortgage-movable.html
++++ b/explained/mortgage-movable.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/mortgage-release.html b/explained/mortgage-release.html
+index 51c2ff2..6e76d59 100644
+--- a/explained/mortgage-release.html
++++ b/explained/mortgage-release.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/mortgage-shop.html b/explained/mortgage-shop.html
+index 748b06f..2faecce 100644
+--- a/explained/mortgage-shop.html
++++ b/explained/mortgage-shop.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/murabaha.html b/explained/murabaha.html
+index d6b6616..0b68ad2 100644
+--- a/explained/murabaha.html
++++ b/explained/murabaha.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/mutual-termination.html b/explained/mutual-termination.html
+index 13836d1..46ecfe5 100644
+--- a/explained/mutual-termination.html
++++ b/explained/mutual-termination.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/nda-mutual.html b/explained/nda-mutual.html
+index 53d4f08..dcc6209 100644
+--- a/explained/nda-mutual.html
++++ b/explained/nda-mutual.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/non-compete-agreement.html b/explained/non-compete-agreement.html
+index b089928..786534f 100644
+--- a/explained/non-compete-agreement.html
++++ b/explained/non-compete-agreement.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/nosi-authorization.html b/explained/nosi-authorization.html
+index 84992b8..71cf15e 100644
+--- a/explained/nosi-authorization.html
++++ b/explained/nosi-authorization.html
+@@ -177,7 +177,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/notary-lease.html b/explained/notary-lease.html
+index f68c101..7be5685 100644
+--- a/explained/notary-lease.html
++++ b/explained/notary-lease.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/office-lease.html b/explained/office-lease.html
+index c205c5b..7612c76 100644
+--- a/explained/office-lease.html
++++ b/explained/office-lease.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/official-real-estate-mortgage-with-rank-waiver.html b/explained/official-real-estate-mortgage-with-rank-waiver.html
+index 7556f6e..042dc10 100644
+--- a/explained/official-real-estate-mortgage-with-rank-waiver.html
++++ b/explained/official-real-estate-mortgage-with-rank-waiver.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/offplan-sale.html b/explained/offplan-sale.html
+index 1a120a8..560d851 100644
+--- a/explained/offplan-sale.html
++++ b/explained/offplan-sale.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/operation-maintenance.html b/explained/operation-maintenance.html
+index a1a0a6c..1867323 100644
+--- a/explained/operation-maintenance.html
++++ b/explained/operation-maintenance.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/parking-operation.html b/explained/parking-operation.html
+index 5310928..f45bea7 100644
+--- a/explained/parking-operation.html
++++ b/explained/parking-operation.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/part-time.html b/explained/part-time.html
+index 9975316..dc034e5 100644
+--- a/explained/part-time.html
++++ b/explained/part-time.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/partition-and-severance.html b/explained/partition-and-severance.html
+index a2de13b..6e9c3ac 100644
+--- a/explained/partition-and-severance.html
++++ b/explained/partition-and-severance.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/partnership.html b/explained/partnership.html
+index 4cc01f4..8f9731d 100644
+--- a/explained/partnership.html
++++ b/explained/partnership.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/performance-bonus-request.html b/explained/performance-bonus-request.html
+index 09b4ed9..a1ed154 100644
+--- a/explained/performance-bonus-request.html
++++ b/explained/performance-bonus-request.html
+@@ -202,7 +202,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/personal-guarantee.html b/explained/personal-guarantee.html
+index b59f702..12c8b5f 100644
+--- a/explained/personal-guarantee.html
++++ b/explained/personal-guarantee.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/photo-video.html b/explained/photo-video.html
+index 42714c5..b5cecce 100644
+--- a/explained/photo-video.html
++++ b/explained/photo-video.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/power-of-attorney.html b/explained/power-of-attorney.html
+index f45c6ba..9b830f5 100644
+--- a/explained/power-of-attorney.html
++++ b/explained/power-of-attorney.html
+@@ -200,7 +200,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/preliminary-contract-for-joint-stock-company.html b/explained/preliminary-contract-for-joint-stock-company.html
+index 8c4d9d1..4c9b9d2 100644
+--- a/explained/preliminary-contract-for-joint-stock-company.html
++++ b/explained/preliminary-contract-for-joint-stock-company.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/private-property-finance-contract.html b/explained/private-property-finance-contract.html
+index 0dbb7ac..a42bd3c 100644
+--- a/explained/private-property-finance-contract.html
++++ b/explained/private-property-finance-contract.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/private-tutoring.html b/explained/private-tutoring.html
+index fb3a99f..c272aee 100644
+--- a/explained/private-tutoring.html
++++ b/explained/private-tutoring.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/project-management-services.html b/explained/project-management-services.html
+index b860efb..43d01ec 100644
+--- a/explained/project-management-services.html
++++ b/explained/project-management-services.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/property-gift.html b/explained/property-gift.html
+index 6c570ae..af3721b 100644
+--- a/explained/property-gift.html
++++ b/explained/property-gift.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/property-management.html b/explained/property-management.html
+index 1450058..8291703 100644
+--- a/explained/property-management.html
++++ b/explained/property-management.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/property-partition-contract.html b/explained/property-partition-contract.html
+index 42d3b06..c2dc3c8 100644
+--- a/explained/property-partition-contract.html
++++ b/explained/property-partition-contract.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/property-sale.html b/explained/property-sale.html
+index fb99c78..3d470aa 100644
+--- a/explained/property-sale.html
++++ b/explained/property-sale.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/property-valuation.html b/explained/property-valuation.html
+index 185a4b2..a6d8413 100644
+--- a/explained/property-valuation.html
++++ b/explained/property-valuation.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/real-estate-brokerage-contract.html b/explained/real-estate-brokerage-contract.html
+index 7e1ea51..2e152ce 100644
+--- a/explained/real-estate-brokerage-contract.html
++++ b/explained/real-estate-brokerage-contract.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/real-estate-brokerage.html b/explained/real-estate-brokerage.html
+index 8e62b77..6c4f3a8 100644
+--- a/explained/real-estate-brokerage.html
++++ b/explained/real-estate-brokerage.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/real-estate-development.html b/explained/real-estate-development.html
+index 6f7a040..84ff992 100644
+--- a/explained/real-estate-development.html
++++ b/explained/real-estate-development.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/real-estate-partnership.html b/explained/real-estate-partnership.html
+index 6a2bae8..760bb92 100644
+--- a/explained/real-estate-partnership.html
++++ b/explained/real-estate-partnership.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/recruitment-services.html b/explained/recruitment-services.html
+index 524ee0d..6236478 100644
+--- a/explained/recruitment-services.html
++++ b/explained/recruitment-services.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/remote-work-request.html b/explained/remote-work-request.html
+index a17d867..3fe7164 100644
+--- a/explained/remote-work-request.html
++++ b/explained/remote-work-request.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/renovation-supervision.html b/explained/renovation-supervision.html
+index 191a5dc..1faac01 100644
+--- a/explained/renovation-supervision.html
++++ b/explained/renovation-supervision.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/residential-compound.html b/explained/residential-compound.html
+index 38914c3..aa41ff1 100644
+--- a/explained/residential-compound.html
++++ b/explained/residential-compound.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/residential-lease.html b/explained/residential-lease.html
+index 14dbb7c..66dbb6b 100644
+--- a/explained/residential-lease.html
++++ b/explained/residential-lease.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/restaurant-management.html b/explained/restaurant-management.html
+index d1db718..6c08467 100644
+--- a/explained/restaurant-management.html
++++ b/explained/restaurant-management.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/roof-utilization.html b/explained/roof-utilization.html
+index 5b18b5d..6f8ae11 100644
+--- a/explained/roof-utilization.html
++++ b/explained/roof-utilization.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/saas.html b/explained/saas.html
+index 36853b3..b92ec67 100644
+--- a/explained/saas.html
++++ b/explained/saas.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/safe-agreement.html b/explained/safe-agreement.html
+index 4cecd68..90b45b3 100644
+--- a/explained/safe-agreement.html
++++ b/explained/safe-agreement.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/safety-committee-minutes.html b/explained/safety-committee-minutes.html
+index 3f3cabf..2f200b1 100644
+--- a/explained/safety-committee-minutes.html
++++ b/explained/safety-committee-minutes.html
+@@ -204,7 +204,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/salary-adjustment-request.html b/explained/salary-adjustment-request.html
+index 96a9e55..4f607c2 100644
+--- a/explained/salary-adjustment-request.html
++++ b/explained/salary-adjustment-request.html
+@@ -196,7 +196,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-by-agent.html b/explained/sale-by-agent.html
+index b560045..4b4a693 100644
+--- a/explained/sale-by-agent.html
++++ b/explained/sale-by-agent.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-by-broker-of-item-entrusted.html b/explained/sale-by-broker-of-item-entrusted.html
+index b6faa37..bc2976c 100644
+--- a/explained/sale-by-broker-of-item-entrusted.html
++++ b/explained/sale-by-broker-of-item-entrusted.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-by-guardian-of-minor-property.html b/explained/sale-by-guardian-of-minor-property.html
+index bccf265..e4ae9aa 100644
+--- a/explained/sale-by-guardian-of-minor-property.html
++++ b/explained/sale-by-guardian-of-minor-property.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-by-representative-to-himself.html b/explained/sale-by-representative-to-himself.html
+index a4b46e0..9ebcdca 100644
+--- a/explained/sale-by-representative-to-himself.html
++++ b/explained/sale-by-representative-to-himself.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-leaseback.html b/explained/sale-leaseback.html
+index 9630545..0240c61 100644
+--- a/explained/sale-leaseback.html
++++ b/explained/sale-leaseback.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-of-bare-ownership.html b/explained/sale-of-bare-ownership.html
+index c18e519..24cb48b 100644
+--- a/explained/sale-of-bare-ownership.html
++++ b/explained/sale-of-bare-ownership.html
+@@ -191,7 +191,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-of-building-land.html b/explained/sale-of-building-land.html
+index 6f03768..5021143 100644
+--- a/explained/sale-of-building-land.html
++++ b/explained/sale-of-building-land.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-of-car.html b/explained/sale-of-car.html
+index 17711e5..e4f9e3b 100644
+--- a/explained/sale-of-car.html
++++ b/explained/sale-of-car.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-of-clinic.html b/explained/sale-of-clinic.html
+index d35087e..1fa0360 100644
+--- a/explained/sale-of-clinic.html
++++ b/explained/sale-of-clinic.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-of-copyright.html b/explained/sale-of-copyright.html
+index aab7e3b..4f81754 100644
+--- a/explained/sale-of-copyright.html
++++ b/explained/sale-of-copyright.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-of-disputed-right.html b/explained/sale-of-disputed-right.html
+index 24a1766..05b6afb 100644
+--- a/explained/sale-of-disputed-right.html
++++ b/explained/sale-of-disputed-right.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-of-estate-share.html b/explained/sale-of-estate-share.html
+index 0bbfae5..30765ca 100644
+--- a/explained/sale-of-estate-share.html
++++ b/explained/sale-of-estate-share.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-of-estate-with-warranty.html b/explained/sale-of-estate-with-warranty.html
+index 604cc16..78c68fa 100644
+--- a/explained/sale-of-estate-with-warranty.html
++++ b/explained/sale-of-estate-with-warranty.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-of-fungible-goods.html b/explained/sale-of-fungible-goods.html
+index a02651d..0cd362f 100644
+--- a/explained/sale-of-fungible-goods.html
++++ b/explained/sale-of-fungible-goods.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-of-office.html b/explained/sale-of-office.html
+index a15da9c..cd47df9 100644
+--- a/explained/sale-of-office.html
++++ b/explained/sale-of-office.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-of-option-to-will.html b/explained/sale-of-option-to-will.html
+index 1866f25..148f16b 100644
+--- a/explained/sale-of-option-to-will.html
++++ b/explained/sale-of-option-to-will.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-of-pharmacy.html b/explained/sale-of-pharmacy.html
+index b98399f..df772ad 100644
+--- a/explained/sale-of-pharmacy.html
++++ b/explained/sale-of-pharmacy.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-of-share-in-estate-to-heirs.html b/explained/sale-of-share-in-estate-to-heirs.html
+index f4dbe31..d8feafb 100644
+--- a/explained/sale-of-share-in-estate-to-heirs.html
++++ b/explained/sale-of-share-in-estate-to-heirs.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-of-shares-in-company-under-formation.html b/explained/sale-of-shares-in-company-under-formation.html
+index 9be7e45..71abc26 100644
+--- a/explained/sale-of-shares-in-company-under-formation.html
++++ b/explained/sale-of-shares-in-company-under-formation.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-of-shop.html b/explained/sale-of-shop.html
+index b6ed836..9f08ca9 100644
+--- a/explained/sale-of-shop.html
++++ b/explained/sale-of-shop.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-of-specific-movable.html b/explained/sale-of-specific-movable.html
+index 5564c99..c00b758 100644
+--- a/explained/sale-of-specific-movable.html
++++ b/explained/sale-of-specific-movable.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-of-standing-crop.html b/explained/sale-of-standing-crop.html
+index fa5c249..dc5caea 100644
+--- a/explained/sale-of-standing-crop.html
++++ b/explained/sale-of-standing-crop.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-of-usufruct.html b/explained/sale-of-usufruct.html
+index 64f3337..3762604 100644
+--- a/explained/sale-of-usufruct.html
++++ b/explained/sale-of-usufruct.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-of-vacant-land.html b/explained/sale-of-vacant-land.html
+index 14fce80..546386d 100644
+--- a/explained/sale-of-vacant-land.html
++++ b/explained/sale-of-vacant-land.html
+@@ -75,7 +75,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-with-disposal-restriction.html b/explained/sale-with-disposal-restriction.html
+index 12b6d96..d622d5a 100644
+--- a/explained/sale-with-disposal-restriction.html
++++ b/explained/sale-with-disposal-restriction.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-with-exchange-valuation.html b/explained/sale-with-exchange-valuation.html
+index e1a2248..5aaef6b 100644
+--- a/explained/sale-with-exchange-valuation.html
++++ b/explained/sale-with-exchange-valuation.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-with-inspection-option.html b/explained/sale-with-inspection-option.html
+index 48d815f..4ab0b20 100644
+--- a/explained/sale-with-inspection-option.html
++++ b/explained/sale-with-inspection-option.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-with-mutual-easements.html b/explained/sale-with-mutual-easements.html
+index c9c3fcd..b401956 100644
+--- a/explained/sale-with-mutual-easements.html
++++ b/explained/sale-with-mutual-easements.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale-with-transfer-to-third-party-condition.html b/explained/sale-with-transfer-to-third-party-condition.html
+index b5fa539..7867c00 100644
+--- a/explained/sale-with-transfer-to-third-party-condition.html
++++ b/explained/sale-with-transfer-to-third-party-condition.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sale.html b/explained/sale.html
+index 7f80ed9..25bca39 100644
+--- a/explained/sale.html
++++ b/explained/sale.html
+@@ -119,7 +119,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sales-rep-commission.html b/explained/sales-rep-commission.html
+index 935faea..1229abd 100644
+--- a/explained/sales-rep-commission.html
++++ b/explained/sales-rep-commission.html
+@@ -119,7 +119,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/school-teaching-employment.html b/explained/school-teaching-employment.html
+index e74a048..5d9baf9 100644
+--- a/explained/school-teaching-employment.html
++++ b/explained/school-teaching-employment.html
+@@ -200,7 +200,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/school-transport.html b/explained/school-transport.html
+index b5ee20a..f391817 100644
+--- a/explained/school-transport.html
++++ b/explained/school-transport.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/seasonal-employment.html b/explained/seasonal-employment.html
+index fe267af..96b5310 100644
+--- a/explained/seasonal-employment.html
++++ b/explained/seasonal-employment.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/security-services.html b/explained/security-services.html
+index ba70c00..1b76190 100644
+--- a/explained/security-services.html
++++ b/explained/security-services.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/security-systems.html b/explained/security-systems.html
+index a4e6bd1..68fe127 100644
+--- a/explained/security-systems.html
++++ b/explained/security-systems.html
+@@ -119,7 +119,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/seed-round.html b/explained/seed-round.html
+index 122ef73..d919569 100644
+--- a/explained/seed-round.html
++++ b/explained/seed-round.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/service-level.html b/explained/service-level.html
+index e116e5d..f395f88 100644
+--- a/explained/service-level.html
++++ b/explained/service-level.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/services.html b/explained/services.html
+index bfdd4f9..fb2c2c6 100644
+--- a/explained/services.html
++++ b/explained/services.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/settlement-in-contract-validity-case.html b/explained/settlement-in-contract-validity-case.html
+index 1b9e0cb..cccb6e1 100644
+--- a/explained/settlement-in-contract-validity-case.html
++++ b/explained/settlement-in-contract-validity-case.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/settlement-release.html b/explained/settlement-release.html
+index f632fe8..c0b6caf 100644
+--- a/explained/settlement-release.html
++++ b/explained/settlement-release.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/share-sale.html b/explained/share-sale.html
+index 371ac86..aab8f4f 100644
+--- a/explained/share-sale.html
++++ b/explained/share-sale.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/shareholders-agreement.html b/explained/shareholders-agreement.html
+index 5503201..e4de919 100644
+--- a/explained/shareholders-agreement.html
++++ b/explained/shareholders-agreement.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/shelf-space.html b/explained/shelf-space.html
+index 7ef8524..d5c42a1 100644
+--- a/explained/shelf-space.html
++++ b/explained/shelf-space.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/shop-partnership.html b/explained/shop-partnership.html
+index 2dd54be..ce8c455 100644
+--- a/explained/shop-partnership.html
++++ b/explained/shop-partnership.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/social-media-management.html b/explained/social-media-management.html
+index 54bfca6..ca47cd3 100644
+--- a/explained/social-media-management.html
++++ b/explained/social-media-management.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/software-development.html b/explained/software-development.html
+index 6bdd5c4..a852008 100644
+--- a/explained/software-development.html
++++ b/explained/software-development.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/software-license.html b/explained/software-license.html
+index b9362bd..8068df0 100644
+--- a/explained/software-license.html
++++ b/explained/software-license.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/solar-epc.html b/explained/solar-epc.html
+index 75bdf84..64c241f 100644
+--- a/explained/solar-epc.html
++++ b/explained/solar-epc.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/speculative-sale-of-estate.html b/explained/speculative-sale-of-estate.html
+index bfed236..433e81b 100644
+--- a/explained/speculative-sale-of-estate.html
++++ b/explained/speculative-sale-of-estate.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sponsorship.html b/explained/sponsorship.html
+index 9316835..9d7edce 100644
+--- a/explained/sponsorship.html
++++ b/explained/sponsorship.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/stable-unit-lease.html b/explained/stable-unit-lease.html
+index 85a0bc3..e3d9c5b 100644
+--- a/explained/stable-unit-lease.html
++++ b/explained/stable-unit-lease.html
+@@ -119,7 +119,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/subcontracting-contract.html b/explained/subcontracting-contract.html
+index ac693e2..184b6f7 100644
+--- a/explained/subcontracting-contract.html
++++ b/explained/subcontracting-contract.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/subcontracting.html b/explained/subcontracting.html
+index 789a524..677104c 100644
+--- a/explained/subcontracting.html
++++ b/explained/subcontracting.html
+@@ -119,7 +119,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/sublease.html b/explained/sublease.html
+index 9f154cd..dd232f0 100644
+--- a/explained/sublease.html
++++ b/explained/sublease.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/supply-agreement.html b/explained/supply-agreement.html
+index 0402c4c..498b848 100644
+--- a/explained/supply-agreement.html
++++ b/explained/supply-agreement.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/technical-services-contract.html b/explained/technical-services-contract.html
+index cfe77d3..1316fb6 100644
+--- a/explained/technical-services-contract.html
++++ b/explained/technical-services-contract.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/temporary-employment.html b/explained/temporary-employment.html
+index 50d15d9..18eb868 100644
+--- a/explained/temporary-employment.html
++++ b/explained/temporary-employment.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/toll-manufacturing.html b/explained/toll-manufacturing.html
+index b41ecc0..20d72da 100644
+--- a/explained/toll-manufacturing.html
++++ b/explained/toll-manufacturing.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/trademark-license-contract.html b/explained/trademark-license-contract.html
+index bf642d9..e7ab99a 100644
+--- a/explained/trademark-license-contract.html
++++ b/explained/trademark-license-contract.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/training-development.html b/explained/training-development.html
+index 3ace752..e77c142 100644
+--- a/explained/training-development.html
++++ b/explained/training-development.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/transport-vehicle-lease.html b/explained/transport-vehicle-lease.html
+index 8ca461b..9f664ac 100644
+--- a/explained/transport-vehicle-lease.html
++++ b/explained/transport-vehicle-lease.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/travel-agency.html b/explained/travel-agency.html
+index 55ce110..899681e 100644
+--- a/explained/travel-agency.html
++++ b/explained/travel-agency.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/unit-price-contract.html b/explained/unit-price-contract.html
+index f6f317f..911fbe6 100644
+--- a/explained/unit-price-contract.html
++++ b/explained/unit-price-contract.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/used-car-sale.html b/explained/used-car-sale.html
+index 1b8b1f0..0b009c6 100644
+--- a/explained/used-car-sale.html
++++ b/explained/used-car-sale.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/usufruct-investment.html b/explained/usufruct-investment.html
+index cd48d85..e32646a 100644
+--- a/explained/usufruct-investment.html
++++ b/explained/usufruct-investment.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/vacant-land-lease.html b/explained/vacant-land-lease.html
+index 738daf4..d2f2da8 100644
+--- a/explained/vacant-land-lease.html
++++ b/explained/vacant-land-lease.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/vacant-land-sale.html b/explained/vacant-land-sale.html
+index baf2fec..b66e3f6 100644
+--- a/explained/vacant-land-sale.html
++++ b/explained/vacant-land-sale.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/villa-lease.html b/explained/villa-lease.html
+index 86ede57..22d7ebe 100644
+--- a/explained/villa-lease.html
++++ b/explained/villa-lease.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/warehouse-lease.html b/explained/warehouse-lease.html
+index 0051ca5..a87c053 100644
+--- a/explained/warehouse-lease.html
++++ b/explained/warehouse-lease.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/warehousing.html b/explained/warehousing.html
+index 1ba7f12..4bfd0dd 100644
+--- a/explained/warehousing.html
++++ b/explained/warehousing.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/website-design.html b/explained/website-design.html
+index ec3fe9d..5beb681 100644
+--- a/explained/website-design.html
++++ b/explained/website-design.html
+@@ -117,7 +117,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/work-exit-permit.html b/explained/work-exit-permit.html
+index e5a3dec..b416177 100644
+--- a/explained/work-exit-permit.html
++++ b/explained/work-exit-permit.html
+@@ -204,7 +204,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/writing-translation.html b/explained/writing-translation.html
+index 3b15bf8..0178a35 100644
+--- a/explained/writing-translation.html
++++ b/explained/writing-translation.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+diff --git a/explained/yacht-charter.html b/explained/yacht-charter.html
+index b9c5127..9a637e6 100644
+--- a/explained/yacht-charter.html
++++ b/explained/yacht-charter.html
+@@ -108,7 +108,7 @@ document.addEventListener('click',function(e){
+     run();});});
+ })();
+ </script>
+-<script defer src="/assets/explained-mobile.js?v=07cde0cf"></script>
++
+ <script src="/assets/cookie-consent.js?v=6ef30d6d" defer></script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
