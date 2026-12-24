@@ -405,3 +405,8 @@ body.kg-lock{overflow:hidden}
 .svc-hero{margin:10px 0 16px;border-radius:14px;overflow:hidden;background:#F6F2EA;border:1px solid rgba(18,38,58,.10)}
 .svc-hero img{display:block;width:100%;height:auto}
 .cards .card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;border-radius:10px;background:#F6F2EA}
+
+/* أيقونات كروت الخدمات بدل الصور */
+.card .card-ic{display:flex;align-items:center;justify-content:center;width:100%;height:112px;color:var(--gold);background:linear-gradient(180deg,rgba(176,141,87,.10),rgba(176,141,87,0));border-radius:10px;margin-bottom:10px}
+.card .card-ic svg{width:56px;height:56px}
+@media(max-width:640px){.card .card-ic{height:92px}.card .card-ic svg{width:48px;height:48px}}
