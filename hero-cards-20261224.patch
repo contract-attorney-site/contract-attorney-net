@@ -1,0 +1,316 @@
+diff --git a/404.html b/404.html
+index 2cb5277..3f1806a 100644
+--- a/404.html
++++ b/404.html
+@@ -104,6 +104,6 @@ a{color:#d8b95c}h1{font-size:22px;margin:0 0 12px}</style><script type="text/pla
+ <h1>الصفحة غير موجودة على هذا الموقع</h1>
+ <p>لو كنت تقصد نموذجًا أو مستندًا من المتجر، فهو الآن على <a href="/">arabiccontracts.com</a>.</p>
+ <p><a href="/">العودة إلى الصفحة الرئيسية</a></p>
+-<p><a class="btn btn-quote" style="display:inline-flex;align-items:center;gap:8px;background:#128c4a;color:#fff;font-weight:700;padding:12px 22px;border-radius:999px;text-decoration:none;border:2px solid rgba(255,255,255,.85)" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1" rel="noopener" target="_blank">اطلب عرض سعر على واتساب</a></p>
++<p></p>
+ <script src="/assets/cookie.js?v=1" defer></script>
+ </body></html>
+diff --git a/asila.html b/asila.html
+index 67bd221..a03dd1d 100644
+--- a/asila.html
++++ b/asila.html
+@@ -183,7 +183,7 @@
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>سؤالك غير موجود هنا؟ أرسله على واتساب ونرسل لك الإجابة ورابط المقال المناسب.</p>
+       <div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%B9%D9%82%D8%AF" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      
+       </div>
+     </aside>
+ <section class="wrap" id="topics" aria-labelledby="topics-h"><h2 id="topics-h">الأسئلة حسب الموضوع</h2><ul class="topics-list"><li><a href="/services/employment-contracts/what-must-be-in-an-employment-contract.html">ما الذي يجب أن يحتويه عقد العمل</a></li>
+diff --git a/disclaimer.html b/disclaimer.html
+index 858b5c1..cb7a6b1 100644
+--- a/disclaimer.html
++++ b/disclaimer.html
+@@ -118,7 +118,7 @@
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل نطاق التعاون والأطراف، ونرسل مسودة المذكرة.</p>
+       <div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D9%85%D8%B0%D9%83%D8%B1%D8%A9%20%D8%AA%D9%81%D8%A7%D9%87%D9%85%20%D8%A8%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      
+       </div>
+     </aside>
+ <section class="rel-block"><h2>اقرأ أيضًا</h2><ul class="related"><li><a href="https://arabiccontracts.com/services/services-contracts/service-level-in-services-contracts.html">ما هو بند مستوى الخدمة</a></li></ul></section>
+diff --git a/index.html b/index.html
+index 429c580..3343e0b 100644
+--- a/index.html
++++ b/index.html
+@@ -39,7 +39,7 @@
+ </script>
+ <script type="text/plain" data-consent="analytics">window.goatcounter={path:function(p){return "/store-ar"+p}}</script>
+ <script type="text/plain" data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js" data-consent="analytics"></script>
+-<style>.cards{grid-auto-rows:1fr}.cards .card{height:100%;display:flex;flex-direction:column}.cards .card-d{margin-top:auto}</style></head>
++<style>.cards{grid-auto-rows:1fr}.cards .card{height:100%;display:flex;flex-direction:column}.cards .card-d{margin-top:auto}@media (max-width:559px){.cards{grid-template-columns:repeat(2,1fr)!important;gap:12px!important}.cards .card-t{font-size:15px!important;line-height:1.55!important}.cards .card-d{font-size:13px!important;line-height:1.65!important}}</style></head>
+ <body>
+ <a class="skip" href="#main">انتقل إلى المحتوى</a>
+ <header class="site-header">
+@@ -65,7 +65,7 @@
+   <div class="wrap hero-grid">
+     <div class="hero-copy">
+       <h1>صياغة ومراجعة العقود والاتفاقيات للشركات والأفراد</h1>
+-      <div class="hero-btns"><a class="btn btn-lg btn-wa" href="https://wa.me/201094475294" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path fill="#ffffff" d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.6 4.7-1.3A9.8 9.8 0 1 0 12 2.2zm0 1.9a7.9 7.9 0 1 1-4 14.7l-.3-.2-2.7.7.7-2.6-.2-.3A7.9 7.9 0 0 1 12 4.1z"/><path fill="#ffffff" d="M9.1 7.6c.2 0 .4 0 .5.3l.9 2c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .6.4.7 1 1.3 1.7 1.8.6.4 1.1.6 1.4.7.2.1.4 0 .5-.1l.6-.7c.2-.2.3-.2.5-.1l2 .9c.2.1.3.2.3.4 0 .6-.2 1.4-.7 1.8-.4.4-1 .7-1.7.6-1.2-.1-2.7-.8-4-2-1.3-1.2-2.2-2.6-2.4-3.7-.1-.7.1-1.4.5-1.9.2-.3.6-.5.9-.5z"/></svg><span>اطلب الخدمة عبر واتساب</span></a><a class="btn btn-lg btn-quote" href="https://arabiccontracts.com/contact.html">اطلب عرض سعر</a>
++      <div class="hero-btns"><a class="btn btn-lg btn-wa" href="https://wa.me/201094475294" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path fill="#ffffff" d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.6 4.7-1.3A9.8 9.8 0 1 0 12 2.2zm0 1.9a7.9 7.9 0 1 1-4 14.7l-.3-.2-2.7.7.7-2.6-.2-.3A7.9 7.9 0 0 1 12 4.1z"/><path fill="#ffffff" d="M9.1 7.6c.2 0 .4 0 .5.3l.9 2c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .6.4.7 1 1.3 1.7 1.8.6.4 1.1.6 1.4.7.2.1.4 0 .5-.1l.6-.7c.2-.2.3-.2.5-.1l2 .9c.2.1.3.2.3.4 0 .6-.2 1.4-.7 1.8-.4.4-1 .7-1.7.6-1.2-.1-2.7-.8-4-2-1.3-1.2-2.2-2.6-2.4-3.7-.1-.7.1-1.4.5-1.9.2-.3.6-.5.9-.5z"/></svg><span>اطلب الخدمة عبر واتساب</span></a>
+     </div>
+       
+       <div class="wrap"><ul class="trust"><li><strong>الدفع بعد الاستلام والقبول</strong></li><li><strong>٤٨</strong> ساعة تسليم</li><li>تعامل عن بُعد</li><li><strong>خبرة ٢٠ عامًا</strong></li></ul></div>
+@@ -78,7 +78,7 @@
+     <section>
+       <h2>الخدمات</h2>
+       <p>كل خدمة لها صفحة مستقلة تشرح ما هي، ولمن تصلح، وما يستلمه العميل.</p>
+-      <p style="text-align:center;margin:0 0 14px"><a class="btn btn-quote" href="https://arabiccontracts.com/services/">كل الخدمات في صفحة واحدة</a></p>
++      <p style="text-align:center;margin:0 0 14px"><a class="btn btn-quote" href="https://arabiccontracts.com/services/">الخدمات</a></p>
+ <div class="cards"><a class="card" href="https://arabiccontracts.com/services/drafting-commercial-contracts.html"><img src="https://arabiccontracts.com/assets/img/svc-hero/drafting-commercial-contracts.webp" alt="رسم توضيحي: صياغة العقود التجارية للشركات" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة العقود التجارية للشركات</span><span class="card-d">عقود بين شركات وموردين وعملاء</span></a>
+         <a class="card" href="https://arabiccontracts.com/services/employment-contracts.html"><img src="https://arabiccontracts.com/assets/img/svc-hero/employment-contracts.webp" alt="رسم توضيحي: صياغة عقود العمل" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقود العمل</span><span class="card-d">عقود بين صاحب العمل والموظف</span></a>
+         <a class="card" href="https://arabiccontracts.com/services/websites-apps-contracts.html"><img src="https://arabiccontracts.com/assets/img/svc-hero/websites-apps-contracts.webp" alt="رسم توضيحي: صياغة عقود المواقع والتطبيقات" width="200" height="150" loading="lazy" decoding="async"><span class="card-t">صياغة عقود المواقع والتطبيقات</span><span class="card-d">شروط استخدام وسياسة خصوصية وعقد مطور</span></a>
+diff --git a/services/brokerage-contracts.html b/services/brokerage-contracts.html
+index 0687ba5..ddabdfd 100644
+--- a/services/brokerage-contracts.html
++++ b/services/brokerage-contracts.html
+@@ -260,7 +260,7 @@
+ <p class="updated">آخر تحديث: <time datetime="2026-12-21">٢١ ديسمبر ٢٠٢٦</time></p>
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D9%88%D8%B3%D8%A7%D8%B7%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      
+       </div>
+     </aside>
+   <section class="kg-trust wrap">
+diff --git a/services/contract-drafting.html b/services/contract-drafting.html
+index c40f970..a3127a0 100644
+--- a/services/contract-drafting.html
++++ b/services/contract-drafting.html
+@@ -72,7 +72,7 @@
+     </nav></div>
+   
+   <div class="wrap"></div>
+-  <div class="wrap top-cta"><a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D8%AF" rel="noopener" target="_blank">اطلب عرض سعر عبر واتساب</a></div>
++  <div class="wrap top-cta"></div>
+   <article class="wrap page">
+     <div class="page-head"><div class="page-head-copy">
+     <h1>صياغة العقود</h1><figure class="svc-hero"><img src="https://arabiccontracts.com/assets/img/svc-hero/contract-drafting.webp" alt="صياغة العقود" width="560" height="420" loading="lazy" decoding="async"></figure>
+diff --git a/services/contract-review.html b/services/contract-review.html
+index a549755..903d635 100644
+--- a/services/contract-review.html
++++ b/services/contract-review.html
+@@ -264,7 +264,7 @@
+ <p class="updated">آخر تحديث: <time datetime="2026-12-22">٢٢ ديسمبر ٢٠٢٦</time></p>
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9%20%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%AF%20%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A7%D8%AA%20%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A7%D9%8B" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      
+       </div>
+     </aside>
+   <section class="kg-trust wrap">
+diff --git a/services/cooperation-agreement.html b/services/cooperation-agreement.html
+index a546c7d..24b00a3 100644
+--- a/services/cooperation-agreement.html
++++ b/services/cooperation-agreement.html
+@@ -265,7 +265,7 @@
+ <p class="updated">آخر تحديث: <time datetime="2026-12-21">٢١ ديسمبر ٢٠٢٦</time></p>
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9%20%D8%AA%D8%B9%D8%A7%D9%88%D9%86%20%D8%A8%D9%8A%D9%86%20%D8%B4%D8%B1%D9%83%D8%AA%D9%8A%D9%86" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      
+       </div>
+     </aside>
+   <section class="kg-trust wrap">
+diff --git a/services/drafting-commercial-contracts.html b/services/drafting-commercial-contracts.html
+index 55d8664..519b3ff 100644
+--- a/services/drafting-commercial-contracts.html
++++ b/services/drafting-commercial-contracts.html
+@@ -245,7 +245,7 @@
+ <p class="updated">آخر تحديث: <time datetime="2026-12-21">٢١ ديسمبر ٢٠٢٦</time></p>
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9%20%D9%84%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      
+       </div>
+     </aside>
+   <section class="kg-trust wrap">
+diff --git a/services/employment-contracts.html b/services/employment-contracts.html
+index ef46425..52ca180 100644
+--- a/services/employment-contracts.html
++++ b/services/employment-contracts.html
+@@ -251,7 +251,7 @@
+ <p class="updated">آخر تحديث: <time datetime="2026-12-21">٢١ ديسمبر ٢٠٢٦</time></p>
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D8%B9%D9%85%D9%84" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      
+       </div>
+     </aside>
+   <section class="kg-trust wrap">
+diff --git a/services/legal-consultation.html b/services/legal-consultation.html
+index d9dc491..8254acd 100644
+--- a/services/legal-consultation.html
++++ b/services/legal-consultation.html
+@@ -261,7 +261,7 @@
+ <p class="updated">آخر تحديث: <time datetime="2026-12-21">٢١ ديسمبر ٢٠٢٦</time></p>
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA%20%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%AF%20%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A7%D8%AA" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      
+       </div>
+     </aside>
+   <section class="kg-trust wrap">
+diff --git a/services/legal-correspondence.html b/services/legal-correspondence.html
+index 528f98c..7d96fd5 100644
+--- a/services/legal-correspondence.html
++++ b/services/legal-correspondence.html
+@@ -262,7 +262,7 @@
+ <p class="updated">آخر تحديث: <time datetime="2026-12-21">٢١ ديسمبر ٢٠٢٦</time></p>
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D8%B7%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      
+       </div>
+     </aside>
+   <section class="kg-trust wrap">
+diff --git a/services/maintenance-contracts.html b/services/maintenance-contracts.html
+index c1140d5..207dae1 100644
+--- a/services/maintenance-contracts.html
++++ b/services/maintenance-contracts.html
+@@ -254,7 +254,7 @@
+ <p class="updated">آخر تحديث: <time datetime="2026-12-21">٢١ ديسمبر ٢٠٢٦</time></p>
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D9%84%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9%20%D9%88%D8%A7%D9%84%D9%85%D8%B9%D8%AF%D8%A7%D8%AA" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      
+       </div>
+     </aside>
+   <section class="kg-trust wrap">
+diff --git a/services/management-contracts.html b/services/management-contracts.html
+index 5fcf625..e553069 100644
+--- a/services/management-contracts.html
++++ b/services/management-contracts.html
+@@ -254,7 +254,7 @@
+ <p class="updated">آخر تحديث: <time datetime="2026-12-21">٢١ ديسمبر ٢٠٢٦</time></p>
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      
+       </div>
+     </aside>
+   <section class="kg-trust wrap">
+diff --git a/services/marketing-contracts.html b/services/marketing-contracts.html
+index 86363df..6836c9e 100644
+--- a/services/marketing-contracts.html
++++ b/services/marketing-contracts.html
+@@ -261,7 +261,7 @@
+ <p class="updated">آخر تحديث: <time datetime="2026-12-21">٢١ ديسمبر ٢٠٢٦</time></p>
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82%20%D9%88%D8%A7%D9%84%D8%AF%D8%B9%D8%A7%D9%8A%D8%A9" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      
+       </div>
+     </aside>
+   <section class="kg-trust wrap">
+diff --git a/services/mou.html b/services/mou.html
+index 6300986..efaf5bc 100644
+--- a/services/mou.html
++++ b/services/mou.html
+@@ -261,7 +261,7 @@
+ <p class="updated">آخر تحديث: <time datetime="2026-12-21">٢١ ديسمبر ٢٠٢٦</time></p>
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D9%85%D8%B0%D9%83%D8%B1%D8%A9%20%D8%AA%D9%81%D8%A7%D9%87%D9%85%20%D8%A8%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      
+       </div>
+     </aside>
+   <section class="kg-trust wrap">
+diff --git a/services/nda.html b/services/nda.html
+index 4a2b183..61170c8 100644
+--- a/services/nda.html
++++ b/services/nda.html
+@@ -280,7 +280,7 @@
+ <p class="updated">آخر تحديث: <time datetime="2026-12-21">٢١ ديسمبر ٢٠٢٦</time></p>
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9%20%D8%B3%D8%B1%D9%8A%D8%A9%20%D9%88%D8%B9%D8%AF%D9%85%20%D8%A5%D9%81%D8%B5%D8%A7%D8%AD%20NDA" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      
+       </div>
+     </aside>
+   <section class="kg-trust wrap">
+diff --git a/services/services-contracts.html b/services/services-contracts.html
+index e9d4e36..9767065 100644
+--- a/services/services-contracts.html
++++ b/services/services-contracts.html
+@@ -261,7 +261,7 @@
+ <p class="updated">آخر تحديث: <time datetime="2026-12-21">٢١ ديسمبر ٢٠٢٦</time></p>
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%AA%D9%82%D8%AF%D9%8A%D9%85%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      
+       </div>
+     </aside>
+   <section class="kg-trust wrap">
+diff --git a/services/social-media-management.html b/services/social-media-management.html
+index 230e46c..1a634d1 100644
+--- a/services/social-media-management.html
++++ b/services/social-media-management.html
+@@ -265,7 +265,7 @@
+ <p class="updated">آخر تحديث: <time datetime="2026-12-21">٢١ ديسمبر ٢٠٢٦</time></p>
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      
+       </div>
+     </aside>
+   <section class="kg-trust wrap">
+diff --git a/services/supply-contracts.html b/services/supply-contracts.html
+index 861c417..bdd89b9 100644
+--- a/services/supply-contracts.html
++++ b/services/supply-contracts.html
+@@ -261,7 +261,7 @@
+ <p class="updated">آخر تحديث: <time datetime="2026-12-21">٢١ ديسمبر ٢٠٢٦</time></p>
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B1%D9%8A%D8%AF" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      
+       </div>
+     </aside>
+   <section class="kg-trust wrap">
+diff --git a/services/website-programming-contract.html b/services/website-programming-contract.html
+index f1de5ac..5e6035a 100644
+--- a/services/website-programming-contract.html
++++ b/services/website-programming-contract.html
+@@ -250,7 +250,7 @@
+ <p class="updated">آخر تحديث: <time datetime="2026-12-21">٢١ ديسمبر ٢٠٢٦</time></p>
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D8%AF%20%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      
+       </div>
+     </aside>
+   <section class="kg-trust wrap">
+diff --git a/services/websites-apps-contracts.html b/services/websites-apps-contracts.html
+index 4c69d96..c77a94d 100644
+--- a/services/websites-apps-contracts.html
++++ b/services/websites-apps-contracts.html
+@@ -245,7 +245,7 @@
+ <p class="updated">آخر تحديث: <time datetime="2026-12-21">٢١ ديسمبر ٢٠٢٦</time></p>
+   </article>
+   <aside class="cta wrap" aria-label="طلب الخدمة"><div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9%20%D9%88%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      
+       </div>
+     </aside>
+   <section class="kg-trust wrap">
+diff --git a/terms.html b/terms.html
+index d2742af..b532712 100644
+--- a/terms.html
++++ b/terms.html
+@@ -141,7 +141,7 @@
+   <aside class="cta wrap" aria-label="طلب الخدمة">
+       <p>أرسل نطاق التعاون والأطراف، ونرسل مسودة المذكرة.</p>
+       <div class="cta-btns">
+-      <a class="btn btn-quote" href="https://wa.me/201094475294?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D9%85%D8%B0%D9%83%D8%B1%D8%A9%20%D8%AA%D9%81%D8%A7%D9%87%D9%85%20%D8%A8%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA" rel="noopener" target="_blank">اطلب عرض سعر</a>
++      
+       </div>
+     </aside>
+ <section class="rel-block"><h2>اقرأ أيضًا</h2><ul class="related"><li><a href="https://arabiccontracts.com/legal/a-nda-when-and-how/">متى أحتاج اتفاقية عدم إفصاح</a></li></ul></section>
