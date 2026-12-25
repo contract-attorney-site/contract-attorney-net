@@ -487,3 +487,10 @@ h3{font-size:var(--ac-h3)!important;line-height:1.35!important}
 /* scroll-margin 2026-12-25: عنوان القسم ما يختفيش تحت الهيدر اللاصق */
 [id]{scroll-margin-top:96px}
 @media(max-width:900px){[id]{scroll-margin-top:76px}}
+/* ac-qa 2026-12-25: أسئلة وأجوبة مباشرة */
+.ac-qa{margin:34px 0 10px;padding:22px 0 6px;border-top:1px solid rgba(18,38,58,.12)}
+.ac-qa h2{font-size:24px;margin:0 0 14px}
+.ac-qa h3{font-size:19px;margin:18px 0 8px;color:#12263A}
+.ac-qa p,.ac-qa li{font-size:16px;line-height:1.9;color:#2C3A4E}
+.ac-qa ul{padding-inline-start:22px;margin:8px 0 12px}
+.ac-qa a{color:#1F4E79;text-decoration:underline}
