@@ -476,3 +476,9 @@ h3{font-size:var(--ac-h3)!important;line-height:1.35!important}
  box-shadow:0 10px 24px rgba(37,211,102,.32)}
 .ac-c-btn:hover,.ac-c-btn:focus-visible{background:#1FBE5B;transform:translateY(-1px)}
 .ac-c-btn svg{flex:0 0 auto}
+
+/* ac-sections 2026-12-25: روابط الأقسام sitewide */
+.ac-sections{background:#F6F2EA;border-top:1px solid rgba(18,38,58,.08);padding:14px 0}
+.ac-sections .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center}
+.ac-sections a{color:#12263A;font-size:14.5px;font-weight:600;text-decoration:none;padding:4px 2px}
+.ac-sections a:hover,.ac-sections a:focus-visible{color:#B08D57;text-decoration:underline}
