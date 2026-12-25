@@ -482,3 +482,5 @@ h3{font-size:var(--ac-h3)!important;line-height:1.35!important}
 .ac-sections .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center}
 .ac-sections a{color:#12263A;font-size:14.5px;font-weight:600;text-decoration:none;padding:4px 2px}
 .ac-sections a:hover,.ac-sections a:focus-visible{color:#B08D57;text-decoration:underline}
+.ac-sections .ac-sep{color:#B08D57;font-weight:700;line-height:1}
+.ac-contact .wrap{max-width:1000px;margin:0 auto;padding:0 18px}
