@@ -1242,3 +1242,6 @@ a:hover{color:var(--gold-hover)!important}
 table th{background:var(--surface-2)!important;color:var(--text)!important}
 table td{border-color:var(--border)!important}
 input,select,textarea{background:var(--surface-2)!important;color:var(--text)!important;border-color:var(--border)!important}
+
+/* FONT-ONE: عائلة واحدة (Tajawal) بوزنين على كل العناصر */
+body,body *{font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif!important}

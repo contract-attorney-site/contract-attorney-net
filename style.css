@@ -253,3 +253,6 @@ html.js .reveal.in{opacity:1;transform:none}
 .pay-block h2{margin:0 0 8px;font-size:1.16rem;color:var(--navy)}
 .pay-block p{margin:0 0 8px;line-height:1.9}
 .pay-block p:last-child{margin-bottom:0}
+
+/* FONT-ONE: عائلة واحدة (Tajawal) بوزنين على كل العناصر */
+body,body *{font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif!important}

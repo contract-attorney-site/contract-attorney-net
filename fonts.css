@@ -61,3 +61,6 @@
 
 
 
+
+/* FONT-ONE: عائلة واحدة (Tajawal) بوزنين على كل العناصر */
+body,body *{font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif!important}

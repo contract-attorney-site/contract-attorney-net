@@ -430,3 +430,6 @@ html{scroll-padding-top:76px}
   html body header .wrap.bar nav:not(#z):not(#z),html body header .bar nav:not(#z):not(#z){gap:0 7px!important}
   html body header .wrap.bar nav a:not(#z):not(#z),html body header .bar nav a:not(#z):not(#z){font-size:13px!important;padding:6px 0!important;letter-spacing:-.1px}
 }
+
+/* FONT-ONE: عائلة واحدة (Tajawal) بوزنين على كل العناصر */
+body,body *{font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif!important}

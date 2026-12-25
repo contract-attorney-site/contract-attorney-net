@@ -42,3 +42,6 @@
 /* HEADER-CONTRAST-FIX: نص الهيدر فاتح على الخلفية الغامقة (AA) */
 .site-header a,.site-header .brand,.site-header .brand b,.site-header .site-nav a,.site-header .nav-toggle,.site-header span{color:#EAF2F9!important}
 .site-header .site-nav a:hover,.site-header a:hover{color:#D9B87C!important}
+
+/* FONT-ONE: عائلة واحدة (Tajawal) بوزنين على كل العناصر */
+body,body *{font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif!important}
