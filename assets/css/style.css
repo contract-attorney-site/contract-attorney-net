@@ -484,3 +484,6 @@ h3{font-size:var(--ac-h3)!important;line-height:1.35!important}
 .ac-sections a:hover,.ac-sections a:focus-visible{color:#B08D57;text-decoration:underline}
 .ac-sections .ac-sep{color:#B08D57;font-weight:700;line-height:1}
 .ac-contact .wrap{max-width:1000px;margin:0 auto;padding:0 18px}
+/* scroll-margin 2026-12-25: عنوان القسم ما يختفيش تحت الهيدر اللاصق */
+[id]{scroll-margin-top:96px}
+@media(max-width:900px){[id]{scroll-margin-top:76px}}
