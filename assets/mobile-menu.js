@@ -54,7 +54,24 @@
 })();
 
 /* GA4 — Google Analytics 4 (real visitors) */
-(function(){var ID='G-B74GCS4F54';if(document.getElementById('ga4tag'))return;var s=document.createElement('script');s.id='ga4tag';s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){window.dataLayer.push(arguments)};gtag('js',new Date());gtag('config',ID);})();
+/* GA4 — مؤجل لوقت الخمول (2026-12-25): نفس الكود، بس بيتحمّل بعد ما الصفحة تبقى جاهزة
+   أو عند أول تفاعل، عشان يشيل ~٣٣٠ مللي تنفيذ سكربت من نافذة التحميل. التسجيل نفسه ما بيتغيرش. */
+(function(){
+  var ID='G-B74GCS4F54';
+  if(document.getElementById('ga4tag'))return;
+  var started=false;
+  function load(){
+    if(started)return; started=true;
+    if(document.getElementById('ga4tag'))return;
+    var s=document.createElement('script');s.id='ga4tag';s.async=true;
+    s.src='https://www.googletagmanager.com/gtag/js?id='+ID;
+    document.head.appendChild(s);
+    window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){window.dataLayer.push(arguments)};
+    gtag('js',new Date());gtag('config',ID);
+  }
+  ['pointerdown','keydown','scroll','touchstart'].forEach(function(e){window.addEventListener(e,load,{once:true,passive:true});});
+  if(window.requestIdleCallback){requestIdleCallback(load,{timeout:2500});}else{setTimeout(load,2500);}
+})();
 
 /* تكديس جداول العقود على الموبايل: يضيف اسم العمود فوق كل خلية في الجداول 3 أعمدة أو أكتر */
 (function(){
