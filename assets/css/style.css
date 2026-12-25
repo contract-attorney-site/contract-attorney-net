@@ -464,3 +464,15 @@ h3{font-size:var(--ac-h3)!important;line-height:1.35!important}
 .hb-sec .hb-card .hb-d{font-size:15.5px;line-height:1.8}
 .hb-sec .hb-head h2{font-size:26px}
 @media(min-width:900px){.hb-sec .hb-head h2{font-size:34px}}
+
+/* ac-contact 2026-12-25 */
+.ac-contact{padding:40px 0 8px;text-align:center}
+.ac-contact .hb-head h2{font-size:28px}
+@media(min-width:900px){.ac-contact .hb-head h2{font-size:40px}}
+.ac-c-lead{max-width:620px;margin:10px auto 22px;font-size:16.5px;line-height:1.85;color:#4A5A6A}
+.ac-c-act{display:flex;justify-content:center}
+.ac-c-btn{display:inline-flex;align-items:center;gap:10px;background:#25D366;color:#0B1A26;font-weight:800;
+ font-size:18px;padding:16px 28px;border-radius:999px;text-decoration:none;
+ box-shadow:0 10px 24px rgba(37,211,102,.32)}
+.ac-c-btn:hover,.ac-c-btn:focus-visible{background:#1FBE5B;transform:translateY(-1px)}
+.ac-c-btn svg{flex:0 0 auto}
