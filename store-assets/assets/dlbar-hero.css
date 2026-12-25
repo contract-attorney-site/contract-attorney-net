@@ -27,7 +27,7 @@ font-weight:800;font-size:16px;line-height:1.15;box-shadow:0 10px 26px -16px rgb
 .ac-dl #ac-herocta#ac-herocta#ac-herocta small{font-size:12px!important;line-height:1.6!important}
 .ac-dl .ac-btn,.ac-dl #ac-herocta{display:inline-flex!important;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px!important;margin:0!important;border-radius:12px!important;font-size:16px!important;font-weight:800;text-decoration:none;line-height:1.15!important;flex:1 1 0;min-width:180px;max-width:280px;box-sizing:border-box}
 .ac-dl #ac-herocta svg{stroke:#12263A}
-:where(html:lang(ar)) #ac-dlbar .ac-dl-main{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
-:where(html:lang(ar)) #ac-dlbar .ac-dl-main small{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
-:where(html:lang(ar)) #ac-dlbar .ac-dl-alt{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
-:where(html:lang(ar)) #ac-herocta{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
+:where(html:lang(ar)) #ac-dlbar .ac-dl-main{font-family:Tajawal,'Tajawal',system-ui,sans-serif}
+:where(html:lang(ar)) #ac-dlbar .ac-dl-main small{font-family:Tajawal,'Tajawal',system-ui,sans-serif}
+:where(html:lang(ar)) #ac-dlbar .ac-dl-alt{font-family:Tajawal,'Tajawal',system-ui,sans-serif}
+:where(html:lang(ar)) #ac-herocta{font-family:Tajawal,'Tajawal',system-ui,sans-serif}

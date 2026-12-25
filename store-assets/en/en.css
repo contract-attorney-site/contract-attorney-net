@@ -16,7 +16,7 @@ html[lang="en"] .bar{gap:24px}
 html[lang="en"] .logo .bn b{font-family:var(--en-head);letter-spacing:0}
 html[lang="en"] .logo .bn small{font-family:var(--en-body);letter-spacing:.02em}
 html[lang="en"] .nav a{letter-spacing:0}
-html[lang="en"] .langsw{font-family:"Tajawal","Noto Kufi Arabic",sans-serif;font-weight:700}
+html[lang="en"] .langsw{font-family:"Tajawal",'Tajawal',sans-serif;font-weight:700}
 
 /* home hero */
 html[lang="en"] .hero2 h1{font-size:clamp(2rem,4.2vw,3.1rem);line-height:1.14;letter-spacing:-.015em;max-width:22ch}

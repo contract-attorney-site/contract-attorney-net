@@ -6,7 +6,7 @@
 }
 .cl-wrap{max-width:72rem;margin:0 auto;padding:0 16px}
 .cl-hero{background:linear-gradient(180deg,var(--bg) 0%,var(--surface) 100%);border-bottom:1px solid var(--cl-line);padding:34px 0 26px;margin-bottom:26px}
-.cl-hero h1{font-family:"Noto Kufi Arabic",system-ui,sans-serif;color:var(--cl-navy);font-size:clamp(26px,4.2vw,40px);line-height:1.35;margin:0 0 10px}
+.cl-hero h1{font-family:'Tajawal',system-ui,sans-serif;color:var(--cl-navy);font-size:clamp(26px,4.2vw,40px);line-height:1.35;margin:0 0 10px}
 .cl-hero .cl-lede{color:var(--text);font-size:clamp(15px,1.6vw,17.5px);line-height:1.95;max-width:52rem;margin:0}
 .cl-kicker{display:inline-block;background:var(--cl-navy);color:#F1E4C8;font-size:12.5px;letter-spacing:.4px;padding:5px 12px;border-radius:999px;margin-bottom:14px}
 .cl-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
@@ -27,7 +27,7 @@
 .cl-card:hover,.cl-card:focus-visible{box-shadow:0 10px 22px -12px rgba(18,38,58,.28);transform:translateY(-2px);border-color:var(--cl-gold-l)}
 .cl-card:hover::before,.cl-card:focus-visible::before{opacity:1}
 .cl-card .cl-cat{font-size:12px;color:var(--gold-text);letter-spacing:.3px;margin-bottom:8px}
-.cl-card h3{font-family:"Noto Kufi Arabic",system-ui,sans-serif;font-size:18.5px;color:var(--cl-navy);margin:0 0 8px;line-height:1.5}
+.cl-card h3{font-family:'Tajawal',system-ui,sans-serif;font-size:18.5px;color:var(--cl-navy);margin:0 0 8px;line-height:1.5}
 .cl-card p{font-size:14.5px;line-height:1.85;color:var(--cl-muted);margin:0 0 14px}
 .cl-card .cl-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;font-size:13px;color:var(--gold-text);border-top:1px solid #f0ece2;padding-top:11px}
 .cl-card .cl-arrow{font-size:15px}
@@ -40,7 +40,7 @@
 @media(max-width:980px){.cl-layout{grid-template-columns:minmax(0,1fr)}
  /* على الموبايل الفهرس الجانبي يصير بلوك تنقّل بياخد مساحة فوق المحتوى، فيُخفى */
  .cl-aside{display:none}}
-.cl-body h2{font-family:"Noto Kufi Arabic",system-ui,sans-serif;font-size:clamp(20px,2.6vw,24px);color:var(--cl-navy);margin:38px 0 0;line-height:1.5}
+.cl-body h2{font-family:'Tajawal',system-ui,sans-serif;font-size:clamp(20px,2.6vw,24px);color:var(--cl-navy);margin:38px 0 0;line-height:1.5}
 .cl-body h2::after{content:"";display:block;width:64px;height:3px;background:var(--cl-gold);border-radius:2px;margin:9px 0 0}
 .cl-body h2:first-child{margin-top:0}
 .cl-body p{font-size:16px;line-height:2;color:var(--text);margin:14px 0}
@@ -51,20 +51,20 @@
 .cl-formula{background:#fff;border:1px solid var(--cl-line);border-radius:14px;padding:22px 22px 18px;margin:18px 0 10px;position:relative}
 .cl-formula+.cl-formula{margin-top:20px}
 .cl-formula .cl-fhead{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:6px}
-.cl-formula h3{font-family:"Noto Kufi Arabic",system-ui,sans-serif;font-size:17.5px;color:var(--cl-navy);margin:0;line-height:1.6}
+.cl-formula h3{font-family:'Tajawal',system-ui,sans-serif;font-size:17.5px;color:var(--cl-navy);margin:0;line-height:1.6}
 .cl-formula .cl-fkind{font-size:12px;background:#F3EEE2;color:#6d5322;border-radius:999px;padding:4px 11px;white-space:nowrap}
 .cl-formula .cl-fnote{font-size:14px;color:var(--cl-muted);line-height:1.85;margin:6px 0 14px}
 .cl-text{background:#FCFAF5;border-inline-start:3px solid var(--cl-gold);border-radius:0 10px 10px 0;padding:16px 18px;counter-reset:clitem}
-.cl-text p{font-family:"Amiri","Noto Naskh Arabic",serif;font-size:19px;line-height:2.15;color:#16202f;margin:0 0 12px;padding-inline-start:26px;position:relative}
+.cl-text p{font-family:'Tajawal',"Noto Naskh Arabic",serif;font-size:19px;line-height:2.15;color:#16202f;margin:0 0 12px;padding-inline-start:26px;position:relative}
 .cl-text p:last-child{margin-bottom:0}
-.cl-text p::before{counter-increment:clitem;content:counter(clitem,arabic-indic) ".";position:absolute;inset-inline-start:0;top:0;color:var(--cl-gold);font-family:"Noto Kufi Arabic",sans-serif;font-size:13px;line-height:2.6}
+.cl-text p::before{counter-increment:clitem;content:counter(clitem,arabic-indic) ".";position:absolute;inset-inline-start:0;top:0;color:var(--cl-gold);font-family:'Tajawal',sans-serif;font-size:13px;line-height:2.6}
 .cl-copy{align-self:flex-start;font-family:inherit;font-size:13px;border:1px solid var(--cl-line);background:#fff;color:var(--cl-navy);border-radius:8px;padding:7px 12px;cursor:pointer}
 .cl-copy:hover{border-color:var(--cl-gold);color:var(--gold-text)}
 
 /* جدول متى تستخدم */
 .cl-table{width:100%;border-collapse:collapse;font-size:15px;margin:14px 0;background:var(--surface);border:1px solid var(--cl-line);border-radius:12px;overflow:hidden}
 .cl-table th,.cl-table td{padding:12px 14px;text-align:right;vertical-align:top;line-height:1.85;border-bottom:1px solid #f0ece2}
-.cl-table th{background:#F7F3EA;color:var(--cl-navy);font-family:"Noto Kufi Arabic",sans-serif;font-size:13.5px;font-weight:600}
+.cl-table th{background:#F7F3EA;color:var(--cl-navy);font-family:'Tajawal',sans-serif;font-size:13.5px;font-weight:600}
 .cl-table tr:last-child td{border-bottom:0}
 .cl-table td:first-child{color:var(--gold-text);font-weight:700}
 /* نسب الأعمدة ثابتة على الشاشات الواسعة: عمود البند أضيق، وعمود «ما تطلبه» أوسع */
@@ -74,17 +74,17 @@
 .cl-law{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
 @media(max-width:760px){.cl-law{grid-template-columns:1fr}}
 .cl-law article{background:#fff;border:1px solid var(--cl-line);border-radius:14px;padding:18px 18px 16px}
-.cl-law h3{font-family:"Noto Kufi Arabic",system-ui,sans-serif;font-size:16px;color:var(--cl-navy);margin:0 0 4px}
+.cl-law h3{font-family:'Tajawal',system-ui,sans-serif;font-size:16px;color:var(--cl-navy);margin:0 0 4px}
 .cl-law .cl-statute{font-size:13px;color:var(--gold-text);margin:0 0 12px}
 .cl-law ul{list-style:none;padding:0;margin:0;font-size:14.5px;line-height:1.9;color:var(--text)}
 .cl-law li{padding:10px 0;border-top:1px dashed #ece6d8}
 .cl-law li:first-child{border-top:0;padding-top:0}
 .cl-law .cl-art{display:inline-block;font-size:12.5px;color:var(--cl-navy);background:#F3EEE2;border-radius:6px;padding:2px 8px;margin-bottom:5px}
-.cl-law blockquote{margin:8px 0 0;padding-inline-start:12px;border-inline-start:2px solid var(--cl-gold-l);font-family:"Amiri","Noto Naskh Arabic",serif;font-size:16px;line-height:2;color:#3a465c}
+.cl-law blockquote{margin:8px 0 0;padding-inline-start:12px;border-inline-start:2px solid var(--cl-gold-l);font-family:'Tajawal',"Noto Naskh Arabic",serif;font-size:16px;line-height:2;color:#3a465c}
 
 /* صناديق */
 .cl-box{border-radius:14px;padding:18px 20px;margin:18px 0;font-size:15.5px;line-height:1.95}
-.cl-box h3{margin:0 0 8px;font-family:"Noto Kufi Arabic",sans-serif;font-size:16px}
+.cl-box h3{margin:0 0 8px;font-family:'Tajawal',sans-serif;font-size:16px}
 .cl-box ul{margin:8px 0 0;padding-inline-start:20px;font-size:15.5px;line-height:1.95}
 .cl-box--warn{background:#FBF3DE;border:1px solid #E3C777;color:var(--text)}
 .cl-box--warn h3{color:var(--gold-text)}
@@ -94,7 +94,7 @@
 /* فهرس جانبي */
 /* top = ارتفاع الهيدر الثابت ٧٣px + ١٦px فراغ، وإلا دخل أول ٥٥px من الفهرس تحت الهيدر */
 .cl-aside{position:sticky;top:89px;background:var(--surface);border:1px solid var(--cl-line);border-radius:14px;padding:16px 16px 14px;font-size:14px}
-.cl-aside h3{font-family:"Noto Kufi Arabic",sans-serif;font-size:14px;color:var(--cl-navy);margin:0 0 10px}
+.cl-aside h3{font-family:'Tajawal',sans-serif;font-size:14px;color:var(--cl-navy);margin:0 0 10px}
 .cl-aside ol{list-style:none;padding:0;margin:0;counter-reset:aside}
 .cl-aside li{counter-increment:aside;padding:7px 0;border-top:1px solid #f4f1ea}
 .cl-aside li:first-child{border-top:0}
@@ -108,7 +108,7 @@
 .cl-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:18px 0 34px}
 .cl-step{background:#fff;border:1px solid var(--cl-line);border-radius:12px;padding:16px}
 .cl-step span{display:inline-flex;width:26px;height:26px;align-items:center;justify-content:center;border-radius:50%;background:var(--cl-navy);color:#F5EAD2;font-size:13px;margin-bottom:9px}
-.cl-step h3{font-size:15px;color:var(--cl-navy);margin:0 0 6px;font-family:"Noto Kufi Arabic",sans-serif}
+.cl-step h3{font-size:15px;color:var(--cl-navy);margin:0 0 6px;font-family:'Tajawal',sans-serif}
 .cl-step p{font-size:14px;line-height:1.85;color:var(--cl-muted);margin:0}
 
 .cl-links{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 6px}
@@ -154,4 +154,4 @@
 .cl-law-note{background:#FFF7E6;border-right:3px solid #C9A227;border-radius:8px;padding:10px 14px;font-size:14px;line-height:1.9;margin:12px 0 0;color:#4a5262}
 
 /* عنوان العمود فوق كل خانة على الموبايل: mobile-menu.js بيحط data-label على كل td، والقاعدة دي بتعرضه بعد ما رأس الجدول يتخفي */
-@media (max-width:640px){.cl-table td[data-label]::before{content:attr(data-label);display:block;font:600 12.5px/1.6 "Noto Kufi Arabic",sans-serif;color:#8a7a5c;margin-bottom:4px}.cl-table td:first-child::before{content:none;margin:0}}
+@media (max-width:640px){.cl-table td[data-label]::before{content:attr(data-label);display:block;font:600 12.5px/1.6 "Tajawal",sans-serif;color:#8a7a5c;margin-bottom:4px}.cl-table td:first-child::before{content:none;margin:0}}

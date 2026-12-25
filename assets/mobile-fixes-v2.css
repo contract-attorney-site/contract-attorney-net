@@ -26,7 +26,7 @@
 body{
   font-size:16px;
 }
-html:lang(ar) body{font-family:Tajawal,"Noto Kufi Arabic",system-ui,-apple-system,sans-serif}
+html:lang(ar) body{font-family:Tajawal,'Tajawal',system-ui,-apple-system,sans-serif}
 h3{font-size:18px}
 
 /* ===== batch 5: التايبوجرافى — h1/h2 و line-height للموبايل بس =====
@@ -212,7 +212,7 @@ html.is-locked{overflow:hidden}
   .hero .cta-row .cta:first-child{display:none}   /* زر واحد فقط: الشريط الثابت */
   .card .thumb{background:linear-gradient(160deg,#1c3a56,#0d1b2b);border:1px solid rgba(176,141,87,.45);display:grid;place-items:center}
   .card .thumb img{object-fit:cover}
-  .card .thumb .cover-fallback{color:#D4B483;font:700 13px/1.5 "Noto Kufi Arabic",Tajawal,sans-serif;text-align:center;padding:8px}
+  .card .thumb .cover-fallback{color:#D4B483;font:700 13px/1.5 "Tajawal",Tajawal,sans-serif;text-align:center;padding:8px}
   .card{min-height:0}
   .dlink,.card .btn.lite,.save{min-height:44px}
 }
@@ -890,7 +890,7 @@ html body[data-catalog-page] #grid .card:not(:has(.thumb))::before{
   overflow:hidden;white-space:normal;border-radius:10px;
   background:linear-gradient(160deg,#1c3a56,#0d1b2b);
   border:1px solid rgba(176,141,87,.45);
-  color:#D4B483;font:700 15px/1.7 "Noto Kufi Arabic",Tajawal,sans-serif}
+  color:#D4B483;font:700 15px/1.7 "Tajawal",Tajawal,sans-serif}
 @media (max-width:599px){
   html body[data-catalog-page] #grid .card .thumb{display:none!important}
   html body[data-catalog-page] #grid .card:not(:has(.thumb))::before{display:none!important}
@@ -1212,8 +1212,8 @@ body{padding-bottom:max(96px, calc(var(--ccbar-h) + var(--dlbar-h) + 12px))!impo
 
 /* الخط الإنجليزى للـ45 صفحة — مقصوص على lang=en، ما بيلمسش العربية.
    تحط فى آخر /assets/mobile-fixes-v2.css. مقيس على 45/45 صفحة، عرض 1280. */
-html:lang(en) body{font-family:"Inter","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif!important}
-html:lang(en) h1,html:lang(en) h2,html:lang(en) h3,html:lang(en) h4,html:lang(en) .price b,html:lang(en) .sticky-bar b{font-family:"Source Serif 4",Georgia,"Times New Roman",serif!important}
+html:lang(en) body{font-family:'Tajawal',"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif!important}
+html:lang(en) h1,html:lang(en) h2,html:lang(en) h3,html:lang(en) h4,html:lang(en) .price b,html:lang(en) .sticky-bar b{font-family:'Tajawal',Georgia,"Times New Roman",serif!important}
 
 /* إصلاحات الرئيسية العربية — مقيسة على اللايف 2026-12-10، عرض 390 و1280.
    تحط فى آخر /assets/mobile-fixes-v2.css (الملف اللى الصفحة بتحمّله أصلًا). */
@@ -1323,3 +1323,7 @@ html body .chip:not(#z):not(#z){min-height:44px!important}
 
 /* CLS-RESERVE: شريط الكوكيز ثابت ولا يزيح المحتوى + حجز مساحة للفوتر */
 .ccbar{position:fixed!important;bottom:0!important;left:0!important;right:0!important;will-change:auto;contain:layout paint}
+
+/* ADS-RESERVE: ارتفاع محجوز لوحدات الإعلان قبل تحميلها */
+ins.adsbygoogle,.adsbygoogle,[data-ad-slot],[data-ad-client]{display:block;min-height:250px;width:100%;background:transparent;overflow:hidden}
+@media(max-width:640px){ins.adsbygoogle,.adsbygoogle,[data-ad-slot],[data-ad-client]{min-height:200px}}

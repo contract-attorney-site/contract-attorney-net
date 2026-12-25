@@ -157,14 +157,14 @@ html body:has(.ccbar) .wafloat.wafloat{--wab:66px}
 }
 
 /* 2026-12-10 lang scope: arabic family only, zero specificity added */
-:where(html:lang(ar)) #ac-dlbar .ac-dl-main{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
-:where(html:lang(ar)) #ac-dlbar .ac-dl-main small{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
-:where(html:lang(ar)) #ac-dlbar .ac-dl-alt{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
-:where(html:lang(ar)) #ac-herocta{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
-:where(html:lang(ar)) .ac-chips-more{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
-:where(html:lang(ar)) .ac-builder-cta{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
-:where(html:lang(ar)) .ac-bbar{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
-:where(html:lang(ar)) .ac-bbar-src{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
+:where(html:lang(ar)) #ac-dlbar .ac-dl-main{font-family:Tajawal,'Tajawal',system-ui,sans-serif}
+:where(html:lang(ar)) #ac-dlbar .ac-dl-main small{font-family:Tajawal,'Tajawal',system-ui,sans-serif}
+:where(html:lang(ar)) #ac-dlbar .ac-dl-alt{font-family:Tajawal,'Tajawal',system-ui,sans-serif}
+:where(html:lang(ar)) #ac-herocta{font-family:Tajawal,'Tajawal',system-ui,sans-serif}
+:where(html:lang(ar)) .ac-chips-more{font-family:Tajawal,'Tajawal',system-ui,sans-serif}
+:where(html:lang(ar)) .ac-builder-cta{font-family:Tajawal,'Tajawal',system-ui,sans-serif}
+:where(html:lang(ar)) .ac-bbar{font-family:Tajawal,'Tajawal',system-ui,sans-serif}
+:where(html:lang(ar)) .ac-bbar-src{font-family:Tajawal,'Tajawal',system-ui,sans-serif}
 
 /* ==== بلوك «جواب مباشر» (ac-da): سؤال الباحث بجملة جواب أولًا، فوق محتوى الصفحة ==== */
 .ac-da{margin:18px 0 22px;padding:18px 20px;text-align:start;background:#F7F4EC;border:1px solid #E4DCC8;border-inline-start:4px solid #D8B95C;border-radius:14px}
