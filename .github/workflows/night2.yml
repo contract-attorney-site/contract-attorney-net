@@ -1,0 +1,21 @@
+name: night2
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  night2:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply night2
+        run: python3 tools/night2.py
+      - name: Gate
+        run: python3 tools/gate.py
+      - name: Commit and push
+        run: |
+          git config user.name "contract-attorney-bot"
+          git config user.email "bot@arabiccontracts.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "perf: remove ad units, unify font, en redirects"
+          git push origin HEAD:main
