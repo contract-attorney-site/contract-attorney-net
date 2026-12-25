@@ -494,3 +494,15 @@ h3{font-size:var(--ac-h3)!important;line-height:1.35!important}
 .ac-qa p,.ac-qa li{font-size:16px;line-height:1.9;color:#2C3A4E}
 .ac-qa ul{padding-inline-start:22px;margin:8px 0 12px}
 .ac-qa a{color:#1F4E79;text-decoration:underline}
+/* ac-cats 2026-12-25: تصنيفات المدونة */
+.ac-cats{background:#F6F2EA;border:1px solid rgba(18,38,58,.1);border-radius:14px;padding:14px 16px;margin:18px 0 26px}
+.ac-cats strong{display:block;margin-bottom:8px;color:#12263A;font-size:15px}
+.ac-cats-list{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.ac-cats-list a{color:#1F4E79;text-decoration:none;font-size:14.5px;font-weight:600}
+.ac-cats-list a span{color:#B08D57}
+.ac-cats-list a:hover{text-decoration:underline}
+.ac-cat{margin:0 0 26px}
+.ac-cat h2{font-size:21px;margin:0 0 10px;color:#12263A}
+.ac-cat-n{font-size:14px;color:#B08D57;font-weight:600}
+.ac-cat ul{padding-inline-start:20px;margin:0}
+.ac-cat li{margin:0 0 8px;line-height:1.8}
