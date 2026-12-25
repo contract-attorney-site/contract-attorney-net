@@ -1,0 +1,21 @@
+name: night6
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  night6:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply night6
+        run: python3 tools/night6.py
+      - name: Gate
+        run: python3 tools/gate.py
+      - name: Commit and push
+        run: |
+          git config user.name "contract-attorney-bot"
+          git config user.email "bot@arabiccontracts.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "owner: no free download wording + read-only samples"
+          git push origin HEAD:main
