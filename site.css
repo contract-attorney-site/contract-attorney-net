@@ -1,0 +1,2540 @@
+/* ==== style.css ==== */
+@font-face{font-family:Tajawal;font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/tajawal-arabic.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:Tajawal;font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/tajawal-bold.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+:root{
+  --navy:#12263A;--navy-soft:#1B3350;--gold:#B4653F;--gold-soft:#E3C9B4;
+  --cream:#F6F1E6;--ink:#1A241F;--muted:#5C6B60;--line:#DED5C4;--white:#fff;
+  --radius:14px;--wrap:1080px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Tajawal,"Segoe UI",Tahoma,system-ui,sans-serif;font-size:18px;line-height:1.85}
+img{max-width:100%;height:auto}
+a{color:#0f4c81;text-decoration:none;border-bottom:1px solid rgba(15,76,129,.25)}
+a:hover{border-bottom-color:#0f4c81}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 18px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;right:-9999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;z-index:99}
+.skip:focus{right:12px;top:12px;border:0}
+.site-header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 1px 0 rgba(0,0,0,.15)}
+.site-header .wrap{display:flex;align-items:center;gap:14px;min-height:62px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;border:0;font-weight:700;font-size:19px}
+.brand img{height:34px;width:auto;border-radius:0}
+.nav-toggle{display:inline-flex;margin-inline-start:auto;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:9px;padding:6px 12px;font:inherit;font-size:15px;cursor:pointer}
+.site-nav{display:none;width:100%;flex-direction:column;padding:6px 0 12px}
+.site-nav.is-open{display:flex}
+.site-nav a{color:#e9eef4;border:0;padding:9px 4px;border-bottom:1px solid rgba(255,255,255,.08);font-size:16px}
+.lang-switch{color:#D8B95C;font-weight:700;font-size:14px;padding:9px 4px;border:0}
+.site-nav a:hover{color:#fff}
+@media(min-width:760px){
+  .nav-toggle{display:none}
+  .site-nav{display:flex;width:auto;flex-direction:row;gap:6px;margin-inline-start:auto;padding:0}
+  .site-nav a{border:0;padding:8px 12px;border-radius:9px}
+  .site-nav a:hover{background:rgba(255,255,255,.1)}
+}
+.crumbs{margin-top:14px}
+.crumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0;font-size:14px;color:var(--muted)}
+.crumbs li+li::before{content:"‹";margin-inline-end:6px;color:var(--gold)}
+.crumbs a{border:0}
+main{display:block;padding-bottom:40px}
+.page{max-width:820px}
+h1{font-size:1.72rem;line-height:1.45;margin:22px 0 14px;color:var(--navy);font-weight:700}
+@media(min-width:760px){h1{font-size:2.25rem}}
+h2{font-size:1.25rem;line-height:1.5;margin:20px 0 8px;color:var(--navy);font-weight:700;padding-bottom:8px;border-bottom:2px solid var(--line)}
+@media(min-width:760px){h2{font-size:1.42rem}}
+h3{font-size:1.06rem;margin:18px 0 6px;color:var(--navy)}
+p{margin:0 0 14px}
+ul{padding-inline-start:22px;margin:0 0 16px}
+li{margin-bottom:7px}
+strong{color:var(--navy)}
+.answer{background:var(--white);border:1px solid var(--line);border-inline-start:5px solid var(--gold);border-radius:var(--radius);padding:16px 18px;margin:0 0 26px;box-shadow:0 2px 10px rgba(18,38,58,.05)}
+.answer p:last-child{margin-bottom:0}
+.answer .q{font-weight:700;color:var(--navy);margin-bottom:6px}
+section{scroll-margin-top:80px}
+.table-wrap{overflow-x:auto;margin:16px 0 22px;border:1px solid var(--line);border-radius:var(--radius);background:var(--white)}
+table{width:100%;border-collapse:collapse;font-size:15.5px;min-width:520px}
+caption{text-align:start;padding:12px 14px 0;font-weight:700;color:var(--navy);font-size:15px}
+th,td{padding:11px 13px;text-align:start;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:#f1ece3;color:var(--navy);font-size:14.5px;font-weight:700}
+tbody th{background:#fbf9f5;font-weight:700;color:var(--navy);width:31%}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:12px}
+.faq-item h3{margin:0 0 6px}
+.faq-item p{margin:0}
+.svc-list li{margin-bottom:10px}
+.related{list-style:none;padding:0;display:grid;gap:10px}
+.related li{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0}
+.cta{background:var(--navy);color:#eef2f7;border-radius:var(--radius);padding:22px 18px;margin:34px auto 0;text-align:center}
+.cta p{margin:0 0 14px;font-size:1.05rem}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#20180d;font-weight:700;padding:12px 22px;border-radius:999px;border:0}
+.btn:hover{background:var(--gold-soft)}
+.site-footer{background:#0d1b2a;color:#c8d2dc;margin-top:40px;padding:32px 0 18px;font-size:15.5px}
+.site-footer .wrap{display:grid;gap:24px}
+@media(min-width:760px){.site-footer .wrap{grid-template-columns:2fr 1fr 1fr}}
+.foot-brand{font-weight:700;color:#fff;font-size:18px;margin-bottom:6px}
+.foot-logo{height:40px;width:auto;display:block;margin-bottom:10px}
+.foot-title{font-weight:700;color:#fff;margin-bottom:8px}
+.site-footer ul{list-style:none;padding:0}
+.site-footer a{color:#dbe4ec;border:0}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.note{color:#9fb0c0;font-size:14.5px}
+.wa-btn{display:inline-flex;align-items:center;gap:8px;background:#1f8a4c;color:#fff;padding:9px 16px;border-radius:999px;font-weight:700}
+.wa-btn:hover{background:#25a45b;color:#fff;text-decoration:none}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:22px;padding-top:14px;font-size:14px;color:#9fb0c0;display:block}
+.foot-bottom p{margin:0}
+
+@media(max-width:640px){
+  .table-wrap{border:0;background:transparent;overflow:visible}
+  table{min-width:0;font-size:16px}
+  caption{padding:0 0 10px;font-size:15px}
+  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  tbody tr{display:block;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:12px}
+  tbody th,tbody td{display:block;border:0;padding:0;width:auto}
+  tbody th{background:transparent;font-size:1rem;margin-bottom:8px;color:var(--navy)}
+  tbody td{margin-bottom:8px;color:var(--ink)}
+  tbody td:last-child{margin-bottom:0}
+  tbody td::before{content:attr(data-label);display:block;font-size:13.5px;font-weight:700;color:var(--muted);margin-bottom:2px}
+}
+
+/* ---------- v2: hero, cards, trust bar ---------- */
+body{line-height:1.7}
+h1{font-size:1.75rem;line-height:1.5}
+@media(min-width:760px){h1{font-size:2.55rem;line-height:1.35}}
+section{margin-top:26px}
+@media(min-width:760px){section{margin-top:34px}}
+.hero{background:linear-gradient(180deg,#f3ede2 0%,var(--cream) 100%);border-bottom:1px solid var(--line);padding:14px 0 12px;margin-top:0}
+.hero-grid{display:grid;gap:12px;align-items:center}
+@media(min-width:860px){.hero-grid{grid-template-columns:1.2fr .8fr;gap:26px}}
+.hero-copy h1{margin:2px 0 10px}
+.hero-art{order:-1;display:flex;justify-content:center}
+@media(min-width:860px){.hero-art{order:-1}}
+.hero-art img{width:100%;max-width:320px;height:auto;filter:drop-shadow(0 10px 24px rgba(18,38,58,.14))}
+.btn-lg{padding:16px 30px;font-size:1.1rem;min-height:56px;margin-bottom:6px}
+.btn-wa{background:#128c4a;color:#fff;gap:10px;min-height:56px;padding:16px 30px;font-size:1.1rem;box-shadow:0 8px 20px rgba(18,140,74,.32)}
+.btn-wa:hover{background:#0f7a40;color:#fff}
+.btn-wa .wa-ico{width:26px;height:26px;flex:0 0 auto;display:block}
+.cta .btn{min-height:52px;padding:14px 26px;font-size:1.05rem;gap:10px;background:#128c4a;color:#fff}
+.cta .btn:hover{background:#0f7a40;color:#fff}
+.cta .btn .wa-ico{width:24px;height:24px;flex:0 0 auto;display:block}
+.trust{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;padding:0;margin:12px 0 0;justify-content:center}
+.trust li{position:relative;padding-inline-start:16px;color:var(--navy);font-size:15.5px}
+.trust li::before{content:"";position:absolute;inset-inline-start:0;top:.55em;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.trust strong{color:var(--navy)}
+.cards{display:grid;gap:16px;margin:18px 0 26px}
+@media(min-width:560px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:900px){.cards{grid-template-columns:repeat(3,1fr)}}
+.cards-row{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:16px;justify-content:center}
+.cards-row>.card{flex:1 1 260px;max-width:340px}
+@media(min-width:560px) and (max-width:899px){.cards .card-center{grid-column:1/-1;justify-self:center;width:calc(50% - 8px)}}
+@media(min-width:900px){.cards .card-center{grid-column:2/span 1}}
+.cards.cards-rev{grid-template-columns:repeat(2,1fr)}
+@media(min-width:900px){.cards.cards-rev{grid-template-columns:repeat(4,1fr)}}
+.card{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:14px;color:var(--ink);border-bottom-width:1px;box-shadow:0 2px 10px rgba(18,38,58,.05);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.card:hover,.card:focus-visible{transform:translateY(-3px);box-shadow:0 10px 24px rgba(18,38,58,.12);border-color:var(--gold-soft);border-bottom-color:var(--gold-soft)}
+.card img{width:100%;height:auto;border-radius:10px;margin-bottom:12px}
+.card-t{font-weight:700;color:var(--navy);font-size:1.02rem;line-height:1.5;margin-bottom:4px}
+.card-d{color:var(--muted);font-size:14.5px;line-height:1.6}
+.page-head{display:grid;gap:14px;align-items:center;margin-top:18px}
+@media(min-width:820px){.page-head{grid-template-columns:1fr 220px;gap:28px}}
+.page-art{width:100%;max-width:220px;height:auto;justify-self:center;order:-1}
+@media(min-width:820px){.page-art{order:0;justify-self:end}}
+html.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+html.js .reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.card{transition:none}}
+.sticky-wa{position:fixed;z-index:40;display:flex;align-items:center;justify-content:center;gap:10px;background:#128c4a;color:#fff;font-weight:700;font-size:1.05rem;min-height:56px;padding:14px 24px;border-radius:999px;box-shadow:0 10px 26px rgba(0,0,0,.28);border:2px solid rgba(255,255,255,.85)}
+.sticky-wa:hover{background:#0f7a40;color:#fff;text-decoration:none}
+.sticky-wa .wa-ico{width:28px;height:28px;flex:0 0 auto;display:block}
+@media(max-width:760px){.sticky-wa{inset-inline:12px;bottom:12px}body{padding-bottom:112px}}
+@media(min-width:761px){.sticky-wa{inset-inline-end:22px;bottom:24px;padding:14px 22px}}
+
+/* ---------- steps ---------- */
+.steps-wrap{margin-top:40px}
+.steps-h{font-size:1.3rem;margin:0 0 14px;color:var(--navy);border:0;padding:0}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+@media(min-width:760px){.steps{grid-template-columns:repeat(4,1fr);gap:16px}}
+.steps li{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:16px;display:block;box-shadow:0 2px 10px rgba(18,38,58,.05)}
+.step-n{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--navy);color:var(--gold-soft);font-weight:700;margin-bottom:8px}
+.step-t{display:block;font-weight:700;color:var(--navy);margin-bottom:4px}
+.step-d{display:block;color:var(--muted);font-size:14.5px;line-height:1.65}
+.parent-link{background:#f1ece3;border-radius:10px;padding:10px 14px;font-size:15px;margin-bottom:20px}
+
+/* ---------- rating badge + reviews + quote button + updated ---------- */
+.rating-badge{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;background:#f4efe6;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:18px 0 6px}
+.rating-badge .rb{font-size:15px;color:var(--navy)}
+.rating-badge .rb strong{color:#128c4a}
+.rating-badge a{color:var(--navy);text-decoration:underline}
+.rating-badge .rb-note{font-size:13px;color:var(--muted)}
+.review-strip{display:grid;gap:12px;margin:14px 0 8px}
+@media(min-width:760px){.review-strip{grid-template-columns:repeat(2,1fr)}}
+.rev{margin:0;background:var(--white);border:1px solid var(--line);border-inline-start:4px solid var(--gold);border-radius:12px;padding:14px 16px}
+.rev p{margin:0 0 6px;font-size:16.5px;color:var(--navy)}
+.rev footer{font-size:13.5px;color:var(--muted)}
+.hero-btns,.cta-btns{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn-quote{background:var(--navy);color:#fff;border:2px solid var(--navy);min-height:48px;display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;border-radius:999px;font-weight:700}
+.btn-quote:hover{background:#0c1a28;color:#fff;text-decoration:none}
+.updated{margin:22px 0 0;font-size:13.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+@media(min-width:761px){body{padding-bottom:104px}}
+.top-cta{margin:16px 0 4px}
+.top-cta .btn-quote{background:#128c4a;border-color:#128c4a}
+.top-cta .btn-quote:hover{background:#0f7a40}
+@media(min-width:761px) and (max-width:1200px){.sticky-wa span{display:none}.sticky-wa{width:60px;height:60px;padding:0;justify-content:center}}
+
+.photo-band{max-width:560px;margin:10px auto 22px;padding:0;position:relative}
+.photo-band{max-width:560px;margin:10px auto 22px;padding:0;position:relative}
+.photo-band img{width:100%;height:auto;max-height:240px;object-fit:cover;display:block;border-radius:var(--radius);box-shadow:0 6px 20px rgba(18,38,58,.10);filter:saturate(.82) contrast(1.04) brightness(.98)}
+.photo-band::after{content:"";position:absolute;inset:0;border-radius:var(--radius);background:linear-gradient(160deg,rgba(18,38,58,.18),rgba(176,141,87,.08));pointer-events:none}
+}
+.hero-art{align-self:stretch;display:flex}
+.hero-photo{width:100%;height:100%;max-width:none;object-fit:cover;border-radius:var(--radius);box-shadow:0 10px 26px rgba(18,38,58,.14);filter:saturate(.85) contrast(1.03)}
+@media(max-width:859px){.hero-photo{max-height:240px}}
+.photo-band figcaption{font-size:14px;color:var(--muted);margin-top:8px;text-align:center}
+
+@media(min-width:860px){.hero-grid{align-items:stretch}.hero-art img{max-width:none;width:100%;height:100%;object-fit:cover;border-radius:var(--radius);box-shadow:0 10px 26px rgba(18,38,58,.14)}}
+
+.photo-banner{margin:0;padding:0}
+.photo-banner img{display:block;width:100%;height:240px;object-fit:cover;filter:saturate(.82) contrast(1.04) brightness(.98)}
+@media(min-width:860px){.hero-grid{grid-template-columns:1fr}}
+@media(min-width:900px){.cards{display:flex;flex-wrap:wrap;justify-content:center}.cards>.card{flex:1 1 240px}.cards.cards-rev>.card{flex:0 1 calc((100% - 48px)/4)}}
+
+/* ---------- homepage hero: grid alignment + mobile above-the-fold ---------- */
+.photo-banner-hero{max-width:var(--wrap);margin:0 auto;padding:0 18px}
+.photo-banner-hero img{border-radius:16px}
+@media(max-width:560px){
+  .hero{padding:8px 0 6px}
+  .hero-copy h1{font-size:1.28rem;line-height:1.42;margin:0 0 8px}
+  .answer{padding:10px 12px;margin:0 0 10px}
+  .answer p{font-size:14.4px;line-height:1.62;margin:0 0 6px}
+  .answer .q{font-size:15px;margin-bottom:3px}
+  .hero-btns{gap:6px}
+  .btn-lg,.btn-wa{min-height:46px;padding:10px 16px;font-size:.97rem;margin-bottom:0}
+  .trust{gap:5px 12px;margin:8px 0 0}
+  .trust li{font-size:13.6px}
+}
+
+/* ---------- homepage: samples, reference accordions, mobile grid ---------- */
+.samples-sec{margin-top:20px}
+.samples{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:14px 0 6px}
+@media(min-width:760px){.samples{grid-template-columns:repeat(4,1fr);gap:16px}}
+.sample{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line);border-bottom-width:1px;border-radius:12px;padding:8px;box-shadow:0 2px 10px rgba(18,38,58,.05)}
+.sample:hover{box-shadow:0 8px 20px rgba(18,38,58,.1)}
+.sample img{width:100%;height:auto;border-radius:8px;margin-bottom:8px}
+.sample-t{font-weight:700;color:var(--navy);font-size:.92rem;text-align:center;line-height:1.4}
+.samples-more{margin:8px 0 0;font-weight:700}
+.page>section,.page>details{margin-top:24px}
+.ref{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:0}
+.ref>summary{cursor:pointer;padding:12px 14px;list-style:none;display:flex;align-items:center;gap:8px;min-height:44px}
+.ref>summary::-webkit-details-marker{display:none}
+.ref>summary::after{content:"+";margin-inline-start:auto;color:var(--gold);font-weight:700;font-size:1.35rem;line-height:1;transition:transform .18s ease}
+.ref[open]>summary::after{content:"+";transform:rotate(45deg)}
+.ref>summary h2{margin:0;font-size:1.02rem;line-height:1.5;border:0;padding:0;white-space:normal;overflow:visible;text-overflow:clip}
+.ref>div{padding:0 14px 12px}
+.ref>div>p:first-child{margin-top:0}
+@media(min-width:900px){
+  .page>section>p,.page>details>div>p,.page>section>ul,.page>details>div>ul,.page>section>.note{max-width:64ch}
+}
+@media(max-width:560px){
+  .page>section,.page>details{margin-top:16px}
+  .samples{gap:8px}
+  .sample{padding:6px}
+  .sample-t{font-size:.8rem}
+  .ref>summary{padding:10px 12px;min-height:48px}
+  .ref>summary h2{font-size:.95rem}
+  .ref>div{padding:0 12px 10px}
+  .cards{grid-template-columns:repeat(2,1fr);gap:10px}
+  .cards>.card{padding:9px}
+  .cards .card img{max-height:96px;object-fit:contain}
+  .card-t{font-size:.86rem;line-height:1.4}
+  .card-d{font-size:.75rem;line-height:1.5}
+  .cards .card-center{grid-column:auto;justify-self:auto;width:auto}
+  .cards-row>.card{max-width:none}
+}
+
+/* ---------- payment-after-delivery block (homepage) ---------- */
+.pay-block{max-width:var(--wrap);margin:24px auto 8px;padding:18px 22px;background:var(--white);border:1px solid var(--line);border-inline-start:5px solid var(--green,#128c4a);border-radius:var(--radius);box-shadow:0 2px 10px rgba(18,38,58,.05)}
+.pay-block h2{margin:0 0 8px;font-size:1.16rem;color:var(--navy)}
+.pay-block p{margin:0 0 8px;line-height:1.9}
+.pay-block p:last-child{margin-bottom:0}
+
+/* ==== fonts.css ==== */
+/* arabic */
+@font-face {
+  font-family: 'Amiri';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/1bb63954-J7aRnpd8CGxBHpUrtLMA7w.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Amiri';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/b2c3044b-J7aRnpd8CGxBHpUgtLMA7w.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Amiri';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/67f37374-J7aRnpd8CGxBHpUutLM.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* arabic */
+@font-face {
+  font-family: 'Amiri';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts/5c784647-J7acnpd8CGxBHp2VkaY6zp5yGw.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Amiri';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts/2130cd5d-J7acnpd8CGxBHp2VkaYxzp5yGw.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Amiri';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts/d1c56a60-J7acnpd8CGxBHp2VkaY_zp4.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* arabic */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/00b30da7-Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6Ys43PWrfQ.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/20f3cd78-Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6Ysw3PWrfQ.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/cd801fd7-Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6Ysz3PWrfQ.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/fonts/b9f68601-Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6Ys93PU.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* arabic */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts/32d75856-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPO_-CRXMR5Kw.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts/2829ae4d-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPO_-CZXMR5Kw.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts/da4431f2-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPO_-CaXMR5Kw.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/fonts/0b17f11d-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPO_-CUXMQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* arabic */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts/dda02519-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPi-OCRXMR5Kw.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts/77f4bc82-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPi-OCZXMR5Kw.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts/586b7be8-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPi-OCaXMR5Kw.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/fonts/5344fa57-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPi-OCUXMQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* arabic */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts/5ab42dd5-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YOG-eCRXMR5Kw.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts/53091531-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YOG-eCZXMR5Kw.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts/3a07650c-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YOG-eCaXMR5Kw.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/fonts/a39bac68-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YOG-eCUXMQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Tajawal اتشال من هنا ١١ ديسمبر: كان معرّف تانى بنفس العائلة والوزن زى style.css،
+   فالصفحات اللى بتحمّل الملف ده كانت بتنزّل ٤ ملفات خط مكررة (~١٨ كيلو). التعريف الوحيد بقى فى style.css. */
+
+/* Noto Kufi Arabic — self-hosted, was @import from Google Fonts */
+@font-face{font-family:"Noto Kufi Arabic";font-style:normal;font-weight:400;font-display:optional;src:url(/fonts/noto-kufi-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Noto Kufi Arabic";font-style:normal;font-weight:600;font-display:optional;src:url(/fonts/noto-kufi-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Noto Kufi Arabic";font-style:normal;font-weight:700;font-display:optional;src:url(/fonts/noto-kufi-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+/* خطوط التصميم الجديد — self-hosted تحت /fonts/ (OFL). لا طلبات لخطوط خارجية. */
+@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibmplexsansarabic-arabic-400.woff2) format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
+@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibmplexsansarabic-latin-400.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/ibmplexsansarabic-arabic-500.woff2) format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
+@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/ibmplexsansarabic-latin-500.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibmplexsansarabic-arabic-600.woff2) format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
+@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibmplexsansarabic-latin-600.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Reem Kufi';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/reemkufi-arabic-500.woff2) format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
+@font-face{font-family:'Reem Kufi';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/reemkufi-latin-500.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Reem Kufi';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/reemkufi-arabic-700.woff2) format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
+@font-face{font-family:'Reem Kufi';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/reemkufi-latin-700.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+
+/* ==== assets/mobile-fixes-v2.css ==== */
+/* ==========================================================================
+   arabiccontracts.com — إصلاحات واجهة الجوال (390px)
+   تدقيق 5 ديسمبر 2026 — التفاصيل في mobile-audit-2026-12-05-v2.md
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   0) الأساس: لوحة الموقع الحي + مقياس أحجام ثابت
+   الكحلي #12263A، والذهبي الوحيد #B08D57 (حدود، أزرار، زخارف).
+   الذهبي على الأبيض 3.09:1 فلا يُستخدم كنص؛ نص الروابط يبقى #826536 (5.43:1).
+   الخطوط المعتمدة: Noto Kufi Arabic + Tajawal، تُستضاف محليًا في /fonts/.
+   -------------------------------------------------------------------------- */
+
+:root{
+  --gold:#B08D57;                      /* الذهبي الوحيد */
+  --gold-l:#D4B483;                    /* درجة مشتقة، على الكحلي فقط */
+  --gold-t:#826536;                    /* نص ذهبي على خلفية فاتحة */
+  --gold-soft:rgba(176,141,87,.14);    /* تعبئة */
+  --gold-line:rgba(176,141,87,.45);    /* حدود */
+  --navy:#12263A;
+  --navy-2:#1c3a56;
+  --bg:#F7F5F0;
+  --ink:#12263A;
+  --muted:var(--muted);
+}
+
+body{
+  font-size:16px;
+}
+html:lang(ar) body{font-family:Tajawal,"Noto Kufi Arabic",system-ui,-apple-system,sans-serif}
+h3{font-size:18px}
+
+/* ===== batch 5: التايبوجرافى — h1/h2 و line-height للموبايل بس =====
+   القيم دى كانت global فكانت بتغلب ملفات التصميم من 768px وطالع:
+   h1 كان 34px ثابت مقابل clamp(1.875rem,4vw,3rem) = 30.72/40.96/48px،
+   وh2 كان 28px مقابل clamp(1.5rem,2.5vw,1.875rem) = 24/25.6/30px.
+   اتحصرت فى <=767px: المحمول زى ما هو بالحرف، ومن 768 لفوق التصميم بيسطر.
+   قياس: 390 → h1 24px قبل وبعد · 768 → 30.72px · 1280 → 48px. */
+@media (max-width:767px){
+  body{line-height:1.7}
+  h1{font-size:clamp(24px,6vw,34px);line-height:1.35}
+  h2{font-size:clamp(20px,5vw,28px);line-height:1.4}
+}
+
+/* --------------------------------------------------------------------------
+   1) هيدر الجوال: 56px + زر قائمة 44×44 + لوحة تنقل بارتفاع 48px لكل بند
+   يُطبَّق على الصفحات الثلاث (home-ds / product-blog / style)
+   -------------------------------------------------------------------------- */
+.menu-btn{
+  display:none;width:44px;height:44px;align-items:center;justify-content:center;
+  background:none;border:1px solid rgba(255,255,255,.25);border-radius:8px;
+  color:#fff;cursor:pointer;
+}
+.menu-btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+@media (max-width:860px){
+  header.top,
+  header{height:56px;padding-block:0}
+  header.top .bar,
+  header .bar{
+    height:56px;flex-direction:row;align-items:center;justify-content:space-between;
+    flex-wrap:nowrap;gap:12px;padding:0 16px;
+  }
+  .menu-btn{display:inline-flex}
+
+  header.top nav,
+  header nav{
+    position:fixed;inset-block-start:56px;inset-inline:0;z-index:39;
+    display:none;flex-direction:column;align-items:stretch;flex-wrap:nowrap;
+    gap:0;background:var(--navy);border-block-end:1px solid var(--gold-line);
+    padding:8px 16px 16px;max-height:calc(100dvh - 56px);overflow-y:auto;
+  }
+  header.top nav[data-open="true"],
+  header nav[data-open="true"]{display:flex}
+
+  header.top nav a,
+  header nav a{
+    display:flex;align-items:center;min-height:48px;margin:0;padding:0;
+    font-size:16px;font-weight:600;white-space:normal;
+    border-block-end:1px solid rgba(255,255,255,.08);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2) هيدر موحّد: حشوة جانبية 16px في كل الصفحات، وعلامة بدل الحرف §
+   -------------------------------------------------------------------------- */
+header.top .bar,
+header .bar{padding-inline:16px}
+.brand-mark{
+  flex:none;width:36px;height:36px;border:1px solid var(--gold);border-radius:50%;
+  display:grid;place-items:center;font-weight:700;font-size:15px;color:var(--gold-text);
+  background:transparent;
+}
+
+/* --------------------------------------------------------------------------
+   3) شبكة المتجر على الجوال: كارت صف أفقي مضغوط بدل عمودين بعرض 173px
+   -------------------------------------------------------------------------- */
+@media (max-width:600px){
+  #grid.lists .lg ul{grid-template-columns:1fr;gap:12px}
+
+  .card{
+    flex-direction:row;align-items:center;height:auto;
+    gap:12px;padding:12px;border-radius:12px;
+  }
+  .card .thumb{flex:0 0 88px;border:0;border-radius:8px;overflow:hidden}
+  .card .thumb img{width:88px;height:124px;aspect-ratio:auto;object-fit:cover;border-radius:8px}
+
+  .card h3{padding:0;font-size:16px;line-height:1.5}
+  .card .cd{display:none}                 /* الوصف يبقى في صفحة العقد */
+  .card .price{padding:4px 0 0;font-size:15px}
+
+  .card .row{
+    grid-template-columns:1fr auto auto;align-items:center;
+    gap:8px;padding:0;margin:0 0 0 auto;width:auto;
+  }
+  .card .btn.gold{grid-column:auto;min-height:44px;padding:0 14px;font-size:15px}
+  .card .dlink{display:none}
+
+  .save,.card .btn.lite{width:44px;height:44px;min-height:44px;padding:0;font-size:0;gap:0}
+  .save svg,.card .btn.lite svg{width:20px;height:20px}
+}
+
+/* --------------------------------------------------------------------------
+   4) الهوية اللونية: كل الذهبي يُستبدل بالمتغير --gold، وأخضر واتساب يخرج
+   الاستبدال يتم بحذف المتغيرات القديمة من home-ds.css:2
+   (--gold-l / --gold-d / --gold-t) وربطها بـ --gold أو بالشفافيات أعلاه.
+   -------------------------------------------------------------------------- */
+.wafloat{
+  width:56px;height:56px;min-height:56px;padding:0;justify-content:center;
+  border-radius:50%;background:var(--navy);border:1px solid var(--gold);color:var(--gold-text);
+  box-shadow:0 6px 18px rgba(18,38,58,.28);
+}
+.wafloat svg{width:26px;height:26px;fill:currentColor}
+.wafloat span{display:none}   /* الأيقونة فقط، بلا كلمة واتساب */
+
+/* --------------------------------------------------------------------------
+   5) الخط والمقياس: الحد الأدنى لنص الواجهة 14px على الجوال
+   -------------------------------------------------------------------------- */
+@media (max-width:600px){
+  .card .cd{font-size:14px}
+  .dlink{font-size:14px}
+  .kick,.catdesc{font-size:14px}
+  .price small{font-size:14px}
+}
+
+/* --------------------------------------------------------------------------
+   6) الأزرار العائمة: زر واحد دائري + مساحة سفلية آمنة
+   -------------------------------------------------------------------------- */
+@media (max-width:860px){body{padding-block-end:88px}}
+.totop{inset-block-end:84px;min-width:44px;min-height:44px}
+
+/* --------------------------------------------------------------------------
+   7) صفحة العقد: الشريط الثابت لا يغطي المحتوى، والزر الداخلي لا يتكرر
+   -------------------------------------------------------------------------- */
+@media (max-width:820px){
+  body{padding-block-end:84px}
+  .sticky-bar{height:64px;padding-block:8px}
+  .sticky-bar .cta{min-height:44px}
+  
+}
+
+/* --------------------------------------------------------------------------
+   8) كارت بلا غلاف: بديل كحلي بحد ذهبي بدل المساحة البيضاء
+   -------------------------------------------------------------------------- */
+.card .thumb{
+  background:linear-gradient(160deg,var(--navy),var(--navy-2));
+  border:1px solid var(--gold-line);
+}
+.card .thumb:empty{
+  display:grid;place-items:center;aspect-ratio:88/124;
+}
+.card .thumb:empty::after{
+  content:attr(data-title);color:var(--gold-text);font-size:14px;line-height:1.6;
+  padding:10px;text-align:center;
+}
+
+/* --------------------------------------------------------------------------
+   9) المعاينة: شريط أفقي بارتفاع 240px بدل صفحة A4 كاملة
+   -------------------------------------------------------------------------- */
+@media (max-width:560px){
+  .shots{
+    max-height:240px;display:flex;overflow-x:auto;overflow-y:hidden;
+    scroll-snap-type:x mandatory;gap:8px;padding-block-end:4px;
+    -webkit-overflow-scrolling:touch;
+  }
+  .shots img{scroll-snap-align:center;height:240px;width:auto;flex:none;margin:0;border-radius:8px}
+  .shots::after{display:none}
+}
+
+/* --------------------------------------------------------------------------
+   10) الفوتر: شبكة روابط عمودان، صف 44px، والبريد زر محمي
+   -------------------------------------------------------------------------- */
+@media (max-width:860px){
+  footer .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+  footer .wrap a{display:flex;align-items:center;min-height:44px}
+  footer p:nth-child(4){grid-column:1/-1;line-height:1.7;padding-block-start:16px}
+  footer{font-size:15px}
+}
+
+/* البانر الجديد للرئيسية */
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.hero-banner{padding:0!important}
+.hbanner{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 18px 40px rgba(18,38,58,.18)}
+@media (max-width:600px){.hbanner{border-radius:12px}}
+
+/* ===== مكمّلات من حزمة التصميم (دور 54) ===== */
+html.is-locked{overflow:hidden}
+@media (max-width:860px){
+  header{--hdr:64px}
+  .sticky-bar{height:72px;padding-block:10px}
+  .sticky-bar .cta{min-height:44px;display:inline-flex;align-items:center}
+  body{padding-block-end:calc(72px + env(safe-area-inset-bottom))}
+  .hero .cta-row .cta:first-child{display:none}   /* زر واحد فقط: الشريط الثابت */
+  .card .thumb{background:linear-gradient(160deg,#1c3a56,#0d1b2b);border:1px solid rgba(176,141,87,.45);display:grid;place-items:center}
+  .card .thumb img{object-fit:cover}
+  .card .thumb .cover-fallback{color:#D4B483;font:700 13px/1.5 "Noto Kufi Arabic",Tajawal,sans-serif;text-align:center;padding:8px}
+  .card{min-height:0}
+  .dlink,.card .btn.lite,.save{min-height:44px}
+}
+@media (max-width:600px){
+  .card .row{display:grid!important;grid-template-columns:1fr auto auto;gap:8px;align-items:center}
+  .card .btn.gold{min-height:44px;padding:0 16px;display:inline-flex;align-items:center;justify-content:center}
+}
+
+/* شاشات 320–359: زر الشراء بعرض السطر والأيقونتان تحته */
+@media (max-width:359px){
+  .cta-row{display:grid!important;grid-template-columns:1fr 1fr;gap:8px}
+  .cta-row .cta:first-child,.cta-row .cta.ghost{grid-column:1/-1}
+  .cta-row .save,.cta-row .wa{grid-column:auto}
+  .card .row{grid-template-columns:1fr!important}
+  .card .btn.gold{width:100%}
+  .price b{font-size:30px}
+  h1{font-size:1.55rem}
+}
+
+/* ===== منع التمرير الأفقي (قياس: scrollWidth = clientWidth) ===== */
+html{overflow-x:clip;max-width:100%}
+body{overflow-x:clip;max-width:100%}
+.skip{position:absolute!important;inset-inline-start:auto!important;left:0!important;top:0!important;
+  width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;padding:0!important}
+.skip:focus{width:auto;height:auto;clip-path:none;padding:.6rem 1rem!important;z-index:200;background:#fff;color:#000}
+img,svg,video,table{max-width:100%}
+pre,code{overflow-x:auto;max-width:100%}
+/* قائمة الجوال مغلقة افتراضيًا حتى لو .nav لها display من ملف آخر */
+@media (max-width:860px){
+  header nav,header .nav,.nav{display:none!important}
+  header nav[data-open="true"],header .nav[data-open="true"]{display:flex!important}
+  /* أهداف لمس إضافية */
+  a.logo,.logo,button.chip,.chip,.favchip,a.allpages,.allpages{min-height:44px;display:inline-flex;align-items:center}
+}
+
+
+/* ===== v2: إصلاح التمرير الأفقي المقيس (scrollWidth = clientWidth) ===== */
+@media (max-width:860px){
+  /* الرئيسية: منع min-content داخل أعمدة grid */
+  #grid, .grid{grid-template-columns:minmax(0,1fr)!important}
+  #grid.lists .lg ul, #grid .lg ul, #grid ul{grid-template-columns:minmax(0,1fr)!important}
+  .card, #grid li, .lg li{min-width:0}
+  .card *{min-width:0}
+  /* التذييل: سطر الروابط */
+  footer .wrap{grid-template-columns:minmax(0,1fr)!important}
+  footer .wrap>p, footer p{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+  /* صفحة العقد: أزرار الهيرو */
+  .hero>div{min-width:0}
+  .cta-row{display:flex!important;flex-wrap:wrap;gap:8px}
+  .cta-row .cta,.cta-row a{flex:1 1 100%;min-width:0;max-width:100%}
+  /* الشريط الثابت */
+  .sticky-bar{inset-inline:0!important;left:0!important;right:0!important;width:auto!important;max-width:100vw}
+  /* السعر لا يتقطع */
+  .price,.price b{white-space:nowrap}
+  .wrap,main,section{max-width:100%}
+}
+@media (max-width:400px){
+  .price b{font-size:28px}
+  .hero h1{font-size:1.5rem;overflow-wrap:anywhere}
+}
+@media (max-width:359px){
+  .price b{font-size:26px}
+  .hero h1{font-size:1.35rem}
+}
+
+/* ===== v3: الإصلاح المقيس بالتحديد (Main) ===== */
+@media (max-width:999px){
+  .hero{grid-template-columns:minmax(0,1fr)!important}
+  .preview-col{min-width:0}
+  .preview{max-width:100%}
+  .shots{overflow-x:auto;scroll-snap-type:x mandatory;max-width:100%}
+  .shots img{flex:0 1 auto!important;min-width:0;max-width:100%}
+}
+@media (max-width:860px){
+  #grid.lists .lg ul{grid-template-columns:minmax(0,1fr)!important}
+  #grid.lists .lg ul>li,#grid ul>li,#grid .card{min-width:0}
+  footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  footer .wrap>*{min-width:0;overflow-wrap:anywhere}
+  header .nav,header nav,.nav{display:none!important}
+  header .nav[data-open="true"],header nav[data-open="true"]{display:flex!important}
+  .menu-btn svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+}
+/* التصنيفات: أظهر الأزرار (home-ds.css كان بيخفيها بـ.hx) */
+.chip.hx{display:inline-flex!important}
+.chip.hx.emptychip{display:inline-flex!important;opacity:.45;cursor:not-allowed}
+/* التصنيفات: إخفاء الصفر نهائيًا + الأيقونة أول العنصر (يمين) */
+.chip.emptychip{display:none!important}
+.chip svg{order:-1}
+.chip.hx.emptychip{display:none!important}
+.chip.hx{flex-direction:row-reverse}
+.chip.hx{flex-direction:row!important}
+.chip svg{order:0!important}
+
+/* narrow phones (<=400px): keep the burger inside the 56px header, logo truncates instead of pushing it out */
+@media (max-width:400px){
+  header.top,header{height:56px!important;min-height:56px!important;overflow:visible}
+  header.top .bar,header .bar{height:56px!important;max-height:56px!important;flex-wrap:nowrap!important;
+    align-items:center!important;justify-content:space-between!important;gap:8px!important;padding:0 10px!important;overflow:hidden}
+  header.top .logo,header .logo{min-width:0!important;flex:1 1 auto!important;max-width:calc(100% - 56px)!important;
+    overflow:hidden!important;display:flex!important;align-items:center!important;gap:6px!important}
+  header.top .logo span,header .logo span{display:block!important;white-space:nowrap!important;overflow:hidden!important;
+    text-overflow:ellipsis!important;font-size:.82rem!important;line-height:1.15!important;min-width:0!important}
+  header.top .logo i,header .logo i{flex:0 0 auto!important}
+  header.top .menu-btn,header .menu-btn{flex:0 0 44px!important;width:44px!important;height:44px!important;
+    min-width:44px!important;min-height:44px!important;margin:0!important;align-self:center!important}
+}
+
+/* keep the floating WhatsApp button off the last lines of the page (small screens) */
+@media (max-width:600px){
+  body{padding-bottom:84px!important}
+  footer{padding-bottom:84px!important}
+}
+/* refund line: readable on the cream background */
+.refund-line{color:#3a4557!important;font-weight:600!important}
+.refund-line::before{content:"\2713";color:#1f7a4d;font-weight:700;margin-inline-end:6px}
+/* one-line trust note under the price on product pages */
+.trust-line{display:flex;align-items:center;gap:6px;font-size:14px;color:#3a4557;margin:8px 0 14px}
+.trust-line svg{flex:none;width:16px;height:16px;fill:#a08030}
+/* floating WhatsApp button yields to the buy area */
+.wafloat{transition:opacity .18s ease,transform .18s ease}
+.wafloat.wa-hide{opacity:0!important;pointer-events:none!important;transform:translateY(10px)}
+
+/* mobile footer: compact wrapped links instead of one pill per line, and the views line stays with the footer */
+@media (max-width:600px){
+  footer{padding:22px 0 16px!important}
+  body{padding-bottom:56px!important}
+  footer .wrap>p{margin:7px 0!important;font-size:13px!important;line-height:1.8!important;text-align:center!important}
+  footer .wrap>p:first-child{font-size:12px!important;opacity:.8}
+  footer .wrap>p:last-child{display:block!important;font-size:0!important;margin-top:8px!important;text-align:center!important}
+  footer .wrap>p:last-child a{display:inline!important;font-size:13px!important;min-height:0!important;line-height:2.1!important;
+    padding:1px 4px!important;border:0!important;background:none!important;border-radius:0!important;
+    text-decoration:underline!important;text-underline-offset:3px;color:#f1e3bd!important}
+  footer .wrap>p:last-child a+a::before{content:"\00b7";text-decoration:none;margin-inline-end:8px;color:rgba(241,227,189,.45)}
+  footer a{min-height:34px!important;line-height:1.8!important}
+  body>p:last-of-type{font-size:12px!important;color:#6b7280!important;text-align:center!important;margin:10px 0 0!important;padding:0 12px;line-height:1.6}
+  .totop{bottom:66px!important}
+}
+
+/* mobile footer links: two clean columns instead of an inline run */
+@media (max-width:600px){
+  footer .wrap>p:last-child{display:grid!important;grid-template-columns:1fr 1fr;gap:2px 10px!important;
+    font-size:0!important;margin-top:10px!important;text-align:center!important}
+  footer .wrap>p:last-child a{display:block!important;font-size:12.5px!important;line-height:1.9!important;
+    padding:1px 2px!important;border:0!important;background:none!important;text-decoration:underline!important;
+    text-underline-offset:3px;color:#f1e3bd!important;overflow-wrap:anywhere}
+  footer .wrap>p:last-child a+a::before{content:none!important}
+  footer .wrap>p{padding:0 10px}
+  footer{padding-bottom:22px!important}
+}
+
+@media (max-width:600px){
+  footer .wrap>p:last-child{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;
+    align-items:center!important;gap:4px 14px!important;font-size:0!important;margin-top:12px!important}
+  footer .wrap>p:last-child a{display:inline-block!important;font-size:12.5px!important;line-height:1.9!important;
+    padding:0!important;border:0!important;background:none!important;text-decoration:underline!important;
+    text-underline-offset:3px;color:#f1e3bd!important}
+  footer .wrap>p:last-child a+a::before{content:none!important}
+  body>p:last-of-type{background:#07162f!important;color:#cfd8ea!important;margin:0!important;
+    padding:10px 64px 14px!important;font-size:12px!important;text-align:center!important;line-height:1.6!important}
+  .totop{bottom:10px!important;inset-inline-start:10px!important;inset-inline-end:auto!important;
+    background:rgba(7,22,47,.9)!important;color:#f1e3bd!important;border:1px solid rgba(216,182,106,.45)!important;
+    border-radius:8px!important;padding:4px 10px!important;font-size:12px!important}
+}
+
+@media (max-width:600px){
+  footer a[href^="https://x.com/"],footer a[href^="mailto:"]{white-space:nowrap!important;display:inline-block!important;
+    overflow-wrap:normal!important;word-break:normal!important;max-width:100%}
+  footer .wrap>p:nth-child(2) a,footer .wrap>p:nth-child(3) a{font-size:12px!important}
+}
+
+/* preview link on its own row under the images, never on top of them */
+.shots{flex-wrap:wrap!important}
+.shots .allpages{flex:0 0 100%!important;order:99!important;justify-content:center!important;text-align:center;
+  margin-top:8px;text-decoration:none}
+@media (max-width:600px){ .shots img{height:210px!important} }
+
+/* preview link pinned in its own strip below the images */
+.shots{position:relative!important;padding-bottom:50px!important}
+.shots .allpages{position:absolute!important;bottom:0!important;inset-inline-start:0!important;inset-inline-end:0!important;
+  width:100%!important;justify-content:center!important;text-align:center!important;text-decoration:none;
+  background:transparent!important;border:0!important}
+
+/* contrast pass (measured on rendered pixels): lang switch, nav links, footer rights, preview zoom */
+.langsw-cur{color:#F3E3B0!important}
+.muted{color:var(--muted)}
+.rights{color:#6B5228!important}
+.shots .allpages{background:#F6F2EA!important;color:#0B1526!important;border-top:1px solid #D8B95C!important}
+
+/* v24: قائمة الجوال مقفولة افتراضيًا على كل الصفحات.
+   قاعدة style.css سطر 1026 (html body :not(#z):not(#z):is(header nav)) بمُعرِّفين كانت بتغلب قاعدة الإخفاء هنا،
+   فالقائمة كانت تظهر مفتوحة فوق الهيرو عند 390. نفس الخصوصية (مُعرِّفان) بتحسم الترتيب لصالح الإخفاء. */
+@media (max-width:820px){
+  html body :not(#z):not(#z):is(header nav:not(.open)){display:none!important}
+  /* روابط القائمة المفتوحة: اللوحة المنزلقة خلفيتها كحلية في القالبين، فالنص يفضل فاتح */
+  html body :not(#z):not(#z):is(header nav.open a){color:#D1D5DB!important}
+}
+
+/* colours that used to be inline (same values) */
+.cta2{display:inline-block;line-height:22px;padding:12px 22px;border-radius:8px;background:#D8B95C;color:#12203A;font-weight:700;text-decoration:none}
+#review-proof{margin:26px 0;padding:16px 18px;border:1px solid #D8B95C;border-radius:10px;background:#FBF8F1}
+
+/* ===== قواعد المالك ٧ ديسمبر ٨:٢٦ م ===== */
+.logo .bn,.logo span{line-height:1.55!important;overflow:visible!important;padding-block:2px!important}
+@media(max-width:1023px){#grid,#grid.lists .lg ul{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}}
+@media(min-width:1024px){#grid,#grid.lists .lg ul{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important}}
+@media(min-width:1280px){#grid,#grid.lists .lg ul{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px!important}}
+@media(max-width:1023px){html body #grid,html body #grid.lists .lg ul,html body #grid ul{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}}
+@media(min-width:1024px) and (max-width:1279px){html body #grid,html body #grid.lists .lg ul,html body #grid ul{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important}}
+@media(min-width:1280px){html body #grid,html body #grid.lists .lg ul,html body #grid ul{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px!important}}
+/* فوتر: منع قص الإيميل/السكرول الأفقي على ٣٩٠ */
+footer,footer p,footer .wrap{min-width:0!important;max-width:100%!important}
+footer a[href^="mailto:"],footer a[href*="email-protection"],footer span.__cf_email__{white-space:normal!important;overflow-wrap:anywhere!important;word-break:break-word!important;display:inline!important;max-width:100%!important}
+/* شارة الكارت: بلا أوفر فلو */
+.card .tag{position:static!important;max-width:100%!important;box-sizing:border-box;white-space:normal!important}
+
+/* ===== الطباعة: العقد يتطبع كامل على ورق ===== */
+@media print{
+  header,.sticky-bar,#lb,.lightbox,.share,.ad-slot,footer,
+  .dlwrap,.note,.cta-row,.preview,.shots,.chips,.filters,.search,
+  .menu-btn,#mnav,.trust-line,.steps,.wafloat,.totop,.revs,.offer,
+  .sortbar,.related,.recent,.fav,.favonly,.skip,.fulltext-h,
+  .share,.seo-more,.preview-col,.paynote,.ft-hint,.steps,.card,details,
+  #review-proof,.note,h1,.lead,.intro,.hero,.crumbs,
+  section:not(:has(#contract-fulltext)){display:none!important}
+  html,body{background:#fff!important;background-image:none!important;color:#000!important;display:block!important}
+  body{display:block!important;padding:0!important;margin:0!important}
+  main.wrap,main{max-width:none!important;margin:0!important;padding:0!important;width:auto!important}
+  #contract-fulltext{background:#fff!important;border:0!important;border-radius:0!important;
+    padding:0!important;margin:0!important;max-width:none!important;
+    font-size:10.5pt!important;line-height:1.62!important;color:#000!important;
+    -webkit-user-select:auto!important;user-select:auto!important}
+  #contract-fulltext h2{font-size:17pt;margin:0 0 8pt}
+  #contract-fulltext h3{font-size:12.5pt;margin:10pt 0 4pt;break-after:avoid;page-break-after:avoid}
+  #contract-fulltext p,#contract-fulltext li{orphans:3;widows:3}
+  #contract-fulltext table{width:100%!important;border-collapse:collapse!important;
+    page-break-inside:auto;break-inside:auto;font-size:9.5pt!important}
+  #contract-fulltext thead{display:table-header-group}
+  #contract-fulltext tr{page-break-inside:avoid;break-inside:avoid}
+  #contract-fulltext th,#contract-fulltext td{border:1px solid #999!important;padding:3pt 4pt!important;background:#fff!important}
+  #contract-fulltext th{background:#f2f2f2!important}
+  a{color:#000!important;text-decoration:none!important}
+  a[href]:after{content:""!important}
+  img{max-width:100%!important;page-break-inside:avoid}
+  @page{margin:16mm 12mm}
+}
+
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+/* 137: خط الجدول في العقود مش أقل من 14px على الموبايل */
+@media(max-width:640px){html body #contract-fulltext td,html body #contract-fulltext th,html body #contract-fulltext td *:not(h2):not(h3){font-size:14px!important;line-height:1.7!important}}
+/* 138: رأس الجدول يفضل ظاهر وانت بتنزل في الجدول على الديسكتوب */
+@media(min-width:900px){#contract-fulltext thead th{position:sticky;top:0;z-index:2;background:#f6f2ea!important;box-shadow:inset 0 -1px 0 #d9d2bd}}
+
+/* مهمة ١: زر واتساب العائم كان مدفونًا تحت شريط التحميل الثابت على الموبايل (٣٩٠ و٧٦٨).
+   الشريط فيه زر واتساب خاص به، فالعائم يتشال على الشاشات الصغيرة في صفحات النماذج. */
+@media (max-width:820px){
+  body:has(.dlsticky) .wafloat{display:none!important}
+}
+/* مهمة ١ (تكملة) — أمر المالك ٨ ديسمبر: شريط الكوكيز كان بيغطى الزر العائم على ٣٩٠ و١٢٨٠.
+   من ١١ ديسمبر ٢٠٢٦ الشريط بقى بطاقة فى التدفق جوه #grid على الرئيسية بس (سكربت cc-inflow
+   بيحط كلاس ccbar-inflow)، وباقى الصفحات لسه عليها شريط ثابت. فالإخفاء بقى محدود:
+   .ccbar:not(.ccbar-inflow) + @media(max-width:820px). فوق ٨٢٠px الزر بيظهر دايماً،
+   وعلى الرئيسية بيظهر على كل العروض لأن البطاقة مش فوقه. */
+@media (max-width:820px){
+  body:has(.ccbar:not(.ccbar-inflow)) .wafloat{display:none!important}
+}
+
+/* فقرة «مجانًا — بدون حساب ولا بريد»: ستايل إنلاين color:#b9c8de (فاتح) في ٧٥٧ صفحة،
+   وبرّه بلوك الهيرو الكحلي بتبقى فاتح على كريمي = ١.٥٦:١. غامق هنا. الحالة الفاتحة جوّه بلوك العنوان
+   محصورة في product-blog.css (صفحات الهيرو الكحلي بس) — مش هنا، عشان صفحات style.css هيروها فاتح. */
+.b7-free{color:#93a4bb!important}
+@supports not selector(:has(*)){
+  @media (max-width:820px){
+    .wafloat{bottom:calc(124px + env(safe-area-inset-bottom))!important}
+  }
+}
+
+/* مهمة ١ب: شريط سفلي فاضي ثابت كان بيغطي آخر المحتوى في ٣٥٣ صفحة. */
+.sticky-bar:not(:has(*)){display:none!important}
+
+/* ===== وحدات أدسنس ===== */
+.ad-slot{display:block;margin:24px 0;text-align:center;min-width:0}
+.ad-slot:empty{display:none}
+.ad-slot ins.adsbygoogle{display:block;width:100%;min-width:0}
+.ad-slot .ad-label{display:block;font-size:11px;line-height:1.6;color:#8b929a;margin:0 0 6px}
+@media (max-width:640px){.ad-slot{margin:20px 0}.ad-slot ins.adsbygoogle{width:100%!important}}
+
+/* مكان الإعلان يظهر بس لما يتحمّل إعلان فعلي، عشان مفيش فراغ في التصميم قبل موافقة أدسنس */
+.ad-slot:has(ins[data-ad-status="unfilled"]){display:none!important}
+.ad-slot:not(:has(ins[data-ad-status])){min-height:0!important;height:0!important;overflow:hidden!important}
+@supports not selector(:has(*)){.ad-slot{display:block!important}}
+
+/* رابط التخطي كان بيوسّع الصفحة 9999px لبره، فبيسمح بسكرول أفقي وفراغ على الموبايل */
+.skip:not(:focus){left:auto!important;right:auto!important;inset-inline-start:0!important;top:0!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important}
+
+/* شارة عقد / نموذج */
+.kind{display:inline-block;font-size:12px;font-weight:700;padding:2px 10px;border-radius:999px;line-height:1.8;vertical-align:middle}
+.k-contract{background:var(--surface-2);color:var(--gold-text)}
+.k-form{background:#e8eef7;color:#0a234c;border:1px solid #cfd9e6}
+.card .kind{margin:0 0 6px;font-size:11px;padding:1px 8px}
+h1 + .kind{margin:6px 0 0}
+
+/* محورا العقود والنماذج */
+.hubs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin:22px 0}
+.hubsec{border:1px solid #e3e6ea;border-radius:12px;padding:14px 16px;background:#fff}
+.hubsec h2{font-size:1.05rem;margin:0 0 8px}
+.hubn{font-size:.85rem;color:#6b7280;font-weight:400}
+.hublist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.hublist a{display:block;padding:4px 0;line-height:1.7}
+.hubcount{margin:10px 0 0;color:#4b5563}
+.hubback{margin:26px 0 0}
+@media (max-width:640px){.hubs{grid-template-columns:1fr;gap:16px}.hublist a{padding:8px 0}}
+
+/* شارة النموذج باهتة + شرائح أفقية على الموبايل */
+.k-form{background:#f3f4f6;color:#6b7280;border:1px solid #e5e7eb}
+
+footer .disc{margin:2px 0 0;font-size:12.5px;color:#8b929a}
+.ccbar{position:fixed;inset-inline:0;bottom:0;z-index:1200;background:#0a234c;color:#fff;padding:12px 14px;display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;font-size:14px;line-height:1.7;box-shadow:0 -4px 18px rgba(0,0,0,.18)}
+.ccbar a{color:#f0d9a8;text-decoration:underline}
+.ccbar button{background:#B08D57;color:#0a234c;border:0;border-radius:999px;padding:10px 22px;font-weight:700;font-size:14px;cursor:pointer;min-height:44px}
+@media (max-width:640px){.ccbar{font-size:12.5px;padding:5px 9px;gap:6px}}
+/* mob: الجداول العريضة تتظبط على الشاشة بدل ما تعمل تمرير أفقي */
+@media (max-width:640px){.ft-scroll table.ft-table.ft-wide{min-width:0;width:100%}.ft-scroll table.ft-table.ft-wide th,.ft-scroll table.ft-table.ft-wide td{min-width:0;word-break:break-word;overflow-wrap:anywhere}}
+
+
+/* ===== ac-buttons v1: نظام أزرار موحد ===== */
+.ac-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:12px;border:1px solid transparent;font:inherit;font-weight:700;font-size:15px;line-height:1.2;text-decoration:none;cursor:pointer;box-sizing:border-box;transition:background .18s ease,color .18s ease,border-color .18s ease,box-shadow .18s ease,filter .18s ease}
+.ac-btn--primary{background:linear-gradient(135deg,#d4b483,#b08d57);color:#12263A;border-color:#b08d57}
+.ac-btn--primary:hover{filter:brightness(1.07)}
+.ac-btn--secondary{background:transparent;color:#12263A;border-color:#12263A}
+.ac-btn--secondary:hover{background:#12263A;color:#f1e3bd}
+.ac-btn--ghost{background:transparent;color:#12263A;border-color:transparent;padding:10px 12px;text-decoration:underline;text-underline-offset:3px}
+.ac-btn--ghost:hover{color:#b08d57}
+.ac-btn--lg{min-height:52px;padding:14px 26px;font-size:17px;border-radius:14px}
+.ac-btn--sm{min-height:44px;padding:8px 14px;font-size:13.5px;border-radius:10px}
+.ac-btn:focus-visible{outline:3px solid #b08d57;outline-offset:2px}
+.ac-btn[disabled],.ac-btn[aria-disabled="true"]{opacity:.45;cursor:not-allowed;filter:none}
+.ac-btn.is-on{background:#12263A;color:#f1e3bd;border-color:#12263A}
+.ac-actions{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 4px}
+.card .row{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch}
+.card .row .dlink,.card .row .fav-btn{flex:1 1 0;min-width:0;min-height:44px;display:inline-flex;align-items:center;justify-content:center;text-align:center;padding:8px 10px;box-sizing:border-box}
+@media(max-width:480px){.ac-actions .ac-btn{flex:1 1 100%}}
+.fav-count{display:inline-block;min-width:20px;margin-inline-start:6px;padding:1px 6px;border-radius:999px;background:#b08d57;color:#12263A;font-size:12px;font-weight:800;text-align:center}
+@media print{header,footer,.ac-actions,.wafloat,.ccbar,.crumbs{display:none!important}}
+
+/* ac-buttons v1.1: تساوي عرض الزرين في الكارت + سطر واحد */
+.card .row{display:flex!important;gap:8px!important;flex-wrap:nowrap!important}
+.card .row>*{flex:1 1 0!important;min-width:0!important;width:auto!important}
+.card .row .fav-btn{flex-direction:row!important;white-space:nowrap!important;gap:6px!important;padding:8px 6px!important}
+.card .row .dlink{white-space:nowrap!important;padding:8px 6px!important}
+
+/* ac-buttons v1.2: شبكة عمودين متساويين لزرّي الكارت */
+.card .row{display:grid!important;grid-template-columns:1fr 1fr;gap:8px;align-items:stretch}
+.card .row>*{width:100%!important;min-width:0!important;justify-content:center;text-align:center;white-space:nowrap}
+
+/* ac-buttons v1.3: أزرار شريط النموذج على خلفية الهيرو الداكنة */
+.ac-actions .ac-btn--secondary{color:#f1e3bd;border-color:#d4b483}
+.ac-actions .ac-btn--secondary:hover{background:#d4b483;color:#12263A}
+.ac-actions .ac-btn--ghost{color:#e9d9b4}
+.ac-actions .ac-btn{min-height:46px}
+
+/* ac-text v1: تباين متن العقد — خلفية فاتحة ونص غامق */
+#contract-fulltext{background:#ffffff!important;color:#12263A!important;border-radius:14px;padding:18px 14px;border:1px solid #e3e9f2}
+#contract-fulltext h2{color:#12263A!important}
+#contract-fulltext p,#contract-fulltext li,#contract-fulltext td,#contract-fulltext th{color:#12263A!important}
+#contract-fulltext .ft-table th{background:#f1e3bd!important}
+
+/* كارت إثبات المراجعة: خلفية فاتحة داخل الهيرو الكحلي، فالنص لازم يبقى غامق */
+#review-proof,#review-proof h2,#review-proof p,#review-proof a{color:#12203A!important}
+#review-proof a{text-decoration:underline}
+
+/* تباين بلوك الملاحظة داخل الهيرو الكحلي — أمر المالك ٨ ديسمبر: ٤.٥:١ على الأقل */
+.hero .note, .hero .note p, .hero .note span, .hero .note a, .hero .note strong {color:#F3E6C8!important;-webkit-text-fill-color:#F3E6C8!important;background:none!important}
+.hero .note a{text-decoration:underline!important;text-underline-offset:3px}
+
+/* جداول العقود على الموبايل (<=640px): الجداول 3 أعمدة أو أكتر تتحول بلوكات بأسماء الأعمدة فوق كل قيمة */
+@media (max-width:640px){
+  main [data-stack]{
+    display:block!important;width:100%!important;min-width:0!important;max-width:100%!important;
+    border:0!important;border-collapse:collapse!important;
+  }
+  main [data-stack] thead{display:none!important}
+  main [data-stack] tbody{display:block!important;width:100%!important}
+  #contract-fulltext table[data-stack] tr,main table[data-stack] tr{
+    display:block!important;width:100%!important;box-sizing:border-box;
+    margin:0 0 14px!important;padding:0 0 12px!important;
+    border:0!important;border-bottom:1px solid #e6e2d8!important;
+  }
+  #contract-fulltext table[data-stack] tr td,main table[data-stack] tr td{
+    display:block!important;width:100%!important;box-sizing:border-box;
+    border:0!important;text-align:right!important;padding:4px 0!important;
+    white-space:normal!important;word-break:normal!important;overflow-wrap:break-word!important;
+  }
+  #contract-fulltext table[data-stack] tr td::before,main table[data-stack] tr td::before{
+    content:attr(data-label);display:block;
+    font-size:12px;line-height:1.5;font-weight:400;color:#6b7a8d;margin:0 0 2px;
+  }
+  #contract-fulltext table[data-stack] tr td[data-empty],main table[data-stack] tr td[data-empty]{display:none!important}
+  #contract-fulltext table[data-stack] tr td,main table[data-stack] tr td{min-height:0!important;padding:2px 0!important;line-height:1.75!important}
+  #contract-fulltext table[data-stack] tr td:empty,main table[data-stack] tr td:empty{display:none!important}
+  #contract-fulltext table[data-stack] tr .dots,main table[data-stack] tr .dots{overflow-wrap:anywhere!important}
+  main table:not([data-stack]){
+    width:100%!important;min-width:0!important;max-width:100%!important;
+    table-layout:fixed!important;
+  }
+  main table:not([data-stack]) td,
+  main table:not([data-stack]) th{
+    white-space:normal!important;word-break:normal!important;overflow-wrap:break-word!important;
+  }
+  main .ft-scroll,
+  main [style*="overflow-x:auto"]{overflow:visible!important}
+}
+
+@media (max-width:640px){ .ft-hint{display:none!important} }
+
+/* أمر المالك ٩ ديسمبر: زر واتساب العائم بيغطي نص على الموبايل (مقيس على ٣٩٠: «صيغ قانونية جاهز»،
+   «المفضلة»، «استكشف التفاصيل»). على ٦٤٠ وأقل الزر العائم يختفي وتظهر أيقونة في الهيدر جنب الشعار
+   — أيقونة بس، بدون أي رقم مكتوب في أي مكان. فوق ٦٤٠ زي ما هو بالظبط. */
+.wa-head{display:none}
+@media(max-width:640px){
+  .wafloat{display:none!important}
+  .wa-head{display:inline-flex!important;align-items:center;justify-content:center;width:44px;height:44px;
+    min-width:44px;border-radius:50%;background:#25D366;color:#fff;margin-inline-start:8px;flex:none;
+    text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.18);-webkit-tap-highlight-color:transparent}
+  .wa-head svg{width:24px;height:24px;fill:#fff;display:block}
+}
+/* أمر المالك ٩ ديسمبر: على ٦٤٠ وأقل الأيقونة خدت ٤٤px فسطر الشعار التاني «محامي عقود» بقى متزاحم
+   مع العنوان (اتقاطع رأسيًا معاه في ٥٦px). السطر التاني يتشال والعنوان يصغر درجة، والأيقونة تاخد مكانها. */
+@media(max-width:640px){
+  header .logo .bn small,header.top .logo .bn small{display:none!important}
+  header .logo .bn b,header.top .logo .bn b{font-size:14px!important;line-height:1.2!important}
+  header .logo .bn,header.top .logo .bn{line-height:1.2!important}
+}
+.wa-head:focus-visible{outline:3px solid #B08D57;outline-offset:2px}
+
+/* أمر المالك ٩ ديسمبر (أ): سطر حقوق مكرر في الفوتر (p.rights «© ٢٠٢٦ …») تحت السطر الأصلي،
+   ولونه #6B5228 على الكحلي = 2.10:1. اتأكدت إن .rights مش مستخدم في الفوتر على أي عنصر تاني:
+   ١٠٩٨ صفحة، كلها نفس السطر المكرر جوه <footer>. السلكتور محصور في الفوتر. */
+footer .rights{display:none!important}
+/* أمر المالك ٩ ديسمبر: شارة «نموذج» (.k-form) كانت #6b7280 على #f3f4f6 = 4.39:1 وحجمها 11px.
+   بقت #3d4a5c = 8.18:1، والحد الأدنى 12px. (k-contract فضلت زي ما هي: أبيض على كحلي.) */
+.k-form{background:#f3f4f6!important;color:#3d4a5c!important;border-color:#e5e7eb!important}
+.card .kind{font-size:12px!important}
+
+/* أمر المالك ٩ ديسمبر (ب): أيقونة الواتساب في الهيدر كانت 44×44 وزر القائمة 42 — الأيقونة كانت
+   أتقل بصريًا من الزر اللي جنبها. بقت 34×34 (الأيقونة الداخلية 18) ومساحة اللمس فضلت 44 عن طريق
+   ::after شفاف، فمفيش خسارة في سهولة الضغط. */
+@media(max-width:640px){
+  header .wa-head,header.top .wa-head{width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;position:relative}
+  header .wa-head svg,header.top .wa-head svg{width:18px!important;height:18px!important}
+  header .wa-head::after,header.top .wa-head::after{content:""!important;position:absolute!important;top:-5px!important;right:-5px!important;bottom:-5px!important;left:-5px!important;border-radius:50%}
+}
+
+/* first-paint rule: without this the actions row renders as a 270px flex column and then
+   collapses to a 36px inline-flex row after the page-level <style> parses (CLS 0.17-0.20
+   on contract pages). Same declaration as the inline rule, but present before first paint. */
+@media (max-width:820px){.ac-actions{display:inline-flex!important}}
+
+/* ===== AC fix 2026-12-09 (batch 2) =====
+   A) footer links: min-height 0 -> 24px so they clear the 24x24 target-size criterion at <=860px.
+      min-height has no effect on an inline box, hence display:inline-flex + align-items:center.
+      measured 390px: shortest link 14px -> 25px, links under 24px 9 -> 0, footer height 467 -> 467 (no inflation).
+      measured 1280px: 14px -> 25px, links under 24px 10 -> 0, footer height 255 -> 257.
+   B) hero CTA row: it flipped between one row (40px) and two rows (90px) twice during load
+      (.ac-actions: flex/wrap in this file vs inline-flex/nowrap!important in ac-blocks.css vs 23 page-level
+      inline styles), costing CLS 0.18 + 0.15 on every contract page. One deterministic geometry: 3 + 2,
+      equal widths, min-height reserves the final 90px so any residual flip cannot move the page.
+      measured 1280: 2 rows (3+2), row 90px, each button 206x40, labels single line, no clipping.
+   C) hero grid leak: product-blog.css sets .hero{display:grid;grid-template-columns:1.3fr .7fr} for its
+      article layout, but contract pages load that file too and have no .preview-col, leaving a 369px empty
+      column on ~37% of contract pages (12 of 32 sampled). Version B matches the pages that do not load
+      product-blog.css: content 860px centred at x=210, identical to car-lease. Version A
+      (grid-template-columns:minmax(0,860px)) was rejected: 860 at x=332, asymmetric.
+      The <link> to product-blog.css cannot be removed: it is the only file styling .lede and .clauses.
+      :has() is ignored by browsers older than Chrome 105 / Safari 15.4 / Firefox 121; those keep the empty
+      column and lose nothing else. */
+footer a{display:inline-flex;align-items:center;min-height:34px!important;line-height:1.8!important}
+@media (min-width:821px){
+  .hero .ac-actions{display:flex!important;flex-wrap:wrap!important;gap:10px!important;min-height:90px!important}
+  .hero .ac-actions .ac-btn{flex:0 0 calc(33.333% - 7px)!important;min-width:0!important}
+}
+.hero:not(:has(.preview-col)){display:block!important}
+.hero:not(:has(.preview-col))>div{max-width:860px!important;margin:0 auto!important}
+/* D) mobile footer layout (<=860px). Three defects, one block.
+      1. footer .wrap is a 2-column grid at this width, so every bare text node - the description line
+         and each «·» separator - becomes its own grid item: the description lands beside «المتجر»
+         and the separators are stranded one per row in the opposite column. Bare text nodes cannot be
+         targeted by CSS, so: block flow + font-size:0 on the wrapper hides them, and the description is
+         restored through .fdesc, which the publisher must wrap around that line of text:
+             <span class="fdesc">عقود ونماذج إدارية، نماذج وصياغة العقود</span>
+         Until that span exists the description is simply hidden on phones; nothing else changes.
+      2. The article template's link paragraph (footer .wrap > p:last-child) is styled by style.css with
+         font-size:0 + display:flex, and mobile-fixes-v2 already carried three contradictory rules for the
+         same selector (block, then grid, then flex, all !important) - the last one won, so the separators
+         stayed visible and landed at line ends. One geometry now: block flow, separators at font-size:0,
+         links restored at 13px / 26px tall.
+      3. «الموقع للبيع» is a direct child of <footer> and footer had padding:22px 0 (no inline padding), so
+         it sat flush against the screen edge and looked clipped. Now a centred block; footer gets 16px
+         inline padding. measured: link right edge 390 -> 374.
+      Why the doubled :not(#z): style.css sets
+         html body :not(#z):not(#z):is(p,li,span,a,small,label,...){font-size:17px!important}
+      which outranks every ordinary selector on the site, and the :not() chain has to sit on the target
+      element itself - put on an ancestor it does not match at all (footer is a direct child of body).
+      measured 390: builder 331 -> 216px, contract 467 -> 402px, article 1103 -> 504px, home 543 -> 587px;
+      links under 24px 0 on all four; description visible at 13px wherever the .fdesc span exists. */
+@media (max-width:860px){
+  footer{padding-inline:16px!important}
+  html body footer .wrap:not(#z):not(#z){display:block!important;text-align:center;font-size:0!important}
+  html body footer .wrap > .fdesc:not(#z):not(#z){display:block!important;font-size:13px!important;margin-bottom:6px}
+  html body footer .wrap > a:not(#z):not(#z){display:inline-block!important;font-size:14px!important;min-height:34px!important;line-height:34px!important;margin:2px 6px}
+  html body footer .wrap > p:last-child:not(#z):not(#z){display:block!important;font-size:0!important;text-align:center;gap:0!important}
+  html body footer .wrap > p:last-child:not(#z):not(#z) a{display:inline-block!important;font-size:13px!important;min-height:34px!important;line-height:34px!important;margin:2px 4px}
+  /* sitemap paragraph: an unclassed <p> that is a direct child of <footer> (not inside .wrap).
+     Its «·» separators are bare text nodes at 15px, so the last one on every line dangles at the
+     line end. Same cure as the nav above: zero the paragraph, restore the links. Excludes
+     .legal-note (real disclaimer text) and .rights (already display:none).
+     measured 390: line-end dots favorites 3->0, contract 4->0, home 2->0; disclaimer height unchanged;
+     links under 24px still 0.
+     WARNING: this hides EVERY unclassed <p> that is a direct child of <footer> at <=860px. Any new
+     footer paragraph added later (copyright line, registration number, anything) must either get a
+     class and be added to the :not() chain above, or be placed inside .legal-note - otherwise it
+     disappears on phones with no error and nobody notices.
+     */
+  html body footer > p:not(.legal-note):not(.rights):not(#z):not(#z){font-size:0!important;text-align:center}
+  html body footer > p:not(.legal-note):not(.rights):not(#z):not(#z) > a{display:inline-block!important;font-size:15px!important;min-height:34px!important;line-height:34px!important;margin:2px 6px}
+}
+/* F) the cookie bar is a <div>, so style.css's html body :not(#z):not(#z):is(...,div,...){font-size:17px!important}
+   wins over the 13.5px the bar's own script sets (not !important) - the bar grows to 108px on the pages that
+   load style.css and wraps. Two :not(#z) on the element itself gives (2,1,2) against style.css's (2,0,2).
+   measured 390: /en/about/ and /en/contact/ 108px -> 60px; padding, env(safe-area-inset-bottom) and the
+   bar's own layout untouched. The text lives in a <span class="cct">, and span is in style.css's list too,
+   so the span needs the same weight, and the button is a <button> in that list too. Without the span and
+   button the bar stays 65px; with them it lands on 60px (2 lines of 18.75 + 16 padding + 44px button). */
+html body .ccbar:not(#z):not(#z),
+html body .ccbar:not(#z):not(#z) .cct,
+html body .ccbar:not(#z):not(#z) .ccb,
+html body .ccbar:not(#z):not(#z) .cct a{font-size:13.5px!important;line-height:1.5!important}
+@media(max-width:520px){
+ html body .ccbar:not(#z):not(#z),
+ html body .ccbar:not(#z):not(#z) .cct,
+ html body .ccbar:not(#z):not(#z) .ccb,
+ html body .ccbar:not(#z):not(#z) .cct a{font-size:12.5px!important}}
+/* G) footer sitemap paragraph: at <=860px it is one inline line of links of different widths, so it wraps
+   into ragged lines of 3, 2, 2 and 1 items - measured on the home footer. One link per line, 8px apart,
+   aligned to the start edge. The same paragraph exists on contract pages (10 links) and is left alone
+   on article pages, which carry their links inside .wrap instead.
+   measured 390: home 120 -> 264px (4 -> 8 rows), contract 150 -> 332px (5 -> 10 rows), no link wraps
+   to a second line, article footer unchanged. At >=861px the paragraph gets 24px inline padding and a
+   1240px max width: right edge 1280 -> 1236, left edge 134 -> 90, footer height unchanged. */
+@media (max-width:860px){
+  html body footer > p:not(.legal-note):not(.rights):not(#z):not(#z){display:block!important;text-align:start!important}
+  html body footer > p:not(.legal-note):not(.rights):not(#z):not(#z) > a{display:block!important;width:auto!important;margin:0 0 8px!important;text-align:start!important}
+  html body footer > p:not(.legal-note):not(.rights):not(#z):not(#z) > a:last-of-type{margin-bottom:0!important}
+}
+@media (min-width:861px){
+  html body footer > p:not(.legal-note):not(.rights){padding-inline:24px!important;max-width:1240px!important;margin-inline:auto!important}
+}
+/* ===== end AC fix ===== */
+
+/* ===== زر واتساب: كبير، أخضر رسمي، ثابت وظاهر دائمًا على الموبايل والديسكتوب (طلب المالك ١٠:٢٥) ===== */
+html body .wafloat.wafloat{
+  --wab:16px;
+  display:flex!important;
+  position:fixed!important;
+  left:18px!important;
+  right:auto!important;
+  bottom:calc(var(--wab) + env(safe-area-inset-bottom,0px))!important;
+  width:60px!important;height:60px!important;
+  min-width:60px!important;min-height:60px!important;max-width:none!important;
+  padding:0!important;margin:0!important;gap:0!important;
+  border:0!important;border-radius:50%!important;
+  background:#25D366!important;
+  color:#fff!important;
+  box-shadow:0 0 0 3px #fff,0 10px 24px rgba(5,15,40,.35)!important;
+  z-index:9998!important;
+  align-items:center!important;justify-content:center!important;
+  font-size:0!important;line-height:0!important;
+  box-sizing:border-box!important;
+  transition:transform .18s ease,background .18s ease,bottom .2s ease!important;
+}
+/* ظاهر دائمًا: تحييد إخفاء wa-float.js (wa-idle / wa-nohead / floats-scrolling) وwa-hide */
+html body .wafloat.wafloat,
+html body .wafloat.wafloat.wa-idle,
+html body .wafloat.wafloat.wa-nohead,
+html body .wafloat.wafloat.wa-hide,
+html.floats-scrolling .wafloat.wafloat{
+  opacity:1!important;visibility:visible!important;pointer-events:auto!important;transform:none!important;
+}
+/* مبيغطيش عنوان: wa-float.js بيحط .wa-cover لما صندوق الزر يتقاطع مع أى h1/h2 ظاهر.
+   لازم تخصيص (٠،٣،٢) وبعد بلوك «ظاهر دائمًا» فوق عشان تكسبه.
+   (١١ ديسمبر ٢٠٢٦) كان فيه display:none هنا — وده كان بيعمل قفل دائم: coverCheck بتبدأ
+   بـ getBoundingClientRect وبترجع بدرى لو الصندوق ٠×٠، فبمجرد ما الكلاس يتزبط الصندوق
+   بيختفى من الـlayout والكلاس عمره ما بيتشال تانى لحد الـreload. الحل: نسيب الصندوق
+   مقيس (visibility:hidden بيحفظ الـlayout) ونخفيه بصرياً + نمنع اللمس. */
+html body .wafloat.wafloat.wa-cover:not(#zz):not(#zy):not(#zx){
+  opacity:0!important;visibility:hidden!important;pointer-events:none!important;
+}
+html body .wafloat.wafloat:hover,html body .wafloat.wafloat:focus-visible{background:#1EBE5D!important;transform:scale(1.06)!important}
+html body .wafloat.wafloat::before{content:none!important;display:none!important}
+html body .wafloat.wafloat svg{width:32px!important;height:32px!important;fill:#fff!important;stroke:none!important;display:block!important}
+html body .wafloat.wafloat span{display:none!important}
+/* يفضل فوق أي شريط سفلي ظاهر */
+html body:has(.ccbar:not(.ccbar-inflow)) .wafloat.wafloat{--wab:66px}
+/* (١١ ديسمبر ٢٠٢٦) الزر العائم على الصفحات اللى فيها شريط كوكيز ثابت: بيتخفى تحت ٨٢٠px بس،
+   ولما الشريط يتحوّل بطاقة جوه الشبكة (الرئيسية — كلاس ccbar-inflow) مبيتخفىش خالص.
+   السطر اللى كان برّه الميديا كويرى (0,3,2) اتشال: كان بيخفى الزر على الديسكتوب كله.
+   متخفّضش تخصيص سطر قاعدة الموبايل: الزرار محتاج display:flex لما مفيش شريط كوكيز. */
+@media (max-width:820px){
+  html body .wafloat.wafloat{display:flex!important}
+  html body:has(.ccbar:not(.ccbar-inflow)) .wafloat.wafloat{display:none!important}
+  html body:has(#ac-dlbar:not(.ac-hide)) .wafloat.wafloat{--wab:90px}
+  html body:has(#ac-dlbar:not(.ac-hide)):has(.ccbar) .wafloat.wafloat{--wab:140px}
+}
+@media (min-width:821px){
+  html body .wafloat.wafloat{width:64px!important;height:64px!important;min-width:64px!important;min-height:64px!important}
+  html body .wafloat.wafloat svg{width:34px!important;height:34px!important}
+}
+
+
+/* cookie accept button: hit area 38 */
+html body .ccbar .ccb{min-height:44px!important;height:44px!important;padding-block:0!important;box-sizing:border-box!important}
+/* touch-targets 24x24 (WCAG 2.2 AA) — cookie close, favorites checkbox, sort select */
+html body .ccbar .ccx{width:44px!important;min-width:44px!important;height:44px!important;min-height:44px!important;padding:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;font-size:20px!important;line-height:1!important;box-sizing:border-box!important}
+label.favonly{display:inline-flex!important;align-items:center!important;gap:4px!important;position:relative!important;padding:6px 2px!important;margin:-6px -2px!important;cursor:pointer!important}
+label.favonly input[type="checkbox"]{width:20px!important;height:20px!important;margin:0!important;flex:0 0 auto!important}
+#sort{min-height:38px!important;height:38px!important;box-sizing:border-box!important;padding-block:4px!important}
+
+
+
+
+/* h1 category badge must not be copied as part of the contract title */
+h1 .kind{user-select:none!important;-webkit-user-select:none!important;-moz-user-select:none!important}
+
+/* keep the bottom of the page clear of the floating WhatsApp button and the cookie bar */
+html body footer{padding-bottom:112px!important}
+html body:has(.ccbar) footer{padding-bottom:162px!important}
+html{scroll-padding-bottom:120px!important}
+html body:has(.ccbar){scroll-padding-bottom:170px!important}
+@media(min-width:821px){html body footer{padding-bottom:96px!important}html body:has(.ccbar) footer{padding-bottom:146px!important}}
+
+/* legal line under the catalog */
+.cat-legal{margin:18px 0 6px;padding:12px 14px;border:1px solid #E6E1D6;border-radius:10px;background:#FBF8F1;color:#5A5A5A;font-size:12.5px;line-height:1.7;text-align:center}
+.eb-clear{margin:0 0 10px}
+
+/* readable link colour for the clauses index (the inline contrast-pass rule painted them gold on cream) */
+html body ul.clauses a{color:#12263A!important;text-decoration:underline!important;text-decoration-color:#8A6D3B!important}
+html body ul.clauses a::after{color:#8A6D3B!important}
+/* clause-count chip in the h1 must not be copied with the title */
+h1 .ac-count{user-select:none!important;-webkit-user-select:none!important}
+
+/* F6 — صفحات الكتالوج: إخفاء زر واتساب العائم على الشاشات الصغيرة (أيقونة الهيدر موجودة) */
+@media (max-width:480px){
+  html body[data-catalog-page] .wafloat.wafloat,
+  html body[data-catalog-page] .wafloat.wafloat.wa-idle,
+  html body[data-catalog-page] .wafloat.wafloat.wa-nohead,
+  html body[data-catalog-page] .wafloat.wafloat.wa-hide,
+  html.floats-scrolling body[data-catalog-page] .wafloat.wafloat{
+    display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important;transform:none!important;
+  }
+}
+
+/* ==========================================================================
+   مراجعة بصرية ٢ — ٩ ديسمبر ٢٠٢٦
+   (١) معاينة الكارت بنسبة 620×876 + غلاف كحلي للكروت بلا معاينة
+   (٢) مسافة حقيقية حول رقم الصفحة في الترقيم
+   (٣) زرار واتساب يترفع فوق شريط التحميل الظاهر
+   ========================================================================== */
+
+/* (١) الكروت */
+html body[data-catalog-page] #grid .card .thumb{display:block!important;height:auto!important;max-height:none!important;aspect-ratio:620/876!important;overflow:hidden!important;margin:0 0 10px!important;border-radius:10px!important}
+html body[data-catalog-page] #grid .card .thumb img{width:100%!important;height:100%!important;max-height:none!important;aspect-ratio:620/876!important;object-fit:cover!important;object-position:top center!important}
+html body[data-catalog-page] #grid .card:not(:has(.thumb))::before{
+  grid-area:thumb;content:attr(data-syn);
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  width:100%;aspect-ratio:620/876;margin:0 0 10px;padding:14px 14px;box-sizing:border-box;
+  overflow:hidden;white-space:normal;border-radius:10px;
+  background:linear-gradient(160deg,#1c3a56,#0d1b2b);
+  border:1px solid rgba(176,141,87,.45);
+  color:#D4B483;font:700 15px/1.7 "Noto Kufi Arabic",Tajawal,sans-serif}
+@media (max-width:599px){
+  html body[data-catalog-page] #grid .card .thumb{display:none!important}
+  html body[data-catalog-page] #grid .card:not(:has(.thumb))::before{display:none!important}
+}
+
+/* (٢) الترقيم */
+html body .ac-pager-pos b{margin-inline:5px!important;unicode-bidi:isolate!important}
+
+/* (٣) الأشرطة */
+@media (max-width:820px){
+  body:has(#ac-dlbar:not(.ac-hide)) .wafloat{bottom:calc(50px + 96px)!important}
+}
+
+/* ===== دفعة ٩ ديسمبر: (أ) فاصل ١٦px بين شريط التحميل وشريط الكوكيز على الموبايل ===== */
+@media (max-width:900px){
+  body:has(.ccbar) #ac-dlbar{ bottom:66px !important; }
+  body:has(.ccbar):has(#ac-dlbar:not(.ac-hide)) .wafloat{ bottom:calc(66px + 96px) !important; }
+}
+/* ===== دفعة ٩ ديسمبر: (ب) جداول «بيانات العقد» تدخل جوّه الكارت عند ١٠٢٤ وفوق،
+   والسكرول الأفقي يفضل للموبايل بس ===== */
+@media (min-width:1024px){
+  #contract-fulltext .ft-scroll{ overflow-x:visible !important; }
+  #contract-fulltext .ft-scroll table.ft-table.ft-wide{
+    min-width:0 !important; width:100% !important; max-width:100% !important; table-layout:fixed !important;
+  }
+  #contract-fulltext .ft-scroll table.ft-table.ft-wide th,
+  #contract-fulltext .ft-scroll table.ft-table.ft-wide td{
+    min-width:0 !important; word-break:break-word !important; overflow-wrap:anywhere !important;
+  }
+}
+
+
+/* ===== تخطيط صفحات العقود — ٩ ديسمبر ===== */
+/* ==========================================================================
+   contract-layout.PATCH.css — 9 ديسمبر
+   (أ) ديسكتوب: الصفحة 1240 كحد أقصى، الشريط الجانبي 300px، الكارت بياخد الباقي.
+       مفيش أي قاعدة جديدة للتدرّج الغامق: هو خلفية الهيرو الأصلية زي ما هي،
+       واللي اتغيّر إن الكارت بقى بيغطي الباقي، فالغامق الظاهر بقى
+       = شريط الهيرو اللي فوق + عمود 300px + الـ32px فاصل. مفيش إعادة تلوين
+       لأي نص (الليد/النوت فضلوا على الغامق بنفس حبرهم)، والـh1 فضل بالجراديانت الذهبي.
+   (ب) موبايل: وهو شريط الكوكيز ظاهر، شريط التحميل يختفي وزر واتساب يتزحزح فوقه.
+   كل القواعد مقيّدة بـ html body:has(#contract-fulltext) — مفيش أي تسريب
+   لصفحات تانية (الرئيسية، المقالات، /en). الهيدر والناف مش ملموسين.
+   ========================================================================== */
+
+/* ---------- (أ) الديسكتوب ---------- */
+@media (min-width: 980px){
+
+  /* الصفحة أعرض، بس مش أكتر من 1240 */
+  html body:has(#contract-fulltext) main.wrap:not(#z):not(#z){
+    max-width: 1240px !important;
+  }
+
+  /* الشريط الجانبي 300px ثابت، والكارت بياخد الباقي */
+  /* :not(#z):not(#z) عشان القاعدة تكسب contract-design.css اللي بيتحمّل بعد mfv3 */
+  html body:has(#contract-fulltext) .hero > div:not(#z):not(#z){
+    grid-template-columns: minmax(0, 1fr) 300px !important;
+    column-gap: 32px !important;
+  }
+
+}
+
+@media (min-width: 1280px){
+  html body:has(#contract-fulltext) main.wrap:not(#z):not(#z){
+    max-width: 1240px !important;
+  }
+}
+
+/* ---------- (ب) الموبايل ---------- */
+@media (max-width: 640px){
+  /* شريط الكوكيز ظاهر؟ يبقى شريط التحميل يختفي — مش الاتنين فوق بعض */
+  html body:has(#contract-fulltext):has(.ccbar) #ac-dlbar:not(#z):not(#z){
+    display: none !important;
+  }
+  /* وزر واتساب: كان بيقف فوق شريط الكوكيز. اتغيّر ١٠ ديسمبر بقرار المالك — يتخفى على كل العروض
+     طول ما الشريط ظاهر. القاعدة اللى تحت هى اللى بترجّعه لما مفيش شريط كوكيز، فمتشيلهاش. */
+  html body:has(#contract-fulltext):has(.ccbar) .wafloat:not(#z):not(#z){
+    display: flex !important;
+    bottom: calc(58px + env(safe-area-inset-bottom)) !important;
+  }
+
+  /* إخفاء على ≤٦٤٠ كمان. التخصيص (3,3,2) بيغلب القاعدة اللى فوق (3,2,2) مهما كان الترتيب،
+     والـid جوه :has(#contract-fulltext) هو اللى بيدّى التلات ids. القاعدة اللى فوق ما اتلمستش
+     لأنها هى اللى بترجّع الزرار فى حالة مفيش شريط كوكيز. */
+  html body:has(#contract-fulltext):has(.ccbar) .wafloat.wafloat:not(#z):not(#z){
+    display: none !important;
+  }
+}
+
+/* الهيدر: نفس عرض الصفحة الجديد (بموافقة المالك) */
+@media (min-width: 980px){
+  html body:has(#contract-fulltext) header.top .wrap:not(#z):not(#z){
+    max-width: 1240px !important;
+  }
+}
+
+
+/* ==========================================================================
+   ad-marker.PATCH.css — ٩ ديسمبر — ماركر الإعلان الأوسط (نسخة ٣، بدون حجز مساحة)
+   يتدمج في آخر mobile-fixes-v2 (مش ستايلشيط جديد).
+   (١) الإعلان ما يعدّيش عرض الشاشة ولا 728.
+   (٢) مسافات 28/36 ديسكتوب و24/28 موبايل + 64px تحت السلوت (زر واتساب).
+   (٣) تسمية «إعلان» من غير تعديل HTML.
+   (٤) مفيش حجز مساحة: الإعلان اللي مش مليان = صفر مسافة (بما فيها الهوامش).
+   (٥) «التفاصيل» في شريط الكوكيز هدف لمس 44px من غير ما الشريط يعلا.
+   ========================================================================== */
+
+/* (١) العرض */
+.ad-slot{
+  max-width: min(100%, 728px) !important;
+  box-sizing: border-box !important;
+  margin-inline: auto;
+}
+.ad-slot ins.adsbygoogle{
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* (٢) سقف الارتفاع */
+.ad-slot{ max-height: 330px; }
+@media (max-width: 640px){ .ad-slot{ max-height: 500px; } }
+
+/* (٣) المسافات + مساحة تحت السلوت تمنع تغطية زر واتساب — على السلوت المليان بس */
+.ad-slot:has(ins[data-ad-status="filled"]){
+  margin-block: 28px 36px !important;
+}
+@media (max-width: 640px){
+  .ad-slot:has(ins[data-ad-status="filled"]){
+    margin-block: 24px 28px !important;
+    padding-bottom: 64px;
+  }
+}
+
+/* (٤) تسمية «إعلان» (عنصر .ad-label مش موجود في الصفحات) */
+.ad-slot:has(ins[data-ad-status="filled"])::before{
+  content: "إعلان";
+  display: block;
+  font-size: 11px;
+  line-height: 1.6;
+  color: #7A8794;
+  text-align: right;
+  margin: 0 0 6px;
+}
+
+/* (٥) مفيش حجز: أي سلوت مش مليان = صفر مسافة (الارتفاع من mfv3 والهوامش هنا) */
+.ad-slot:not(:has(ins[data-ad-status="filled"])){ margin-block: 0 !important; }
+.ad-slot:empty,
+.ad-slot:has(ins[data-ad-status="unfilled"]){ display: none !important; }
+
+/* (٦) «التفاصيل» في شريط الكوكيز: 47×14 → 45×49 بهوامش سالبة عشان الشريط ما يعلا */
+@media (max-width: 640px){
+  .ccbar a{
+    display: inline-block;
+    padding-block: 15px;
+    margin-block: -15px;
+    line-height: 14px;
+  }
+}
+
+/* زر واتساب على الموبايل: ٤٠×٤٠ بدل ٦٠، ومرتفع شوية فوق حرف الصفحة (طلب المالك ١٠ ديسمبر).
+   لازم أخصية (0,3,2) عشان نغلب القاعدة الأساسية html body .wafloat.wafloat (0,2,2) فوق؛
+   و--wab (اللى بيتظبط من قواعد شريط الكوكيز/التحميل) هو اللى بيرفع الزر، فمش بنلمسه هنا.
+   صفحات العقود ليها قاعدة مختلفة (display:none) فى contract-design.css. */
+@media (max-width:600px){
+  html body .wafloat.wafloat.wafloat{
+    width:40px!important;height:40px!important;min-width:40px!important;min-height:40px!important;
+    left:14px!important;
+  }
+  html body .wafloat.wafloat.wafloat svg{width:20px!important;height:20px!important}
+}
+
+/* ===== sticky header on phones (measured: header.top{position:sticky} never engaged at <=640px) =====
+   Cause: style.css sets html,body{overflow-x:hidden!important} inside @media(max-width:640px), which makes
+   body a scroll container, so the sticky header scrolled away with the page. Above 640px the same
+   html/body already resolve to overflow-x:clip and the header does stick (measured at 641/700/820/821/1280).
+   This block brings <=640px in line with the widths that already work. overflow:clip keeps the horizontal
+   containment without creating a scroll container; browsers without clip support keep the hidden fallback. */
+@supports (overflow: clip){
+  @media (max-width:640px){
+    html,body{overflow-x:clip!important}
+  }
+}
+@media (min-width:821px){
+html body .logo .bn b{line-height:19.2px!important}
+html body .logo .bn small{line-height:18px!important}
+}
+/* ==========================================================================
+   شريط الكوكيز — إصلاح «التفاصيل» (نسخة B: اللينك سطر لوحده بارتفاع كافى)
+   Cookie bar fix — variant B: keep the Details link on its own line and give
+   the bar the height that line needs. Measured 2026-12-10 08:32-08:34 EET.
+
+   الهدف: يُضاف على /assets/mobile-fixes-v2.css (ستايلشيت الصفحتين العربية
+   والإنجليزية بيحملوه أصلًا) ثم re-key للـ?v=. مفيش أى تغيير فى HTML أو JS.
+
+   الحكاية (اقرأها قبل أى تعديل على الشريط — دى مش عيب فى الشريط، دى تعارض):
+   1) حيلة قديمة فى نفس الملف، عند @media (max-width:640px):
+        .ccbar a{display:inline-block;padding-block:15px;margin-block:-15px;line-height:14px}
+      الـpadding بيدّى مساحة لمس 44px والـmargin السالب بيرجّع التخطيط زى ما هو.
+      (القاعدة دى موجودة فى mobile-fixes-v2.css وبتخدم أى .ccbar.)
+   2) وفى cookie-consent.js (السكربت اللى بيبنى الشريط ويحقن ستايله inline
+      فى <head>) القاعدة:
+        @media (max-width:420px){ .ccbar .cct{display:-webkit-box;-webkit-line-clamp:2;
+                                 -webkit-box-orient:vertical} }
+      ومعاها .ccbar .cct{overflow:hidden} على كل العروض — يعنى سقف سطرين
+      وارتفاع مقفول على سطرين (37.5px) وقص لأى زيادة.
+   3) النتيجة قبل الإصلاح: صندوق اللينك 48.8px بيتقصّ لـ33.8px (مساحة اللمس
+      الفعلية 34px مش 44)، و«التفاصيل» بتقع سطر لوحده ملزوق فى حد الشريط.
+      وفوق 640px مفيش أى توسيع أصلًا فاللينك 16px عند 1280.
+   أى حد هيعدّل الشريط بعد كده: لو رجّعت السقف (line-clamp/overflow:hidden)
+   من غير ما تشيل حيلة الـpadding السالب، العيب بيرجع تانى. ولو شلت الحيلة
+   لازم تدّى اللينك مساحة لمس 44px بطريقة تانية (padding هنا بالظبط).
+
+   المقاسات بعد الإصلاح (headless, 4 حالات مقيسة):
+     390px: الشريط 70px · اللينك 45x44.8 · مساحة اللمس 45px · مفيش قص
+     414px: نفس الأرقام
+     320px: نفس الأرقام (وكان بيقطع نص اللينك قبل الإصلاح)
+     1280px: الشريط 60px · مساحة اللمس 50px (كانت 17px)
+   والـpadding-bottom بتاع body بيتحدّث تلقائيًا من ResizeObserver فى السكربت.
+   ========================================================================== */
+
+/* السقف والقَص بيتشالوا عشان الـ15px بتوع حيلة الـpadding تبقى ظاهرة وتشتغل */
+html body .ccbar .cct{overflow:visible!important;-webkit-line-clamp:none!important;height:auto!important}
+
+/* نفس حيلة الـpadding القديمة بس بـline-height:inherit عشان اللينك يقعد على سطر النص */
+html body .ccbar .cct a{display:inline-block!important;line-height:inherit!important;
+  padding-block:13px!important;margin-block:-13px!important}
+
+/* على الموبايل: 20px تحت اللينك عشان مساحة اللمس تقعد جوه الشريط ومفيش underline بره الحد */
+@media (max-width:640px){
+  html body .ccbar{padding-bottom:calc(20px + env(safe-area-inset-bottom))!important}
+}
+
+/* فوق 640px النص سطر واحد؛ 14px حشو = 44px مساحة لمس */
+@media (min-width:641px){
+  html body .ccbar .cct a{padding-block:14px!important;margin-block:-14px!important}
+}
+/* ==========================================================================
+   أيقونات «ماذا تحتاج؟» — a.pk-opt  (صفحات /legal/ — ٥٣ صفحة × ٢ لينك)
+   Package-option icons: size, layout, label stack, colour, one marker, underline.
+   Measured 2026-12-10 08:47-08:57 EET · headless · 320/390/414/1280.
+
+   الهدف: يُضاف على /assets/mobile-fixes-v2.css (ستايلشيت الصفحات كلها) ثم re-key.
+
+   العيب اللى بيعالجه:
+   <ul class="pk-list"><li><a class="pk-opt" href="wa.me/…">
+     <svg viewBox="0 0 64 64" aria-hidden="true">…</svg>
+     <span>أريد صياغة عقد<small>عقد جديد حسب حالتك</small></span></a></li></ul>
+
+   الـ<svg> من غير width/height ومن غير كلاس ومفيش أى قاعدة بتحدد مقاسه
+   (الموجود بس img,svg,video,table{max-width:100%})، فبياخد عرض الحاوية:
+   240px عند 320 · 310px عند 390 · 334px عند 414 · 960px عند 1280.
+   واللينك نفسه ارتفاعه ٥٠–٦٣px، فالأيقونة كانت بتطلع ٧× ارتفاع اللينك.
+
+   الضرر المقيس (مش تغطية نص — اتقاس بالـrects ومفيش نص مغطى):
+   ١) مربع أسود ٣١٠/٩٦٠px لأنه مفيش fill.
+   ٢) مساحة فاضية ارتفاعها ٣١٠–٩٦٠px فوق كل لينك، وكلها كانت بتفتح واتساب
+      (عنصر قابل للضغط بره صندوق اللينك).
+   ٣) طول الصفحة: 3,900→3,307 عند 390 · 4,463→2,570 عند 1280.
+
+   اللون: #25D366 = rgb(37,211,102) — نفس لون زرار واتساب فى الهيدر
+   (header .wa-head خلفيته rgb(37,211,102) والأيقونة جواه بيضاء). مفيش لون جديد.
+   شرط الإزالة: اللون ده مربوط بزرار واتساب فى الهيدر — لو لونه اتغيّر،
+   غيّر الرقم هنا معاه أو شيل السطر. ممنوع يفضل !important على لون من غير
+   سبب مكتوب جنبه ومتى يتشال.
+
+   علامة واحدة لكل بند (اتأكد ١٠/١٢): النقطة • مش &bull; مكتوبة فى الـHTML —
+   الـHTML فيه صفر حرف • وصفر &bull;. دى ::marker حقيقية من list-style:disc
+   على <li> جوه <ul class="pk-list">. يعنى الإصلاح CSS على الـ٥٣ صفحة،
+   مش تعديل HTML. اتأكد على الـ٥٣: كلهم <ul class="pk-list"><li><a class="pk-opt">،
+   و٢ لينك بالظبط فى كل صفحة، والعناوين اثنين بس: «أريد صياغة عقد» و«أريد مراجعة عقد».
+
+   الوصف مش مسطّر (اتقاس): text-decoration:none على <small> مش بينفع — الزخرفة
+   بتتوارث من <a> للعناصر اللى جواه ومينفعش تتلغى من عنصر ابن (computed بيقول
+   none والخط لسه بيتـرسم). الحل: نشيل الunderline من <a> ونحطه على ::first-line
+   بتاع السبان، فالوصف (سطر تانى) ميلوش علاقة بيه.
+   و::first-line مابيشتغلش على flex container — عشان كده السبان display:block
+   مش flex column. والـinline-block/atomic مش حل هنا: جوه flex item بيتحول block
+   فبيرجع يتوارث الزخرفة.
+
+   ملاحظة: الحاوية inline-flex عشان اللينك يفضل بحجم محتواه — لو بقى flex
+   بلوكى هيمد على عرض الصفحة والمساحة الفاضية حواليه هتبقى قابلة للضغط.
+   ========================================================================== */
+
+html body a.pk-opt{display:inline-flex!important;align-items:flex-start!important;gap:8px!important;
+  text-decoration:none!important}
+
+/* الأيقونة على مقاس سطر العنوان، مش على مقاس الكتلة.
+   margin-top:4px = تمركز بصرى مضبوط (أيقونة ٢٠px جنب سطر عنوان ١٩px). */
+html body a.pk-opt > svg{width:20px!important;height:20px!important;flex:0 0 20px!important;
+  margin-top:4px!important;fill:#25D366!important;stroke:none!important;color:#25D366!important}
+
+/* العنوان فوق والوصف تحته، والعنوان بس هو المسطّر.
+   شرط خفى: الـunderline على أول سطر بس. طول ما العنوان سطر واحد ده = العنوان
+   بالظبط (اتقاس titleLines=1 عند 280/300/320/390/414/1280، والعناوين اثنين
+   ثابتين على الموقع: «أريد صياغة عقد» و«أريد مراجعة عقد»).
+   لو العنوان لفّ على أكتر من سطر — عرض أضيق من ٢٨٠ أو خط أكبر (زووم أو إعداد
+   خط كبير فى النظام) — السطر التانى مش هيتسطّر والعنوان هيبان مقطوع من نصه.
+   ساعتها الحل هو لف العنوان فى عنصر ويبقى الـunderline عليه، مش تعديل
+   الـ::first-line. */
+html body a.pk-opt > span{display:block!important;min-width:0!important}
+html body a.pk-opt > span::first-line{text-decoration:underline!important}
+html body a.pk-opt > span > small{display:block!important;text-decoration:none!important}
+
+/* العلامة الوحيدة = الأيقونة: نشيل نقطة <li> (marker حقيقى، مش &bull; فى الـHTML) */
+html body ul.pk-list > li{list-style:none!important}
+/* ac-bottom-stack: single source of truth for the page bottom.
+   --ccbar-h : owned by cookie-consent.js (cookie bar height, 0 when dismissed)
+   --dlbar-h : owned by dl-track.js (#ac-dlbar height, 0 when hidden)
+   --wab     : floating WhatsApp button offset
+   Both max() floors are real, not leftovers:
+     18px = the float resting offset when no bar is on screen
+     96px = the float is 40-56px tall, so the last content line must clear it
+   The 12px is the only free value: breathing room, not an element measurement. */
+:root{--ccbar-h:0px;--dlbar-h:0px}
+body{padding-bottom:max(96px, calc(var(--ccbar-h) + var(--dlbar-h) + 12px))!important}
+@media (max-width:820px){
+  html body:has(.ccbar) .wafloat.wafloat{--wab:max(18px, calc(var(--ccbar-h) + 6px))!important}
+}
+
+/* الخط الإنجليزى للـ45 صفحة — مقصوص على lang=en، ما بيلمسش العربية.
+   تحط فى آخر /assets/mobile-fixes-v2.css. مقيس على 45/45 صفحة، عرض 1280. */
+html:lang(en) body{font-family:"Inter","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif!important}
+html:lang(en) h1,html:lang(en) h2,html:lang(en) h3,html:lang(en) h4,html:lang(en) .price b,html:lang(en) .sticky-bar b{font-family:"Source Serif 4",Georgia,"Times New Roman",serif!important}
+
+/* إصلاحات الرئيسية العربية — مقيسة على اللايف 2026-12-10، عرض 390 و1280.
+   تحط فى آخر /assets/mobile-fixes-v2.css (الملف اللى الصفحة بتحمّله أصلًا). */
+
+/* 1) اتشال 10 ديسمبر 13:50 — السطر ده كان بيكسر الأزرار:
+      html[lang="ar"] .ac-dl .ac-btn span{white-space:nowrap!important}
+      السطر بيجبر العنوان الفرعى على سطر واحد 133px جوّه أزرار 129–154px، فالنص
+      يطلع بره الصندوق: over = 5/10px فى زر PDF بالهيرو و13/18px فى كتلة آخر
+      الصفحة، عند 390 و1280. رجعنا للحالة اللى قبلها (الأزرار 82/112/136px،
+      over = 0). الإصلاح الصح يتبنى من جديد جوه contract-design.css. */
+
+/* 2) لينك "أي عقد أحتاج؟ دليل يربط حالتك…" فى الهيرو: مساحة اللمس كانت 15px بس.
+      بقت 40px، وصفر سكرول أفقى. */
+html[lang="ar"] a[href="/which-contract.html"]{display:inline-block;padding-block:.6rem;padding-inline:.25rem;line-height:1.4}
+
+/* شريط شرائح التصنيفات: السحب بالإصبع شغال، وشريط التمرير الأفقى مش باين (طلب المالك ١٠ ديسمبر). */
+.chips{scrollbar-width:none;-ms-overflow-style:none}
+.chips::-webkit-scrollbar{display:none;height:0;width:0}
+.chips::-webkit-scrollbar-thumb{background:transparent}
+
+/* شريط الكوكيز مش بيغطى المحتوى: الصفحة بتحجز مساحة بقدر ارتفاع الشريط طول ما هو ظاهر.
+   --ccbar-h بيتحط من cookie-consent.js وبيرجع 0px بعد الموافقة، فالمساحة بتتشال فورًا.
+   الأزرار فضلت 44px (حد اللمس) — الحل مساحة مش تصغير. */
+html body:has(.ccbar) footer{margin-bottom:0}
+
+/* v15 (١١ ديسمبر) — زرار «موافق» كحلى على كل الصفحات (كان دهبى #B08D57 / #d8b85c).
+   :not(#z):not(#z) عشان يغلب قواعد cc-buttons.css اللى وزنها ٢ ID + !important */
+html body .ccbar .ccb:not(#z):not(#z){background:#12263A!important;color:#fff!important}
+
+/* --- v18: فوتر الموبايل — عمودين لصف اللينكات + تشذيب المساحة السفلية ---
+   العمودين على p.lh-links بس (div.wrap زى ما هو). المساحة السفلية كانت 162px
+   (112px + 50px لشريط الكوكيز) — نزلت لـ76px اللى بيسيب مساحة الزرار العائم
+   من غير ما يغطى أى لينك زيادة. */
+@media (max-width:700px){
+  footer p.lh-links{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:0 8px!important;align-items:center!important}
+  footer p.lh-links>*{width:auto!important;min-width:0!important;flex:0 1 auto!important}
+  footer p.lh-links>*:not(:last-child)::after{content:none!important}
+  html body footer{padding-bottom:76px!important}
+  html body:has(.ccbar) footer{padding-bottom:76px!important}
+}
+
+/* nm-touch-44: أهداف لمس ٤٤px على الموبايل — padding بس، بدون تغيير display ولا min-height على <a> */
+@media (max-width:700px){
+  footer .lh-links a{padding-block:11px}
+  .share.wrap>button{padding-block:10px}
+}
+
+/* ١١ ديسمبر: سطر الحقوق .rights كان مخفى بـdisplay:none!important، والنتيجة إن
+   ٢٣٨١ صفحة مفيهاش سطر حقوق ظاهر خالص (لأن .rights هو النسخة الوحيدة فيها). بيرجع يبان
+   بنفس لون نص الفوتر #D7E0EE: 11.57:1 على #12263A و10.54:1 على #0C2A5B، بدل 2.10:1 بلونه القديم. */
+footer .rights{display:block!important;color:#D7E0EE!important}
+
+/* أمر المالك ١١ ديسمبر: أهداف اللمس. رفع اللينكات block لـ٤٤×٤٤.
+   الأزرار (.ac-btn/.ac-pager-btn والشرائح) مش هنا: cc-buttons.css بيوسّع منطقة اللمس لـ٤٤
+   بـ::after من غير ما يكبّر الشكل (36–40 بصريًا / 44 لمس)، ورفع min-height كان هيحرّك الكروت.
+   لينكات الجمل جوه الفقرات مستثناة (WCAG 2.5.8).
+   الخصوصية بـ٣×:not(#z) لأن الملف فيه قاعدة فوتر بـ:not(#z):not(#z) بتغلب أى حاجة أقل. */
+@media (max-width:820px){
+html body li>a[href]:not(#z):not(#z):not(#z){display:flex!important;align-items:center!important;min-height:44px!important}
+html body footer a:not(#z):not(#z):not(#z),html body p.en-switch a:not(#z):not(#z):not(#z),html body p.siteindex a:not(#z):not(#z):not(#z){
+ display:inline-block!important;min-height:44px!important;line-height:44px!important}
+html body .share a:not(#z):not(#z):not(#z),html body .nx-calc a:not(#z):not(#z):not(#z),html body .nmx-rest a:not(#z):not(#z):not(#z),html body .nmx-map a:not(#z):not(#z):not(#z),
+html body a.all:not(#z):not(#z):not(#z),html body p.alt2 a:not(#z):not(#z):not(#z){
+ min-height:44px!important;min-width:44px!important;display:inline-flex!important;
+ align-items:center!important;justify-content:center!important}
+html body .ac-tmap-hd button:not(#z):not(#z):not(#z),html body summary.nmx-more:not(#z):not(#z):not(#z){
+ min-height:44px!important;min-width:44px!important;display:inline-flex!important;align-items:center!important}
+}
+
+/* ===== ١٣ ديسمبر ١١:١٥ — إصلاح الفوتر المشترك (أمر المالك) =====
+   ١) بين ٦٠١ و٨٦٠ كانت لينكات الفوتر بـfont-size:0: القاعدة العامة بتصفّر .wrap
+      والقواعد اللى بترجّع المقاس مقيّدة بـp:last-child و<a> المباشر بس، فسطر
+      «الدعم والتواصل / راسلنا على واتساب / تابعنا على X» كان بيختفى تمامًا.
+   ٢) تراكب النص: قاعدة ٤٤px كانت بتحطّ line-height:44px على <a> جوّه <p> ارتفاع سطره ٢٤.٥px،
+      فالسطر يتكبّر ٥٠px ويغطى السطر اللى بعده. الحل: نفس هدف اللمس ٤٤px بـmin-height
+      بدون تغيير line-height. */
+@media (max-width:860px){
+  html body footer .wrap > p > a:not(#z):not(#z):not(#z){display:inline-flex!important;align-items:center!important;font-size:14px!important;line-height:1.5!important;min-height:34px!important;margin:2px 6px}
+  html body footer a:not(#z):not(#z):not(#z):not(#z){line-height:1.5!important}
+  html body footer .wrap > p:not(:last-child):not(#z):not(#z):not(#z){font-size:14px!important;line-height:1.5!important}
+}
+@media (max-width:820px){
+  html body footer a:not(#z):not(#z):not(#z):not(#z){display:inline-flex!important;align-items:center!important;min-height:44px!important;line-height:1.5!important}
+}
+/* ٣) سطر «نماذج مرتبطة»: #6b7280 على الكحلى #12263A = 3.18:1. بقى #D7E0EE = 11.57:1.
+      الدهبى #D4B483 نفسه على نفس الكحلى = 7.81:1 (سليم) فما اتغيّرش. */
+body > p[style*="max-width:56rem"]{color:#D7E0EE!important}
+
+/* ١٣ ديسمبر ١١:٢٤ — «كلمتين ملزوقين»: كان الفاصل «·» مخفى بـfont-size:0 فالكلمات التزقت
+   (قانونيةمصرية / الموقعالرئيسى). الحل: مسافة حقيقية بين لينكات الفوتر + إرجاع نص الفقرات
+   اللى كان بيتصفّر (سطر خريطة الموقع وفقرة /packs/) بدل ما يختفى خالص. */
+@media (max-width:860px){
+  html body footer a:not(#z):not(#z):not(#z):not(#z){margin-inline:5px!important}
+  html body footer > p:not(.rights):not(#z):not(#z):not(#z){font-size:14px!important;line-height:1.6!important}
+}
+
+/* ===== ١٣ ديسمبر ٣:٢٧م — جولة التصميم: ٣ بنود ===== */
+/* ١) سطر الكوكيز على /en/ كان مقطوع: النص nowrap جوّه بار بعرض ٢٣٣px (scrollWidth 392).
+      الحل: يلتفّ على سطرين، والبار يطول بدل ما يقص. */
+html body .ccbar:not(#z):not(#z) .cct{white-space:normal!important;overflow-wrap:anywhere!important;line-height:1.45!important}
+html body .ccbar:not(#z):not(#z){max-height:none!important;height:auto!important;align-items:center!important}
+/* ٢) زرار واتساب فى الهيدر ٣٦×٣٦ ← ٤٤×٤٤ على كل الصفحات */
+.wa-head{width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important}
+.wa-head svg{width:24px!important;height:24px!important}
+/* ٣) الشيبس ٤٤px كهدف لمس (كان ٤٠ على الرئيسية و٣٢ فى مواضع) */
+html body .chip:not(#z):not(#z){min-height:44px!important}
+
+/* ==== assets/ac-blocks.css ==== */
+/* ==== blocks moved out of assets/dl-track.js ====
+   They were injected as <style> after first paint, which shifted
+   .ac-actions (CLS). Same rules, same scope, loaded before paint. */
+/* -- ac-dlbar-css -- */
+@media (max-width:820px){.dlsticky{display:none!important}.wafloat{display:none!important}#ac-dlbar{position:fixed;right:0;left:0;bottom:0;z-index:9990;display:flex;gap:8px;align-items:center;direction:rtl;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid #E4E0D6;box-shadow:0 -6px 18px rgba(0,0,0,.16);transition:transform .2s ease}#ac-dlbar.ac-hide{transform:translateY(115%)}#ac-dlbar .ac-dl-main{flex:1;display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;border-radius:10px;background:linear-gradient(135deg,#D8B95C,#C9A94E);color:#12263A;font-weight:800;font-size:15.5px;line-height:1.1;text-decoration:none}#ac-dlbar .ac-dl-main svg{width:21px;height:21px;fill:none;stroke:#12263A;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}#ac-dlbar .ac-dl-main span{display:flex;flex-direction:column;align-items:center;line-height:1.15}#ac-dlbar .ac-dl-main small{font-weight:600;font-size:11px;line-height:1.2;opacity:.75;margin-top:2px}#ac-dlbar .ac-dl-alt{flex:none;display:flex;align-items:center;justify-content:center;width:56px;min-height:52px;border-radius:10px;border:1px solid #12263A;color:#12263A;font-weight:800;font-size:13px;line-height:1;text-decoration:none;background:#fff}#ac-dlbar .ac-dl-wa{flex:none;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:#25D366}#ac-dlbar .ac-dl-wa svg{width:30px;height:30px;fill:#fff}}@media (min-width:821px){#ac-dlbar{display:none}}
+
+/* -- ac-herocta-css -- */
+#ac-herocta{display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;margin:14px 0 0;padding:10px 18px;
+border-radius:12px;background:linear-gradient(135deg,#D8B95C,#C9A94E);color:#12263A;text-decoration:none;
+font-weight:800;font-size:16px;line-height:1.15;box-shadow:0 10px 26px -16px rgba(0,0,0,.55)}
+#ac-herocta svg{width:21px;height:21px;fill:none;stroke:#12263A;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+#ac-herocta span{display:flex;flex-direction:column;align-items:center;line-height:1.15}
+#ac-herocta small{font-weight:600;font-size:11.5px;opacity:.75;margin-top:2px}
+@media (min-width:821px){#ac-herocta{display:inline-flex;min-height:50px;padding:0 26px;margin:16px 0 0}}
+.ac-actions .ac-btn svg{flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ac-actions .fav-ic{display:none!important}
+.ac-actions+.kind{margin-inline-start:10px!important;vertical-align:middle!important}
+@media (max-width:820px){
+.ac-actions{display:inline-flex!important;flex-wrap:nowrap!important;gap:8px!important;margin-top:14px!important;vertical-align:middle!important}
+.ac-actions .ac-btn{flex:0 0 36px!important;width:36px!important;min-width:36px!important;max-width:36px!important;height:36px!important;min-height:36px!important;max-height:36px!important;padding:0!important;line-height:0!important;gap:0!important;border-radius:9px!important;justify-content:center!important;overflow:hidden!important}
+.ac-actions .ac-btn svg{width:18px!important;height:18px!important}
+.ac-actions .ac-btn--ghost{background:#fff!important;border:1px solid #d8dee8!important;color:#12263A!important;text-decoration:none!important}
+.ac-actions .fav-txt{display:none!important}
+}
+@media (min-width:821px){
+.ac-actions .ac-btn svg{width:17px!important;height:17px!important}
+.ac-actions .ac-btn{padding-left:12px!important;padding-right:12px!important;gap:6px!important}
+}
+
+/* -- ac-chips-css -- */
+.ac-chips-more{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 16px;margin:0 0 10px;
+border-radius:999px;border:1px solid #B08D57;background:#fff;color:#12263A;
+font-weight:700;font-size:13.5px;line-height:1;cursor:pointer}
+.ac-chips-more:hover{background:#F7F5F0}
+.ac-chips-more svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transition:transform .18s}
+.ac-chips-more[aria-expanded="true"] svg{transform:rotate(180deg)}
+
+/* زرار إغلاق شريط التحميل (#ac-dlbar) — على اليمين في RTL */
+#ac-dlbar .ac-dl-x{order:-1;flex:none;display:flex;align-items:center;justify-content:center;width:40px;height:44px;border:0;background:transparent;color:#12263A;opacity:.6;cursor:pointer;padding:0;border-radius:10px}
+#ac-dlbar .ac-dl-x svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+#ac-dlbar .ac-dl-x:hover,#ac-dlbar .ac-dl-x:focus-visible{opacity:1;background:#F3EFE4}
+#ac-dlbar.ac-dl-off{transform:translateY(115%);opacity:0;pointer-events:none}
+#ac-herocta[hidden]{display:none!important}
+
+/* الكتالوج: سلوت الإعلان آخر الصفحة بيتقفل لما جوجل تقول إنه فاضي.
+   القاعدة دي كانت في style.css بس، والكتالوج مش بيحمّله. */
+/* سلوت إعلان فاضي مياخدش مساحة — قاعدة واحدة للموقع كله (الكتالوج وغيره) */
+.ad-slot:has(ins[data-ad-status="unfilled"]){display:none!important}
+.ad-slot:not(:has(ins.adsbygoogle)){min-height:0!important;height:0!important;overflow:hidden!important}
+
+/* زرار الهيرو: style.css فيها قاعدة وزنها آي‌ديّين
+   html body :not(#z):not(#z):is(...){font-size:17px!important;line-height:1.8!important}
+   فبتغلب #ac-herocta رغم إنه آي‌دي. تكرار الآي‌دي بيدّي وزن أعلى. */
+#ac-herocta#ac-herocta#ac-herocta{font-size:16px!important;line-height:1.15!important}
+#ac-herocta#ac-herocta#ac-herocta span{font-size:16px!important;line-height:1.15!important}
+#ac-herocta#ac-herocta#ac-herocta small{font-size:11.5px!important;line-height:1.2!important}
+
+/* الكارتين في .ac-dl: نفس المقاس ونفس سطر الشرح — القاعدة اللي فوق بتفرض 16px/11.5px على زر Word
+   فبيبقى أكبر من زر PDF وبيلف سطره الصغير على 1280. التخصيص ده داخل .ac-dl بس (٣ معرفات + كلاس
+   فبيغلب قاعدة الـ٣ معرفات)، وبيسيب أي #ac-herocta بره .ac-dl زي ما هو. */
+.ac-dl #ac-herocta#ac-herocta#ac-herocta{font-size:15px!important;line-height:1.2!important}
+.ac-dl #ac-herocta#ac-herocta#ac-herocta span{font-size:15px!important;line-height:1.2!important}
+.ac-dl #ac-herocta#ac-herocta#ac-herocta small{font-size:10.5px!important;line-height:1.3!important}
+
+/* -- ac-dl-css: بلوك التحميل الموحّد (هيرو + آخر الصفحة) -- */
+.ac-dl{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch;margin:16px 0 0}.ac-dl .ac-btn,.ac-dl #ac-herocta{display:inline-flex!important;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px!important;margin:0!important;border-radius:12px!important;font-size:16px!important;font-weight:800;text-decoration:none;line-height:1.15!important;flex:1 1 0;min-width:180px;max-width:280px;box-sizing:border-box}.ac-dl .ac-btn svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}.ac-dl #ac-herocta svg{stroke:#12263A}.ac-dl .ac-btn span{display:flex;flex-direction:column;align-items:center;line-height:1.15}.ac-dl .ac-btn small{font-weight:600;font-size:11.5px;opacity:.78;margin-top:2px}.ac-dl .ac-btn--primary{background:linear-gradient(135deg,#D8B95C,#C9A94E);color:#12263A;border:0}.ac-dl .ac-btn--secondary{background:#12263A;color:#fff;border:0}.ac-dl--end{max-width:56rem;margin:18px auto 10px;padding:0 16px}@media(max-width:560px){.ac-dl .ac-btn,.ac-dl #ac-herocta{flex:1 1 100%;max-width:none;min-width:0;min-height:48px}}
+
+/* -- ac-actions-v2: صف أدوات النموذج (أيقونات على الموبايل) -- */
+.ac-actions--v2{gap:10px}
+.ac-actions--v2 .ac-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px}
+.ac-actions--v2 .ac-btn .ac-ic{width:18px;height:18px;flex:none}
+@media (min-width:821px){.ac-actions--v2 .ac-btn{min-height:40px!important;height:40px!important}}
+@media (max-width:820px){
+.ac-actions--v2 .ac-btn{flex:0 0 44px!important;width:44px!important;min-width:44px!important;max-width:44px!important;height:44px!important;min-height:44px!important;max-height:44px!important;padding:0!important;border-radius:11px!important;overflow:visible!important}
+.ac-actions--v2 .ac-btn .ac-ic{width:20px;height:20px}
+.ac-actions--v2 .ac-txt{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important}
+}
+
+/* -- ac-builder-cta: زر «املأ العقد أونلاين» في صفحات العقود المصدر -- */
+.ac-builder-cta{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;margin:10px 0 0;padding:0 18px;border:1px solid #B08D57;border-radius:12px;background:#fff;color:#12263A;font-weight:700;font-size:14.5px;line-height:1.2;text-decoration:none}
+.ac-builder-cta:hover,.ac-builder-cta:focus-visible{background:#F7F5F0}
+.ac-builder-cta svg{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:560px){.ac-builder-cta{width:100%;min-height:44px}}
+/* -- ac-bbar: شريط مدخل المنشآت في الكتالوج + سطر المصدر في المنشئ -- */
+.ac-bbar{margin:14px 0 0;padding:10px 14px;border:1px solid #E4E0D6;border-radius:12px;background:var(--surface);font-weight:600;font-size:14px;line-height:1.9;color:var(--text)}
+.ac-bbar a{color:var(--gold-text);font-weight:800;text-decoration:none;white-space:nowrap}
+.ac-bbar a:hover{text-decoration:underline}
+.ac-bbar-src{margin:6px 0 0;font-weight:600;font-size:13.5px;line-height:1.8;color:var(--muted)}
+.ac-bbar-src a{color:#8A6D2F;font-weight:800;text-decoration:none}
+
+/* -- kind-badge: شارة نوع المستند جنب العنوان -- */
+.hero h1 .kind,h1>.kind{font-size:13px;line-height:1.5;vertical-align:middle;margin-inline-start:10px;padding:2px 9px;border-radius:999px;white-space:nowrap}
+@media (min-width:821px){.hero h1 .kind,h1>.kind{font-size:14px}}
+/* kind-badge inside gradient-clipped h1: restore fill + size (h1 * is 32/40px !important in style.css) */
+html body :not(#z):not(#z):is(h1>.kind){font-size:13px!important;-webkit-text-fill-color:currentColor!important;background-clip:border-box!important;-webkit-background-clip:border-box!important}
+@media (min-width:821px){html body :not(#z):not(#z):is(h1>.kind){font-size:14px!important}}
+
+/* -- a11y+palette: :visited بلون ثابت + كلاس لينكات بدل الأنماط المضمّنة -- */
+.popular a:visited,#grid a:visited,.ac-link:visited{color:var(--gold-text)}
+.ac-link{color:var(--gold-text);font-weight:700;text-decoration:none}
+.ac-link:hover,.ac-link:focus-visible{text-decoration:underline}
+/* -- chips: أعمدة مستوية (٦ ديسكتوب واسع / ٤ ديسكتوب / ٣ تابلت) — سكرول الموبايل زي ما هو -- */
+@media (min-width:1180px){.chips>.chip{flex:0 0 calc(16.666% - 6px)!important;min-width:0!important;justify-content:center!important;text-align:center!important}}
+@media (min-width:821px) and (max-width:1179px){.chips>.chip{flex:0 0 calc(25% - 6px)!important;min-width:0!important;justify-content:center!important;text-align:center!important}}
+@media (min-width:641px) and (max-width:820px){#main>.chips>.chip{flex:0 0 calc(33.333% - 6px)!important;min-width:0!important;justify-content:center!important;text-align:center!important}}
+/* -- الفلتر: مسافة أقل بين عنوان الكتالوج وقائمة الأكثر طلبًا -- */
+#main>h2#catalog{margin-bottom:4px!important}
+nav.popular{margin-top:6px!important}
+
+/* -- hero: قسم المحتوى ياخد العرض الكامل على الديسكتوب (المستند: قياس 1280) -- */
+@media (min-width:1024px){.hero>section{grid-column:1/-1}}
+
+/* ===== زر واتساب: كبير، أخضر رسمي، ثابت وظاهر دائمًا على الموبايل والديسكتوب (طلب المالك ١٠:٢٥) ===== */
+html body .wafloat.wafloat{
+  --wab:18px;
+  display:flex!important;
+  position:fixed!important;
+  left:18px!important;
+  right:auto!important;
+  bottom:calc(var(--wab) + env(safe-area-inset-bottom,0px))!important;
+  width:60px!important;height:60px!important;
+  min-width:60px!important;min-height:60px!important;max-width:none!important;
+  padding:0!important;margin:0!important;gap:0!important;
+  border:0!important;border-radius:50%!important;
+  background:#25D366!important;
+  color:#fff!important;
+  box-shadow:0 0 0 3px #fff,0 10px 24px rgba(5,15,40,.35)!important;
+  z-index:9998!important;
+  align-items:center!important;justify-content:center!important;
+  font-size:0!important;line-height:0!important;
+  box-sizing:border-box!important;
+  transition:transform .18s ease,background .18s ease,bottom .2s ease!important;
+}
+/* ظاهر دائمًا: تحييد إخفاء wa-float.js (wa-idle / wa-nohead / floats-scrolling) وwa-hide */
+html body .wafloat.wafloat,
+html body .wafloat.wafloat.wa-idle,
+html body .wafloat.wafloat.wa-nohead,
+html body .wafloat.wafloat.wa-hide,
+html.floats-scrolling .wafloat.wafloat{
+  opacity:1!important;visibility:visible!important;pointer-events:auto!important;transform:none!important;
+}
+html body .wafloat.wafloat:hover,html body .wafloat.wafloat:focus-visible{background:#1EBE5D!important;transform:scale(1.06)!important}
+html body .wafloat.wafloat::before{content:none!important;display:none!important}
+html body .wafloat.wafloat svg{width:32px!important;height:32px!important;fill:#fff!important;stroke:none!important;display:block!important}
+html body .wafloat.wafloat span{display:none!important}
+/* يفضل فوق أي شريط سفلي ظاهر */
+html body:has(.ccbar) .wafloat.wafloat{--wab:66px}
+@media (max-width:820px){
+  html body .wafloat.wafloat{display:flex!important}
+  html body:has(.ccbar) .wafloat.wafloat{display:flex!important;--wab:76px}
+  html body:has(#ac-dlbar:not(.ac-hide)) .wafloat.wafloat{--wab:90px}
+  html body:has(#ac-dlbar:not(.ac-hide)):has(.ccbar) .wafloat.wafloat{--wab:140px}
+}
+@media (min-width:821px){
+  html body .wafloat.wafloat{width:64px!important;height:64px!important;min-width:64px!important;min-height:64px!important}
+  html body .wafloat.wafloat svg{width:34px!important;height:34px!important}
+}
+
+/* 2026-12-10 lang scope: arabic family only, zero specificity added */
+:where(html:lang(ar)) #ac-dlbar .ac-dl-main{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
+:where(html:lang(ar)) #ac-dlbar .ac-dl-main small{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
+:where(html:lang(ar)) #ac-dlbar .ac-dl-alt{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
+:where(html:lang(ar)) #ac-herocta{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
+:where(html:lang(ar)) .ac-chips-more{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
+:where(html:lang(ar)) .ac-builder-cta{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
+:where(html:lang(ar)) .ac-bbar{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
+:where(html:lang(ar)) .ac-bbar-src{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
+
+/* ==== بلوك «جواب مباشر» (ac-da): سؤال الباحث بجملة جواب أولًا، فوق محتوى الصفحة ==== */
+.ac-da{margin:18px 0 22px;padding:18px 20px;text-align:start;background:#F7F4EC;border:1px solid #E4DCC8;border-inline-start:4px solid #D8B95C;border-radius:14px}
+.ac-da h2{margin:0 0 10px;text-align:start;font-size:20px;line-height:1.55;color:#12203A;font-weight:800}
+.ac-da p{margin:0 0 10px;text-align:start;font-size:16px;line-height:1.9;color:#243449}
+.ac-da ul{margin:0;padding-inline-start:20px}
+.ac-da li{text-align:start;font-size:15px;line-height:1.95;color:#2C3A4E;margin:0 0 5px}
+.ac-da li b{color:#12203A}
+.ac-da a{color:var(--gold-text);text-decoration:underline;text-underline-offset:2px}
+@media(max-width:700px){.ac-da{margin:14px 0 18px;padding:14px 15px}.ac-da h2{font-size:17px;line-height:1.5}.ac-da p{font-size:14.5px;line-height:1.85}.ac-da li{font-size:13.5px;line-height:1.85}}
+
+/* ==== assets/footer-mobile-fix.css ==== */
+/* footer-mobile-fix.css — فوتر الموبايل: عمود واحد مقروء، بلا تصادم
+   يُحمَّل بعد mobile-fixes-v2.css فيكسب عليه. لا يلمس أى ملف مقفول. */
+@media (max-width: 480px) {
+
+  /* 1) كل حاويات الفوتر ترجع تدفّق عادى: عمود واحد */
+  html body footer,
+  html body footer .wrap,
+  html body footer .wrap > *,
+  html body footer > p,
+  html body footer p.lh-links,
+  html body footer p:last-child {
+    display: block !important;
+    grid-template-columns: none !important;
+    flex-wrap: nowrap !important;
+    gap: 0 !important;
+    min-width: 0 !important;
+  }
+
+  /* 2) مسافة ١٠px بين كل عنصر */
+  html body footer > p,
+  html body footer .wrap > p,
+  html body footer p.lh-links {
+    margin: 0 0 10px !important;
+    padding: 0 12px !important;
+    text-align: start !important;
+    font-size: 14px !important;
+    line-height: 1.95 !important;
+  }
+  html body footer > p:last-child,
+  html body footer .wrap > p:last-child { margin-bottom: 0 !important; }
+
+  /* 3) اللينكات سطر واحد مرن، بمسافة أفقية تمنع اللزوق */
+  html body footer a:not(#z):not(#z):not(#z):not(#z),
+  html body footer p > a:not(#z):not(#z):not(#z):not(#z),
+  html body footer .wrap > p > a:not(#z):not(#z):not(#z):not(#z),
+  html body footer p.lh-links > a:not(#z):not(#z):not(#z):not(#z) {
+    display: inline-block !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    margin: 2px 0 !important;
+    margin-inline-end: 10px !important;
+    border: 0 !important;
+    background: none !important;
+    font-size: 14px !important;
+    line-height: 1.95 !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+    word-break: break-word !important;
+  }
+
+  /* 5) آخر <p> داخل .wrap بيتفرض عليه grid بقاعدة أعلى أولوية — نكسره */
+  html body footer .wrap > p:last-child:not(#z):not(#z):not(#z):not(#z),
+  html body footer > p.lh-links:not(#z):not(#z):not(#z):not(#z),
+  html body footer .wrap > p.lh-links:not(#z):not(#z):not(#z):not(#z) {
+    display: block !important;
+    grid-template-columns: none !important;
+    gap: 0 !important;
+    font-size: 14px !important;
+    margin: 0 0 10px !important;
+    padding: 0 12px !important;
+    text-align: start !important;
+  }
+  /* 4) النص الطويل ما يدفعش التخطيط */
+  html body footer * {
+    min-width: 0 !important;
+    overflow-wrap: anywhere !important;
+    word-break: break-word !important;
+  }
+}
+
+/* ==== assets/adsterra-fix.css ==== */
+/* Guard rails around adsterra-auto.js (the ad script itself is untouched).
+   1. One unit per width: 300x250 above 820px, 320x50 on phones (the loader builds only that one).
+   2. No blank gap when no ad fills: the placeholder reserves height only after the ad
+      actually puts an iframe inside it (:has). An empty slot takes zero space, so the
+      hero and the download button sit right under the breadcrumb instead of ~280px down. */
+@media(max-width:820px){.adsterra-mid{display:none!important}}
+@media(min-width:821px){.adsterra-foot{display:none!important}}
+.adsterra-slot{margin:16px auto;text-align:center;overflow:hidden;line-height:0!important}
+.adsterra-auto{max-width:320px;min-height:0}
+.adsterra-auto:not(:has(iframe)){margin:0 auto}
+.adsterra-auto:has(iframe){min-height:50px}
+@media(min-width:821px){.adsterra-auto{max-width:300px}.adsterra-auto:has(iframe){min-height:250px}}
+
+/* ==== assets/theme-palette.css ==== */
+/* لوحة ألوان الموقع — آخر ملف بيتحمّل في كل صفحة. الأساس فاتح، والداكن حسب تفضيل النظام. */
+:root{
+  --bg:#F6F3EA; --surface:#FFFFFF; --surface-2:#EDE7D9; --border:#DCD3C2;
+  --gold:#0F5D4E; --gold-hover:#0B4A3E; --on-gold:#FFFFFF; --gold-text:#0F5D4E;
+  --text:#17231D; --muted:#5A6B61;
+  --navy:#0B2E26; --teal:#0F5D4E; --link:#0F5D4E; --link-hover:#0B4A3E;
+  --navy2:var(--surface-2); --cream:var(--bg);
+  --ink:var(--text); --mut:var(--muted);
+  --gold3:var(--gold); --gold4:var(--gold-hover); --ac-gold-text:var(--link);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0C1512; --surface:#122019; --surface-2:#182B22; --border:#24402F;
+    --gold:#2F9C82; --gold-hover:#3CB89A; --on-gold:#04140F; --gold-text:#7FD6BE;
+    --text:#E9F1EC; --muted:#9FB5A8; --link:#7FD6BE; --link-hover:#A6E6D2;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0C1512; --surface:#122019; --surface-2:#182B22; --border:#24402F;
+  --gold:#2F9C82; --gold-hover:#3CB89A; --on-gold:#04140F; --gold-text:#7FD6BE;
+  --text:#E9F1EC; --muted:#9FB5A8; --link:#7FD6BE; --link-hover:#A6E6D2;
+  color-scheme:dark;
+}
+html[data-theme="light"]{
+  --bg:#F6F3EA; --surface:#FFFFFF; --surface-2:#EDE7D9; --border:#DCD3C2;
+  --gold:#F2B544; --gold-hover:#E4A62F; --on-gold:#1B1304;
+  --text:#17231D; --muted:#5A6B61; --link:#0B5E75; --link-hover:#094B5D;
+  color-scheme:light;
+}
+html,body{background:var(--bg)!important;color:var(--text)!important}
+header.top,header,.top,.site-header,.navbar{background:var(--surface)!important;color:var(--text)!important;border-bottom:1px solid var(--border)!important}
+header.top::after{background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold-hover) 50%,var(--gold) 80%,transparent)!important;animation:none!important}
+header.top a,header.top span,header.top small{color:var(--text)!important}
+footer,footer.f,.foot{background:var(--surface)!important;color:var(--text)!important;border-top:1px solid var(--border)!important}
+footer a,footer p,footer span{color:var(--muted)!important}
+h1,h2,h3,h4{color:var(--text)!important}
+a:not(:where(.btn,.is-primary,.chip,.button,.cta,.dlink,[class*="cl-btn"])){color:var(--link)!important}
+a.btn,a.is-primary,a.chip,a.button,a.cta,a.dlink{color:var(--on-gold)!important}
+#grid.lists .lg ul .card 
+a:hover{color:var(--link-hover)!important}
+.btn,.cta,button.btn,a.btn{background:var(--gold)!important;color:var(--on-gold)!important;border:1px solid var(--gold)!important}
+.btn:hover,.cta:hover,button.btn:hover,a.btn:hover{background:var(--gold-hover)!important;border-color:var(--gold-hover)!important;color:var(--on-gold)!important}
+.cl-card,.card,.lt-card,.panel,.box{background:var(--surface)!important;border-color:var(--border)!important;color:var(--text)!important}
+.muted,.meta,small,.legal-note,.crumbs{color:var(--muted)!important}
+table th{background:var(--surface-2)!important;color:var(--text)!important}
+table td{border-color:var(--border)!important}
+input,select,textarea{background:var(--surface-2)!important;color:var(--text)!important;border-color:var(--border)!important}
+/* أسطح الأقسام والكروت في الرئيسية وباقي الصفحات */
+.banner,.hero,.jump,.jump__item,.ac-da,.sec,.store,.nmx-map,.nmx-map a,.sec__head,
+.cta-box,.about-box,.faq,.faq__item,.libcard,.lib-card,.tile,.tilebox,.item,.row{
+  background-color:var(--surface)!important;border-color:var(--border)!important;color:var(--text)!important
+}
+.banner__search,.search__field,input[type=search]{background:var(--surface-2)!important;color:var(--text)!important}
+.jump__item span,.jump__item b,.ac-da p,.ac-da h2,.sec__sub,.store__h{color:var(--text)!important}
+.banner h1,.banner p,.banner__quick a,.banner__cta a{color:var(--text)!important}
+.banner__cta .btn,.banner__cta .btn--ghost{color:var(--on-gold)!important}
+.banner__quick li,.banner__quick a{background:var(--surface-2)!important;border-color:var(--border)!important;color:var(--text)!important}
+.libcount,.sec__link{color:var(--link)!important}
+.nmx-map{display:flex!important;flex-wrap:wrap!important;gap:8px 10px!important;align-items:center!important}
+.nmx-map a{flex:0 0 auto!important}
+.sec__head{position:relative!important;display:block!important}
+.sec__link{position:static!important;display:inline-block!important;margin-top:8px!important}
+/* كروت الأكثر طلبًا وشرائحه */
+.pop-card{background-color:var(--surface)!important;border:1px solid var(--border)!important;color:var(--text)!important}
+.pop-card b,.pop-card span,.pop-card em{color:var(--text)!important}
+.pop-card em{color:var(--link)!important}
+.pop-h,.pop-more span{color:var(--text)!important}
+.pop-chips{display:flex!important;flex-wrap:wrap!important;gap:8px!important;justify-content:center!important}
+.pop-chips a{background:var(--surface-2)!important;border:1px solid var(--border)!important;color:var(--text)!important;flex:0 0 auto!important}
+/* شرائح التصنيفات */
+.chips{display:flex!important;flex-wrap:wrap!important;gap:8px!important;background:transparent!important}
+.chip{background:var(--surface-2)!important;color:var(--text)!important;border:1px solid var(--border)!important;flex:0 0 auto!important}
+.chip.on{background:var(--gold)!important;color:var(--on-gold)!important;border-color:var(--gold-text)!important}
+.search input,.store input,#topsearch input{background:var(--surface-2)!important;color:var(--text)!important;border:1px solid var(--border)!important}
+/* أولوية أعلى لشرائح التصنيفات وحقول البحث */
+body .chips .chip,html body .chips button.chip{background:var(--surface-2)!important;color:var(--text)!important;border:1px solid var(--border)!important}
+body .chips .chip.on,html body .chips button.chip.on{background:var(--gold)!important;color:var(--on-gold)!important;border-color:var(--gold-text)!important}
+html body input[type="search"],html body .search input,html body #q{background:var(--surface-2)!important;color:var(--text)!important;border:1px solid var(--border)!important}
+html body .libcount,html body .cnt,html body .count{color:var(--muted)!important}
+/* شرائح: أولوية قصوى */
+html body .chips > button.chip,html body .chips > a.chip,html body button.chip,html body a.chip{background:var(--surface-2)!important;color:var(--text)!important;border:1px solid var(--border)!important}
+html body .chips > button.chip.on,html body button.chip.on,html body .chips > a.chip.on{background:var(--gold)!important;color:var(--on-gold)!important;border-color:var(--gold-text)!important}
+/* cc-buttons.css بيستخدم :not(#cc):not(#cc) كحيلة أولوية — بنربط متغيّراته باللوحة وبنغلب أولويته */
+:root{
+  --cc-navy:var(--text); --cc-gold:var(--gold-text); --cc-gold-fill:var(--gold);
+  --cc-gold-fill-h:var(--gold-hover); --cc-gold-fill-a:var(--gold); --cc-gold-t:var(--gold-text);
+  --cc-gold-l:var(--gold-hover); --cc-bg:var(--bg); --cc-card:var(--surface);
+  --cc-bd:var(--border); --cc-ink:var(--text); --cc-ctext:var(--muted);
+}
+html body :not(#cc):not(#cc).chip,html body :not(#cc):not(#cc) .chip{background:var(--surface-2)!important;color:var(--text)!important;border:1px solid var(--border)!important}
+html body :not(#cc):not(#cc).chip.on,html body :not(#cc):not(#cc) .chip.on,html body :not(#cc):not(#cc).chip[aria-pressed="true"]{background:var(--gold)!important;color:var(--on-gold)!important;border-color:var(--gold-text)!important}
+/* الموبايل: كارت واحد بالعرض الكامل تحت ٤٨٠، واتنين بالكتير لحد ٧٦٨ */
+@media (max-width:480px){
+  .pop-cards,.cards,.grid,.store-grid,.cards-grid,.nmx-grid{grid-template-columns:1fr!important;display:grid!important;gap:12px!important}
+  .pop-card,.card,.store-card{width:auto!important;max-width:100%!important;min-width:0!important;overflow-wrap:anywhere!important;word-break:normal!important}
+  .pop-card b,.pop-card span,.pop-card em,.card h3,.card p{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;line-height:1.6!important}
+  .pop-card img,.card img{max-width:100%!important;height:auto!important}
+  .pop-card em,.card .cta,.card a.more{display:inline-block!important;margin-top:8px!important;white-space:normal!important}
+  .chips>.chip{flex:1 1 auto!important;min-width:0!important}
+}
+@media (min-width:481px) and (max-width:768px){
+  .pop-cards,.cards,.grid,.store-grid,.cards-grid,.nmx-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important}
+  .pop-card,.card{min-width:0!important;overflow-wrap:anywhere!important}
+  .pop-card b,.pop-card span,.pop-card em,.card h3,.card p{white-space:normal!important;overflow:visible!important}
+}
+/* حقول البحث بأولوية تغلب cc-buttons */
+html body :not(#cc):not(#cc) input[type="search"],html body :not(#cc):not(#cc) .search__field input,
+html body :not(#cc):not(#cc) #q,html body #topsearch input{background:var(--surface)!important;color:var(--text)!important;border:1px solid var(--border)!important}
+html body ::placeholder{color:var(--muted)!important;opacity:1!important}
+/* شريط الكوكيز ثابت تحت */
+.ccbar{position:fixed!important;bottom:0!important;left:0!important;right:0!important;width:100%!important;z-index:9999!important;background:var(--surface)!important;color:var(--text)!important;border-top:1px solid var(--border)!important;box-shadow:0 -6px 20px rgba(0,0,0,.35)!important}
+.ccbar a{color:var(--link)!important}
+.ccbar button,.ccbar .cc-btn{background:var(--gold)!important;color:var(--on-gold)!important;border:1px solid var(--gold)!important}
+body{padding-bottom:88px!important}
+/* زر القلب ما يتراكبش مع زر التفاصيل */
+.pop-card .fav-btn,.card .fav-btn,.pop-card .fav,.card .fav{position:absolute!important;top:8px!important;inset-inline-start:8px!important;z-index:4!important}
+.pop-card,.card{position:relative!important}
+.card .row{gap:10px!important}
+/* إخفاء فتحات الإعلانات الفاضية على الموبايل بدل ما تبان صندوق أبيض */
+@media (max-width:768px){
+  .adsterra-slot:empty,.adsterra-auto:empty,.ad-slot:empty{display:none!important}
+  .adsterra-slot,.adsterra-auto{background:transparent!important;min-height:0!important}
+}
+.adsterra-slot:empty,.adsterra-auto:empty{display:none!important}
+/* فلتر «المحفوظة فقط» يتبع اللوحة */
+.favonly{background:var(--surface-2)!important;color:var(--text)!important;border:1px solid var(--border)!important;border-radius:999px!important;padding:6px 14px!important;display:inline-flex!important;align-items:center!important;gap:8px!important}
+.favonly input[type=checkbox]{appearance:none!important;-webkit-appearance:none!important;width:18px!important;height:18px!important;border-radius:5px!important;border:1px solid var(--border)!important;background:var(--surface)!important;position:relative!important;margin:0!important}
+.favonly input[type=checkbox]:checked{background:var(--gold)!important;border-color:var(--gold-text)!important}
+.favonly input[type=checkbox]:checked::after{content:"✓";position:absolute!important;inset:0!important;display:flex!important;align-items:center!important;justify-content:center!important;color:var(--on-gold)!important;font-size:13px!important;line-height:1!important}
+.chip.on,.chip.on *{color:var(--on-gold)}
+.pop-chips a,.pop-chips a *{color:var(--text)}
+a.is-primary small,a.is-primary small *{color:var(--on-gold)!important}
+.share a,.share a *{color:var(--text)}
+/* needed: general a:not(.btn) rule carries !important; no higher-specificity route exists */
+.opt .dlink,.opt .dlink *{color:var(--gold-hover)!important}
+.share a,.share a *{color:var(--on-gold)!important}
+:not(#cc):not(#cc).cl-btn--primary.cl-btn--primary{color:var(--on-gold)!important}
+html[lang="en"] details{background:var(--surface)!important;border-color:var(--border)!important;color:var(--text)!important}
+html[lang="en"] summary,html[lang="en"] details p,html[lang="en"] details b{color:var(--text)!important}
+html[lang="en"] .share b,html[lang="en"] .share b *{color:var(--text)!important}
+a.btn.gold,a.btn.gold *{color:var(--on-gold)!important}
+
+/* ===================================================================
+   نظام التصميم ٢٠٢٦ — يُحمَّل آخر ملف في كل صفحة (theme-palette.css)
+   الخطوط: IBM Plex Sans Arabic للنص، Reem Kufi للعناوين — self-hosted في /fonts/
+   =================================================================== */
+html{-webkit-text-size-adjust:100%}
+body{font-family:'IBM Plex Sans Arabic','Tajawal',Tahoma,Arial,sans-serif!important;font-size:16.5px!important;line-height:1.75!important;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,h5,h6,.logo b,.sec__h,.store__h{font-family:'Reem Kufi','IBM Plex Sans Arabic',Tahoma,sans-serif!important;line-height:1.35!important;letter-spacing:0!important}
+::selection{background:var(--gold);color:var(--on-gold)}
+
+/* ---------- الهيدر: كحلي مسطّح ---------- */
+header.top,header,.top,.site-header,.navbar{
+  background:var(--navy)!important;color:#EAF2F9!important;
+  border-bottom:1px solid rgba(255,255,255,.10)!important;
+  box-shadow:0 1px 0 rgba(0,0,0,.15)!important
+}
+header.top::after{background:none!important;height:0!important;animation:none!important}
+header.top a,header.top span,header.top small,header.top b,
+header.top .nav a,header.top .bar a,header .logo b,header .logo small{color:#EAF2F9!important}
+header.top .logo i{background:var(--gold)!important;color:var(--navy)!important;border-radius:9px!important}
+header.top .menu-btn,header.top .menu-btn svg{color:#EAF2F9!important;fill:#EAF2F9!important;stroke:#EAF2F9!important}
+header.top .nav a:hover,header.top .bar a:hover{color:var(--gold-text)!important}
+header.top .wa-head svg{fill:#EAF2F9!important}
+
+/* ---------- الأزرار ---------- */
+.btn,.cta,button.btn,a.btn,.is-primary,[class*="cl-btn"]{
+  background:var(--gold)!important;color:var(--on-gold)!important;border:1px solid var(--gold)!important;
+  border-radius:10px!important;font-weight:600!important;font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif!important;
+  padding:9px 18px!important;min-height:42px;display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  transition:background .15s,border-color .15s,transform .15s
+}
+.btn:hover,.cta:hover,button.btn:hover,a.btn:hover,.is-primary:hover{background:var(--gold-hover)!important;border-color:var(--gold-hover)!important;color:var(--on-gold)!important;transform:translateY(-1px)}
+.btn--ghost{background:transparent!important;color:#fff!important;border:1.5px solid rgba(255,255,255,.45)!important}
+.btn--ghost:hover{background:rgba(255,255,255,.14)!important;color:#fff!important}
+.btn2,.btn--2{border:2px solid var(--teal)!important;color:var(--link)!important;background:var(--surface)!important;border-radius:10px!important;padding:8px 18px!important;font-weight:600!important;min-height:44px;display:inline-flex;align-items:center}
+
+/* ---------- الهيرو ---------- */
+#hero{padding-top:0!important;padding-bottom:0!important}
+#hero .banner,#hero .hero2,.hero.hero2{
+  background:
+    radial-gradient(600px 300px at 12% 0,rgba(242,181,68,.16),transparent 70%),
+    linear-gradient(160deg,#061F3A 0%,#0A3A5A 58%,#0F7C7C 135%)!important;
+  color:#fff!important;border:0!important;border-radius:0!important;
+  padding:38px 24px 62px!important;box-shadow:none!important;overflow:visible!important
+}
+#hero .banner h1,#hero .banner p,#hero .banner span,#hero .banner li,#hero .banner a{color:#fff!important}
+#hero .banner__kicker{color:var(--gold-text)!important;font-weight:600!important}
+#hero .banner h1{font-size:clamp(27px,4.4vw,44px)!important;margin:6px 0 12px!important;max-width:30ch}
+#hero .banner__lede,#hero .scope-note{color:#C5D8E8!important;max-width:62ch}
+#hero .banner__promise{display:flex!important;flex-wrap:wrap!important;gap:8px!important;margin:12px 0 0!important;overflow:visible!important}
+#hero .banner__promise span{background:rgba(6,31,58,.35)!important;border:1px solid rgba(255,255,255,.22)!important;color:#EAF2F9!important;border-radius:99px!important;padding:3px 14px!important;white-space:normal!important;max-width:none!important;overflow:visible!important;display:inline-block!important}
+#hero .banner__promise span::after{content:none!important}
+#hero .banner__quick li,#hero .banner__quick a{background:rgba(6,31,58,.35)!important;border:1px solid rgba(255,255,255,.22)!important;color:#EAF2F9!important;border-radius:99px!important}
+#hero .banner__quick a:hover{background:rgba(255,255,255,.16)!important}
+#hero .banner__search{
+  display:flex!important;align-items:center!important;gap:8px!important;
+  background:#fff!important;border:0!important;border-radius:14px!important;
+  padding:6px!important;max-width:560px!important;
+  box-shadow:0 12px 30px rgba(0,0,0,.28)!important;overflow:visible!important
+}
+#hero .banner__search .search__field{flex:1 1 auto!important;min-width:0!important;background:transparent!important;border:0!important;box-shadow:none!important}
+#hero .banner__search .search__field input,#hero .banner__search input{background:transparent!important;color:#0B1F33!important;border:0!important;width:100%!important}
+#hero .banner__search input::placeholder{color:#6B7F92!important}
+#hero .banner__search .btn{flex:0 0 auto!important;min-height:44px!important;padding:0 20px!important}
+#hero .ac-count{color:#C5D8E8!important}
+
+/* ---------- شريط الاختصارات فوق بداية الصفحة ---------- */
+#hero nav.jump{background:transparent!important;border:0!important;margin:-34px 0 0!important;padding:0!important;position:relative;z-index:4}
+#hero nav.jump .jump__grid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:0!important;background:var(--surface)!important;border:1px solid var(--border)!important;border-radius:14px!important;box-shadow:0 10px 30px rgba(6,31,58,.12)!important;overflow:hidden}
+#hero nav.jump .jump__item{padding:16px 20px!important;background:transparent!important;border:0!important;border-inline-start:1px solid var(--border)!important;border-radius:0!important;display:block!important}
+#hero nav.jump .jump__item:first-child{border-inline-start:0!important}
+#hero nav.jump .jump__item span{color:var(--muted)!important;font-size:14.5px!important;display:block!important}
+#hero nav.jump .jump__item b{color:var(--text)!important;font-family:'Reem Kufi',sans-serif!important;font-size:17px!important;white-space:normal!important;overflow-wrap:anywhere!important;display:block!important}
+#hero nav.jump .jump__item{overflow-wrap:anywhere!important;word-break:normal!important}
+
+/* ---------- الكروت والتصنيفات ---------- */
+.card,.pop-card,.cl-card,.tile,.tilebox,.libcard,.lib-card,.cat,.panel,.box,.jump__item{
+  background:var(--surface)!important;border:1px solid var(--border)!important;border-radius:12px!important;
+  color:var(--text)!important;box-shadow:0 1px 2px rgba(6,31,58,.05)!important
+}
+.card:hover,.tile:hover,.cat:hover,.libcard:hover{box-shadow:0 10px 24px rgba(6,31,58,.10)!important;border-color:var(--teal)!important;transform:translateY(-2px)}
+.cat,.tile{border-top:4px solid var(--teal)!important}
+.cat:hover,.tile:hover{border-top-color:var(--gold-text)!important}
+.cat b,.tile__t,.tile b{font-family:'Reem Kufi',sans-serif!important;color:var(--text)!important}
+.cat span,.tile p,.card p,.tilebox p{color:var(--muted)!important}
+.tile__tag{background:var(--surface-2)!important;color:var(--link)!important;border-radius:99px!important;padding:1px 12px!important;font-size:13px!important}
+.tile__go,.sec__link,.more,.pop-more span{color:var(--link)!important;font-weight:600!important}
+.grid,.grid-2,.grid-3,.grid-5,.nmx-map{gap:12px!important}
+
+/* ---------- الحاسبات ---------- */
+.ds-tools{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ds-tool{background:linear-gradient(150deg,var(--navy),#0B4A63);color:#fff!important;border-radius:12px;padding:16px;min-height:88px;display:block;border:1px solid transparent}
+.ds-tool:hover{box-shadow:0 0 0 2px var(--gold);transform:translateY(-2px)}
+.ds-tool b{font-family:'Reem Kufi',sans-serif;font-size:17px;display:block;color:#fff!important}
+.ds-tool span{color:#B9D0E2!important;font-size:14px}
+
+/* ---------- الأسئلة الشائعة ---------- */
+details,.faq__item{background:var(--surface)!important;border:1px solid var(--border)!important;border-radius:10px!important}
+summary{font-weight:600!important;color:var(--text)!important;min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+summary::after{content:"+";font-size:22px;color:var(--link);line-height:1}
+details[open] summary::after{content:"−"}
+details p{color:var(--muted)!important}
+
+/* ---------- الفوتر ---------- */
+footer,footer.f,.foot{background:var(--navy)!important;color:#B1C8DA!important;border-top:1px solid rgba(255,255,255,.12)!important}
+footer a,footer p,footer span,footer small{color:#B1C8DA!important}
+footer a:hover{color:#fff!important}
+footer b,footer h3{color:#fff!important;font-family:'Reem Kufi',sans-serif!important}
+
+/* ---------- صفحة النموذج الداخلية ---------- */
+.ds-crumbs{font-size:14.5px;color:var(--muted);padding:14px 0 4px}
+.ds-crumbs a{color:var(--link)}
+.ds-phead{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:end;margin:6px 0 16px}
+.ds-phead h1{font-size:clamp(26px,4vw,40px);margin:0}
+.ds-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.ds-meta span{background:var(--surface-2);color:var(--text);border-radius:8px;padding:2px 12px;font-size:14px}
+.ds-dl{display:flex;gap:10px;flex-wrap:wrap}
+.ds-cg{display:grid;grid-template-columns:1fr 310px;gap:20px;align-items:start}
+.ds-doc{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:26px 28px}
+.ds-doc h2{text-align:center;font-size:24px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:16px}
+.ds-side{position:sticky;top:78px;display:grid;gap:12px}
+.ds-kbox{background:linear-gradient(150deg,#061F3A,#0F7C7C);color:#fff;border-radius:12px;padding:18px;border:1px solid rgba(242,181,68,.55)}
+.ds-kbox h3{font-size:18px;color:#fff!important}
+.ds-kbox p{color:#C5D8E8!important;font-size:14.5px;margin:6px 0 12px}
+.ds-kbox .btn{width:100%;text-align:center}
+
+@media (max-width:860px){
+  .ds-strip{grid-template-columns:1fr;margin-top:-18px}
+  .ds-strip div{border:0;border-top:1px solid var(--border);padding:11px 18px}
+  .ds-strip div:first-child{border:0}
+  .ds-cg{grid-template-columns:1fr}
+  .ds-side{position:static;order:-1}
+  .ds-doc{padding:20px 18px}
+  .ds-tools{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+/* نص الفوتر والهيدر على الأسطح الكحلية: فاتح دائمًا */
+footer,footer *{color:#B7CDDF!important}
+footer b,footer strong,footer h2,footer h3,footer h4,footer .brand{color:#FFFFFF!important}
+footer a{color:#CFE2EF!important}
+footer a:hover{color:#FFFFFF!important}
+footer .legal-note,footer small,footer .muted{color:#9FB6C9!important}
+header.top .nav a,header.top .nav a:visited{color:#DCE9F4!important}
+/* نصوص ذهبية داخل صفحات بعينها → ذهبي مقروء */
+#acTmapAll,.ac-quick-n,.ac-quick-n *,.cl-cat,.cl-card .cl-cat{color:var(--gold-text)!important}
+footer a.ac-link,footer .ac-link{color:#CFE2EF!important}
+/* فقرات الصفحة المباشرة (نماذج مرتبطة، العدّاد) على سطح فاتح */
+html body>p[style]{color:var(--text)!important;background:var(--surface-2)!important;border:1px solid var(--border)!important;border-radius:12px}
+html body>p[style] a,html body>p[style] a:visited{color:var(--link)!important}
+html body>p[style] a.ac-link,html body>p[style] a.ac-link:visited{color:var(--link)!important}
+html body>p[style]:has(#vc){background:transparent!important;border:0!important;color:var(--muted)!important}
+html body>p[style] #vc{color:var(--muted)!important}
+/* عدّاد البنود في عنوان النموذج */
+span.ac-count,.ac-count{color:var(--muted)!important}
+/* أزرار الهيرو: نص غامق على الذهبي */
+#hero .btn,#hero a.btn,#hero .banner__cta .btn{color:var(--on-gold)!important;background:var(--gold)!important;border-color:var(--gold)!important}
+#hero .btn--ghost,#hero a.btn--ghost{background:transparent!important;color:#fff!important;border-color:rgba(255,255,255,.5)!important}
+/* أعداد التصنيفات */
+.nmx-map a span,.nmx-map span{color:var(--muted)!important}
+/* عدّادات وشارات النوع */
+#hero b,#hero .ac-count b{color:#fff!important}
+#homecount,.catdesc,.libcount{color:var(--muted)!important}
+span.kind,.kind.k-contract,.kind.k-form{color:var(--gold-text)!important}
+/* روابط ونصوص داخل المحتوى على السطح الفاتح */
+main.wrap a:not(.ac-btn):not(.btn):not(.cta):not(.dlink):not(.wa-head):not(.logo){color:var(--link)!important}
+main.wrap a:not(.ac-btn):not(.btn):not(.cta):not(.dlink):hover{color:var(--link-hover)!important}
+main .legal-note,main p.legal-note,.legal-note{color:var(--muted)!important}
+/* نص صغير جوه الأزرار الذهبية */
+.btn small,.ac-btn small,a.btn small,.cta small{color:var(--on-gold)!important;opacity:.85}
+/* أزرار النموذج: أساسي ذهبي بنص غامق، ثانوي أبيض بإطار تيل */
+.ac-btn--primary,.ac-btn--primary *,.ac-btn--primary small{color:var(--on-gold)!important;fill:var(--on-gold)!important;stroke:var(--on-gold)!important}
+.ac-btn--secondary{background:var(--surface)!important;border:2px solid var(--teal)!important}
+.ac-btn--secondary,.ac-btn--secondary *,.ac-btn--secondary small{color:var(--link)!important;fill:var(--link)!important;stroke:var(--link)!important}
+.ac-btn--ghost{background:transparent!important;border:1.5px solid var(--border)!important}
+.ac-btn--ghost,.ac-btn--ghost *{color:var(--text)!important;fill:var(--text)!important;stroke:var(--text)!important}
+/* حاوية الهيرو في الصفحات الداخلية: شفافة، والنص غامق */
+html body main.wrap > .hero{background-image:none!important;background-color:transparent!important;color:var(--text)!important}
+html body main.wrap > .hero h1{color:var(--text)!important;-webkit-text-fill-color:var(--text)!important;background:none!important;filter:none!important;text-shadow:none!important}
+html body main.wrap > .hero p{color:var(--muted)!important}
+html body main.wrap > .hero .kind,html body main.wrap > .hero .kind *{color:var(--gold-text)!important}
+/* شريحة النوع وترقيم الصفحات */
+span.kind,.kind,.kind.k-contract,.kind.k-form,.kind.k-bundle{background:var(--surface-2)!important;color:var(--gold-text)!important;border:1px solid var(--border)!important}
+.ac-pager-btn,.ac-pager a{background:var(--surface)!important;color:var(--link)!important;border:1px solid var(--border)!important}
+.ac-pager-pos,.ac-pager-pos b{color:var(--muted)!important}
+/* بقايا لوحة قديمة: نصوص فاتحة/ذهبية على أسطح فاتحة */
+.cv-ph,span.cv-ph{color:var(--muted)!important}
+div.note,.note{color:var(--text)!important}
+.note b,.note strong{color:var(--text)!important}
+.allpages .c,span.c{color:var(--gold-text)!important}
+
+html body .note,html body .note *,html body .note b,html body .note strong{color:var(--text)!important}
+
+html body .note,html body .note *,html body .note b,html body .note strong{color:var(--text)!important;-webkit-text-fill-color:var(--text)!important}
+
+html body .hero .note,html body .hero .note p,html body .hero .note span,html body .hero .note a,html body .hero .note b{color:var(--text)!important;-webkit-text-fill-color:currentColor!important}
+/* ===== دفعة إصلاحات التسليم (١٢ ديسمبر) ===== */
+/* ١) العناوين: مساحة كافية لصعود Reem Kufi */
+h1,h2,h3,h4{line-height:1.55!important;overflow:visible!important}
+h1{padding-block-start:6px!important;padding-block-end:2px}
+/* ٢) ترتيب الهيدر ثابت على الموبايل: الشعار ← واتساب ← البرجر */
+@media (max-width:860px){
+  header.top .bar{display:flex!important;align-items:center!important;gap:10px!important}
+  header.top .logo{order:1!important;margin-inline-end:auto!important;margin-inline-start:0!important}
+  header.top .wa-head{order:2!important;margin:0!important}
+  header.top .menu-btn{order:3!important;display:inline-flex!important;margin:0!important}
+  header.top nav{order:4!important}
+}
+/* ٣) زرار واتساب العائم ما يغطّيش المحتوى */
+@media (max-width:860px){
+  .wafloat,.wa-float,.waf{inset-block-end:86px!important}
+  body{padding-bottom:108px!important}
+}
+/* ٤) نص أزرار الأدوات ظاهر (كان مخفي بصريًا) */
+@media (min-width:561px){
+  .ac-actions .ac-txt,.ac-btn .ac-txt{position:static!important;width:auto!important;height:auto!important;overflow:visible!important;clip:auto!important;white-space:nowrap!important}
+}
+/* ٥) أزرار التحميل على الموبايل */
+@media (max-width:560px){
+  .ac-dl{flex-wrap:wrap!important;gap:8px!important}
+  .ac-dl .ac-btn{flex:1 1 46%!important;min-width:0!important;min-height:52px!important;padding:8px 10px!important}
+  .ac-dl .ac-btn span{font-size:14.5px!important;line-height:1.3!important;white-space:nowrap!important}
+  .ac-dl .ac-btn small{font-size:11.5px!important;line-height:1.3!important}
+}
+/* ٦) صف الفلاتر: سكرول أفقي بإشارة واضحة */
+.chips,.cl-chips,.ac-chips,.rc-chips{overflow-x:auto!important;-webkit-overflow-scrolling:touch!important;scrollbar-width:thin;padding-bottom:6px!important}
+@media (max-width:700px){
+  .chips,.cl-chips,.ac-chips,.rc-chips{
+    flex-wrap:nowrap!important;
+    -webkit-mask-image:linear-gradient(to left,transparent 0,#000 26px);
+    mask-image:linear-gradient(to left,transparent 0,#000 26px)
+  }
+}
+/* ٧) صورة الخدمات الخضراء القديمة: مخفية لحد ما تتغيّر */
+img[src="/assets/services-hero.jpg"]{display:none!important}
+
+h1,h2{display:block!important;-webkit-line-clamp:unset!important;-webkit-box-orient:initial!important;max-height:none!important}
+
+#cathead h1,h1{font-weight:700!important}
+
+/* هيرو /en/ كحلي زي الرئيسية */
+html[lang="en"] body main.wrap > .hero > .wrap{
+  background:radial-gradient(600px 300px at 12% 0,rgba(242,181,68,.16),transparent 70%),linear-gradient(160deg,#061F3A 0%,#0A3A5A 58%,#0F7C7C 135%)!important;
+  color:#fff!important;border:0!important;border-radius:14px!important;padding:34px 28px!important;box-shadow:none!important
+}
+html[lang="en"] body main.wrap > .hero > .wrap h1{color:#fff!important;-webkit-text-fill-color:#fff!important}
+html[lang="en"] body main.wrap > .hero > .wrap p,html[lang="en"] body main.wrap > .hero > .wrap .lede{color:#C5D8E8!important}
+
+html[lang="en"] body main.wrap > .hero{background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
+
+html[lang="en"] body main.wrap > .hero{outline:0!important}
+
+/* عناوين بـid: مساحة كافية للحروف (line-height الأدق بيغلب قاعدة الصفحة) */
+#cathead h1,#cathead h2,#hero h1,.cl-hero h1,.hero h1,.hero2 h1{line-height:1.6!important;padding-top:8px!important;overflow:visible!important}
+/* /en/: إطار أبيض زايد حوالين كارت الهيرو */
+html[lang="en"] body main.wrap > .hero > .wrap{outline:0!important;box-shadow:none!important;border:0!important}
+/* صف أدوات النموذج على الموبايل: شبكة ٢×٢ بأيقونة + كلمة */
+@media (max-width:560px){
+  .ac-actions{display:grid!important;grid-template-columns:1fr 1fr!important;gap:8px!important;width:100%!important}
+  .ac-actions .ac-btn{width:100%!important;min-width:0!important;min-height:46px!important;padding:8px 6px!important;gap:6px!important;justify-content:center!important}
+  .ac-actions .ac-txt{position:static!important;width:auto!important;height:auto!important;overflow:visible!important;clip:auto!important;white-space:nowrap!important;font-size:13px!important}
+  .ac-actions .ac-ic{width:17px!important;height:17px!important;flex:none!important}
+}
+/* بانل بديل صورة الخدمات (لحد ما المالك يدّي صورة) */
+.svc-panel{
+  display:grid;place-items:center;gap:6px;text-align:center;margin:18px 0;padding:34px 22px;
+  border-radius:14px;border:1px solid rgba(242,181,68,.5);color:#fff;
+  background:radial-gradient(500px 240px at 15% 0,rgba(242,181,68,.18),transparent 70%),linear-gradient(150deg,#061F3A,#0A3A5A 60%,#0F7C7C 140%)
+}
+.svc-panel b{font-family:'Reem Kufi',sans-serif;font-size:clamp(19px,2.6vw,26px);color:#fff!important}
+.svc-panel span{color:#C5D8E8!important;font-size:14.5px}
+
+/* فتح الصفحة على مرساة: الهيدر الثابت ميغطيش العنوان */
+html{scroll-padding-top:76px}
+[id]{scroll-margin-top:76px}
+
+/* /en على 1280: آخر عنصر في القائمة كان بره الشاشة (right=1332) — القائمة تلتف سطرين */
+@media (max-width:1400px){
+  html[lang="en"] header .nav{flex-wrap:wrap!important;justify-content:flex-end!important;row-gap:4px!important}
+  html[lang="en"] header .bar{flex-wrap:wrap!important}
+}
+
+/* شريط التنقل: تقليل المسافات والحشو بدل قصّ التسميات (طلب المالك، ٢٠ ديسمبر ٢٠٢٦).
+   الشريط بقى ١٠ عناصر بعد إضافة «تعريف مهني». في صفحات بتضبط حجم خط القائمة بـ!important
+   من ستايل داخلي، فالسيلكتور هنا بياخد أولوية أعلى بـ:not(#z) بدل ما نزوّد !important جديد.
+   مفيش nowrap عن قصد: لو الصفحة ضيقة، العناصر تلف بدل ما تتراكب. الموبايل زي ما هو. */
+@media (min-width:821px){
+  html body header .wrap.bar nav:not(#z):not(#z),html body header .bar nav:not(#z):not(#z){gap:0 7px!important}
+  html body header .wrap.bar nav a:not(#z):not(#z),html body header .bar nav a:not(#z):not(#z){font-size:13px!important;padding:6px 0!important;letter-spacing:-.1px}
+}
+
+/* ==== assets/css/hf.css ==== */
+/* هيدر وفوتر القالب الجديد — يُحمَّل في الصفحات القديمة */
+.site-header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 1px 0 rgba(0,0,0,.15)}
+.site-header .wrap{display:flex;align-items:center;gap:14px;min-height:62px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;border:0;font-weight:700;font-size:19px}
+.brand img{height:34px;width:auto;border-radius:0}
+.nav-toggle{display:inline-flex;margin-inline-start:auto;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:9px;padding:6px 12px;font:inherit;font-size:15px;cursor:pointer}
+.nav-toggle{display:none}
+.site-footer{background:#0d1b2a;color:#c8d2dc;margin-top:40px;padding:32px 0 18px;font-size:15.5px}
+.site-footer .wrap{display:grid;gap:24px}
+.site-footer .wrap{grid-template-columns:2fr 1fr 1fr}
+.foot-brand{font-weight:700;color:#fff;font-size:18px;margin-bottom:6px}
+.foot-logo{height:40px;width:auto;display:block;margin-bottom:10px}
+.foot-title{font-weight:700;color:#fff;margin-bottom:8px}
+.site-footer ul{list-style:none;padding:0}
+.site-footer a{color:#dbe4ec;border:0}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:22px;padding-top:14px;font-size:14px;color:#9fb0c0;display:block}
+.foot-bottom p{margin:0}
+/* footer compaction */
+  .site-footer{padding-top:18px;padding-bottom:14px}
+.site-footer .foot-logo{height:34px;width:auto}
+.site-footer .foot-col p{font-size:12.5px;line-height:1.6;margin:6px 0}
+.site-footer .note{display:none}
+.site-footer .foot-col ul{columns:2;column-gap:18px;margin:6px 0}
+.site-footer .foot-col li{font-size:12.5px;margin:0 0 6px}
+.foot-bottom p{font-size:11.5px;margin:6px 0}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.site-nav{display:none;width:100%;flex-direction:column;padding:6px 0 12px}
+.site-nav.is-open{display:flex}
+.site-nav a{color:#e9eef4;border:0;padding:9px 4px;border-bottom:1px solid rgba(255,255,255,.08);font-size:16px}
+.site-nav a:hover{color:#fff}
+.site-nav{display:flex;width:auto;flex-direction:row;gap:6px;margin-inline-start:auto;padding:0}
+.site-nav a{border:0;padding:8px 12px;border-radius:9px}
+.site-nav a:hover{background:rgba(255,255,255,.1)}
+.note{color:#9fb0c0;font-size:14.5px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:22px;padding-top:14px;font-size:14px;color:#9fb0c0;display:block}
+.foot-bottom p{margin:0}
+.site-footer .foot-col p{font-size:12.5px;line-height:1.6;margin:6px 0}
+.site-footer .foot-col ul{columns:2;column-gap:18px;margin:6px 0}
+.site-footer .foot-col li{font-size:12.5px;margin:0 0 6px}
+.foot-bottom p{font-size:11.5px;margin:6px 0}
