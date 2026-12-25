@@ -1328,8 +1328,18 @@ html body .chip:not(#z):not(#z){min-height:44px!important}
 ins.adsbygoogle,.adsbygoogle,[data-ad-slot],[data-ad-client]{display:block;min-height:250px;width:100%;background:transparent;overflow:hidden}
 @media(max-width:640px){ins.adsbygoogle,.adsbygoogle,[data-ad-slot],[data-ad-client]{min-height:200px}}
 
-/* MOBILE-CHIPS: شرائح التصنيف تلتف لسطرين بدل القطع */
+
 @media(max-width:640px){
   .cl-hero .cl-meta,.cl-findex .cl-searchrow,.cl-chips,.cl-chiprow{flex-wrap:wrap!important;overflow:visible!important;white-space:normal!important;row-gap:6px!important;padding-inline:0!important}
   .cl-hero .cl-chip,.cl-findex .cl-chip,.cl-chip{flex:0 1 auto!important;max-width:100%}
+}
+
+/* MOBILE-CHIPS-2: التفاف الشرائح وإلغاء قناع القطع على الموبايل */
+@media(max-width:640px){
+  html body .cl-hero .cl-meta,
+  html body .cl-filters,
+  html body .cl-chips,
+  html body .cl-chiprow,
+  html body .cl-searchrow{flex-wrap:wrap!important;overflow:visible!important;overflow-x:visible!important;white-space:normal!important;row-gap:7px!important;-webkit-mask-image:none!important;mask-image:none!important;padding-inline:0!important}
+  html body .cl-chip,html body .cl-filters a,html body .cl-hero .cl-chip{flex:0 1 auto!important;max-width:100%}
 }
