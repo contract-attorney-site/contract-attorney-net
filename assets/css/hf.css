@@ -45,3 +45,15 @@
 
 /* FONT-ONE: عائلة واحدة (Tajawal) بوزنين على كل العناصر */
 body,body *{font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif!important}
+
+/* NAV-CONTRAST-AA: روابط التنقل كريمي على الكحلي (13.5:1) والهوفر ذهبي (8.2:1) */
+html body .site-header a,
+html body .site-header .brand,
+html body .site-header .brand b,
+html body .site-header .site-nav a,
+html body .site-header .nav a,
+html body header.top .nav a,
+html body header.top a{color:#F5EFE3!important}
+html body .site-header a:hover,
+html body .site-header .site-nav a:hover,
+html body header.top .nav a:hover{color:#D9B87C!important}
