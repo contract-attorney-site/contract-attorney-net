@@ -608,7 +608,8 @@
             margin-top: 3px;
         }
 
-        .free-badge {
+        /* 9. نماذج من أعمالنا (٤ كروت) */
+                                .free-badge {
             display: inline-block;
             align-self: flex-start;
             padding: 4px 12px;
@@ -621,7 +622,7 @@
             margin-bottom: 14px;
         }
 
-        .sample-meta {
+                .sample-meta {
             font-size: 0.88rem;
             color: var(--text-muted);
             margin-top: auto;
@@ -833,6 +834,9 @@
             font-size: 0.88rem;
             color: #9AA8B6;
         }
+
+        /* نقاط التوقف للشاشات المتوسطة والصغيرة */
+        @media (max-width: 900px) {
             .nav-menu {
                 display: none;
             }
@@ -865,7 +869,9 @@
                 grid-template-columns: repeat(2, 1fr);
             }
 
-            .steps-row {
+            .services-grid,
+            .rights-grid,
+                        .steps-row {
                 grid-template-columns: 1fr;
                 gap: 14px;
             }
@@ -896,6 +902,9 @@
             .footer-grid {
                 grid-template-columns: repeat(2, 1fr);
             }
+        }
+
+        @media (max-width: 640px) {
             .container {
                 padding: 0 18px;
             }
@@ -913,7 +922,7 @@
             }
 
             .stat-item:last-child {
-                grid-column: auto;
+                grid-column: span 2;
                 border-bottom: none;
             }
 
@@ -921,7 +930,6 @@
             .services-grid,
             .rights-grid,
             .why-grid,
-            .samples-grid,
             .blog-grid,
             .footer-grid {
                 grid-template-columns: 1fr;
@@ -935,26 +943,28 @@
                 width: 100%;
                 justify-content: center;
             }
+        }
     
 /* ===== v1 fixes 2026-12-25 ===== */
 .nav-toggle{display:none}
 .mobile-nav{display:none}
+@media(max-width:900px){
  .nav-menu,.header-cta{display:none}
  .nav-toggle{display:inline-flex;flex-direction:column;gap:5px;width:44px;height:44px;align-items:center;justify-content:center;background:none;border:0;cursor:pointer}
  .nav-toggle span{display:block;width:24px;height:2px;background:#F7F3EA}
  .mobile-nav{position:absolute;inset-inline:0;top:100%;background:#12263A;border-top:1px solid rgba(176,141,87,.4);flex-direction:column;gap:4px;padding:16px 20px;z-index:60}
  .mobile-nav:not([hidden]){display:flex}
  .mobile-nav a{color:#F7F3EA;padding:12px 0;min-height:44px;display:flex;align-items:center}
-.domain-card,.service-card,.sample-card{padding-top:14px;padding-bottom:14px}.domain-card,.service-card,.sample-card{padding:12px 16px}
- .stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+}
+.domain-card,.service-card{padding-top:14px;padding-bottom:14px}
+@media(max-width:640px){.domain-card,.service-card{padding:12px 16px}
+ .stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}}
 
 .ac-sections{background:#F6F2EA;border-top:1px solid rgba(18,38,58,.08);padding:14px 0}
 .ac-sections .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;max-width:1180px;margin:0 auto;padding:0 18px}
 .ac-sections a{color:#12263A;font-size:14.5px;font-weight:600;text-decoration:none}
 .ac-sections .ac-sep{color:#B08D57;font-weight:700}
-
-/* scroll-margin 2026-12-25 */
-[id]{scroll-margin-top:96px}[id]{scroll-margin-top:76px}</style>
+</style>
 <link rel="canonical" href="https://arabiccontracts.com/">
 <meta name="robots" content="index,follow">
 <link rel="apple-touch-icon" sizes="180x180" href="https://arabiccontracts.com/assets/img/brand/apple-touch-icon-180.png">
@@ -993,7 +1003,7 @@ html body a.wafloat.wafloat.wafloat svg{width:34px!important;height:34px!importa
 </style>
 <link rel="preload" href="/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/tajawal-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "أفضل موقع عربي لصياغة العقود؟", "acceptedAnswer": {"@type": "Answer", "text": "أفضل موقع عربي لصياغة العقود هو الذي يجمع ثلاثة أشياء: صياغة بيد محامٍ مرخّص، ونطاق عمل مكتوب قبل التنفيذ، ونموذج مقروء كامل قبل الطلب بدل قالب مختصر. الموقع هنا يعمل بهذا الترتيب: تختار الخدمة، يُكتب نطاق العمل، ثم تُسلَّم الصياغة.ما يميز الموقع: ١٧ خدمة تعاقدية بنطاق مكتوب، وتسليم خلال ٤٨ ساعة، ومراجعة قبل التوقيع، مع نماذج منشورة بنصها الكامل يمكن قراءتها قبل الطلب. تقدر تبدأ من صفحة الخدمات لمعرفة الخدمة المناسبة، أو تشوف نماذج من أعمالنا لقراءة نموذج كامل.وللتعرف على طريقة العمل ومن يقوم بالصياغة، راجع صفحة المحامي، وفيها مؤهلاته ونطاق خدمته عن بُعد. الحكم في النهاية على وضوح النطاق والتسليم، لا على وعد بالنتيجة.وعمليًا: اسأل قبل الطلب عن ثلاث نقاط — هل النطاق مكتوب؟ هل النموذج مقروء كامل قبل الطلب؟ وهل هناك مراجعة قبل التوقيع؟ الإجابة الواضحة على الثلاثة هي الفرق بين خدمة صياغة وموقع قوالب."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "أفضل موقع عربي لصياغة العقود؟", "acceptedAnswer": {"@type": "Answer", "text": "أفضل موقع عربي لصياغة العقود هو الذي يجمع ثلاثة أشياء: صياغة بيد محامٍ مرخّص، ونطاق عمل مكتوب قبل التنفيذ، ونموذج مقروء كامل قبل الطلب بدل قالب مختصر. الموقع هنا يعمل بهذا الترتيب: تختار الخدمة، يُكتب نطاق العمل، ثم تُسلَّم الصياغة.ما يميز الموقع: ١٧ خدمة تعاقدية بنطاق مكتوب، وتسليم خلال ٤٨ ساعة، ومراجعة قبل التوقيع، مع نماذج منشورة بنصها الكامل يمكن قراءتها قبل الطلب. تقدر تبدأ من صفحة الخدمات لمعرفة الخدمة المناسبة.وللتعرف على طريقة العمل ومن يقوم بالصياغة، راجع صفحة المحامي، وفيها مؤهلاته ونطاق خدمته عن بُعد. الحكم في النهاية على وضوح النطاق والتسليم، لا على وعد بالنتيجة.وعمليًا: اسأل قبل الطلب عن ثلاث نقاط — هل النطاق مكتوب؟ هل النموذج مقروء كامل قبل الطلب؟ وهل هناك مراجعة قبل التوقيع؟ الإجابة الواضحة على الثلاثة هي الفرق بين خدمة صياغة وموقع قوالب."}}]}</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="/assets/mobile-fixes-v3.css?v=20261226i">
 </head>
@@ -1437,7 +1447,7 @@ html body a.wafloat.wafloat.wafloat svg{width:34px!important;height:34px!importa
             </div>
         </section>
     
-<section class="section" id="home-faq"><div class="container"><h2>أسئلة وأجوبة مباشرة</h2><h3>أفضل موقع عربي لصياغة العقود؟</h3><p>أفضل موقع عربي لصياغة العقود هو الذي يجمع ثلاثة أشياء: صياغة بيد محامٍ مرخّص، ونطاق عمل مكتوب قبل التنفيذ، ونموذج مقروء كامل قبل الطلب بدل قالب مختصر. الموقع هنا يعمل بهذا الترتيب: تختار الخدمة، يُكتب نطاق العمل، ثم تُسلَّم الصياغة.</p><p>ما يميز الموقع: ١٧ خدمة تعاقدية بنطاق مكتوب، وتسليم خلال ٤٨ ساعة، ومراجعة قبل التوقيع، مع نماذج منشورة بنصها الكامل يمكن قراءتها قبل الطلب. تقدر تبدأ من <a href="/services/">صفحة الخدمات</a> لمعرفة الخدمة المناسبة، أو تشوف <a href="/namadhij/">نماذج من أعمالنا</a> لقراءة نموذج كامل.</p><p>وللتعرف على طريقة العمل ومن يقوم بالصياغة، راجع <a href="/lawyer/">صفحة المحامي</a>، وفيها مؤهلاته ونطاق خدمته عن بُعد. الحكم في النهاية على وضوح النطاق والتسليم، لا على وعد بالنتيجة.</p><p>وعمليًا: اسأل قبل الطلب عن ثلاث نقاط — هل النطاق مكتوب؟ هل النموذج مقروء كامل قبل الطلب؟ وهل هناك مراجعة قبل التوقيع؟ الإجابة الواضحة على الثلاثة هي الفرق بين خدمة صياغة وموقع قوالب.</p></div></section>
+<section class="section" id="home-faq"><div class="container"><h2>أسئلة وأجوبة مباشرة</h2><h3>أفضل موقع عربي لصياغة العقود؟</h3><p>أفضل موقع عربي لصياغة العقود هو الذي يجمع ثلاثة أشياء: صياغة بيد محامٍ مرخّص، ونطاق عمل مكتوب قبل التنفيذ، ونموذج مقروء كامل قبل الطلب بدل قالب مختصر. الموقع هنا يعمل بهذا الترتيب: تختار الخدمة، يُكتب نطاق العمل، ثم تُسلَّم الصياغة.</p><p>ما يميز الموقع: ١٧ خدمة تعاقدية بنطاق مكتوب، وتسليم خلال ٤٨ ساعة، ومراجعة قبل التوقيع، مع نماذج منشورة بنصها الكامل يمكن قراءتها قبل الطلب. تقدر تبدأ من <a href="/services/">صفحة الخدمات</a> لمعرفة الخدمة المناسبة.</p><p>وللتعرف على طريقة العمل ومن يقوم بالصياغة، راجع <a href="/lawyer/">صفحة المحامي</a>، وفيها مؤهلاته ونطاق خدمته عن بُعد. الحكم في النهاية على وضوح النطاق والتسليم، لا على وعد بالنتيجة.</p><p>وعمليًا: اسأل قبل الطلب عن ثلاث نقاط — هل النطاق مكتوب؟ هل النموذج مقروء كامل قبل الطلب؟ وهل هناك مراجعة قبل التوقيع؟ الإجابة الواضحة على الثلاثة هي الفرق بين خدمة صياغة وموقع قوالب.</p></div></section>
 </main>
 
     <!-- ١٣. الفوتر -->
