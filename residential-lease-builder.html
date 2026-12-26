@@ -73,7 +73,8 @@
 /* جداول العقد على الموبايل: سحب أفقي بدل تكسير الأعمدة */
 @media (max-width: 520px){
   .cb-previewbox{overflow-x:auto}
-  .cb-previewbox table.cb-t{min-width:420px;width:100%;table-layout:auto}
+  .cb-previewbox{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .cb-previewbox table.cb-t{min-width:420px!important;width:max-content;max-width:none;table-layout:auto}
   .cb-previewbox table.cb-t th,.cb-previewbox table.cb-t td{white-space:normal;word-break:break-word}
 }
 </style>
