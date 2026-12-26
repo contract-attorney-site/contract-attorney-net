@@ -1,0 +1,137 @@
+/* ==========================================================================
+   arabiccontracts.com — إصلاحات توافق الأجهزة (مسودة 2026-12-26)
+   لا تغيّر ألوانًا ولا تصميمًا ولا نصوصًا: حشو، أحجام خط، وظهور/إخفاء عناصر
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1) صفحات المولّد (product-blog): منطقة ميتة 641–860px + زرارَي قائمة
+   السبب: product-blog.css يخفي .menu-btn من 641px، وmobile-menu.js يغلق nav
+   حتى 860px → لا تنقّل. والحل: زرار واحد (.menu-btn) يظهر حتى 860px.
+   -------------------------------------------------------------------------- */
+/* الحصر: صفحات المولّد بس (body.pb) — غيرها زرارها .nav-toggle ومينفعش يتخفي */
+@media (max-width: 860px) {
+  body.pb header .menu-btn,
+  body:has(header .menu-btn) header .menu-btn { display: inline-flex !important; }
+  body.pb header .nav-toggle,
+  body:has(header .menu-btn) header .nav-toggle { display: none !important; }
+  /* زرار القائمة في باقي القوالب: ارتفاع 44px */
+  header .nav-toggle { min-height: 44px; min-width: 44px; }
+}
+
+/* 861–1023px: الناف بار يرجع ظاهر (JS لا يغلقه فوق 860) — تأكيد فقط */
+@media (min-width: 861px) and (max-width: 1023px) {
+  header.site-header nav#site-nav {
+    display: flex !important;
+    flex-wrap: wrap;
+    gap: 4px 10px;
+  }
+  header.site-header nav#site-nav a { min-height: 44px; display: inline-flex; align-items: center; }
+}
+
+/* --------------------------------------------------------------------------
+   2) /lawyer/: الهيدر اللاصق 168px عند 390 (بنود الناف ملفوفة على صفين)
+   الحل: صف واحد، والناف شريط أفقي بيتسحب — الهيدر يرجع ≤64px
+   -------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+  .hd .in {
+    flex-wrap: nowrap;
+    gap: 8px;
+    min-height: 56px;
+    padding-block: 6px;
+  }
+  .hd .lg { flex: 0 0 auto; }
+  .hd nav {
+    order: 3;
+    flex: 1 1 auto;
+    min-width: 0;
+    flex-wrap: nowrap;
+    gap: 0 14px;
+    font-size: 14px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .hd nav::-webkit-scrollbar { display: none; }
+  .hd nav a { white-space: nowrap; min-height: 44px; }
+}
+
+/* --------------------------------------------------------------------------
+   3) أهداف اللمس: 44px بالحشو فقط (بدون تغيير شكل)
+   -------------------------------------------------------------------------- */
+@media (max-width: 860px) {
+  header .brand,
+  footer a,
+  .foot-col a,
+  nav.ac-sections a,
+  .faq-more a,
+  .ac-cats-list a,
+  .rel-block ul.related a,
+  .card-d a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   4) أصغر خط: لا يقل عن 14px للنصوص المقروءة
+   -------------------------------------------------------------------------- */
+@media (max-width: 860px) {
+  .faq-item p,
+  .faq-item li,
+  .answer p,
+  .card-d,
+  .cb-hint,
+  .cb-note-priv,
+  .cb-disclaimer,
+  footer p,
+  .foot-col p,
+  .foot-col a,
+  .ccbar .cct,
+  p.updated {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   5) شريط الكوكيز: مساحة تحت البودي بقدر الشريط حتى لا يغطي آخر محتوى
+   -------------------------------------------------------------------------- */
+@media (max-width: 860px) {
+  body:has(#ac-consent) main { padding-bottom: 140px; }
+  body:has(.ccbar) main { padding-bottom: 84px; }
+}
+
+/* --------------------------------------------------------------------------
+   6) استكمال أصغر خط: قواعد الصفحات بتستخدم !important فالتجاوز لازم !important
+   (وصف كروت الخدمات .card-d كان 13.5px!important، وp.q/p.note/p.upd/foot-title
+   وشريط الكوكيز بين 11.5 و13px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 860px) {
+  .card-d { font-size: 14px !important; line-height: 1.7 !important; }
+  p.q,
+  p.note,
+  p.upd,
+  p.updated,
+  .answer p,
+  .foot-title,
+  .ac-bbar-src { font-size: 14px !important; line-height: 1.7 !important; }
+  footer p, footer a, .foot-col p, .foot-col a { font-size: 14px !important; }
+  #ac-consent p, #ac-consent a, #ac-consent button,
+  .ccbar .cct, .ccbar a, .ccbar button { font-size: 13.5px !important; }
+  #ac-consent button, .ccbar button { min-height: 44px; }
+}
+
+/* --------------------------------------------------------------------------
+   7) /lawyer/ (قالب مستقل): نصوصه الصغيرة 11.5–13px
+   -------------------------------------------------------------------------- */
+@media (max-width: 860px) {
+  .hd ~ main p,
+  .hd ~ main li,
+  .hd ~ main dd,
+  .hd ~ main dt,
+  .hd ~ main span,
+  .hd ~ main small,
+  .hd ~ main .muted { font-size: 14px !important; line-height: 1.7 !important; }
+}
