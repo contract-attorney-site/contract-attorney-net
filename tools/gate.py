@@ -216,6 +216,27 @@ def check_duplicates(rep):
             seen[h] = p
 
 
+def check_repeat(rep):
+    """جملة أطول من ٨ كلمات متكررة مرتين في نفس الصفحة = مخالفة."""
+    for p in pages():
+        txt = plain(read(p))
+        if len(txt) < 300:
+            continue
+        parts = re.split(r'(?<=[.!؟])\s+', txt)
+        seen = {}
+        for s_ in parts:
+            words = s_.split()
+            if len(words) < 9:
+                continue
+            key = re.sub(r'[^\w\s]', '', s_).strip()
+            if not key:
+                continue
+            seen[key] = seen.get(key, 0) + 1
+        for key, n in seen.items():
+            if n > 1:
+                rep.add("REPEAT", p, "جملة مكررة %d مرات: %s" % (n, key[:70]))
+
+
 CHECKS = [
     ("TEXT", check_text),
     ("DATE", check_dates),
@@ -224,6 +245,7 @@ CHECKS = [
     ("SITEMAP", check_sitemap),
     ("CLAIM", check_claims),
     ("DUP", check_duplicates),
+    ("REPEAT", check_repeat),
 ]
 
 
