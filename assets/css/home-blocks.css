@@ -35,3 +35,10 @@ html body a.wafloat.wa-cover.wa-cover,html body a.wa-cover.wafloat.wa-cover{widt
  display:flex!important;position:fixed!important;left:14px!important;bottom:18px!important;align-items:center!important;
  justify-content:center!important;background:#25D366!important;z-index:2147483000!important;overflow:hidden!important}
 html body a.wafloat.wa-cover.wa-cover svg,html body a.wa-cover.wafloat.wa-cover svg{width:34px!important;height:34px!important;fill:#fff!important}
+
+/* WA-FAB-ANY 2026-12-26: نفس الزر لو العنصر مش <a> */
+.wafloat.wa-cover.wa-cover.wa-cover,.wafloat.wafloat.wafloat.wafloat{width:60px!important;height:60px!important;
+ min-width:60px!important;min-height:60px!important;max-height:none!important;border-radius:50%!important;
+ display:flex!important;position:fixed!important;left:14px!important;bottom:18px!important;align-items:center!important;
+ justify-content:center!important;background:#25D366!important;z-index:2147483000!important;overflow:hidden!important}
+.wafloat.wa-cover.wa-cover.wa-cover svg,.wafloat.wafloat.wafloat.wafloat svg{width:34px!important;height:34px!important;fill:#fff!important}
