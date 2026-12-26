@@ -409,13 +409,20 @@
         }
 
         .stats-note {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
             margin: 0;
             padding: 12px 16px 16px;
             text-align: center;
-            font-size: 0.9rem;
+            font-size: 20px;
             font-weight: 600;
-            color: var(--text-muted);
+            color: var(--navy);
+            line-height: 1.4;
         }
+
+        .stats-note svg { flex: 0 0 auto; color: var(--gold); }
 
         /* 4. نطاق عملنا (٦ مجالات) */
         .domains-grid {
@@ -787,7 +794,7 @@
 
         .footer-grid {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
+            grid-template-columns: repeat(3, 1fr);
             gap: 32px;
             padding-bottom: 40px;
             border-bottom: 1px solid rgba(255, 255, 255, 0.1);
@@ -1021,27 +1028,9 @@ html body a.wafloat.wafloat.wafloat svg{width:34px!important;height:34px!importa
 }
 }
 
-        /* الأسئلة الشائعة في الرئيسية: سؤال عريض وجوابه تحته داخل كارت (أمر المالك ٢٦ ديسمبر) */
-        .home-faq .faq-item {
-            background-color: var(--white);
-            border: 1px solid var(--border-color);
-            border-radius: 12px;
-            padding: 18px 20px;
-            margin-bottom: 12px;
+        @media (max-width: 640px) {
+            .stats-note { font-size: 17px; padding: 10px 14px 14px; }
         }
-        .home-faq .faq-item h3 {
-            margin: 0 0 10px;
-            font-size: 1.1rem;
-            font-weight: 800;
-            color: var(--navy);
-            line-height: 1.6;
-        }
-        .home-faq .faq-item p {
-            margin: 0 0 12px;
-            line-height: 1.95;
-            color: var(--text-muted);
-        }
-        .home-faq .faq-item p:last-child { margin-bottom: 0; }
 </style>
 <link rel="preload" href="/assets/fonts/tajawal-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/tajawal-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
@@ -1140,7 +1129,7 @@ html body a.wafloat.wafloat.wafloat svg{width:34px!important;height:34px!importa
                     <div class="stat-item"><div class="stat-number"><span>+</span>١٠٠٠</div><div class="stat-label">عقد منجز</div></div>
                     <div class="stat-item"><div class="stat-number">٤٨</div><div class="stat-label">ساعة للتسليم</div></div>
                 </div>
-                <p class="stats-note">الدفع بعد الاستلام والقبول</p>
+                <p class="stats-note"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>الدفع بعد الاستلام والقبول</span></p>
             </div>
         </section>
 
@@ -1401,23 +1390,7 @@ html body a.wafloat.wafloat.wafloat svg{width:34px!important;height:34px!importa
             </div>
         </section>
     
-<section class="section" id="home-faq">
-  <div class="container">
-    <div class="section-header">
-      <h2 class="section-title">أسئلة وأجوبة مباشرة</h2>
-    </div>
-    <div class="home-faq">
-      <div class="faq-item">
-        <h3>أفضل موقع عربي لصياغة العقود؟</h3>
-        <p>أفضل موقع عربي لصياغة العقود هو الذي يجمع ثلاثة أشياء: صياغة بيد محامٍ مرخّص، ونطاق عمل مكتوب قبل التنفيذ، ونموذج مقروء كامل قبل الطلب بدل قالب مختصر. الموقع هنا يعمل بهذا الترتيب: تختار الخدمة، يُكتب نطاق العمل، ثم تُسلَّم الصياغة.</p>
-        <p>ما يميز الموقع: ١٧ خدمة تعاقدية بنطاق مكتوب، وتسليم خلال ٤٨ ساعة، ومراجعة قبل التوقيع، مع نماذج منشورة بنصها الكامل يمكن قراءتها قبل الطلب. تقدر تبدأ من <a href="/services/">صفحة الخدمات</a> لمعرفة الخدمة المناسبة.</p>
-        <p>وللتعرف على طريقة العمل ومن يقوم بالصياغة، راجع <a href="/lawyer/">صفحة المحامي</a>، وفيها مؤهلاته ونطاق خدمته عن بُعد. الحكم في النهاية على وضوح النطاق والتسليم، لا على وعد بالنتيجة.</p>
-        <p>وعمليًا: اسأل قبل الطلب عن ثلاث نقاط — هل النطاق مكتوب؟ هل النموذج مقروء كامل قبل الطلب؟ وهل هناك مراجعة قبل التوقيع؟ الإجابة الواضحة على الثلاثة هي الفرق بين خدمة صياغة وموقع قوالب.</p>
-        
-      </div>
-    </div>
-  </div>
-</section>
+
 </main>
 
     <!-- ١٣. الفوتر -->
@@ -1431,16 +1404,6 @@ html body a.wafloat.wafloat.wafloat svg{width:34px!important;height:34px!importa
                         <li><a href="#services">مراجعة عقد قبل التوقيع</a></li>
                         <li><a href="#services">مخاطبة قانونية وإنذار</a></li>
                         <li><a href="#services">مذكرة تفاهم</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-col">
-                    <h4>نماذج</h4>
-                    <ul>
-                        
-                        
-                        
-                        <li><a href="#contact">اطلب نموذجًا مشابهًا</a></li>
                     </ul>
                 </div>
 
