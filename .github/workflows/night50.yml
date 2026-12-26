@@ -1,0 +1,21 @@
+name: night50
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  night50:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply night50
+        run: python3 tools/night50.py
+      - name: Gate
+        run: python3 tools/gate.py
+      - name: Commit and push
+        run: |
+          git config user.name "contract-attorney-bot"
+          git config user.email "bot@arabiccontracts.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "a11y: nav contrast rule + cache-bust"
+          git push origin HEAD:main
