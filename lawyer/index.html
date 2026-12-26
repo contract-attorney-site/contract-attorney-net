@@ -230,11 +230,14 @@ html body a.wafloat.wafloat.wafloat svg{width:34px!important;height:34px!importa
 /* موبايل 2026-12-26: ☰ على ≤900px — نفس نمط باقي الصفحات، الهيدر الأفقي على الديسكتوب زي ما هو */
 .hd .nav-toggle{display:none}
 @media (max-width:900px){
+  .hd .in{position:relative}
   .hd .nav-toggle{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 10px;order:2;margin-inline-start:auto;background:none;border:1px solid rgba(247,243,234,.28);border-radius:8px;color:#F7F3EA;font:inherit;font-size:var(--fs-sm);cursor:pointer}
-  .hd nav{display:none;order:4;flex:1 0 100%;flex-direction:column;gap:0;padding-block:4px}
+  .hd nav{position:absolute;inset-inline:0;top:100%;z-index:60;background:var(--navy);border-top:1px solid rgba(247,243,234,.15);padding:8px 20px 12px;flex-direction:column;gap:0;font-size:var(--fs-md)}
+  .hd nav:not(.open){display:none}
   .hd nav.open{display:flex}
   .hd nav a{width:100%;min-height:44px;border-bottom:1px solid rgba(247,243,234,.12)}
   .hd nav a:last-child{border-bottom:0}
+}
 }
 </style>
 <link rel="apple-touch-icon" sizes="180x180" href="https://arabiccontracts.com/assets/img/brand/apple-touch-icon-180.png">
