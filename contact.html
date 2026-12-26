@@ -33,6 +33,17 @@
 <link rel="preload" href="/fonts/tajawal-bold.woff2" as="font" type="font/woff2" crossorigin>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="/assets/mobile-fixes-v3.css?v=20261227a">
+<style>
+    .journey{margin:26px 0 8px}
+    .journey h2{font-size:1.25rem;color:var(--navy);margin:0 0 14px}
+    .journey-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+    .journey-list li{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid rgba(18,38,58,.14);border-radius:12px;padding:11px 14px}
+    .j-num{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.82rem;font-weight:700}
+    .j-ico{flex:0 0 auto;color:var(--gold);display:flex}
+    .j-ico svg{width:20px;height:20px}
+    .j-text{margin:0;font-size:.95rem;line-height:1.65;color:#26323D}
+    @media (max-width:600px){.journey-list li{padding:10px 12px;gap:10px}.j-text{font-size:.9rem}}
+  </style>
 </head>
 <body>
 <a class="skip" href="#main">انتقل إلى المحتوى</a>
@@ -69,9 +80,18 @@
       <a class="btn" href="https://wa.me/201094475294" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path fill="#ffffff" d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.6 4.7-1.3A9.8 9.8 0 1 0 12 2.2zm0 1.9a7.9 7.9 0 1 1-4 14.7l-.3-.2-2.7.7.7-2.6-.2-.3A7.9 7.9 0 0 1 12 4.1z"/><path fill="#ffffff" d="M9.1 7.6c.2 0 .4 0 .5.3l.9 2c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .6.4.7 1 1.3 1.7 1.8.6.4 1.1.6 1.4.7.2.1.4 0 .5-.1l.6-.7c.2-.2.3-.2.5-.1l2 .9c.2.1.3.2.3.4 0 .6-.2 1.4-.7 1.8-.4.4-1 .7-1.7.6-1.2-.1-2.7-.8-4-2-1.3-1.2-2.2-2.6-2.4-3.7-.1-.7.1-1.4.5-1.9.2-.3.6-.5.9-.5z"/></svg><span>اطلب الخدمة عبر واتساب</span></a>
       </div>
     </aside>
-    <!-- مكان خريطة رحلة العميل (سبع خطوات): النص من Claude والتصميم من Gemini — بانتظار ملف التصميم -->
-    <div class="journey-slot" id="journey"></div>
-    <img class="page-art" src="https://arabiccontracts.com/assets/img/art-contact.svg" alt="رسم توضيحي: أرسل تفاصيل طلبك" width="200" height="150" loading="lazy" decoding="async">
+    <section class="journey" aria-labelledby="journey-title">
+      <h2 id="journey-title">رحلة طلبك في سبع خطوات</h2>
+      <ol class="journey-list">
+      <li><span class="j-num">١</span><span class="j-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4z"/></svg></span><p class="j-text"><strong>التواصل:</strong> ترسل رسالتك الأولى عبر واتساب.</p></li>
+      <li><span class="j-num">٢</span><span class="j-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z M15 3v5h4"/></svg></span><p class="j-text"><strong>التفاصيل:</strong> ترسل بيانات العقد أو الملف المطلوب مراجعته.</p></li>
+      <li><span class="j-num">٣</span><span class="j-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span><p class="j-text"><strong>الاتفاق:</strong> نحدد النطاق والمدة والمقابل، وتوافق عليها كتابة.</p></li>
+      <li><span class="j-num">٤</span><span class="j-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4l5 5-9 9H6v-5z"/></svg></span><p class="j-text"><strong>التنفيذ:</strong> نتولى الصياغة أو المراجعة وفق المتفق عليه.</p></li>
+      <li><span class="j-num">٥</span><span class="j-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg></span><p class="j-text"><strong>التسليم:</strong> تستلم ملفي Word وPDF خلال ٤٨ ساعة من الاتفاق واكتمال البيانات.</p></li>
+      <li><span class="j-num">٦</span><span class="j-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-3-6.2M20 4v5h-5"/></svg></span><p class="j-text"><strong>التعديل والقبول:</strong> تراجع العمل وتطلب التعديل ضمن النطاق المتفق عليه حتى القبول.</p></li>
+      <li><span class="j-num">٧</span><span class="j-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v12H3z M3 10h18"/></svg></span><p class="j-text"><strong>الدفع:</strong> تسدد المقابل بعد الاستلام والقبول.</p></li>
+      </ol>
+    </section>
   </article>
 </main>
 <footer class="site-footer">
