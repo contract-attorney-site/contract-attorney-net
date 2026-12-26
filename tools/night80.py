@@ -2,7 +2,7 @@
 """night80 — أمر المالك ٢٦ ديسمبر: شريط الأرقام على الموبايل شبكة ٢×٢ مستوية."""
 CSS = """
 @media (max-width:640px){
-  .stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0}
+  .stats-grid{display:grid;grid-template-columns:repeat(2,1fr);grid-auto-rows:1fr;gap:0}
   .stat-item{border-left:1px solid var(--border-color);border-bottom:1px solid var(--border-color)}
   .stat-item:nth-child(2n){border-left:none}
   .stat-item:nth-child(n+3){border-bottom:none}
