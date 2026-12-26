@@ -1,0 +1,21 @@
+name: night53
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  night53:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply night53
+        run: python3 tools/night53.py
+      - name: Gate
+        run: python3 tools/gate.py
+      - name: Commit and push
+        run: |
+          git config user.name "contract-attorney-bot"
+          git config user.email "bot@arabiccontracts.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "home: stat 4 payment-after-delivery + unify header nav + 17 services"
+          git push origin HEAD:main
