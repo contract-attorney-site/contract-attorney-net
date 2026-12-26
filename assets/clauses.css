@@ -155,3 +155,14 @@
 
 /* عنوان العمود فوق كل خانة على الموبايل: mobile-menu.js بيحط data-label على كل td، والقاعدة دي بتعرضه بعد ما رأس الجدول يتخفي */
 @media (max-width:640px){.cl-table td[data-label]::before{content:attr(data-label);display:block;font:600 12.5px/1.6 "Tajawal",sans-serif;color:#8a7a5c;margin-bottom:4px}.cl-table td:first-child::before{content:none;margin:0}}
+
+/* WA-FAB-FINAL 2026-12-26: زر واتس ٦٤px ثابت أسفل الركن — يتغلب على أي قاعدة سابقة */
+html body a.wafloat.wafloat.wafloat{display:flex!important;position:fixed!important;top:auto!important;right:auto!important;
+ left:16px!important;bottom:16px!important;width:64px!important;height:64px!important;min-width:64px!important;
+ min-height:64px!important;max-width:none!important;max-height:none!important;border-radius:50%!important;
+ background:#25D366!important;color:#fff!important;align-items:center!important;justify-content:center!important;
+ z-index:2147483000!important;box-shadow:0 6px 20px rgba(0,0,0,.30)!important;border:0!important;opacity:1!important;
+ pointer-events:auto!important;transform:none!important;padding:0!important;margin:0!important;line-height:1!important;overflow:hidden!important}
+html body a.wafloat.wafloat.wafloat svg{width:36px!important;height:36px!important;fill:#fff!important;color:#fff!important;display:block!important}
+@media (max-width:640px){html body a.wafloat.wafloat.wafloat{width:60px!important;height:60px!important;min-width:60px!important;min-height:60px!important;left:14px!important;bottom:18px!important}
+html body a.wafloat.wafloat.wafloat svg{width:34px!important;height:34px!important}}

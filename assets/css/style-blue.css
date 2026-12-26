@@ -405,3 +405,14 @@ body.kg-lock{overflow:hidden}
 .svc-hero{margin:10px 0 16px;border-radius:14px;overflow:hidden;background:#F6F2EA;border:1px solid rgba(18,38,58,.10)}
 .svc-hero img{display:block;width:100%;height:auto}
 .cards .card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;border-radius:10px;background:#F6F2EA}
+
+/* WA-FAB-FINAL 2026-12-26: زر واتس ٦٤px ثابت أسفل الركن — يتغلب على أي قاعدة سابقة */
+html body a.wafloat.wafloat.wafloat{display:flex!important;position:fixed!important;top:auto!important;right:auto!important;
+ left:16px!important;bottom:16px!important;width:64px!important;height:64px!important;min-width:64px!important;
+ min-height:64px!important;max-width:none!important;max-height:none!important;border-radius:50%!important;
+ background:#25D366!important;color:#fff!important;align-items:center!important;justify-content:center!important;
+ z-index:2147483000!important;box-shadow:0 6px 20px rgba(0,0,0,.30)!important;border:0!important;opacity:1!important;
+ pointer-events:auto!important;transform:none!important;padding:0!important;margin:0!important;line-height:1!important;overflow:hidden!important}
+html body a.wafloat.wafloat.wafloat svg{width:36px!important;height:36px!important;fill:#fff!important;color:#fff!important;display:block!important}
+@media (max-width:640px){html body a.wafloat.wafloat.wafloat{width:60px!important;height:60px!important;min-width:60px!important;min-height:60px!important;left:14px!important;bottom:18px!important}
+html body a.wafloat.wafloat.wafloat svg{width:34px!important;height:34px!important}}
