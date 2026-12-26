@@ -1256,3 +1256,10 @@ html body a.wafloat.wafloat.wafloat{display:flex!important;position:fixed!import
 html body a.wafloat.wafloat.wafloat svg{width:36px!important;height:36px!important;fill:#fff!important;color:#fff!important;display:block!important}
 @media (max-width:640px){html body a.wafloat.wafloat.wafloat{width:60px!important;height:60px!important;min-width:60px!important;min-height:60px!important;left:14px!important;bottom:18px!important}
 html body a.wafloat.wafloat.wafloat svg{width:34px!important;height:34px!important}}
+
+/* WA-FAB-COVER 2026-12-26: نسخة wa-cover كانت بتحبس الزر على 44px */
+html body a.wafloat.wa-cover.wa-cover,html body a.wa-cover.wafloat.wa-cover{width:60px!important;height:60px!important;
+ min-width:60px!important;min-height:60px!important;max-height:none!important;border-radius:50%!important;
+ display:flex!important;position:fixed!important;left:14px!important;bottom:18px!important;align-items:center!important;
+ justify-content:center!important;background:#25D366!important;z-index:2147483000!important;overflow:hidden!important}
+html body a.wafloat.wa-cover.wa-cover svg,html body a.wa-cover.wafloat.wa-cover svg{width:34px!important;height:34px!important;fill:#fff!important}
