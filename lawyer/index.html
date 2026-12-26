@@ -226,6 +226,16 @@ html body a.wafloat.wafloat.wafloat{display:flex!important;position:fixed!import
 html body a.wafloat.wafloat.wafloat svg{width:36px!important;height:36px!important;fill:#fff!important;color:#fff!important;display:block!important}
 @media (max-width:640px){html body a.wafloat.wafloat.wafloat{width:60px!important;height:60px!important;min-width:60px!important;min-height:60px!important;left:14px!important;bottom:18px!important}
 html body a.wafloat.wafloat.wafloat svg{width:34px!important;height:34px!important}}
+
+/* موبايل 2026-12-26: ☰ على ≤900px — نفس نمط باقي الصفحات، الهيدر الأفقي على الديسكتوب زي ما هو */
+.hd .nav-toggle{display:none}
+@media (max-width:900px){
+  .hd .nav-toggle{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 10px;order:2;margin-inline-start:auto;background:none;border:1px solid rgba(247,243,234,.28);border-radius:8px;color:#F7F3EA;font:inherit;font-size:var(--fs-sm);cursor:pointer}
+  .hd nav{display:none;order:4;flex:1 0 100%;flex-direction:column;gap:0;padding-block:4px}
+  .hd nav.open{display:flex}
+  .hd nav a{width:100%;min-height:44px;border-bottom:1px solid rgba(247,243,234,.12)}
+  .hd nav a:last-child{border-bottom:0}
+}
 </style>
 <link rel="apple-touch-icon" sizes="180x180" href="https://arabiccontracts.com/assets/img/brand/apple-touch-icon-180.png">
 <link rel="icon" type="image/png" sizes="48x48" href="https://arabiccontracts.com/assets/img/brand/favicon-48.png">
@@ -238,7 +248,8 @@ html body a.wafloat.wafloat.wafloat svg{width:34px!important;height:34px!importa
 <header class="hd">
   <div class="wrap in">
     <a class="lg" href="/"><i>§</i><span>محامي عقود</span></a>
-    <nav aria-label="التنقل الرئيسي"><a href="https://arabiccontracts.com/" class="on">الرئيسية</a><a href="https://arabiccontracts.com/services/" class="on">الخدمات</a><a href="https://arabiccontracts.com/articles/" class="on">المقالات</a><a href="https://arabiccontracts.com/asila.html" class="on">الأسئلة</a><a href="https://arabiccontracts.com/contact.html" class="on">تواصل</a></nav>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="lawyer-nav" aria-label="فتح القائمة">القائمة</button>
+    <nav id="lawyer-nav" aria-label="التنقل الرئيسي"><a href="https://arabiccontracts.com/" class="on">الرئيسية</a><a href="https://arabiccontracts.com/services/" class="on">الخدمات</a><a href="https://arabiccontracts.com/articles/" class="on">المقالات</a><a href="https://arabiccontracts.com/asila.html" class="on">الأسئلة</a><a href="https://arabiccontracts.com/contact.html" class="on">تواصل</a></nav>
   </div>
 </header>
 
@@ -505,5 +516,12 @@ html body a.wafloat.wafloat.wafloat svg{width:34px!important;height:34px!importa
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"محامي عقود","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"تعريف مهني","item":"https://arabiccontracts.com/lawyer/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "من أفضل محامي لصياغة العقود في مصر؟", "acceptedAnswer": {"@type": "Answer", "text": "لا يوجد «أفضل» واحد لكل ملف؛ المعيار العملي أن يكون من يعمل على عقدك محاميًا مقيدًا بنقابة المحامين، وأن يقرأ وقائعك قبل أن يكتب بندًا، وأن يشرح ما غيّره ولماذا. ما نقدمه: العمل يقوم به محامٍ مقيد بنقابة المحامين ويتابع الملف من أول قراءة الوقائع حتى التسليم؛ صياغة ومراجعة عن بُعد من مصر بلا نسخ من قالب؛ مراجعة لغوية لكل نص ومذكرة قصيرة بالبنود التي تحتاج انتباهك قبل التوقيع."}},{"@type":"Question","name":"هل هذه الصفحة تقدّم استشارة قانونية؟","acceptedAnswer":{"@type":"Answer","text":"لا. الصفحة تعريف مهني بمن يعمل على النماذج، والاستشارة في واقعة بعينها تحتاج مراجعة مستقلة."}},{"@type":"Question","name":"هل النماذج على الموقع مجانية؟","acceptedAnswer":{"@type":"Answer","text":"نعم، تحميل النماذج على الموقع للقراءة فقط، ونص كل نموذج كامل على صفحته."}},{"@type":"Question","name":"كيف يتم التواصل؟","acceptedAnswer":{"@type":"Answer","text":"عبر واتساب من الزر في هذه الصفحة، أو من صفحة اتصل بنا."}}]}</script>
 <a class="wafloat" style="position:fixed!important;left:14px!important;bottom:18px!important;width:60px!important;height:60px!important;min-width:60px!important;min-height:60px!important;max-height:none!important;border-radius:50%!important;background:#25D366!important;display:flex!important;align-items:center!important;justify-content:center!important;z-index:2147483000!important;overflow:hidden!important;padding:0!important" href="https://wa.me/201094475294" aria-label="تواصل واتساب" title="تواصل واتساب"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 2.7C8.7 2.7 2.8 8.6 2.8 15.9c0 2.6.8 5 2.1 7L3 29.3l6.6-1.9c1.9 1.2 4.1 1.8 6.4 1.8 7.3 0 13.2-5.9 13.2-13.2S23.3 2.7 16 2.7zm0 24.1c-2.1 0-4.1-.6-5.8-1.6l-.4-.3-3.9 1.1 1.1-3.8-.3-.4a11 11 0 0 1-1.7-5.9C5 9.5 9.9 4.6 16 4.6c2.9 0 5.7 1.1 7.7 3.2a10.8 10.8 0 0 1 3.2 7.7c0 6.1-4.9 11-10.9 11zm5.5-8.2c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-.9 1.2-.3.2-.6 0a9 9 0 0 1-2.6-1.6 9.9 9.9 0 0 1-1.8-2.3c-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5s0-.4 0-.6-.7-1.7-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.3 3.2c.2.2 2.2 3.4 5.4 4.8.8.3 1.4.5 1.8.6.8.2 1.5.2 2 .1.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4z"/></svg></a>
+<script>
+(function(){var b=document.querySelector('.hd .nav-toggle'),n=document.getElementById('lawyer-nav');
+if(!b||!n)return;
+b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});
+window.addEventListener('resize',function(){if(window.innerWidth>900){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});
+})();
+</script>
 </body>
 </html>
