@@ -9,7 +9,7 @@
 <link rel="icon" href="https://arabiccontracts.com/assets/img/favicon-128.png" sizes="128x128" type="image/png">
 <link rel="stylesheet" href="https://arabiccontracts.com/assets/css/style.css?v=20261227a">
 <link rel="stylesheet" href="/assets/mobile-fixes-v3.css?v=20261227a">
-<link rel="stylesheet" href="/store/store.css?v=20261227e">
+<link rel="stylesheet" href="/store/store.css?v=20261227f">
 <script defer src="/assets/js/main.js?v=20261227a"></script>
 </head>
 <body>
@@ -53,8 +53,9 @@
     <div class="doc-layout">
       <aside class="doc-aside doc-aside--toc" aria-label="فهرس البنود">
         <div class="side-card">
-          <h2 class="side-card__title">فهرس البنود</h2>
-          <ul class="toc-list">
+          <details class="toc-box" id="tocBox" open>
+            <summary>فهرس البنود</summary>
+            <ul class="toc-list">
 <li><a href="#c6">البند الأول ◆ التمهيد والتعريفات</a></li>
 <li><a href="#c7">البند الثاني ◆ نطاق المعلومات السرية</a></li>
 <li><a href="#c8">البند الثالث ◆ المستثنى من السرية</a></li>
@@ -68,7 +69,8 @@
 <li><a href="#c16">البند الحادي عشر ◆ السرية بين الطرفين</a></li>
 <li><a href="#c17">البند الثاني عشر ◆ المسؤولية وحدودها</a></li>
 <li><a href="#c18">البند الثالث عشر ◆ أحكام عامة</a></li>
-          </ul>
+            </ul>
+          </details>
         </div>
       </aside>
 
@@ -218,6 +220,8 @@
     var text=(el.innerText||'').trim();
     if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(done).catch(fallback); } else { fallback(); }
   });
+  var tb=document.getElementById('tocBox');
+  if(tb && window.innerWidth<1000) tb.open=false;
   var links=[].slice.call(document.querySelectorAll('.toc-list a'));
   var secs=links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
   if('IntersectionObserver' in window){
