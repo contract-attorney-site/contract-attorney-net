@@ -95,22 +95,24 @@
 
 ## ما نزل عن اللقطة السابقة
 
+ملاحظة: «خرج من قائمة أعلى ٣٠» لا يعني صفر نقرات، بل إنه لم يظهر ضمن أعلى ٣٠ في هذه اللقطة.
+
 ### صفحات
 
-- https://arabiccontracts.com/social-media-management.html: 4 → 0 نقرة
-- https://arabiccontracts.com/tpl-limited-partnership.html: 3 → 0 نقرة
-- https://arabiccontracts.com/re-lease-land.html: 3 → 0 نقرة
-- https://arabiccontracts.com/egy-notary-debt-acknowledgment.html: 3 → 0 نقرة
-- https://arabiccontracts.com/c72-w13-sales-rep-commission.html: 3 → 0 نقرة
-- https://arabiccontracts.com/marketing-contract.html: 3 → 0 نقرة
-- https://arabiccontracts.com/c63-c15-real-estate-investment-partnership.html: 3 → 0 نقرة
-- https://articles.arabiccontracts.com/2015/11/7-2013.html: 3 → 0 نقرة
-- https://arabiccontracts.com/shop-partnership-contract.html: 2 → 0 نقرة
-- https://arabiccontracts.com/en/: 2 → 0 نقرة
-- https://arabiccontracts.com/goods-receipt-note.html: 2 → 0 نقرة
-- https://arabiccontracts.com/general-poa.html: 2 → 0 نقرة
-- https://arabiccontracts.com/: 2 → 0 نقرة
-- https://arabiccontracts.com/data-accuracy-acknowledgment.html: 2 → 0 نقرة
+- https://arabiccontracts.com/social-media-management.html: خرجت من قائمة أعلى ٣٠ (كانت 4 نقرة في اللقطة السابقة)
+- https://arabiccontracts.com/tpl-limited-partnership.html: خرجت من قائمة أعلى ٣٠ (كانت 3 نقرة في اللقطة السابقة)
+- https://arabiccontracts.com/re-lease-land.html: خرجت من قائمة أعلى ٣٠ (كانت 3 نقرة في اللقطة السابقة)
+- https://arabiccontracts.com/egy-notary-debt-acknowledgment.html: خرجت من قائمة أعلى ٣٠ (كانت 3 نقرة في اللقطة السابقة)
+- https://arabiccontracts.com/c72-w13-sales-rep-commission.html: خرجت من قائمة أعلى ٣٠ (كانت 3 نقرة في اللقطة السابقة)
+- https://arabiccontracts.com/marketing-contract.html: خرجت من قائمة أعلى ٣٠ (كانت 3 نقرة في اللقطة السابقة)
+- https://arabiccontracts.com/c63-c15-real-estate-investment-partnership.html: خرجت من قائمة أعلى ٣٠ (كانت 3 نقرة في اللقطة السابقة)
+- https://articles.arabiccontracts.com/2015/11/7-2013.html: خرجت من قائمة أعلى ٣٠ (كانت 3 نقرة في اللقطة السابقة)
+- https://arabiccontracts.com/shop-partnership-contract.html: خرجت من قائمة أعلى ٣٠ (كانت 2 نقرة في اللقطة السابقة)
+- https://arabiccontracts.com/en/: خرجت من قائمة أعلى ٣٠ (كانت 2 نقرة في اللقطة السابقة)
+- https://arabiccontracts.com/goods-receipt-note.html: خرجت من قائمة أعلى ٣٠ (كانت 2 نقرة في اللقطة السابقة)
+- https://arabiccontracts.com/general-poa.html: خرجت من قائمة أعلى ٣٠ (كانت 2 نقرة في اللقطة السابقة)
+- https://arabiccontracts.com/: خرجت من قائمة أعلى ٣٠ (كانت 2 نقرة في اللقطة السابقة)
+- https://arabiccontracts.com/data-accuracy-acknowledgment.html: خرجت من قائمة أعلى ٣٠ (كانت 2 نقرة في اللقطة السابقة)
 
 ### طلبات بحث
 
