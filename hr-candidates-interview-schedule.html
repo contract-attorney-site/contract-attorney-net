@@ -175,6 +175,13 @@ html body a.wafloat.wafloat.wafloat svg{width:34px!important;height:34px!importa
 .copy-btn:focus-visible{outline:3px solid #B08D57;outline-offset:2px}
 .copy-btn.done{background:#1f6f43;border-color:#1f6f43}
 </style>
+<style>
+#contract-fulltext,.model-text{position:relative}
+#contract-fulltext::before,.model-text::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='200'><text x='0' y='110' transform='rotate(-24 160 100)' fill='%2312263A' fill-opacity='0.06' font-family='Tajawal,Arial' font-size='30' font-weight='700'>محامي عقود — arabiccontracts.com</text></svg>");background-repeat:repeat}
+#contract-fulltext>*,.model-text>*{position:relative;z-index:1}
+.model-attrib{margin:22px 0 0;padding-top:12px;border-top:1px solid rgba(18,38,58,.15);font-size:.85rem;color:#5A6672;text-align:center}
+@media print{#contract-fulltext::before,.model-text::before{display:none}}
+</style>
 </head>
 <body>
 <header class="top">
@@ -216,7 +223,7 @@ html body a.wafloat.wafloat.wafloat svg{width:34px!important;height:34px!importa
 <section id="review-proof"><h2 style="margin:0 0 8px">إثبات المراجعة التحريرية</h2><p style="margin:0">خضع هذا النموذج لمراجعة لغوية وتحريرية قبل النشر، وصُححت بنوده على ملاحظات المراجعة، ثم أعيدت مراجعته وأُقر للاعتماد. النص المنشور هنا هو النص المعتمد نفسه.</p></section>
 
 <div class="ac-dl ac-dl--end" role="group" aria-label="قراءة النموذج"></div>
-<div id="contract-fulltext" dir="rtl"><section class="ac-parties" aria-label="بيانات أطراف العقد">
+<div id="contract-fulltext" dir="rtl" class="model-text"><section class="ac-parties" aria-label="بيانات أطراف العقد">
 <h3>بيانات أطراف العقد</h3>
 <table class="ac-ptab">
 <thead><tr><th scope="col">البيان</th><th scope="col">الطرف الأول</th><th scope="col">الطرف الثاني</th></tr></thead>
@@ -245,6 +252,7 @@ html body a.wafloat.wafloat.wafloat svg{width:34px!important;height:34px!importa
 <div class="sign">
 <p>منسق التوظيف: ................................ التوقيع: ................ التاريخ: ......../......../........م</p>
 </div>
+<p class="model-attrib">© محامي عقود — arabiccontracts.com</p>
 <div class="fill-tips"><p><strong>إرشادات التعبئة</strong></p><ul><li>وزع المواعيد بفواصل كافية حتى لا يتزاحم المرشحون في الاستقبال.</li><li>استخدم معايير تقييم مكتوبة مسبقًا لتجنب الانطباعات الشخصية.</li><li>لا تكتب ملاحظات عن المرشح لا يمكن إثباتها أو الدفاع عنها.</li><li>احتفظ بقائمة احتياطية من المرشحين المؤهلين لكل وظيفة.</li><li>أبلغ المرشح غير المقبول بنتيجة الطلب في المدة التي تحددها المنشأة.</li></ul><section class="ac-sign" aria-label="توقيعات أطراف العقد">
 <div class="box"><b>الطرف الأول</b><div class="sigline"></div><p class="fld">الاسم: ........................................</p><p class="fld">التاريخ: ........ / ........ / ............</p></div>
 <div class="box"><b>الطرف الثاني</b><div class="sigline"></div><p class="fld">الاسم: ........................................</p><p class="fld">التاريخ: ........ / ........ / ............</p></div>

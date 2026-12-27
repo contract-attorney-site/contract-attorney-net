@@ -175,6 +175,13 @@ html body a.wafloat.wafloat.wafloat svg{width:34px!important;height:34px!importa
 .copy-btn:focus-visible{outline:3px solid #B08D57;outline-offset:2px}
 .copy-btn.done{background:#1f6f43;border-color:#1f6f43}
 </style>
+<style>
+#contract-fulltext,.model-text{position:relative}
+#contract-fulltext::before,.model-text::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='200'><text x='0' y='110' transform='rotate(-24 160 100)' fill='%2312263A' fill-opacity='0.06' font-family='Tajawal,Arial' font-size='30' font-weight='700'>محامي عقود — arabiccontracts.com</text></svg>");background-repeat:repeat}
+#contract-fulltext>*,.model-text>*{position:relative;z-index:1}
+.model-attrib{margin:22px 0 0;padding-top:12px;border-top:1px solid rgba(18,38,58,.15);font-size:.85rem;color:#5A6672;text-align:center}
+@media print{#contract-fulltext::before,.model-text::before{display:none}}
+</style>
 </head>
 <body>
 <header class="top">
