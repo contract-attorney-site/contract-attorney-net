@@ -104,8 +104,9 @@ a:hover{color:var(--navy)}
 
 /* ===== شريط الأرقام ===== */
 .rail{background:var(--card);border-block:1px solid var(--line)}
-.rail ul{list-style:none;margin:0;padding:var(--s4) 0;display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s4)}
-@media(min-width:760px){.rail ul{grid-template-columns:repeat(4,1fr)}}
+.rail ul{list-style:none;margin:0;padding:var(--s4) 0;display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s4)}
+.rail li{flex:0 1 40%}
+@media(min-width:760px){.rail li{flex:1 1 30%}}
 .rail li{text-align:center;padding-inline:var(--s2)}
 .rail b{display:block;font-family:var(--head);font-size:var(--fs-xl);color:var(--navy)}
 .rail small{display:block;color:var(--muted);font-size:var(--fs-xs);line-height:1.6;margin-top:var(--s1)}
@@ -280,7 +281,6 @@ html body a.wafloat.wafloat.wafloat svg{width:34px!important;height:34px!importa
   <div class="wrap">
     <ul>
       <li><b>نقابة المحامين</b><small>عضو مقيد</small></li>
-      <li><b>درجة النقض</b><small>في المحاماة</small></li>
       <li><b>ماجستير القانون</b><small>درجة علمية</small></li>
       <li><b>صياغة ومراجعة العقود</b><small>مجال العمل</small></li>
     </ul>
