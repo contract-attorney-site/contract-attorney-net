@@ -70,3 +70,6 @@ body:has(.ccbar){padding-bottom:150px}
   .trust{display:flex!important;flex-wrap:wrap!important;gap:10px 18px!important;justify-content:center!important}
   .trust>*{margin:0!important}
 }
+
+/* ظل الكارت: بلا لمعة بيضاء، بظل الموقع نفسه */
+.card{box-shadow:0 2px 3px rgba(18,38,58,.05),0 10px 18px -12px rgba(18,38,58,.18),0 22px 38px -28px rgba(18,38,58,.22)!important}
