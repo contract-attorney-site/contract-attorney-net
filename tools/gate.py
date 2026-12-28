@@ -298,7 +298,9 @@ def main():
         if stale:
             print("ملاحظة: %d بند في خط الأساس اتصلح — اشيله بـ--write-baseline" % len(stale))
         return 0
-    for check in ("TEXT", "DATE", "IMG", "LINK", "SITEMAP", "CLAIM", "DUP"):
+    order = ("TEXT", "DATE", "IMG", "LINK", "SITEMAP", "CLAIM", "DUP")
+    rest = [c for c in by_check if c not in order]
+    for check in order + tuple(sorted(rest)):
         rows = by_check.get(check, [])
         if not rows:
             continue
