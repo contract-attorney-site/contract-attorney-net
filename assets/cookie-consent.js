@@ -42,6 +42,9 @@
     var sb=document.querySelector('.dlsticky');
     if(sb){ var bh=sb.getBoundingClientRect().height; if(bh>0){ d.style.bottom=Math.round(bh)+'px'; } }
     pad(); window.addEventListener('resize',pad);
+
+    var wf=document.querySelector('a.wafloat');
+    if(wf){ try{ var rr=d.getBoundingClientRect(); if(rr.height>0){ wf.style.setProperty('bottom', Math.round(window.innerHeight-rr.top+12)+'px','important'); } }catch(e){} }
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',build); else build();
 })();
