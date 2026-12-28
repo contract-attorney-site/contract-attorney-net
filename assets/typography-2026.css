@@ -7,9 +7,9 @@
 html,body,button,input,textarea,select,p,li,dd,dt,figcaption,blockquote,td,th,label,summary{
   font-family:var(--font-ui)!important;
 }
-body{font-size:17.5px!important;line-height:1.8!important;color:var(--ink-strong)!important;text-align:right!important}
-p,li,dd,figcaption,blockquote,td,th{font-size:17.5px!important;line-height:1.8!important;color:var(--ink-strong)!important;letter-spacing:0!important}
-h1,h2,h3,h4,h5,h6{font-family:var(--font-ui)!important;font-weight:700!important;letter-spacing:0!important;text-align:right!important;color:var(--ink-strong)!important}
+body{font-size:17.5px!important;line-height:1.8!important;text-align:right!important}
+p,li,dd,figcaption,blockquote,td,th{font-size:17.5px!important;line-height:1.8!important;letter-spacing:0!important}
+h1,h2,h3,h4,h5,h6{font-family:var(--font-ui)!important;font-weight:700!important;letter-spacing:0!important;text-align:right!important}
 h1{font-size:32px!important;line-height:1.35!important;margin:0 0 14px!important}
 h2{font-size:26px!important;line-height:1.4!important;margin:26px 0 10px!important}
 h3{font-size:21px!important;line-height:1.5!important;margin:20px 0 8px!important}
