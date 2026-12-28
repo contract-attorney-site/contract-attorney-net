@@ -1,0 +1,34 @@
+/* توحيد التايبوغرافي — خط واحد بوزنين، مقاسات متسلسلة، تباين عالٍ */
+:root{
+  --font-ui: Tajawal, "Segoe UI", Tahoma, system-ui, sans-serif;
+  --ink-strong:#18232E;
+  --ink-soft:#3D4B5A;
+}
+html,body,button,input,textarea,select,p,li,dd,dt,figcaption,blockquote,td,th,label,summary{
+  font-family:var(--font-ui)!important;
+}
+body{font-size:17.5px!important;line-height:1.8!important;color:var(--ink-strong)!important;text-align:right!important}
+p,li,dd,figcaption,blockquote,td,th{font-size:17.5px!important;line-height:1.8!important;color:var(--ink-strong)!important;letter-spacing:0!important}
+h1,h2,h3,h4,h5,h6{font-family:var(--font-ui)!important;font-weight:700!important;letter-spacing:0!important;text-align:right!important;color:var(--ink-strong)!important}
+h1{font-size:32px!important;line-height:1.35!important;margin:0 0 14px!important}
+h2{font-size:26px!important;line-height:1.4!important;margin:26px 0 10px!important}
+h3{font-size:21px!important;line-height:1.5!important;margin:20px 0 8px!important}
+h4{font-size:19px!important;line-height:1.55!important}
+small,.note,.sub,figcaption{font-size:15px!important;color:var(--ink-soft)!important}
+main p,main li,.intro p,.page p,.page li{max-width:70ch}
+body,main,section,article,div{text-align:right}
+*{text-align-last:auto}
+.justify,[style*="justify"]{text-align:right!important}
+a{letter-spacing:0!important}
+button,.btn,.btn-gold,.btn-quote,.wa-btn,.service-link{font-family:var(--font-ui)!important;font-size:16px!important;font-weight:700!important}
+footer,.site-footer,.ftr{font-family:var(--font-ui)!important;font-size:15.5px!important;line-height:1.75!important}
+footer p,.site-footer p,.ftr p{font-size:15.5px!important;color:inherit!important}
+.card,.service-card,.rev{border-radius:14px!important}
+.card p,.service-card p{font-size:16px!important;line-height:1.7!important}
+@media(max-width:759px){
+  body{font-size:17px!important}
+  p,li,dd{font-size:17px!important}
+  h1{font-size:28px!important}
+  h2{font-size:23px!important}
+  h3{font-size:20px!important}
+}
