@@ -53,8 +53,8 @@ main p,p{font-size:17.92px;line-height:1.7;margin:0 0 24px}
 main section{margin-top:34px}
 .site-header .nav-toggle{margin-inline-start:auto}
 .site-header .menu-btn{margin-inline-start:auto}
-.ac-cats-list a span:not(.ac-sep){margin-inline-start:5px}
-.ac-sep{margin-inline:6px}
+.ac-cats-list a span:not(.ac-sep){margin-inline-start:5px!important}
+.ac-sep{margin-inline:6px!important}
 body{padding-bottom:104px}
 @media(max-width:759px){
   main h1,h1{font-size:30px}
@@ -63,6 +63,6 @@ body{padding-bottom:104px}
 }
 
 .nav-dd>summary{background:transparent!important;border:0!important;box-shadow:none!important;font-weight:600}
-.nav-dd>summary::after{content:"▾"!important;font-size:11px!important;margin-inline-start:4px}
+.nav-dd>summary::after{content:"▾"!important;display:inline-block!important;font-size:11px!important;margin-inline-start:4px}
 .nav-dd>summary::-webkit-details-marker{display:none!important}
 .nav-dd[open]>summary{background:rgba(255,255,255,.14)!important}
