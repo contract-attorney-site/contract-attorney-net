@@ -4,6 +4,8 @@
   --cream:#FFFFFF; --ink:#18232E; --muted:#5B6B7B; --line:#E3DDD2; --white:#fff;
 }
 html,body{background:#FFFFFF!important;color:#18232E!important}
+html{background:#FFFFFF!important}
+body{background:#FFFFFF!important}
 body{font-family:Tajawal,"Segoe UI",Tahoma,system-ui,sans-serif}
 h1,h2,h3,h4{color:#12263A}
 main p,main li,.intro p,.ac-cat a,.crumbs{color:#18232E}
@@ -59,3 +61,8 @@ body{padding-bottom:104px}
   main h2,h2{font-size:22px}
   main p,p{font-size:17px;line-height:1.75}
 }
+
+.nav-dd>summary{background:transparent!important;border:0!important;box-shadow:none!important;font-weight:600}
+.nav-dd>summary::after{content:"▾"!important;font-size:11px!important;margin-inline-start:4px}
+.nav-dd>summary::-webkit-details-marker{display:none!important}
+.nav-dd[open]>summary{background:rgba(255,255,255,.14)!important}
