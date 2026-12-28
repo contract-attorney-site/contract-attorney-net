@@ -56,3 +56,17 @@ body:has(.ccbar){padding-bottom:150px}
   .ccbar{padding:6px 10px calc(6px + env(safe-area-inset-bottom))!important}
   body:has(.ccbar) a.wafloat{bottom:56px!important}
 }
+
+/* عيوب معتمدة — موبايل */
+@media(max-width:480px){
+  .grid-5{grid-template-columns:1fr!important;gap:14px!important}
+  .grid-5 .card{width:100%!important;max-width:none!important}
+}
+@media(max-width:760px){
+  img[src*="svc-hero"]{height:200px!important;max-height:200px!important;object-fit:cover;object-position:center top;width:100%!important}
+  main p,main li{font-size:16px!important;line-height:1.75}
+  .svc-rel a,main ul a,main ol a,.steps a{min-height:44px;display:inline-flex;align-items:center;padding-block:6px}
+  .svc-rel li,main ul li{margin-block:4px}
+  .trust{display:flex!important;flex-wrap:wrap!important;gap:10px 18px!important;justify-content:center!important}
+  .trust>*{margin:0!important}
+}
