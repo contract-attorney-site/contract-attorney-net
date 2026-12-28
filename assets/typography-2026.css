@@ -59,7 +59,7 @@ body:has(.ccbar){padding-bottom:150px}
 
 /* عيوب معتمدة — موبايل */
 @media(max-width:480px){
-  .grid-5{grid-template-columns:1fr!important;gap:14px!important}
+  .grid-5{display:grid!important;grid-template-columns:1fr!important;gap:14px!important}
   .grid-5 .card{width:100%!important;max-width:none!important}
 }
 @media(max-width:760px){
