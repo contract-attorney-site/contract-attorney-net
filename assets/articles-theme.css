@@ -66,3 +66,8 @@ body{padding-bottom:104px}
 .nav-dd>summary::after{content:"▾"!important;display:inline-block!important;font-size:11px!important;margin-inline-start:4px}
 .nav-dd>summary::-webkit-details-marker{display:none!important}
 .nav-dd[open]>summary{background:rgba(255,255,255,.14)!important}
+
+.nav-dd{background:transparent!important;border:0!important;box-shadow:none!important}
+.nav-dd>summary{color:#E9EEF4!important;font-size:16px!important}
+.nav-dd[open]>summary{color:#fff!important}
+.site-header details,.site-header summary{background:transparent!important}
