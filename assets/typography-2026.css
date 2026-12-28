@@ -1,34 +1,38 @@
-/* توحيد التايبوغرافي — خط واحد بوزنين، مقاسات متسلسلة، تباين عالٍ */
+/* توحيد التايبوغرافي — خط واحد (Tajawal)، مقاسات متسلسلة، بلا !important */
 :root{
-  --font-ui: Tajawal, "Segoe UI", Tahoma, system-ui, sans-serif;
-  --ink-strong:#18232E;
-  --ink-soft:#3D4B5A;
+  --font-ui: Tajawal, "IBM Plex Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif;
+  --ink-strong:#2B3A4A;
+  --ink-soft:#4A5B6B;
 }
 html,body,button,input,textarea,select,p,li,dd,dt,figcaption,blockquote,td,th,label,summary{
-  font-family:var(--font-ui)!important;
+  font-family:var(--font-ui);
 }
-body{font-size:17.5px!important;line-height:1.8!important;text-align:right!important}
-p,li,dd,figcaption,blockquote,td,th{font-size:17.5px!important;line-height:1.8!important;letter-spacing:0!important}
-h1,h2,h3,h4,h5,h6{font-family:var(--font-ui)!important;font-weight:700!important;letter-spacing:0!important;text-align:right!important}
-h1{font-size:32px!important;line-height:1.35!important;margin:0 0 14px!important}
-h2{font-size:26px!important;line-height:1.4!important;margin:26px 0 10px!important}
-h3{font-size:21px!important;line-height:1.5!important;margin:20px 0 8px!important}
-h4{font-size:19px!important;line-height:1.55!important}
-small,.note,.sub,figcaption{font-size:15px!important;color:var(--ink-soft)!important}
-main p,main li,.intro p,.page p,.page li{max-width:70ch}
-body,main,section,article,div{text-align:right}
+body{font-size:17.5px;line-height:1.8;color:var(--ink-strong);text-align:right}
+p,li,dd,figcaption,blockquote,td,th{font-size:17.5px;line-height:1.8;color:var(--ink-strong);letter-spacing:0}
+h1,h2,h3,h4,h5,h6{font-family:var(--font-ui);font-weight:700;letter-spacing:0;text-align:right}
+h1{font-size:clamp(28px,2.2vw + 18px,48px);line-height:1.25;margin:0 0 14px}
+h2{font-size:clamp(23px,1.4vw + 16px,34px);line-height:1.35;margin:26px 0 10px}
+h3{font-size:21px;line-height:1.5;margin:20px 0 8px}
+h4{font-size:19px;line-height:1.55}
+.card p{font-size:15.5px;line-height:1.75;color:#3F5061;max-width:34ch}
+main p,main li,.intro p,.page p,.page li{max-width:68ch}
+small,.note,.sub,figcaption{font-size:15px;color:var(--ink-soft)}
+button,.btn,.btn-gold,.btn-quote,.wa-btn,.service-link{font-family:var(--font-ui);font-size:16px;font-weight:700}
+footer,.site-footer,.ftr{font-family:var(--font-ui);font-size:15.5px;line-height:1.75}
 *{text-align-last:auto}
-.justify,[style*="justify"]{text-align:right!important}
-a{letter-spacing:0!important}
-button,.btn,.btn-gold,.btn-quote,.wa-btn,.service-link{font-family:var(--font-ui)!important;font-size:16px!important;font-weight:700!important}
-footer,.site-footer,.ftr{font-family:var(--font-ui)!important;font-size:15.5px!important;line-height:1.75!important}
-footer p,.site-footer p,.ftr p{font-size:15.5px!important;color:inherit!important}
-.card,.service-card,.rev{border-radius:14px!important}
-.card p,.service-card p{font-size:16px!important;line-height:1.7!important}
+.justify,[style*="justify"]{text-align:right}
+body{padding-bottom:96px}
 @media(max-width:759px){
-  body{font-size:17px!important}
-  p,li,dd{font-size:17px!important}
-  h1{font-size:28px!important}
-  h2{font-size:23px!important}
-  h3{font-size:20px!important}
+  body{font-size:17px}
+  p,li,dd{font-size:17px}
+  h1{font-size:clamp(26px,5.2vw,32px)}
+  h2{font-size:clamp(22px,4.4vw,26px)}
+  h3{font-size:20px}
 }
+
+/* ===== دعوات التواصل (CTA) ===== */
+.cta-band{max-width:1240px;margin:32px auto;padding:24px 20px;background:#0A234C;border-radius:16px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;text-align:right}
+.cta-band p{margin:0;color:#F7F3EA;font-size:18px;font-weight:700;max-width:none}
+.cta-band a.cta-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:10px;background:#C9A227;color:#0A234C;font-weight:700;font-size:16px;text-decoration:none;border:0}
+.cta-band a.cta-btn:hover{background:#d8b23a;color:#0A234C}
+@media(max-width:640px){.cta-band{flex-direction:column;align-items:stretch}.cta-band a.cta-btn{width:100%}}
