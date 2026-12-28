@@ -42,3 +42,20 @@ main a:hover{color:#B08D57}
   .nav-sub{padding:0 0 6px 10px}
   .nav-sub a{min-height:44px}
 }
+
+/* ===== توازن التنسيق مع الرئيسية ===== */
+.wrap{max-width:1240px}
+main h1,h1{font-size:clamp(30px,4vw,52px);line-height:1.22;margin:0 0 18px;color:#12263A}
+main h2,h2{font-size:clamp(22px,2.6vw,37.6px);line-height:1.3;margin:28px 0 12px;color:#12263A}
+main p,p{font-size:17.92px;line-height:1.7;margin:0 0 24px}
+main section{margin-top:34px}
+.site-header .nav-toggle{margin-inline-start:auto}
+.site-header .menu-btn{margin-inline-start:auto}
+.ac-cats-list a span:not(.ac-sep){margin-inline-start:5px}
+.ac-sep{margin-inline:6px}
+body{padding-bottom:104px}
+@media(max-width:759px){
+  main h1,h1{font-size:30px}
+  main h2,h2{font-size:22px}
+  main p,p{font-size:17px;line-height:1.75}
+}
