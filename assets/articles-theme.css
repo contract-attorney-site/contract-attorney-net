@@ -1,0 +1,44 @@
+/* ألوان الرئيسية + قوائم الهيدر المنسدلة — صفحات المقالات */
+:root{
+  --navy:#12263A; --navy-soft:#1B3350; --gold:#B08D57; --gold-soft:#E3C9B4;
+  --cream:#FFFFFF; --ink:#18232E; --muted:#5B6B7B; --line:#E3DDD2; --white:#fff;
+}
+html,body{background:#FFFFFF!important;color:#18232E!important}
+body{font-family:Tajawal,"Segoe UI",Tahoma,system-ui,sans-serif}
+h1,h2,h3,h4{color:#12263A}
+main p,main li,.intro p,.ac-cat a,.crumbs{color:#18232E}
+a{color:#12263A}
+main a:hover{color:#B08D57}
+.site-header{background:#12263A!important;color:#fff}
+.site-header .site-nav a,.site-header .nav-toggle{color:#E9EEF4}
+.site-footer{background:#0A1724!important;color:#C9D3DC}
+.site-footer a{color:#DBE4EC}
+.btn,.btn-gold,.btn-quote,.wa-btn{background:#B08D57!important;color:#0A1724!important;border-color:#B08D57!important}
+.crumbs a,.ac-cat a{color:#12263A}
+
+/* ===== القوائم المنسدلة ===== */
+.nav-dd{position:relative}
+.nav-dd>summary{
+  list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;
+  padding:10px 12px;border-radius:9px;min-height:44px;font-size:16px;color:#E9EEF4
+}
+.nav-dd>summary::-webkit-details-marker{display:none}
+.nav-dd>summary::after{content:"▾";font-size:11px;line-height:1;opacity:.85}
+.nav-dd[open]>summary{background:rgba(255,255,255,.10)}
+.nav-sub{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.nav-sub a{display:flex;align-items:center;min-height:44px;padding:10px 12px;border-radius:8px;color:#E9EEF4;font-size:15.5px}
+.nav-sub a:hover{background:rgba(255,255,255,.10);color:#fff}
+@media(min-width:760px){
+  .nav-sub{
+    position:absolute;top:calc(100% + 6px);inset-inline-start:0;min-width:250px;
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px;
+    box-shadow:0 14px 34px rgba(10,23,36,.22);z-index:60
+  }
+  .nav-sub a{color:#12263A}
+  .nav-sub a:hover{background:#F4EFE6;color:#12263A}
+}
+@media(max-width:759px){
+  .nav-dd{border-bottom:1px solid rgba(255,255,255,.08)}
+  .nav-sub{padding:0 0 6px 10px}
+  .nav-sub a{min-height:44px}
+}
