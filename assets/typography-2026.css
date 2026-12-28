@@ -49,6 +49,7 @@ body{padding-bottom:96px}
 .ac-cats-list a{white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
 .ac-cats-list .ac-sep{display:none!important}
 /* شريط الكوكيز لا يغطي محتوى ولا زر واتساب */
+@media(max-width:760px){a.wafloat{bottom:96px!important}}
 body:has(.ccbar){padding-bottom:150px}
 @media(max-width:760px){
   .ccbar .cct{white-space:nowrap!important;display:block!important;overflow:hidden;text-overflow:ellipsis}
