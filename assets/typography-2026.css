@@ -96,3 +96,19 @@ footer.site-footer .foot-bottom p { font-size:15.5px; line-height:1.75; }
 footer.site-footer a { color:#DBE4EC; }               /* 13.52:1 */
 footer.site-footer a:hover,
 footer.site-footer a:focus-visible { color:#FFFFFF; }
+
+/* توحيد تنسيق الصفحات — نفس المقاسات في كل صفحة (٢٩ ديسمبر ٢٠٢٦) */
+main h1, article h1 { font-size: clamp(30px, 4.4vw, 46px); line-height: 1.25; }
+main h2, article h2 { font-size: clamp(24px, 3vw, 30px); line-height: 1.35; margin-block: 1.4em .6em; }
+main h3, article h3 { font-size: clamp(19px, 2.2vw, 22px); line-height: 1.4; margin-block: 1.2em .5em; }
+main p, article p, main li, article li { font-size: 17.5px; line-height: 1.8; }
+main p, article p { max-width: 72ch; }
+main ul, main ol, article ul, article ol { margin-block: .8em 1.2em; }
+main li, article li { margin-block: .35em; }
+main table, article table { font-size: 16px; line-height: 1.7; }
+@media (max-width: 760px) {
+  main h1, article h1 { font-size: clamp(26px, 7vw, 34px); }
+  main h2, article h2 { font-size: clamp(21px, 5.4vw, 26px); }
+  main h3, article h3 { font-size: clamp(18px, 4.6vw, 20px); }
+  main p, article p, main li, article li { font-size: 16px; line-height: 1.8; }
+}
