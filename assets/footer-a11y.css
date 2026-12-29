@@ -1,0 +1,23 @@
+/* فوتر الموقع — إصلاح التباين والمقاس (WCAG AA) — ٢٩ ديسمبر ٢٠٢٦
+   السبب: typography-2026.css فيه  p{color:#2B3A4A;font-size:17.5px}
+   فيغلب لون .site-footer الموروث، و style.css فيه .site-footer .foot-col p{font-size:12.5px}
+   النتيجة: نص #2B3A4A على خلفية #0D1B2A = ١٫٥:١ ومقاس ١٢٫٥px.
+   البادئة footer.site-footer ترفع الأسبقية فوق القاعدتين بدون !important،
+   فمكان الإضافة مش مهم — آخر style.css أو <style> بعد الملفين. */
+
+footer.site-footer p,
+footer.site-footer .foot-col p,
+footer.site-footer .foot-bottom p,
+footer.site-footer li { color:#C8D2DC; }              /* 11.35:1 على #0D1B2A */
+
+footer.site-footer .foot-title { color:#E8EFF5; font-size:15.5px; font-weight:700; }  /* 14.99:1 */
+
+footer.site-footer .note,
+footer.site-footer small { color:#AEBECD; font-size:15px; line-height:1.7; }         /* 9.15:1 */
+
+footer.site-footer .foot-col p,
+footer.site-footer .foot-bottom p { font-size:15.5px; line-height:1.75; }
+
+footer.site-footer a { color:#DBE4EC; }               /* 13.52:1 */
+footer.site-footer a:hover,
+footer.site-footer a:focus-visible { color:#FFFFFF; }
