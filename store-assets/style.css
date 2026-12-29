@@ -996,7 +996,7 @@ html body .paym{display:flex!important;flex-wrap:wrap;align-items:center;margin:
 
 /* ===== One type scale for the whole store (2026-12-04) ===== */
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}html:lang(ar) body :not(#z):not(#z):not(svg):not(svg *):not(.logo):not(.logo *){font-family:"Tajawal",'Tajawal','Tajawal',Tahoma,sans-serif!important}
-html body :not(#z):not(#z):is(p,li,span,a,small,label,summary,div,td,th,em,b,strong,i,dd,dt,figcaption,blockquote,input,select,textarea,button){font-size:17px!important;line-height:1.8!important}
+html body :not(#z):not(#z):is(p,li,span,a,small,label,summary,div,td,th,em,b,strong,i,dd,dt,figcaption,blockquote,input,select,textarea,button){font-size:17.5px!important;line-height:1.8!important}
 html body :not(#z):not(#z):is(small,.tag,.kick,.kick2,.crumbs,.note,.refl,.revnote,.rev-plat,.paym span,.hchips span,.trust2 span,.cn2,.stat2 span,.sortbar,.sortbar *,.favonly,.catlist small){font-size:15px!important;line-height:1.6!important}
 html body :not(#z):not(#z):is(.btn,.cb-buy,.cb-det,.cb-cus,.cb-fav,.cb2,.cta2,.cbn-b,.dlink,.fav,.lite,.wafloat,button){font-size:16px!important;font-weight:700!important;line-height:1.4!important}
 html body :not(#z):not(#z):is(header nav a){font-size:16px!important;line-height:1.5!important}
@@ -1011,7 +1011,7 @@ html body .card{padding:12px!important}
 html body .card p{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
 html body .sortbar{margin:8px 0!important}
 @media(min-width:900px){
-html body :not(#z):not(#z):is(h1,h1 *){font-size:40px!important}
+html body :not(#z):not(#z):is(h1,h1 *){font-size:46px!important}
 html body :not(#z):not(#z):is(h2,h2 *){font-size:30px!important}
 html body :not(#z):not(#z):is(h3,h4,.card h3,.ccard h3){font-size:20px!important}
 }
