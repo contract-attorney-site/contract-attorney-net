@@ -127,3 +127,16 @@ html body main#main h3, html body article h3, html body main h3 { font-size:clam
 /* توحيد صفحات المجموعات */
 .law-h1{font-size:clamp(30px,4.4vw,46px)!important;line-height:1.25!important}
 main .law-h1+p, .law-wrap p{font-size:17.5px!important;line-height:1.8!important}
+
+/* رابط تجاوز للمحتوى (a11y) */
+.skip-link{position:absolute;inset-inline-start:-9999px;top:0;z-index:2147483002;background:#12263A;color:#fff;padding:10px 14px;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{inset-inline-start:0}
+
+/* تحسينات أساسية (a11y/موبايل) */
+html{-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto}
+:target{scroll-margin-top:72px}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #B08D57;outline-offset:2px}
+p,li,td,th,figcaption{overflow-wrap:break-word}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+@media (max-width:760px){footer a,footer summary{min-height:44px;display:inline-flex;align-items:center}}
