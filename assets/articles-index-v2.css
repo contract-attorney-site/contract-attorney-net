@@ -1,0 +1,97 @@
+/* فهرس المقالات — تخطيط v2 — ٢٩ ديسمبر ٢٠٢٦
+   هوية الموقع كما هي: كحلي #12263A، ذهبي #B08D57، خط #E3DDD2، حبر #18232E.
+   بادئة acx- عشان مفيش تعارض مع كلاسات الموقع الحالية.
+   يُحمّل بعد ملفات الموقع (آخر style.css أو <style> في <head>). */
+
+:root{
+  --acx-navy:#12263A; --acx-gold:#B08D57; --acx-line:#E3DDD2;
+  --acx-ink:#18232E; --acx-muted:#5B6B7B; --acx-cream:#FBF8F2;
+  --acx-gold-ink:#7F5F33;      /* ذهبي غامق للنص الصغير على أرضية فاتحة — AA */
+  --acx-hdr:62px;              /* ارتفاع الهيدر الثابت — عدّله لو ارتفاع الهيدر اتغيّر */
+}
+
+/* ===== ١. بطاقة العنوان (Hero) ===== */
+.acx-hero{
+  position:relative;margin:18px 0 22px;padding:34px 34px 30px;border-radius:18px;
+  background:linear-gradient(135deg,#12263A 0%,#1B3350 100%);
+  color:#F3F0E9;overflow:hidden;
+}
+.acx-hero::after{content:"";position:absolute;inset:auto 0 0 0;height:3px;
+  background:linear-gradient(90deg,#B08D57 0%,#E3C9B4 45%,#B08D57 100%);opacity:.9}
+.acx-hero h1{margin:0 0 10px;color:#FFFFFF!important;font-size:clamp(28px,2.4vw + 16px,44px);line-height:1.2}
+.acx-hero p{margin:0;max-width:70ch;color:#DCE3EA;font-size:17px;line-height:1.75}
+.acx-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;padding:0;list-style:none}
+.acx-meta li{display:inline-flex;align-items:center;gap:8px;min-height:34px;padding:6px 14px;
+  border:1px solid rgba(227,201,180,.42);border-radius:999px;color:#F0E7DA;font-size:14.5px;font-weight:600}
+.acx-meta li b{color:#E3C9B4;font-weight:700}
+
+/* ===== ٢. شريط التصنيفات ===== */
+.acx-nav{position:sticky;top:var(--acx-hdr);z-index:15;margin:0 0 26px;padding:10px 0;
+  background:rgba(255,255,255,.96);backdrop-filter:saturate(140%) blur(6px);
+  border-bottom:1px solid var(--acx-line)}
+.acx-chips{display:flex;flex-wrap:wrap;gap:9px;margin:0;padding:0;list-style:none}
+.acx-chips a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 15px;
+  border:1px solid var(--acx-line);border-radius:999px;background:#fff;
+  color:var(--acx-navy);font-size:15px;font-weight:700;text-decoration:none;border-bottom-width:1px;
+  transition:border-color .15s,background .15s,color .15s,transform .15s}
+.acx-chips a span{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:22px;
+  padding:0 6px;border-radius:999px;background:var(--acx-cream);color:var(--acx-gold-ink);
+  font-size:13px;font-weight:700}
+.acx-chips a:hover,.acx-chips a:focus-visible{border-color:var(--acx-gold);background:#FFFDF8;
+  color:#0E1E30;transform:translateY(-1px)}
+.acx-chips a:hover span,.acx-chips a:focus-visible span{background:#F3E7D6;color:var(--acx-gold-ink)}
+
+/* ===== ٣. أقسام التصنيفات ===== */
+.acx-sec{margin:0 0 40px;scroll-margin-top:calc(var(--acx-hdr) + 78px)}
+.acx-sec-head{display:flex;align-items:center;gap:14px;margin:0 0 16px}
+.acx-num{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+  width:40px;height:40px;border:1px solid var(--acx-gold);border-radius:50%;
+  color:var(--acx-gold-ink);font-size:15px;font-weight:700;font-variant-numeric:tabular-nums}
+.acx-sec-head h2{margin:0;color:var(--acx-navy);font-size:clamp(21px,1vw + 15px,26px);line-height:1.35}
+.acx-count{flex:0 0 auto;padding:5px 11px;border-radius:999px;background:var(--acx-navy);
+  color:#F0E7DA;font-size:13.5px;font-weight:700}
+.acx-rule{flex:1 1 auto;height:1px;background:var(--acx-line)}
+
+/* ===== ٤. كروت المقالات ===== */
+.acx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px;
+  margin:0;padding:0;list-style:none}
+.acx-card{position:relative;display:flex;align-items:center;gap:12px;
+  min-height:88px;padding:18px 20px;border:1px solid var(--acx-line);border-radius:14px;
+  background:#fff;transition:border-color .16s,box-shadow .16s,transform .16s}
+.acx-card::before{content:"";position:absolute;inset-inline-start:0;top:14px;bottom:14px;width:3px;
+  border-radius:3px;background:var(--acx-gold);opacity:0;transition:opacity .16s}
+.acx-card a{flex:1 1 auto;color:var(--acx-navy);font-size:17px;line-height:1.65;font-weight:700;
+  text-decoration:none;border-bottom:0!important}
+.acx-card a:hover,.acx-card a:focus-visible{color:#0E1E30}
+.acx-card:hover{border-color:var(--acx-gold);box-shadow:0 10px 22px -14px rgba(18,38,58,.35);transform:translateY(-2px)}
+.acx-card:hover::before{opacity:1}
+.acx-go{margin-inline-start:auto;flex:0 0 auto;color:var(--acx-gold);font-size:19px;line-height:1.4;
+  opacity:.35;transition:opacity .16s,transform .16s}
+.acx-card:hover .acx-go,.acx-card a:focus-visible ~ .acx-go{opacity:1;transform:translateX(-4px)}
+
+/* ===== ٥. الموبايل ===== */
+@media (max-width:820px){
+  .acx-hero{padding:24px 20px 22px;border-radius:14px;margin:12px 0 16px}
+  .acx-hero p{font-size:16px}
+  .acx-nav{position:static;padding:6px 0 10px;margin-bottom:20px}
+  .acx-chips{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;
+    -webkit-overflow-scrolling:touch;padding-bottom:6px;scrollbar-width:thin;
+    margin:0 -18px;padding-inline:18px}
+  .acx-chips li{scroll-snap-align:start;flex:0 0 auto}
+  .acx-chips a{min-height:44px;padding:8px 13px;font-size:14.5px}
+  .acx-sec{margin-bottom:30px;scroll-margin-top:12px}
+  .acx-sec-head{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px;margin-bottom:12px}
+  .acx-sec-head h2{font-size:19px;line-height:1.4}
+  .acx-rule{display:none}
+  .acx-num{width:34px;height:34px;font-size:14px}
+  .acx-count{padding:4px 9px;font-size:12.5px}
+  .acx-grid{grid-template-columns:1fr;gap:12px}
+  .acx-card{min-height:0;padding:15px 16px}
+  .acx-card a{font-size:16.5px;line-height:1.6}
+}
+
+/* ===== ٦. تقليل الحركة ===== */
+@media (prefers-reduced-motion:reduce){
+  .acx-card,.acx-chips a,.acx-go{transition:none}
+  .acx-card:hover{transform:none}
+}
