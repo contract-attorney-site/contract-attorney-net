@@ -140,3 +140,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 p,li,td,th,figcaption{overflow-wrap:break-word}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media (max-width:760px){footer a,footer summary{min-height:44px;display:inline-flex;align-items:center}}
+
+/* إيقاع قوائم صفحات الخدمة = إيقاع الموقع */
+.svc-list li{margin-bottom:6px!important;margin-top:0!important;padding-block:0!important}
+.svc-list{margin-block:0 14px}
