@@ -1,0 +1,1966 @@
+{
+ "1": {
+  "status": "excluded",
+  "why": "نوع مستثنى"
+ },
+ "2": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "3": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "4": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.29"
+ },
+ "5": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "6": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "7": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "8": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "9": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.53"
+ },
+ "10": {
+  "status": "done",
+  "article": "articles/accounting-services-contract-essentials.html",
+  "ov": 1.0
+ },
+ "11": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "12": {
+  "status": "skipped",
+  "why": "جملة قصيرة"
+ },
+ "13": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.36"
+ },
+ "14": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "15": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.40"
+ },
+ "16": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "17": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.29"
+ },
+ "18": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.60"
+ },
+ "19": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.40"
+ },
+ "20": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.15"
+ },
+ "21": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.41"
+ },
+ "22": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.62"
+ },
+ "23": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.47"
+ },
+ "24": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.27"
+ },
+ "25": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.48"
+ },
+ "26": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.54"
+ },
+ "27": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.47"
+ },
+ "28": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.18"
+ },
+ "29": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.21"
+ },
+ "30": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.33"
+ },
+ "31": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "32": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "33": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.17"
+ },
+ "34": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.28"
+ },
+ "35": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.65"
+ },
+ "36": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.25"
+ },
+ "37": {
+  "status": "done",
+  "article": "articles/arbitration-agreement-essentials.html",
+  "ov": 1.0
+ },
+ "38": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.55"
+ },
+ "39": {
+  "status": "excluded",
+  "why": "نوع مستثنى"
+ },
+ "40": {
+  "status": "excluded",
+  "why": "نوع مستثنى"
+ },
+ "41": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.64"
+ },
+ "42": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.25"
+ },
+ "43": {
+  "status": "done",
+  "article": "articles/architectural-design-contract-essentials.html",
+  "ov": 1.0
+ },
+ "44": {
+  "status": "done",
+  "article": "articles/architectural-design-contract-essentials.html",
+  "ov": 1.0
+ },
+ "45": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "46": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "47": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "48": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.56"
+ },
+ "49": {
+  "status": "skipped",
+  "why": "جملة قصيرة"
+ },
+ "50": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "51": {
+  "status": "excluded",
+  "why": "نوع مستثنى"
+ },
+ "52": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.14"
+ },
+ "53": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.27"
+ },
+ "54": {
+  "status": "done",
+  "article": "articles/bilingual-contract-which-version.html",
+  "ov": 0.75
+ },
+ "55": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.06"
+ },
+ "56": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.43"
+ },
+ "57": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.18"
+ },
+ "58": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.64"
+ },
+ "59": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.44"
+ },
+ "60": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "61": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.71"
+ },
+ "62": {
+  "status": "done",
+  "article": "articles/bilingual-contract-which-version.html",
+  "ov": 1.0
+ },
+ "63": {
+  "status": "skipped",
+  "why": "جملة قصيرة"
+ },
+ "64": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "65": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "66": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.62"
+ },
+ "67": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.62"
+ },
+ "68": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "69": {
+  "status": "done",
+  "article": "articles/brand-licence-contract-essentials.html",
+  "ov": 1.0
+ },
+ "70": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.53"
+ },
+ "71": {
+  "status": "done",
+  "article": "articles/business-sale-contract-essentials.html",
+  "ov": 1.0
+ },
+ "72": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.12"
+ },
+ "73": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.20"
+ },
+ "74": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.20"
+ },
+ "75": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "76": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.25"
+ },
+ "77": {
+  "status": "done",
+  "article": "articles/car-workshop-contract-essentials.html",
+  "ov": 1.0
+ },
+ "78": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.73"
+ },
+ "79": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.73"
+ },
+ "80": {
+  "status": "done",
+  "article": "articles/car-workshop-contract-essentials.html",
+  "ov": 1.0
+ },
+ "81": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.62"
+ },
+ "82": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.45"
+ },
+ "83": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.25"
+ },
+ "84": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.17"
+ },
+ "85": {
+  "status": "done",
+  "article": "articles/catering-contract-essentials.html",
+  "ov": 1.0
+ },
+ "86": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.40"
+ },
+ "87": {
+  "status": "done",
+  "article": "articles/cleaning-facility-management-contract-essentials.html",
+  "ov": 0.8
+ },
+ "88": {
+  "status": "done",
+  "article": "articles/cleaning-facility-management-contract-essentials.html",
+  "ov": 1.0
+ },
+ "89": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.29"
+ },
+ "90": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "91": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "92": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "93": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "94": {
+  "status": "skipped",
+  "why": "جملة قصيرة"
+ },
+ "95": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.12"
+ },
+ "96": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.56"
+ },
+ "97": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.62"
+ },
+ "98": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.22"
+ },
+ "99": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "100": {
+  "status": "done",
+  "article": "articles/commercial-lease-contract-essentials.html",
+  "ov": 1.0
+ },
+ "101": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.64"
+ },
+ "102": {
+  "status": "excluded",
+  "why": "نوع مستثنى"
+ },
+ "103": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.25"
+ },
+ "104": {
+  "status": "done",
+  "article": "articles/commission-marketing-contract-essentials.html",
+  "ov": 1.0
+ },
+ "105": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.28"
+ },
+ "106": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "107": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "108": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.45"
+ },
+ "109": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "110": {
+  "status": "done",
+  "article": "articles/company-management-contract-essentials.html",
+  "ov": 1.0
+ },
+ "111": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "112": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.64"
+ },
+ "113": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.67"
+ },
+ "114": {
+  "status": "skipped",
+  "why": "جملة قصيرة"
+ },
+ "115": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.73"
+ },
+ "116": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "117": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.67"
+ },
+ "118": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "119": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.61"
+ },
+ "120": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "121": {
+  "status": "skipped",
+  "why": "جملة قصيرة"
+ },
+ "122": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "123": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "124": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.18"
+ },
+ "125": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.67"
+ },
+ "126": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.33"
+ },
+ "127": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "128": {
+  "status": "done",
+  "article": "articles/construction-contract-essentials.html",
+  "ov": 0.78
+ },
+ "129": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.13"
+ },
+ "130": {
+  "status": "done",
+  "article": "articles/construction-contract-essentials.html",
+  "ov": 1.0
+ },
+ "131": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.73"
+ },
+ "132": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.44"
+ },
+ "133": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.08"
+ },
+ "134": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.29"
+ },
+ "135": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.04"
+ },
+ "136": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.25"
+ },
+ "137": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.47"
+ },
+ "138": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.73"
+ },
+ "139": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.61"
+ },
+ "140": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.44"
+ },
+ "141": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.54"
+ },
+ "142": {
+  "status": "done",
+  "article": "articles/consulting-contract-essentials.html",
+  "ov": 0.76
+ },
+ "143": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "144": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "145": {
+  "status": "done",
+  "article": "articles/consulting-contract-essentials.html",
+  "ov": 1.0
+ },
+ "146": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.60"
+ },
+ "147": {
+  "status": "skipped",
+  "why": "المقال غير موجود"
+ },
+ "148": {
+  "status": "skipped",
+  "why": "المقال غير موجود"
+ },
+ "149": {
+  "status": "skipped",
+  "why": "المقال غير موجود"
+ },
+ "150": {
+  "status": "skipped",
+  "why": "المقال غير موجود"
+ },
+ "151": {
+  "status": "skipped",
+  "why": "المقال غير موجود"
+ },
+ "152": {
+  "status": "skipped",
+  "why": "المقال غير موجود"
+ },
+ "153": {
+  "status": "skipped",
+  "why": "المقال غير موجود"
+ },
+ "154": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.45"
+ },
+ "155": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.64"
+ },
+ "156": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "157": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.25"
+ },
+ "158": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.62"
+ },
+ "159": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.70"
+ },
+ "160": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.22"
+ },
+ "161": {
+  "status": "done",
+  "article": "articles/content-writing-translation-contract-essentials.html",
+  "ov": 0.85
+ },
+ "162": {
+  "status": "done",
+  "article": "articles/content-writing-translation-contract-essentials.html",
+  "ov": 1.0
+ },
+ "163": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "164": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.60"
+ },
+ "165": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.06"
+ },
+ "166": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.33"
+ },
+ "167": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.08"
+ },
+ "168": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.06"
+ },
+ "169": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.09"
+ },
+ "170": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.18"
+ },
+ "171": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.55"
+ },
+ "172": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.44"
+ },
+ "173": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.62"
+ },
+ "174": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "175": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "176": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.38"
+ },
+ "177": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "178": {
+  "status": "done",
+  "article": "articles/contract-amendment-after-signing.html",
+  "ov": 1.0
+ },
+ "179": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.70"
+ },
+ "180": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.25"
+ },
+ "181": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.52"
+ },
+ "182": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.52"
+ },
+ "183": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "184": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "185": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.53"
+ },
+ "186": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.11"
+ },
+ "187": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.07"
+ },
+ "188": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.25"
+ },
+ "189": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.14"
+ },
+ "190": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.20"
+ },
+ "191": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.08"
+ },
+ "192": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.17"
+ },
+ "193": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.30"
+ },
+ "194": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.06"
+ },
+ "195": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.61"
+ },
+ "196": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.71"
+ },
+ "197": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.62"
+ },
+ "198": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "199": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "200": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "201": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "202": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "203": {
+  "status": "skipped",
+  "why": "جملة قصيرة"
+ },
+ "204": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.15"
+ },
+ "205": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.05"
+ },
+ "206": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.29"
+ },
+ "207": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.62"
+ },
+ "208": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.08"
+ },
+ "209": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.33"
+ },
+ "210": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.14"
+ },
+ "211": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.62"
+ },
+ "212": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "213": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.33"
+ },
+ "214": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.46"
+ },
+ "215": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "216": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.44"
+ },
+ "217": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.62"
+ },
+ "218": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "219": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "220": {
+  "status": "done",
+  "article": "articles/customs-clearance-contract-essentials.html",
+  "ov": 0.78
+ },
+ "221": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.21"
+ },
+ "222": {
+  "status": "done",
+  "article": "articles/customs-clearance-contract-essentials.html",
+  "ov": 1.0
+ },
+ "223": {
+  "status": "done",
+  "article": "articles/customs-clearance-contract-essentials.html",
+  "ov": 1.0
+ },
+ "224": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "225": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.40"
+ },
+ "226": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.55"
+ },
+ "227": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.60"
+ },
+ "228": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "229": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "230": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.60"
+ },
+ "231": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.58"
+ },
+ "232": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.20"
+ },
+ "233": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "234": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.67"
+ },
+ "235": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "236": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.62"
+ },
+ "237": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "238": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.25"
+ },
+ "239": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "240": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.67"
+ },
+ "241": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "242": {
+  "status": "done",
+  "article": "articles/data-processing-agreement-essentials.html",
+  "ov": 1.0
+ },
+ "243": {
+  "status": "done",
+  "article": "articles/data-processing-agreement-essentials.html",
+  "ov": 1.0
+ },
+ "244": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "245": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "246": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "247": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "248": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.62"
+ },
+ "249": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "250": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "251": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "252": {
+  "status": "skipped",
+  "why": "جملة قصيرة"
+ },
+ "253": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "254": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "255": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "256": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.20"
+ },
+ "257": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.44"
+ },
+ "258": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "259": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.67"
+ },
+ "260": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.67"
+ },
+ "261": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.30"
+ },
+ "262": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.31"
+ },
+ "263": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "264": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.54"
+ },
+ "265": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "266": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.33"
+ },
+ "267": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.33"
+ },
+ "268": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.56"
+ },
+ "269": {
+  "status": "done",
+  "article": "articles/delivery-agent-contract-essentials.html",
+  "ov": 0.87
+ },
+ "270": {
+  "status": "done",
+  "article": "articles/delivery-agent-contract-essentials.html",
+  "ov": 0.89
+ },
+ "271": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "272": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "273": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "274": {
+  "status": "done",
+  "article": "articles/delivery-agent-contract-essentials.html",
+  "ov": 0.91
+ },
+ "275": {
+  "status": "skipped",
+  "why": "جملة قصيرة"
+ },
+ "276": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "277": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "278": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.47"
+ },
+ "279": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.08"
+ },
+ "280": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.25"
+ },
+ "281": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "282": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.25"
+ },
+ "283": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "284": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.60"
+ },
+ "285": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "286": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.47"
+ },
+ "287": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "288": {
+  "status": "done",
+  "article": "articles/distribution-contract-essentials.html",
+  "ov": 1.0
+ },
+ "289": {
+  "status": "skipped",
+  "why": "جملة قصيرة"
+ },
+ "290": {
+  "status": "done",
+  "article": "articles/distribution-contract-essentials.html",
+  "ov": 0.92
+ },
+ "291": {
+  "status": "done",
+  "article": "articles/electronic-signature-and-contract-evidence.html",
+  "ov": 0.86
+ },
+ "292": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "293": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "294": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.73"
+ },
+ "295": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "296": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "297": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "298": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.56"
+ },
+ "299": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.45"
+ },
+ "300": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.56"
+ },
+ "301": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "302": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.24"
+ },
+ "303": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.47"
+ },
+ "304": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "305": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "306": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "307": {
+  "status": "excluded",
+  "why": "نوع مستثنى"
+ },
+ "308": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.54"
+ },
+ "309": {
+  "status": "excluded",
+  "why": "نوع مستثنى"
+ },
+ "310": {
+  "status": "excluded",
+  "why": "نوع مستثنى"
+ },
+ "311": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "312": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.67"
+ },
+ "313": {
+  "status": "excluded",
+  "why": "نوع مستثنى"
+ },
+ "314": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "315": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.57"
+ },
+ "316": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "317": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.69"
+ },
+ "318": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.38"
+ },
+ "319": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "320": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.71"
+ },
+ "321": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.62"
+ },
+ "322": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "323": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "324": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "325": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "326": {
+  "status": "skipped",
+  "why": "جملة قصيرة"
+ },
+ "327": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "328": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.40"
+ },
+ "329": {
+  "status": "done",
+  "article": "articles/event-management-company-contract-clauses.html",
+  "ov": 1.0
+ },
+ "330": {
+  "status": "done",
+  "article": "articles/event-management-company-contract-clauses.html",
+  "ov": 1.0
+ },
+ "331": {
+  "status": "excluded",
+  "why": "نوع مستثنى"
+ },
+ "332": {
+  "status": "skipped",
+  "why": "المقال غير موجود"
+ },
+ "333": {
+  "status": "skipped",
+  "why": "المقال غير موجود"
+ },
+ "334": {
+  "status": "skipped",
+  "why": "المقال غير موجود"
+ },
+ "335": {
+  "status": "skipped",
+  "why": "المقال غير موجود"
+ },
+ "336": {
+  "status": "skipped",
+  "why": "المقال غير موجود"
+ },
+ "337": {
+  "status": "skipped",
+  "why": "المقال غير موجود"
+ },
+ "338": {
+  "status": "skipped",
+  "why": "المقال غير موجود"
+ },
+ "339": {
+  "status": "skipped",
+  "why": "المقال غير موجود"
+ },
+ "340": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.57"
+ },
+ "341": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.30"
+ },
+ "342": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "343": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.60"
+ },
+ "344": {
+  "status": "skipped",
+  "why": "جملة قصيرة"
+ },
+ "345": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.23"
+ },
+ "346": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.57"
+ },
+ "347": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "348": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.09"
+ },
+ "349": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.69"
+ },
+ "350": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.20"
+ },
+ "351": {
+  "status": "done",
+  "article": "articles/franchise-contract-essentials.html",
+  "ov": 1.0
+ },
+ "352": {
+  "status": "done",
+  "article": "articles/franchise-contract-essentials.html",
+  "ov": 1.0
+ },
+ "353": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.43"
+ },
+ "354": {
+  "status": "skipped",
+  "why": "جملة قصيرة"
+ },
+ "355": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "356": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.40"
+ },
+ "357": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.71"
+ },
+ "358": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.21"
+ },
+ "359": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.40"
+ },
+ "360": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.29"
+ },
+ "361": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.70"
+ },
+ "362": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "363": {
+  "status": "done",
+  "article": "articles/freight-transport-contract-essentials.html",
+  "ov": 1.0
+ },
+ "364": {
+  "status": "done",
+  "article": "articles/freight-transport-contract-essentials.html",
+  "ov": 1.0
+ },
+ "365": {
+  "status": "skipped",
+  "why": "جملة قصيرة"
+ },
+ "366": {
+  "status": "excluded",
+  "why": "نوع مستثنى"
+ },
+ "367": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.29"
+ },
+ "368": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.38"
+ },
+ "369": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "370": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "371": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.70"
+ },
+ "372": {
+  "status": "done",
+  "article": "articles/full-time-employment-contract-clauses.html",
+  "ov": 1.0
+ },
+ "373": {
+  "status": "done",
+  "article": "articles/full-time-employment-contract-clauses.html",
+  "ov": 1.0
+ },
+ "374": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.67"
+ },
+ "375": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.11"
+ },
+ "376": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.69"
+ },
+ "377": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.20"
+ },
+ "378": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.65"
+ },
+ "379": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.45"
+ },
+ "380": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.55"
+ },
+ "381": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "382": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "383": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "384": {
+  "status": "done",
+  "article": "articles/goods-supply-contract-essentials.html",
+  "ov": 1.0
+ },
+ "385": {
+  "status": "done",
+  "article": "articles/goods-supply-contract-essentials.html",
+  "ov": 1.0
+ },
+ "386": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.38"
+ },
+ "387": {
+  "status": "excluded",
+  "why": "نوع مستثنى"
+ },
+ "388": {
+  "status": "done",
+  "article": "articles/goods-transport-and-storage-contract.html",
+  "ov": 1.0
+ },
+ "389": {
+  "status": "done",
+  "article": "articles/goods-transport-and-storage-contract.html",
+  "ov": 1.0
+ },
+ "390": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "391": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "392": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.25"
+ },
+ "393": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "394": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "395": {
+  "status": "done",
+  "article": "articles/government-services-contract-essentials.html",
+  "ov": 1.0
+ },
+ "396": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "397": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "398": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.43"
+ },
+ "399": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "400": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.29"
+ },
+ "401": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.62"
+ },
+ "402": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "403": {
+  "status": "skipped",
+  "why": "جملة قصيرة"
+ },
+ "404": {
+  "status": "done",
+  "article": "articles/graphic-design-contract-essentials.html",
+  "ov": 1.0
+ },
+ "405": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "406": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.40"
+ },
+ "407": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.12"
+ },
+ "408": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.11"
+ },
+ "409": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.71"
+ },
+ "410": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "411": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "412": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "413": {
+  "status": "skipped",
+  "why": "جملة قصيرة"
+ },
+ "414": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.43"
+ },
+ "415": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.62"
+ },
+ "416": {
+  "status": "done",
+  "article": "articles/how-to-write-a-service-contract.html",
+  "ov": 0.83
+ },
+ "417": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.14"
+ },
+ "418": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.62"
+ },
+ "419": {
+  "status": "done",
+  "article": "articles/how-to-write-a-service-contract.html",
+  "ov": 1.0
+ },
+ "420": {
+  "status": "skipped",
+  "why": "جملة قصيرة"
+ },
+ "421": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.25"
+ },
+ "422": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.69"
+ },
+ "423": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.60"
+ },
+ "424": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.60"
+ },
+ "425": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.36"
+ },
+ "426": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.14"
+ },
+ "427": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.14"
+ },
+ "428": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.27"
+ },
+ "429": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.13"
+ },
+ "430": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.22"
+ },
+ "431": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.25"
+ },
+ "432": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.47"
+ },
+ "433": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.57"
+ },
+ "434": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.40"
+ },
+ "435": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "436": {
+  "status": "done",
+  "article": "articles/indemnity-and-liability-limits.html",
+  "ov": 1.0
+ },
+ "437": {
+  "status": "skipped",
+  "why": "المقال غير موجود"
+ },
+ "438": {
+  "status": "skipped",
+  "why": "المقال غير موجود"
+ },
+ "439": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "440": {
+  "status": "done",
+  "article": "articles/influencer-advertising-contract-essentials.html",
+  "ov": 1.0
+ },
+ "441": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.36"
+ },
+ "442": {
+  "status": "done",
+  "article": "articles/influencer-marketing-contract-essentials.html",
+  "ov": 0.75
+ },
+ "443": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.60"
+ },
+ "444": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.33"
+ },
+ "445": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.53"
+ },
+ "446": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.44"
+ },
+ "447": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.35"
+ },
+ "448": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.43"
+ },
+ "449": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.69"
+ },
+ "450": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.17"
+ },
+ "451": {
+  "status": "done",
+  "article": "articles/institution-management-contract-essentials.html",
+  "ov": 1.0
+ },
+ "452": {
+  "status": "skipped",
+  "why": "جملة قصيرة"
+ },
+ "453": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.40"
+ },
+ "454": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.33"
+ },
+ "455": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.35"
+ },
+ "456": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "457": {
+  "status": "done",
+  "article": "articles/interior-design-contract-essentials.html",
+  "ov": 1.0
+ },
+ "458": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.25"
+ },
+ "459": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.37"
+ },
+ "460": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.64"
+ },
+ "461": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.70"
+ },
+ "462": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.40"
+ },
+ "463": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "464": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.50"
+ },
+ "465": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "466": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.25"
+ },
+ "467": {
+  "status": "skipped",
+  "why": "لا جملة مطابقة 0.33"
+ },
+ "468": {
+  "status": "done",
+  "article": "articles/is-residential-lease-notarization-required.html",
+  "ov": 1.0
+ },
+ "469": {
+  "status": "done",
+  "article": "articles/is-residential-lease-notarization-required.html",
+  "ov": 1.0
+ },
+ "470": {
+  "status": "done",
+  "article": "articles/is-residential-lease-notarization-required.html",
+  "ov": 1.0
+ },
+ "471": {
+  "status": "done",
+  "article": "articles/is-residential-lease-notarization-required.html",
+  "ov": 1.0
+ },
+ "472": {
+  "status": "excluded",
+  "why": "نوع مستثنى"
+ },
+ "473": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "474": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "475": {
+  "status": "skipped",
+  "why": "لا استبدال"
+ },
+ "476": {
+  "status": "done",
+  "article": "articles/it-services-and-systems-management-contract.html",
+  "ov": 0.84
+ }
+}
