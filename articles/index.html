@@ -246,7 +246,8 @@ html body a.wafloat.wafloat.wafloat svg{width:34px!important;height:34px!importa
       sec.hidden=(n===0);
       shown+=n;
     });
-    if(hint) hint.textContent=term?(shown+' نتيجة'):'';
+    function ar(n){return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d]})}
+    if(hint) hint.textContent=term?(ar(shown)+' نتيجة'):'';
     empty.setAttribute('data-show',(term&&shown===0)?'1':'0');
   }
   q.addEventListener('input',run);
