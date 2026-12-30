@@ -95,3 +95,7 @@
   .acx-card,.acx-chips a,.acx-go{transition:none}
   .acx-card:hover{transform:none}
 }
+
+/* أهداف لمس ≥٤٤px داخل بطاقات الفهرس */
+.acx-card>a{display:flex;align-items:center;min-height:44px}
+.acx-chips a,.acx-nav a{min-height:44px;display:inline-flex;align-items:center}
