@@ -47,6 +47,7 @@ main{padding:26px 0 60px}
 .icard .tt{font-weight:700;color:var(--navy);font-size:.96rem;line-height:1.5;margin-bottom:8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .icard .meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
 .tag{background:var(--cream);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:1px 9px;font-size:.75rem}
+.icard .au{color:var(--muted);font-size:.8rem;line-height:1.5;margin:0 0 10px}
 .icard .open{margin-top:auto;display:block;width:100%;text-align:center;padding:9px;border-radius:10px;background:var(--navy);color:#F5EFE3;border:0;font:inherit;font-weight:700;font-size:.9rem;cursor:pointer;text-decoration:none}
 .icard .open:hover{background:var(--navy2)}
 .none{background:#fff;border:1px dashed var(--line);border-radius:14px;padding:28px 18px;text-align:center;color:var(--muted)}
@@ -81,7 +82,7 @@ main{padding:26px 0 60px}
   <div class="wrap">
     <div class="kicker">قسم خاص</div>
     <h1>مكتبة العقود</h1>
-    <div class="sub">النماذج والعقود المنقّاة — ١١٦٢ مستندًا في ٧ أقسام</div>
+    <div class="sub">العقود والنماذج المنقّاة + المذكرات القانونية — عدّاد واحد لكل المستندات</div>
     <div class="searchbar" id="sb">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
       <input id="q" type="search" placeholder="ابحث بالاسم أو القسم أو الكلمات المفتاحية" aria-label="بحث">
@@ -93,8 +94,12 @@ main{padding:26px 0 60px}
 <main>
   <div class="wrap">
     <div id="secwrap">
-      <div class="sec-h"><h2>الأقسام</h2><span class="muted">اضغط قسمًا للتصفية</span></div>
-      <div class="grid" id="secs"></div>
+      <div class="sec-h"><h2>العقود والنماذج</h2><span class="muted">اضغط قسمًا للتصفية</span></div>
+      <div class="grid" id="secsC"></div>
+      <div class="sec-h" style="margin-top:26px"><h2>المذكرات القانونية</h2><span class="muted">١٢ قسمًا · مذكرات مكتوبة لنا</span></div>
+      <div class="grid" id="secsM"></div>
+      <div class="sec-h" style="margin-top:26px"><h2>مذكرات ومراجع منشورة</h2><span class="muted">روابط لمصادر عند أصحابها — مفيش نص منسوخ</span></div>
+      <div class="grid" id="secsR"></div>
     </div>
     <div id="listwrap" style="margin-top:30px">
       <div class="sec-h"><h2 id="listh">كل المستندات</h2><span class="muted" id="listn"></span></div>
@@ -111,31 +116,42 @@ main{padding:26px 0 60px}
 </div>
 <script>
 const ICONS={"مدني": "<path d=\"M4 7h16M4 12h10M4 17h7\"/>", "تجاري": "<path d=\"M4 20V9l8-5 8 5v11\"/><path d=\"M9 20v-6h6v6\"/>", "جنائي": "<path d=\"M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6l7-3z\"/>", "جنح": "<path d=\"M6 4h9l3 3v13H6z\"/><path d=\"M9 9h6M9 13h6\"/>", "أحوال شخصية": "<circle cx=\"9\" cy=\"8\" r=\"3\"/><circle cx=\"16\" cy=\"10\" r=\"2.5\"/><path d=\"M3 20c0-3 3-5 6-5s6 2 6 5\"/>", "نقض": "<path d=\"M4 6h16M7 6v12M17 6v12\"/><path d=\"M7 12h10\"/>", "إدارية عليا": "<path d=\"M3 20h18M5 20V9l7-4 7 4v11\"/><path d=\"M9 20v-6h6v6\"/>", "عمالي": "<circle cx=\"12\" cy=\"7\" r=\"3\"/><path d=\"M5 20c0-4 3-6 7-6s7 2 7 6\"/>", "عقاري": "<path d=\"M3 11l9-7 9 7\"/><path d=\"M6 10v10h12V10\"/><path d=\"M10 20v-5h4v5\"/>", "تنفيذ": "<path d=\"M5 4h14v4H5z\"/><path d=\"M8 8v12M16 8v12\"/>", "تحكيم": "<path d=\"M12 4v16M5 8h14\"/><path d=\"M5 8l-2 5h4zM19 8l-2 5h4z\"/>", "دستورية": "<path d=\"M6 3h12v18H6z\"/><path d=\"M9 8h6M9 12h6M9 16h3\"/>", "عقود عامة": "<path d=\"M7 3h7l4 4v14H7z\"/><path d=\"M14 3v4h4\"/><path d=\"M10 12h6M10 16h6\"/>", "نماذج وطلبات": "<path d=\"M4 5h16v14H4z\"/><path d=\"M8 9h8M8 13h8M8 17h4\"/>"};
-const SECS=[["مدني", "بيع وعارية وقرض وهبة وصلح"], ["تجاري", "شركات وخدمات وتوريد وتوزيع"], ["عمالي", "عمل وتوظيف وانتداب"], ["عقاري", "إيجار ورهن وعقار"], ["تحكيم", "اتفاقيات تحكيم"], ["عقود عامة", "عقود لا تنتمي لقسم بعينه"], ["نماذج وطلبات", "طلبات وخطابات وإقرارات ونماذج إدارية"]];
-const EMPTY=["جنائي", "جنح", "أحوال شخصية", "نقض", "إدارية عليا", "تنفيذ", "دستورية"];
+const SECS_C=[["مدني", "بيع وعارية وقرض وهبة وصلح"], ["تجاري", "شركات وخدمات وتوريد وتوزيع"], ["جنائي", "جنايات ودفاع"], ["جنح", "جنح ومحاضر"], ["أحوال شخصية", "زواج وطلاق ونفقة وميراث"], ["نقض", "طعون بالنقض"], ["إدارية عليا", "طعون إدارية ومجلس الدولة"], ["عمالي", "عمل وتوظيف وانتداب"], ["عقاري", "إيجار ورهن وعقار"], ["تحكيم", "اتفاقيات تحكيم"], ["عقود عامة", "عقود لا تنتمي لقسم بعينه"], ["نماذج وطلبات", "طلبات وخطابات وإقرارات ونماذج إدارية"]];
+const SECS_M=[["مدني", "بيع وعارية وقرض وهبة وصلح"], ["تجاري", "شركات وخدمات وتوريد وتوزيع"], ["جنائي", "جنايات ودفاع"], ["جنح", "جنح ومحاضر"], ["أحوال شخصية", "زواج وطلاق ونفقة وميراث"], ["نقض", "طعون بالنقض"], ["إدارية عليا", "طعون إدارية ومجلس الدولة"], ["عمالي", "عمل وتوظيف وانتداب"], ["عقاري", "إيجار ورهن وعقار"], ["تنفيذ", "تنفيذ وحجز"], ["تحكيم", "اتفاقيات تحكيم"], ["دستورية", "طعون دستورية"]];
+const EMPTY_C=["تنفيذ", "دستورية"];
+const EMPTY_M=["عقود عامة", "نماذج وطلبات"];
+const SECS_R=[["مدني", ""], ["تجاري", ""], ["جنائي", ""], ["جنح", ""], ["أحوال شخصية", ""], ["نقض", ""], ["إدارية عليا", ""], ["تحكيم", ""], ["مراجع عامة", ""]];
+const EMPTY_R=["عمالي", "عقاري", "تنفيذ", "دستورية", "عقود عامة", "نماذج وطلبات"];
 const AR="٠١٢٣٤٥٦٧٨٩";const ar=n=>String(n).replace(/\d/g,d=>AR[+d]);
 const norm=s=>s.replace(/[ً-ْٰـ]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/[^\w؀-ۿ ]+/g,' ').replace(/\s+/g,' ').trim();
-let DATA=[],state={q:'',sec:'all',shown:60},chunks={};
+let DATA=[],state={q:'',g:'all',s:'all',shown:60},chunks={};
 start();
 async function start(){
   if(!DATA.length){DATA=await (await fetch('index.json')).json()}
   renderSecs();render();route();
 }
 function renderSecs(){
-  const el=document.getElementById('secs');el.innerHTML='';
-  const mk=(name,desc,n,key)=>{
-    const d=document.createElement('div');d.className='scard'+(state.sec===key?' on':'');d.dataset.s=key;
-    d.innerHTML='<div class="ico"><svg width="20" height="20" viewBox="0 0 24 24">'+(ICONS[name]||ICONS['عقود عامة'])+'</svg></div><div class="txt"><div class="nm">'+name+'</div><div class="ds">'+desc+'</div></div><div class="n">'+ar(n)+'</div>';
-    d.onclick=()=>{state.sec=key;state.shown=60;renderSecs();render();window.scrollTo({top:document.getElementById('listwrap').offsetTop-16,behavior:'smooth'})};
+  const mk=(el,name,desc,n,g,key,icon)=>{
+    const d=document.createElement('div');d.className='scard'+(state.g===g&&state.s===key?' on':'');d.dataset.s=key;
+    d.innerHTML='<div class="ico"><svg width="20" height="20" viewBox="0 0 24 24">'+(icon||ICONS[name]||ICONS['عقود عامة'])+'</svg></div><div class="txt"><div class="nm">'+name+'</div><div class="ds">'+desc+'</div></div><div class="n">'+ar(n)+'</div>';
+    d.onclick=()=>{state.g=g;state.s=key;state.shown=60;renderSecs();render();window.scrollTo({top:document.getElementById('listwrap').offsetTop-16,behavior:'smooth'})};
     el.appendChild(d);
   };
-  mk('كل المستندات','كل ما مرّ التنقية',DATA.length,'all');
-  SECS.forEach(([name,desc])=>mk(name,desc,DATA.filter(e=>e.s===name).length,name));
+  const ec=document.getElementById('secsC');ec.innerHTML='';
+  mk(ec,'كل العقود والنماذج','كل ما مرّ التنقية',DATA.filter(e=>e.g!=='memos').length,'all','all',ICONS['عقود عامة']);
+  SECS_C.forEach(([name,desc])=>mk(ec,name,desc,DATA.filter(e=>e.g!=='memos'&&e.s===name).length,'all',name));
+  const em=document.getElementById('secsM');em.innerHTML='';
+  mk(em,'كل المذكرات','٣٦ مذكرة في ١٢ قسمًا',DATA.filter(e=>e.g==='memos').length,'memos','all','<path d="M6 3h12v18H6z"/><path d="M9 8h6M9 12h6M9 16h3"/>');
+  SECS_M.forEach(([name,desc])=>mk(em,name,desc,DATA.filter(e=>e.g==='memos'&&e.s===name).length,'memos',name));
+  const er=document.getElementById('secsR');er.innerHTML='';
+  mk(er,'كل المراجع المنشورة','مصادر خارجية موثّقة',DATA.filter(e=>e.g==='refs').length,'refs','all','<path d="M10 13a5 5 0 007 0l2-2a5 5 0 00-7-7l-1 1"/><path d="M14 11a5 5 0 00-7 0l-2 2a5 5 0 007 7l1-1"/>');
+  SECS_R.forEach(([name])=>mk(er,name,'',DATA.filter(e=>e.g==='refs'&&e.s===name).length,'refs',name));
 }
 function filtered(){
   const q=norm(state.q);
   return DATA.filter(e=>{
-    if(state.sec!=='all'&&e.s!==state.sec)return false;
+    if(state.g!=='all'&&(e.g||'contracts')!==state.g)return false;
+    if(state.s!=='all'&&e.s!==state.s)return false;
     if(!q)return true;
     return norm(e.t).includes(q)||norm(e.s).includes(q)||norm(e.k).includes(q);
   });
@@ -143,8 +159,9 @@ function filtered(){
 function render(){
   const res=filtered(),el=document.getElementById('list');
   document.getElementById('cnt').textContent=ar(res.length)+' نتيجة';
-  document.getElementById('flt').textContent=state.sec==='all'?'':'— '+state.sec;
-  document.getElementById('listh').textContent=state.sec==='all'?'كل المستندات':state.sec;
+  const gname=state.g==='memos'?'المذكرات':(state.g==='refs'?'المراجع المنشورة':(state.g==='all'?'كل المستندات':'العقود والنماذج'));
+  document.getElementById('flt').textContent=state.s==='all'?(state.g==='all'?'':'— '+gname):'— '+(state.g==='memos'?'مذكرات · ':(state.g==='refs'?'مراجع · ':''))+state.s;
+  document.getElementById('listh').textContent=state.s==='all'?gname:(state.g==='memos'?'مذكرات · ':(state.g==='refs'?'مراجع · ':''))+state.s;
   document.getElementById('listn').textContent=res.length?('معروض '+ar(Math.min(state.shown,res.length))+' من '+ar(res.length)):'';
   document.getElementById('sb').classList.toggle('has',!!state.q);
   el.innerHTML='';
@@ -154,14 +171,18 @@ function render(){
   }
   res.slice(0,state.shown).forEach(e=>{
     const c=document.createElement('div');c.className='icard';
-    c.innerHTML='<div class="tt">'+e.t+'</div><div class="meta"><span class="tag">'+e.s+'</span>'+(e.p?'<span class="tag">'+ar(e.p)+' صفحة</span>':'')+'</div><button class="open">فتح</button>';
-    c.querySelector('.open').onclick=()=>openEntry(e);
+    if(e.g==='refs'){
+      c.innerHTML='<div class="tt">'+e.t+'</div><div class="meta"><span class="tag">'+e.s+'</span><span class="tag">'+e.src+'</span>'+(e.yr&&e.yr!=='—'?'<span class="tag">'+e.yr+'</span>':'')+'</div><div class="au">'+e.au+'</div><a class="open" href="'+e.u+'" target="_blank" rel="noopener noreferrer nofollow">فتح المصدر ↗</a>';
+    }else{
+      c.innerHTML='<div class="tt">'+e.t+'</div><div class="meta"><span class="tag">'+e.s+'</span>'+(e.p?'<span class="tag">'+ar(e.p)+' صفحة</span>':'')+'</div><button class="open">فتح</button>';
+      c.querySelector('.open').onclick=()=>openEntry(e);
+    }
     el.appendChild(c);
   });
   document.getElementById('more').hidden=res.length<=state.shown;
   document.getElementById('more').onclick=()=>{state.shown+=60;render()};
 }
-function resetAll(){state={q:'',sec:'all',shown:60};document.getElementById('q').value='';renderSecs();render()}
+function resetAll(){state={q:'',g:'all',s:'all',shown:60};document.getElementById('q').value='';renderSecs();render()}
 document.getElementById('q').addEventListener('input',e=>{state.q=e.target.value;state.shown=60;render()});
 document.getElementById('clr').onclick=()=>{state.q='';document.getElementById('q').value='';render();document.getElementById('q').focus()};
 async function openEntry(e){
@@ -189,10 +210,10 @@ async function openEntry(e){
 }
 document.getElementById('back').onclick=()=>{document.getElementById('entry').hidden=true;document.body.style.overflow='';history.replaceState(null,'','#')};
 function route(){
-  const m=location.hash.match(/#\/e\/(e\d+)/);
+  const m=location.hash.match(/#\/e\/([em]\d+)/);
   if(m){const e=DATA.find(x=>x.id===m[1]);if(e)openEntry(e)}
 }
 window.addEventListener('hashchange',route);
-document.getElementById('foot').textContent='أقسام لا تحتوي عقودًا في المكتبة: '+EMPTY.join(' · ');
+document.getElementById('foot').textContent=(EMPTY_C.length?'أقسام العقود التي لا تحتوي عقودًا: '+EMPTY_C.join(' · ')+' — ':'')+(EMPTY_M.length?'أقسام مذكرات بلا مذكرات: '+EMPTY_M.join(' · '):'');
 </script>
 </body></html>
