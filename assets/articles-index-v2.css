@@ -99,3 +99,5 @@
 /* أهداف لمس ≥٤٤px داخل بطاقات الفهرس */
 .acx-card>a{display:flex;align-items:center;min-height:44px}
 .acx-chips a,.acx-nav a{min-height:44px;display:inline-flex;align-items:center}
+.acx-card>a,.acx-card a{min-height:44px!important;display:flex!important;align-items:center!important}
+.acx-chips a,.acx-nav a{min-height:44px!important;display:inline-flex!important;align-items:center!important}
