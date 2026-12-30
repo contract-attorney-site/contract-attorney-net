@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /404.html
+Disallow: /xvwuato7expr/
+Disallow: /memos-preview-9f2c/
 
 Sitemap: https://arabiccontracts.com/sitemap.xml

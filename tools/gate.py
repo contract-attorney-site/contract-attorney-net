@@ -22,7 +22,10 @@ import urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASELINE = os.path.join(ROOT, "tools", "gate-baseline.txt")
 CLAIMS = os.path.join(ROOT, "tools", "claims.json")
-SKIP_DIRS = {".git", "node_modules", "assets/img/svc-hero-src"}
+# حزم معاينة خاصة يسلّمها المالك جاهزة وتُرفع كما هي (noindex + خارج sitemap):
+# memos-preview-9f2c (قسم المذكرات) و xvwuato7expr (مكتبة العقود)
+SKIP_DIRS = {".git", "node_modules", "assets/img/svc-hero-src",
+             "memos-preview-9f2c", "xvwuato7expr"}
 
 # ---------------------------------------------------------------- مساعدات
 def pages():
