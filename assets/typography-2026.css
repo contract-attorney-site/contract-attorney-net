@@ -144,3 +144,8 @@ p,li,td,th,figcaption{overflow-wrap:break-word}
 /* إيقاع قوائم صفحات الخدمة = إيقاع الموقع */
 .svc-list li{margin-bottom:6px!important;margin-top:0!important;padding-block:0!important}
 .svc-list{margin-block:0 14px;row-gap:1px!important;column-gap:0!important}
+
+/* أهداف لمس ٤٤px في الفوتر على الموبايل */
+@media (max-width:760px){
+  footer a, footer summary, footer .foot-col a{min-height:44px!important;display:inline-flex!important;align-items:center!important}
+}
