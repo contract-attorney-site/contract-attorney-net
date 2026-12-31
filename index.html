@@ -1409,6 +1409,76 @@ html body a.wafloat.wafloat.wafloat svg{width:34px!important;height:34px!importa
 
 </main>
 
+
+<style>
+/* نبذة + تقييمات — آخر الرئيسية (مضغوط) */
+.brief-wrap{padding:34px 0 6px}
+.brief-wrap>.bx,.rv-wrap>.bx{width:100%;max-width:1080px;margin:0 auto;padding:0 18px}
+.brief-card{display:flex;gap:18px;align-items:flex-start;background:var(--white,#fff);border:1px solid var(--line,#DED5C4);border-radius:var(--radius,14px);padding:22px 24px;box-shadow:0 2px 10px rgba(18,38,58,.06)}
+.brief-ico{flex:0 0 auto;width:54px;height:54px;border-radius:50%;background:var(--navy,#12263A);color:var(--gold-soft,#E3C9B4);display:flex;align-items:center;justify-content:center}
+.brief-ico svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.brief-body h2{margin:0 0 6px;font-size:1.35rem;color:var(--navy,#12263A);line-height:1.5}
+.brief-body p{margin:0;color:var(--ink,#1A241F);font-size:1.0625rem;line-height:1.9}
+.rv-wrap{padding:26px 0 40px}
+.rv-head{margin-bottom:16px}
+.rv-head h2{margin:0 0 4px;font-size:1.35rem;color:var(--navy,#12263A)}
+.rv-head p{margin:0;color:var(--muted,#5C6B60);font-size:.95rem}
+.rv-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rv-card{display:flex;flex-direction:column;background:var(--white,#fff);border:1px solid var(--line,#DED5C4);border-radius:var(--radius,14px);padding:16px 16px 14px;box-shadow:0 1px 6px rgba(18,38,58,.05)}
+.rv-q{margin:0 0 12px;color:var(--ink,#1A241F);font-size:.97rem;line-height:1.85}
+.rv-tag{display:inline-flex;align-items:center;gap:6px;margin:0 0 12px;color:var(--ink,#1A241F);font-size:.85rem;font-weight:700}
+.rv-tag svg{width:16px;height:16px;fill:none;stroke:var(--gold,#B4653F);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.rv-link{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 14px;border:1px solid var(--gold,#B4653F);border-radius:10px;color:var(--gold,#B4653F);font-weight:700;font-size:.9rem;text-decoration:none}
+.rv-link:hover,.rv-link:focus{background:var(--gold,#B4653F);color:#fff}
+@media(max-width:900px){.rv-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.rv-grid{grid-template-columns:1fr}.brief-card{padding:18px}.brief-body h2{font-size:1.2rem}.rv-head h2{font-size:1.2rem}}
+</style>
+<section class="brief-wrap" aria-labelledby="brief-h">
+    <div class="bx">
+        <div class="brief-card">
+            <div class="brief-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 8h14M7 8l-2.5 5a3 3 0 0 0 5 0L7 8zm10 0-2.5 5a3 3 0 0 0 5 0L17 8z"/></svg></div>
+            <div class="brief-body">
+                <h2 id="brief-h">نبذة عني</h2>
+                <p>محامٍ متخصص في صياغة ومراجعة العقود، عضو نقابة المحامين، حاصل على ماجستير في القانون الخاص. أصوغ بنوداً واضحة تحفظ حق كل طرف وتقطع طريق النزاع قبل أن يبدأ. أعمل عن بُعد، ويُسلَّم العمل بعد المراجعة والاعتماد، والدفع بعد الاستلام والقبول.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="rv-wrap" aria-labelledby="rv-h">
+    <div class="bx">
+        <div class="rv-head">
+            <h2 id="rv-h">آراء العملاء</h2>
+            <p>تقييمات منشورة كما وردت من أصحابها.</p>
+        </div>
+        <ul class="rv-grid">
+            <li class="rv-card">
+                <p class="rv-q">«جودة عالية بصياغة العقد ومصداقية واحترافية بالعمل القانوني وانصح بالتعامل معه لأي امور قانونية او صياغة عقود شكرا لك»</p>
+                <p class="rv-tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>تقييم موثّق</p>
+                <a class="rv-link" href="https://arabiccontracts.com/legal/testimonials/" target="_blank" rel="noopener noreferrer">المصدر</a>
+            </li>
+            <li class="rv-card">
+                <p class="rv-q">«اشكر الأستاذ على الاحترافية هذه الخدمة الثاني التي يقدمها لي وباذن الله مستمر معاه مستقبلا انصح جدا بالتعامل مع الأستاذ.»</p>
+                <p class="rv-tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>تقييم موثّق</p>
+                <a class="rv-link" href="https://arabiccontracts.com/legal/testimonials/" target="_blank" rel="noopener noreferrer">المصدر</a>
+            </li>
+            <li class="rv-card">
+                <p class="rv-q">«خدمة احترافيه وتحاوب سريع ووقت تسلبم قياسي اشكر الأستاذ على احترافيته لتقديم الخدمة بالشكل المطلوب»</p>
+                <p class="rv-tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>تقييم موثّق</p>
+                <a class="rv-link" href="https://arabiccontracts.com/legal/testimonials/" target="_blank" rel="noopener noreferrer">المصدر</a>
+            </li>
+            <li class="rv-card">
+                <p class="rv-q">«محامي فاهم بشغله وهذا مو اول مره أتعامل معاه خلص لي عقود كثير وسريع التجاوب والعمل»</p>
+                <p class="rv-tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>تقييم موثّق</p>
+                <a class="rv-link" href="https://arabiccontracts.com/legal/testimonials/" target="_blank" rel="noopener noreferrer">المصدر</a>
+            </li>
+            <li class="rv-card">
+                <p class="rv-q">«عمل متقن سريع احترافي بارك الله فيك»</p>
+                <p class="rv-tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>تقييم موثّق</p>
+                <a class="rv-link" href="https://arabiccontracts.com/legal/testimonials/" target="_blank" rel="noopener noreferrer">المصدر</a>
+            </li>
+        </ul>
+    </div>
+</section>
     <!-- ١٣. الفوتر -->
 <div class="wrap"><p><a href="/lawyer/">من يعمل على ملفك؟ تعرّف على محامي عقود</a></p></div>
 <section class="cta-band"><p>تحتاج عقدًا مكتوبًا على واقعتك؟ اطلب صياغته</p><a class="cta-btn" href="/services/">اطلب صياغة عقد</a></section>
