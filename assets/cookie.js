@@ -44,6 +44,29 @@
       if (s.textContent.replace(/\s/g, '')) n.textContent = s.textContent;
       s.parentNode.replaceChild(n, s);
     }
+    if (groups.indexOf('analytics') >= 0) { loadClarity(); trackClicks(); }
+  }
+
+  function loadClarity() {
+    if (window.clarity) return;
+    (function (c, l, a, r, i, t, y) {
+      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+      t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+    })(window, document, 'clarity', 'script', 'zrukkokjlw');
+  }
+
+  function trackClicks() {
+    if (window.__acClickTrack) return;
+    window.__acClickTrack = true;
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a || !window.clarity) return;
+      var h = a.getAttribute('href') || '';
+      var ev = h.indexOf('wa.me/') > -1 ? 'wa_click' : (h.indexOf('mailto:') === 0 ? 'email_click' : '');
+      if (!ev) return;
+      try { window.clarity('set', 'page', location.pathname); window.clarity('event', ev); } catch (err) {}
+    }, true);
   }
 
   function build() {
