@@ -48,3 +48,23 @@
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',build); else build();
 })();
+
+/* زرار واتساب العائم: ٤٨×٤٨ على الموبايل فوق شريط الموافقة، وكما هو على الديسكتوب */
+(function(){
+  var PX=['width','height','min-width','min-height','max-width','max-height'];
+  function apply(){
+    var mob = window.innerWidth<=620;
+    var els = document.querySelectorAll('a.wafloat');
+    for(var i=0;i<els.length;i++){
+      var e=els[i];
+      if(mob){
+        for(var j=0;j<PX.length;j++){ e.style.setProperty(PX[j],'48px','important'); }
+      }else{
+        for(var k=0;k<PX.length;k++){ e.style.removeProperty(PX[k]); }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',apply);}else{apply();}
+  window.addEventListener('resize',apply);
+  window.addEventListener('orientationchange',apply);
+})();
