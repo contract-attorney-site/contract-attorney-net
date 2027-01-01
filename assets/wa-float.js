@@ -1,6 +1,9 @@
 (function(){
   var f=document.querySelector('.wafloat'); if(!f) return;
 
+  /* قياس: كل ضغطة على الزرار العايم تعدّي على /go/wa/float/ — Cloudflare بيعدّها زيارة */
+  try{ f.setAttribute('href','/go/wa/float/'); }catch(e){}
+
   /* ١) الحجم: ٤٨ بدل ٥٦ + زرار «أعلى» يتحرك معاه تلقائيًا (بيقرا نفس المتغيّرات) */
   var st=document.createElement('style');
   st.id='wa-float-v2-css';
